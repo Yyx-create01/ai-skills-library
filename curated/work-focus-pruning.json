@@ -1,0 +1,30 @@
+{
+  "date": "2026-11-11",
+  "baseline_entries": 1049,
+  "removed_entries": 275,
+  "retained_entries": 774,
+  "domains": [
+    "个人成长与生活规划",
+    "医学、生物与药物研究",
+    "学术论文与文献",
+    "投资研究与财务规划",
+    "法律、合同与专利",
+    "通信、消息与会议开发"
+  ],
+  "retained_exceptions": {
+    "artifact-template-financial-budget": "经营预算",
+    "artifact-template-three-statement-forecast": "财务三表预测",
+    "doubao-contract-drafting": "商业合同起草",
+    "doubao-contract-reviewer": "商业合同审查",
+    "doubao-contract-amendment": "商业合同变更",
+    "doubao-compliance-assessment-public": "业务合规评估",
+    "grilling": "方案压力检验",
+    "decision-heuristics": "辅助决策",
+    "hourly-rate-time": "时间与外包取舍",
+    "judgment-training": "判断训练"
+  },
+  "archive_policy": "原始 1,665 个技能包全部保留；仅更新正式索引，源目录按核验清单移入回收站。",
+  "protected_different_purpose_variants": [
+    "variants/user-context/1c65b6c65efc"
+  ]
+}

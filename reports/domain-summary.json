@@ -1,11 +1,11 @@
 {
   "date": "2026-11-11",
-  "total": 1049,
+  "total": 774,
   "domains": [
     {
       "key": "commerce",
       "name": "电商运营与店铺开发",
-      "count": 63,
+      "count": 67,
       "purpose": "选品、Listing、评论/VOC、广告、清库存、在线客服，以及 Shopify 店铺与扩展开发。"
     },
     {
@@ -17,7 +17,7 @@
     {
       "key": "documents",
       "name": "文档、表格与演示",
-      "count": 37,
+      "count": 39,
       "purpose": "读取和制作 Word/PDF/Excel/PPT、排版、转格式、长报告、项目计划和业务模板。"
     },
     {
@@ -29,14 +29,8 @@
     {
       "key": "knowledge",
       "name": "知识管理与阅读学习",
-      "count": 83,
+      "count": 87,
       "purpose": "资料采集、知识库检索、记忆整理、引用核查、深度阅读，以及把书或视频蒸馏成技能。"
-    },
-    {
-      "key": "academic",
-      "name": "学术论文与文献",
-      "count": 24,
-      "purpose": "研究选题、论文检索与精读、中英文论文写作、结构润色、引用核验和投稿格式。"
     },
     {
       "key": "data",
@@ -49,24 +43,6 @@
       "name": "设计创作与音视频",
       "count": 97,
       "purpose": "图片、品牌设计、Figma/Canva/Adobe、小说剧本、字幕、配音、剪辑和程序化视频。"
-    },
-    {
-      "key": "finance",
-      "name": "投资研究与财务规划",
-      "count": 32,
-      "purpose": "公司与财报研究、DCF/可比估值、三表模型、投资备忘录、组合风险和家庭财富规划。"
-    },
-    {
-      "key": "biomed",
-      "name": "医学、生物与药物研究",
-      "count": 83,
-      "purpose": "医学文献与报告解读、循证分析、基因/蛋白数据库、测序分析、分子筛选和药物研究。"
-    },
-    {
-      "key": "legal",
-      "name": "法律、合同与专利",
-      "count": 10,
-      "purpose": "合同起草与审查、补充协议、数据处理协议、业务合规及专利申请文件。"
     },
     {
       "key": "development",
@@ -93,22 +69,10 @@
       "purpose": "漏洞扫描、威胁建模、修复验证、安全策略、权限和个人信息风险检查。"
     },
     {
-      "key": "communications",
-      "name": "通信、消息与会议开发",
-      "count": 110,
-      "purpose": "Twilio 短信/电话/邮件/验证码/WhatsApp，以及 Zoom 会议、视频、电话和客服 SDK 集成。"
-    },
-    {
       "key": "computer",
       "name": "电脑与浏览器操作",
       "count": 17,
       "purpose": "浏览器控制、网页采集、桌面操作、截图、录制回放和电脑性能整理。"
-    },
-    {
-      "key": "life",
-      "name": "个人成长与生活规划",
-      "count": 26,
-      "purpose": "决策、时间管理、职业与财富思维、沟通、情绪与冥想，以及旅行、健身、烹饪和游戏攻略。"
     },
     {
       "key": "hardware",
@@ -117,15 +81,15 @@
       "purpose": "Omniverse/OpenUSD 场景、CAD 转仿真资产、神经重建，以及 Cardputer/M5 硬件开发。"
     }
   ],
-  "source_packages": 81,
-  "reference_review": 119,
-  "explicit_internal_subflows_lower_bound": 10,
+  "source_packages": 73,
+  "reference_review": 76,
+  "explicit_internal_subflows_lower_bound": 1,
   "method": "根据正式索引的用途描述与归档来源，按主要任务分配一个领域；跨领域条目只计一次。来源包不等于已安装工具。",
   "family_counts": [
     {
       "key": "doubao",
       "name": "豆包/飞书来源技能包",
-      "count": 125,
+      "count": 80,
       "purpose": "覆盖办公、论文、商业、媒体和飞书操作；每条技能负责其中一个任务或子流程。",
       "dependency": "工具操作部分需要原豆包/飞书运行环境、专用工具和账号权限；复制 SKILL.md 不会自动获得这些接口。"
     },
@@ -135,13 +99,6 @@
       "count": 77,
       "purpose": "采集网页、书籍、会议和语音，整理成可检索、可追溯的个人或团队知识库，并维护知识库质量。",
       "dependency": "通常需要 GBrain CLI/MCP、数据库及相关数据来源；部分入口是知识库的维护子流程。"
-    },
-    {
-      "key": "twilio-developer-kit",
-      "name": "Twilio / SendGrid",
-      "count": 55,
-      "purpose": "开发短信、电话、WhatsApp、邮件、验证码、客服路由和通信机器人。",
-      "dependency": "需要 Twilio/SendGrid 账号、API 权限和对应产品配置。"
     },
     {
       "key": "book-marketing",
@@ -158,25 +115,11 @@
       "dependency": "需要 GStack 的脚本/CLI、代码仓库或浏览器；部分流程还需要 GitHub、部署或知识库配置。"
     },
     {
-      "key": "zoom",
-      "name": "Zoom 开发套件",
-      "count": 53,
-      "purpose": "把会议、实时音视频、电话、聊天、客服及机器人能力集成到应用。",
-      "dependency": "需要相应 Zoom 产品、SDK、开发者账号、OAuth/API 权限；部分条目只是 SDK 导航。"
-    },
-    {
       "key": "vercel",
       "name": "Vercel / Next.js / AI SDK",
       "count": 52,
       "purpose": "开发并部署网站和 AI 应用，管理函数、缓存、存储、队列、路由、构建和运行状态。",
       "dependency": "代码类需要项目与开发依赖；云端操作需要 Vercel 账号、CLI/API 和项目权限。"
-    },
-    {
-      "key": "life-science-research",
-      "name": "生命科学数据库查询工具集",
-      "count": 50,
-      "purpose": "检索基因、蛋白、变异、通路、化合物、临床试验和生物医学论文等数据库。",
-      "dependency": "需要网络和对应数据库/API；不同来源可能有访问限制、数据版本或授权要求。"
     },
     {
       "key": "editor-built-in",
@@ -200,39 +143,11 @@
       "dependency": "依任务需要商品/评论/广告/库存数据，部分依赖飞书、浏览器或具体项目脚本。"
     },
     {
-      "key": "public-equity-investing",
-      "name": "公开市场股票投研",
-      "count": 23,
-      "purpose": "整理财报和公司研究，建立估值与财务模型，输出投资论点并跟踪风险。",
-      "dependency": "需要可靠的公司披露、行情和财务数据；部分工作流需要表格或文档工具。"
-    },
-    {
-      "key": "book-learning",
-      "name": "纳瓦尔等书籍的个人成长方法",
-      "count": 20,
-      "purpose": "辅助人生与职业决策、时间分配、阅读、幸福训练和财富结构思考。",
-      "dependency": "主要依赖文字推理和个人背景，不代表独立金融或心理服务。"
-    },
-    {
-      "key": "openai-templates",
-      "name": "OpenAI 文档与业务模板",
-      "count": 20,
-      "purpose": "套用保留的参考模板制作报告、PPT、项目表、预算及财务预测。",
-      "dependency": "需要模板参考文件和文档/表格/演示工具；归档模板不等于对应编辑工具已启用。"
-    },
-    {
       "key": "shopify",
       "name": "Shopify 商店与应用开发",
       "count": 20,
       "purpose": "管理商品和客户，开发 Liquid/Hydrogen 店铺、结账扩展、POS 与支付应用。",
       "dependency": "需要 Shopify 商店/开发者权限；开发类通常还需 Shopify CLI、SDK 和测试商店。"
-    },
-    {
-      "key": "other-project-or-source",
-      "name": "其他项目中的技能",
-      "count": 19,
-      "purpose": "辅助具体项目的开发、测试、Git 协作或工具配置；以每条原始描述为准。",
-      "dependency": "可能依赖原项目、客户端或本地脚本，不能根据名称认定可独立运行。"
     },
     {
       "key": "build-web-data-visualization",
@@ -249,11 +164,18 @@
       "dependency": "需要原数据及分析运行环境；发布到在线文档或站点时需要连接器权限。"
     },
     {
-      "key": "ngs-analysis",
-      "name": "NGS / 单细胞测序分析",
+      "key": "openai-templates",
+      "name": "OpenAI 文档与业务模板",
       "count": 18,
-      "purpose": "处理测序原始数据、质控、变异、RNA 表达、表观组和微生物组分析。",
-      "dependency": "需要真实测序数据、参考基因组和相应生信软件/计算资源。"
+      "purpose": "套用保留的参考模板制作报告、PPT、项目表、预算及财务预测。",
+      "dependency": "需要模板参考文件和文档/表格/演示工具；归档模板不等于对应编辑工具已启用。"
+    },
+    {
+      "key": "other-project-or-source",
+      "name": "其他项目中的技能",
+      "count": 17,
+      "purpose": "辅助具体项目的开发、测试、Git 协作或工具配置；以每条原始描述为准。",
+      "dependency": "可能依赖原项目、客户端或本地脚本，不能根据名称认定可独立运行。"
     },
     {
       "key": "codex-security",
@@ -331,13 +253,6 @@
       "count": 9,
       "purpose": "制作 2D/3D 网页游戏，组织素材、界面、玩法和试玩测试。",
       "dependency": "需要浏览器/前端环境，以及 Phaser、Three.js 等相应引擎依赖。"
-    },
-    {
-      "key": "boltz-api-cli",
-      "name": "Boltz 分子与蛋白设计",
-      "count": 8,
-      "purpose": "进行蛋白与小分子设计、结构/结合预测、筛选及 ADME 分析。",
-      "dependency": "需要 Boltz CLI/API、凭据、相应服务和输入分子数据。"
     },
     {
       "key": "canva",
@@ -457,6 +372,13 @@
       "count": 3,
       "purpose": "使用 CLI 操作在线多维表格和筛选条件。",
       "dependency": "需要 Airtable Base 权限、CLI 和账号认证。"
+    },
+    {
+      "key": "book-learning",
+      "name": "纳瓦尔等书籍的个人成长方法",
+      "count": 3,
+      "purpose": "辅助人生与职业决策、时间分配、阅读、幸福训练和财富结构思考。",
+      "dependency": "主要依赖文字推理和个人背景，不代表独立金融或心理服务。"
     },
     {
       "key": "higgsfield",
@@ -599,13 +521,6 @@
       "dependency": "需要原技能指定的运行环境；涉及应用、服务或连接器时，还需要相应软件和权限。"
     },
     {
-      "key": "math-olympiad",
-      "name": "数学竞赛",
-      "count": 1,
-      "purpose": "辅助数学竞赛题的证明与解题。",
-      "dependency": "需要原技能指定的运行环境；涉及应用、服务或连接器时，还需要相应软件和权限。"
-    },
-    {
       "key": "openai-ads-conversions",
       "name": "OpenAI 广告转化",
       "count": 1,
@@ -680,13 +595,6 @@
       "name": "会话可视化",
       "count": 1,
       "purpose": "创建交互图表、解释性可视化和小工具。",
-      "dependency": "需要原技能指定的运行环境；涉及应用、服务或连接器时，还需要相应软件和权限。"
-    },
-    {
-      "key": "zotero",
-      "name": "Zotero",
-      "count": 1,
-      "purpose": "组织和使用参考文献库。",
       "dependency": "需要原技能指定的运行环境；涉及应用、服务或连接器时，还需要相应软件和权限。"
     }
   ]

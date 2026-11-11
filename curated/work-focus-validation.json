@@ -1,0 +1,27 @@
+{
+  "date": "2026-11-11",
+  "valid": true,
+  "formal_entries": 774,
+  "scope_removed_entries": 275,
+  "retained_business_exceptions": 10,
+  "source_groups_processed": 464,
+  "source_files_recycled": 4186,
+  "source_skill_aliases_absent": 538,
+  "retained_source_entries_checked": 2208,
+  "retained_sources_repaired": 3,
+  "shared_support_files_unchanged": 8,
+  "protected_git_files_remaining": 101,
+  "protected_git_directory": "C:\\Users\\Administrator\\AppData\\Roaming\\LarkShell\\aha\\users\\06e3e0abe6dc2b30f645267fa31e392d\\doubao\\.doubao\\agent_mode\\workspace\\.skills\\doubao-wealth-planning\\.git",
+  "archive_validation": {
+    "valid": true,
+    "curated_entries_checked": 774,
+    "original_bundles_unchanged": 1665,
+    "repairs_preserve_instruction_bodies": 2,
+    "cangjie_files_checked": 367,
+    "cangjie_doctor_output": "cangjie-tools v2.5.0\npython: 3.12.10\n  [ok] yaml\n  [ok] tiktoken\n  [ok] jsonschema\n  [ok] schemas/capability-bundle.schema.json\n  [ok] schemas/registry-entry.schema.json\n  [ok] schemas/contracts/source-document.schema.json\ndoctor: PASS\n",
+    "excluded_fixture_paths_absent": true,
+    "errors": [],
+    "limits": "Static validation only; no claim that every skill can run independently or that all business workflows were exercised."
+  },
+  "errors": []
+}
