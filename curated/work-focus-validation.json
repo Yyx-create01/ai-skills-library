@@ -23,5 +23,7 @@
     "errors": [],
     "limits": "Static validation only; no claim that every skill can run independently or that all business workflows were exercised."
   },
-  "errors": []
+  "errors": [],
+  "historical_snapshot_only": true,
+  "superseded_by": "specialized-purge.json / specialized-purge-validation.json"
 }

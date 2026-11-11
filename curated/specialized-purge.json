@@ -1,0 +1,279 @@
+{
+  "date": "2026-11-11",
+  "previous_work_entries": 774,
+  "removed_entries": 67,
+  "current_work_entries": 707,
+  "removed_specialized_skills": [
+    {
+      "name": "figma-swiftui",
+      "path": "skills/apps-integrations/figma-swiftui"
+    },
+    {
+      "name": "aiq-deploy",
+      "path": "skills/development-automation/aiq-deploy"
+    },
+    {
+      "name": "build-run-debug",
+      "path": "skills/development-automation/build-run-debug"
+    },
+    {
+      "name": "building-native-ui",
+      "path": "skills/development-automation/building-native-ui"
+    },
+    {
+      "name": "circleci-builds",
+      "path": "skills/development-automation/circleci-builds"
+    },
+    {
+      "name": "circleci-cli",
+      "path": "skills/development-automation/circleci-cli"
+    },
+    {
+      "name": "circleci-config",
+      "path": "skills/development-automation/circleci-config"
+    },
+    {
+      "name": "codex-expo-run-actions",
+      "path": "skills/development-automation/codex-expo-run-actions"
+    },
+    {
+      "name": "expo-deployment",
+      "path": "skills/development-automation/expo-deployment"
+    },
+    {
+      "name": "expo-dev-client",
+      "path": "skills/development-automation/expo-dev-client"
+    },
+    {
+      "name": "game-playtest",
+      "path": "skills/development-automation/game-playtest"
+    },
+    {
+      "name": "game-ui-frontend",
+      "path": "skills/development-automation/game-ui-frontend"
+    },
+    {
+      "name": "ios-debugger-agent",
+      "path": "skills/development-automation/ios-debugger-agent"
+    },
+    {
+      "name": "ios-simulator-browser",
+      "path": "skills/development-automation/ios-simulator-browser"
+    },
+    {
+      "name": "nvidia-skill-finder",
+      "path": "skills/development-automation/nvidia-skill-finder"
+    },
+    {
+      "name": "temporal-developer",
+      "path": "skills/development-automation/temporal-developer"
+    },
+    {
+      "name": "test-triage",
+      "path": "skills/development-automation/test-triage"
+    },
+    {
+      "name": "aiq-research",
+      "path": "skills/general/aiq-research"
+    },
+    {
+      "name": "android-emulator-qa",
+      "path": "skills/general/android-emulator-qa"
+    },
+    {
+      "name": "android-performance",
+      "path": "skills/general/android-performance"
+    },
+    {
+      "name": "appkit-interop",
+      "path": "skills/general/appkit-interop"
+    },
+    {
+      "name": "cardputer-buddy",
+      "path": "skills/general/cardputer-buddy"
+    },
+    {
+      "name": "chunk",
+      "path": "skills/general/chunk"
+    },
+    {
+      "name": "cuopt-user-rules",
+      "path": "skills/general/cuopt-user-rules"
+    },
+    {
+      "name": "dynamo-interconnect-check",
+      "path": "skills/general/dynamo-interconnect-check"
+    },
+    {
+      "name": "dynamo-router-starter",
+      "path": "skills/general/dynamo-router-starter"
+    },
+    {
+      "name": "expo-api-routes",
+      "path": "skills/general/expo-api-routes"
+    },
+    {
+      "name": "expo-cicd-workflows",
+      "path": "skills/general/expo-cicd-workflows"
+    },
+    {
+      "name": "expo-module",
+      "path": "skills/general/expo-module"
+    },
+    {
+      "name": "expo-tailwind-setup",
+      "path": "skills/general/expo-tailwind-setup"
+    },
+    {
+      "name": "expo-ui-jetpack-compose",
+      "path": "skills/general/expo-ui-jetpack-compose"
+    },
+    {
+      "name": "expo-ui-swift-ui",
+      "path": "skills/general/expo-ui-swift-ui"
+    },
+    {
+      "name": "game-studio",
+      "path": "skills/general/game-studio"
+    },
+    {
+      "name": "ios-app-intents",
+      "path": "skills/general/ios-app-intents"
+    },
+    {
+      "name": "ios-ettrace-performance",
+      "path": "skills/general/ios-ettrace-performance"
+    },
+    {
+      "name": "ios-memgraph-leaks",
+      "path": "skills/general/ios-memgraph-leaks"
+    },
+    {
+      "name": "liquid-glass",
+      "path": "skills/general/liquid-glass"
+    },
+    {
+      "name": "m5-onboard",
+      "path": "skills/general/m5-onboard"
+    },
+    {
+      "name": "native-data-fetching",
+      "path": "skills/general/native-data-fetching"
+    },
+    {
+      "name": "nemoclaw-user-get-started",
+      "path": "skills/general/nemoclaw-user-get-started"
+    },
+    {
+      "name": "omniverse-cad-to-simready",
+      "path": "skills/general/omniverse-cad-to-simready"
+    },
+    {
+      "name": "omniverse-realtime-viewer",
+      "path": "skills/general/omniverse-realtime-viewer"
+    },
+    {
+      "name": "omniverse-usd-performance-tuning",
+      "path": "skills/general/omniverse-usd-performance-tuning"
+    },
+    {
+      "name": "packaging-notarization",
+      "path": "skills/general/packaging-notarization"
+    },
+    {
+      "name": "phaser-2d-game",
+      "path": "skills/general/phaser-2d-game"
+    },
+    {
+      "name": "physical-ai-infrastructure-setup-and-resilient-scaling",
+      "path": "skills/general/physical-ai-infrastructure-setup-and-resilient-scaling"
+    },
+    {
+      "name": "physical-ai-neural-reconstruction",
+      "path": "skills/general/physical-ai-neural-reconstruction"
+    },
+    {
+      "name": "react-three-fiber-game",
+      "path": "skills/general/react-three-fiber-game"
+    },
+    {
+      "name": "signing-entitlements",
+      "path": "skills/general/signing-entitlements"
+    },
+    {
+      "name": "sprite-pipeline",
+      "path": "skills/general/sprite-pipeline"
+    },
+    {
+      "name": "swiftpm-macos",
+      "path": "skills/general/swiftpm-macos"
+    },
+    {
+      "name": "swiftui-liquid-glass",
+      "path": "skills/general/swiftui-liquid-glass"
+    },
+    {
+      "name": "swiftui-patterns",
+      "path": "skills/general/swiftui-patterns"
+    },
+    {
+      "name": "swiftui-performance-audit",
+      "path": "skills/general/swiftui-performance-audit"
+    },
+    {
+      "name": "swiftui-ui-patterns",
+      "path": "skills/general/swiftui-ui-patterns"
+    },
+    {
+      "name": "swiftui-view-refactor",
+      "path": "skills/general/swiftui-view-refactor"
+    },
+    {
+      "name": "telemetry",
+      "path": "skills/general/telemetry"
+    },
+    {
+      "name": "temporal-cloud-setup",
+      "path": "skills/general/temporal-cloud-setup"
+    },
+    {
+      "name": "temporal-ops",
+      "path": "skills/general/temporal-ops"
+    },
+    {
+      "name": "temporal-serverless",
+      "path": "skills/general/temporal-serverless"
+    },
+    {
+      "name": "three-webgl-game",
+      "path": "skills/general/three-webgl-game"
+    },
+    {
+      "name": "upgrading-expo",
+      "path": "skills/general/upgrading-expo"
+    },
+    {
+      "name": "use-dom",
+      "path": "skills/general/use-dom"
+    },
+    {
+      "name": "view-refactor",
+      "path": "skills/general/view-refactor"
+    },
+    {
+      "name": "web-3d-asset-pipeline",
+      "path": "skills/general/web-3d-asset-pipeline"
+    },
+    {
+      "name": "web-game-foundations",
+      "path": "skills/general/web-game-foundations"
+    },
+    {
+      "name": "window-management",
+      "path": "skills/general/window-management"
+    }
+  ],
+  "previous_275_archive_bundles_deleted": true,
+  "archive_packages_deleted": 385,
+  "git_history_policy": "删除当前分支文件，旧提交历史保留，没有force-push或重写历史。"
+}

@@ -1,6 +1,6 @@
 {
   "date": "2026-11-11",
-  "total": 774,
+  "total": 707,
   "domains": [
     {
       "key": "commerce",
@@ -29,37 +29,37 @@
     {
       "key": "knowledge",
       "name": "知识管理与阅读学习",
-      "count": 87,
+      "count": 86,
       "purpose": "资料采集、知识库检索、记忆整理、引用核查、深度阅读，以及把书或视频蒸馏成技能。"
     },
     {
       "key": "data",
       "name": "数据分析与可视化",
-      "count": 48,
+      "count": 47,
       "purpose": "数据清洗与质量检查、KPI、归因、实验分析、仪表盘、统计图表和交互式可视化。"
     },
     {
       "key": "creative",
       "name": "设计创作与音视频",
-      "count": 97,
+      "count": 96,
       "purpose": "图片、品牌设计、Figma/Canva/Adobe、小说剧本、字幕、配音、剪辑和程序化视频。"
     },
     {
       "key": "development",
       "name": "软件开发与测试",
-      "count": 168,
+      "count": 124,
       "purpose": "网站、桌面、手机和游戏开发，代码审查、调试、测试、Git/PR 和开发流程。"
     },
     {
       "key": "ai-tools",
       "name": "AI工具配置与技能开发",
-      "count": 69,
+      "count": 68,
       "purpose": "技能/插件/MCP 开发与评估、编辑器代理配置、提示词、工具安装和 AI 产品使用说明。"
     },
     {
       "key": "cloud",
       "name": "云平台、部署与运维",
-      "count": 54,
+      "count": 41,
       "purpose": "Vercel/Cloudflare 等部署、构建流水线、云存储、数据库、任务队列和 GPU/AI 服务运维。"
     },
     {
@@ -73,15 +73,9 @@
       "name": "电脑与浏览器操作",
       "count": 17,
       "purpose": "浏览器控制、网页采集、桌面操作、截图、录制回放和电脑性能整理。"
-    },
-    {
-      "key": "hardware",
-      "name": "三维仿真与嵌入式硬件",
-      "count": 6,
-      "purpose": "Omniverse/OpenUSD 场景、CAD 转仿真资产、神经重建，以及 Cardputer/M5 硬件开发。"
     }
   ],
-  "source_packages": 73,
+  "source_packages": 64,
   "reference_review": 76,
   "explicit_internal_subflows_lower_bound": 1,
   "method": "根据正式索引的用途描述与归档来源，按主要任务分配一个领域；跨领域条目只计一次。来源包不等于已安装工具。",
@@ -199,32 +193,11 @@
       "dependency": "主要为开发流程指南；执行需要项目、开发工具和测试环境。"
     },
     {
-      "key": "expo",
-      "name": "Expo / React Native",
-      "count": 13,
-      "purpose": "开发手机应用，处理原生界面、数据请求、模块、升级、构建和发布。",
-      "dependency": "需要 Node/Expo 开发环境、模拟器或设备；发布需要平台账号。"
-    },
-    {
-      "key": "nvidia",
-      "name": "NVIDIA AI 与仿真工具",
-      "count": 12,
-      "purpose": "涉及 AI-Q、Dynamo、NemoClaw、cuOpt 与 Omniverse，按具体入口处理部署、推理或仿真。",
-      "dependency": "需要对应 NVIDIA 软件、服务和计算环境；部分任务需要 GPU 或集群。"
-    },
-    {
       "key": "remotion",
       "name": "Remotion",
       "count": 12,
       "purpose": "用 React 代码生成、编辑和渲染视频，处理字幕、地图和媒体素材。",
       "dependency": "需要 Remotion/Node 环境、代码项目和媒体素材。"
-    },
-    {
-      "key": "build-macos-apps",
-      "name": "macOS / SwiftUI / AppKit",
-      "count": 11,
-      "purpose": "开发、调试和优化 Mac 应用，处理窗口、签名、公证及打包。",
-      "dependency": "通常需要 macOS、Xcode/Swift 工具链和签名配置。"
     },
     {
       "key": "personal-codex",
@@ -234,25 +207,11 @@
       "dependency": "按条目需要对应软件、脚本、连接器或账号。"
     },
     {
-      "key": "build-ios-apps",
-      "name": "iOS / SwiftUI",
-      "count": 9,
-      "purpose": "开发与调试 iPhone/iPad 应用，检查性能、内存、界面和模拟器行为。",
-      "dependency": "通常需要 macOS、Xcode、iOS 模拟器或设备。"
-    },
-    {
       "key": "cloudflare",
       "name": "Cloudflare / Workers",
       "count": 9,
       "purpose": "构建和部署 Workers、持久对象、代理、MCP 服务及沙箱，排查网页性能。",
       "dependency": "需要 Cloudflare 项目、Wrangler/SDK 和账号权限。"
-    },
-    {
-      "key": "game-studio",
-      "name": "Web 游戏开发工具集",
-      "count": 9,
-      "purpose": "制作 2D/3D 网页游戏，组织素材、界面、玩法和试玩测试。",
-      "dependency": "需要浏览器/前端环境，以及 Phaser、Three.js 等相应引擎依赖。"
     },
     {
       "key": "canva",
@@ -262,18 +221,18 @@
       "dependency": "需要 Canva 账号、可用连接器和设计访问权限。"
     },
     {
-      "key": "figma",
-      "name": "Figma / FigJam",
-      "count": 8,
-      "purpose": "读取或制作设计、图表、幻灯片和动效，并将设计交付到代码。",
-      "dependency": "需要 Figma 账号、设计访问权限及对应插件/MCP。"
-    },
-    {
       "key": "product-design",
       "name": "产品与界面设计工具集",
       "count": 8,
       "purpose": "从截图/网页提取设计上下文，开展研究、构思、设计审核及界面还原。",
       "dependency": "可能需要原插件的浏览器、设计画布和代码生成工具。"
+    },
+    {
+      "key": "figma",
+      "name": "Figma / FigJam",
+      "count": 7,
+      "purpose": "读取或制作设计、图表、幻灯片和动效，并将设计交付到代码。",
+      "dependency": "需要 Figma 账号、设计访问权限及对应插件/MCP。"
     },
     {
       "key": "plugin-dev",
@@ -332,13 +291,6 @@
       "dependency": "需要原评估运行环境、工具与评价样例。"
     },
     {
-      "key": "circleci",
-      "name": "CircleCI",
-      "count": 4,
-      "purpose": "配置和排查持续集成构建、测试流水线及 CLI。",
-      "dependency": "需要 CircleCI 账号、项目、CLI 和仓库访问权限。"
-    },
-    {
       "key": "github",
       "name": "GitHub / GitHub CLI",
       "count": 4,
@@ -358,13 +310,6 @@
       "count": 4,
       "purpose": "开发和提交 ChatGPT 应用，配置 API 密钥并排查 OpenAI API 问题。",
       "dependency": "需要开发环境、OpenAI 平台权限及相应 API/SDK。"
-    },
-    {
-      "key": "temporal",
-      "name": "Temporal",
-      "count": 4,
-      "purpose": "构建和运行持久工作流，配置云服务、运维和无服务器运行。",
-      "dependency": "需要 Temporal SDK、服务或 Cloud 账号及应用代码。"
     },
     {
       "key": "airtable",
@@ -409,13 +354,6 @@
       "dependency": "需要原插件的设计/媒体工具和所需素材。"
     },
     {
-      "key": "cwc-makers",
-      "name": "Cardputer / M5Stack",
-      "count": 2,
-      "purpose": "进行小型嵌入式设备的接入、开发和调试。",
-      "dependency": "需要对应硬件、固件和开发工具链。"
-    },
-    {
       "key": "sites",
       "name": "Sites 站点工具",
       "count": 2,
@@ -428,13 +366,6 @@
       "count": 2,
       "purpose": "创建、编辑和分析电子表格，或操作已打开的 Excel 工作簿。",
       "dependency": "需要表格运行环境；实时 Excel 控制需 Excel 与插件/连接器。"
-    },
-    {
-      "key": "test-android-apps",
-      "name": "Android 模拟器测试",
-      "count": 2,
-      "purpose": "检查 Android 应用界面流程和性能。",
-      "dependency": "需要 Android 开发环境、模拟器及待测应用。"
     },
     {
       "key": "browser",

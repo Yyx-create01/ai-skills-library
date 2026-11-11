@@ -26,5 +26,7 @@
   "archive_policy": "原始 1,665 个技能包全部保留；仅更新正式索引，源目录按核验清单移入回收站。",
   "protected_different_purpose_variants": [
     "variants/user-context/1c65b6c65efc"
-  ]
+  ],
+  "historical_snapshot_only": true,
+  "superseded_by": "specialized-purge.json / specialized-purge-validation.json"
 }
