@@ -1,0 +1,11 @@
+{
+  "valid": true,
+  "curated_entries_checked": 1047,
+  "original_bundles_unchanged": 1665,
+  "repairs_preserve_instruction_bodies": 2,
+  "cangjie_files_checked": 367,
+  "cangjie_doctor_output": "cangjie-tools v2.5.0\npython: 3.12.10\n  [ok] yaml\n  [ok] tiktoken\n  [ok] jsonschema\n  [ok] schemas/capability-bundle.schema.json\n  [ok] schemas/registry-entry.schema.json\n  [ok] schemas/contracts/source-document.schema.json\ndoctor: PASS\n",
+  "excluded_names_absent": true,
+  "errors": [],
+  "limits": "Static validation only; no claim that every skill can run independently or that all business workflows were exercised."
+}
