@@ -1,0 +1,28 @@
+{
+  "status": "candidate",
+  "outlineFactor": 500,
+  "shadowAlphaFactor": 100,
+  "shadowDiffuseFactor": 600,
+  "sizeFactor": 1,
+  "xFactor": 1,
+  "yFactor": 1,
+  "captionTrackIndex": 1,
+  "titleTrackIndex": 2,
+  "captionZOrder": 10,
+  "titleZOrder": 20,
+  "trackIndexStatus": "unsupported_xml_attribute",
+  "evidence": [
+    "Installed XML skill: outline/shadow numeric attributes use panel slider units; alpha 30 means 30 percent.",
+    "VideoFusion-win/BizScene/EditorScene/FunctionPanel/text/Edit/text_style_edit_item_factory.cpp:84-88: border slider/500 -> rich outline width.",
+    "Same source:112-118,148-155: alpha/100 and smooth*3/100/18; equality explicitly treats rich smooth and diffuse identically.",
+    "This source supports candidate native-to-panel factors; current formal XML-to-render runtime mapping is NOT verified.",
+    "CURRENT installed v2 segment-text-sticker.md: host font_ref/alignment/shadow, sub local styles; no text/subtitle track_index or z_order.",
+    "transform.md x/y normalized with center0,+y upward agrees with native plan convention; size is native editor unit. Geometry still requires render.",
+    "shadow defaults use current contract 8/-45 when node style omits them. Prior native compiler default distance1 is a visible-fidelity difference, not presumed equivalent.",
+    "captionTrackIndex/titleTrackIndex and ZOrder are DESIGN REQUESTS only and are never emitted as XML attributes.",
+    "Explicit probe distance1 follows native plan base-style --shadow-distance1; angle -45 follows current XML documented fallback. Both remain candidates until rendered."
+  ],
+  "shadowDefaultDistance": 1,
+  "shadowDefaultAngle": -45,
+  "shadowDefaultAngleStatus": "candidate"
+}

@@ -1,0 +1,354 @@
+{
+  "schema": "hub-native-template-profile/v1",
+  "id": "kaipai_advanced_red",
+  "version": "0.1.4",
+  "name": "高级红·双语",
+  "reference": {
+    "ref": "https://action-public.meitudata.com/video/69379058614825441rRGPn9sF67718.mp4",
+    "evaluation": "pending",
+    "native_primitives": "first-red-native font/range/opacity/scale invocation evidence; layout requires render calibration"
+  },
+  "fonts": {
+    "cn": "vimo://7501667885752831286",
+    "en": "vimo://7267742759698567717"
+  },
+  "base": {
+    "color": "#FFFFFF",
+    "outlineColor": "#000000",
+    "outlineWidth": 0.02,
+    "shadowAlpha": 0.65
+  },
+  "keyword": {
+    "color": "#8A1E1E",
+    "outlineColor": "#FFFFFF",
+    "outlineWidth": 0.04,
+    "bold": true
+  },
+  "title": {
+    "color": "#7C1F12",
+    "outlineColor": "#FFFFFF",
+    "outlineWidth": 0.055,
+    "shadowAlpha": 0.4
+  },
+  "motion": {
+    "entryMs": 160,
+    "exitMs": 120,
+    "entryScale": 0.97,
+    "curve": "ease-in-out"
+  },
+  "ratios": {
+    "9:16": {
+      "width": 1080,
+      "height": 1920,
+      "evaluation": "pending",
+      "cnSize": 12,
+      "keywordSize": 16.2,
+      "enSize": 5.4,
+      "titleSizes": [
+        13.1,
+        13.7
+      ],
+      "titleScaleY": [
+        1.18,
+        1.12
+      ],
+      "cnHeightPx": 80,
+      "enHeightPx": 36,
+      "pxPerNativeSize": 6.4,
+      "groups": {
+        "left": {
+          "edge": 0.097222,
+          "cnTop": 0.61875,
+          "enTop": 0.683594,
+          "maxWidth": 0.8
+        },
+        "right": {
+          "edge": 0.895833,
+          "cnTop": 0.720313,
+          "enTop": 0.784375,
+          "maxWidth": 0.8
+        },
+        "center": {
+          "edge": 0.5,
+          "cnTop": 0.65,
+          "enTop": 0.73,
+          "maxWidth": 0.8
+        }
+      },
+      "titles": [
+        {
+          "x": -0.004168,
+          "y": 0.786645
+        },
+        {
+          "x": 0.004166,
+          "y": 0.663354
+        }
+      ],
+      "cross": {
+        "x": 0.6,
+        "y": 0.075,
+        "size": 84,
+        "font": "en"
+      },
+      "titleLines": [
+        {
+          "x": -0.009259,
+          "y": 0.760416,
+          "scaleX": 0.855,
+          "scaleY": 3.25
+        },
+        {
+          "x": -0.005556,
+          "y": 0.651042,
+          "scaleX": 1.02,
+          "scaleY": 3.75
+        }
+      ],
+      "maxTitleWidth": 0.8
+    },
+    "16:9": {
+      "width": 1920,
+      "height": 1080,
+      "evaluation": "pending_landscape_initial_layout",
+      "cnSize": 8.6,
+      "keywordSize": 10.8,
+      "enSize": 4.2,
+      "titleSizes": [
+        10,
+        10
+      ],
+      "titleScaleY": [
+        1,
+        1
+      ],
+      "cnHeightPx": 62,
+      "enHeightPx": 26,
+      "pxPerNativeSize": 3.6,
+      "groups": {
+        "left": {
+          "edge": 0.058333,
+          "cnTop": 0.583333,
+          "enTop": 0.735185,
+          "maxWidth": 0.2625
+        },
+        "right": {
+          "edge": 0.941667,
+          "cnTop": 0.642593,
+          "enTop": 0.794444,
+          "maxWidth": 0.2625
+        },
+        "center": {
+          "edge": 0.5,
+          "cnTop": 0.75,
+          "enTop": 0.88,
+          "maxWidth": 0.8
+        }
+      },
+      "titles": [
+        {
+          "x": -0.609375,
+          "y": 0.725926
+        },
+        {
+          "x": -0.609375,
+          "y": 0.551852
+        }
+      ],
+      "cross": {
+        "x": 0.555208,
+        "y": 0.235185,
+        "size": 31,
+        "font": "en"
+      },
+      "titleLines": [
+        {
+          "x": -0.609375,
+          "y": 0.701852,
+          "scaleX": 0.892174,
+          "scaleY": 1.75,
+          "targetWidthPx": 480,
+          "targetHeightPx": 7,
+          "evaluation": "pending_initial_scale_estimate"
+        },
+        {
+          "x": -0.609375,
+          "y": 0.527778,
+          "scaleX": 0.967883,
+          "scaleY": 2,
+          "targetWidthPx": 520,
+          "targetHeightPx": 8,
+          "evaluation": "pending_initial_scale_estimate"
+        }
+      ],
+      "maxTitleWidth": 0.285
+    },
+    "3:4": {
+      "width": 1080,
+      "height": 1440,
+      "evaluation": "pending_xiaohongshu_initial_layout",
+      "cnSize": 10.5,
+      "keywordSize": 14,
+      "enSize": 5,
+      "titleSizes": [
+        11.5,
+        12
+      ],
+      "titleScaleY": [
+        1.1,
+        1.08
+      ],
+      "cnHeightPx": 72,
+      "enHeightPx": 32,
+      "pxPerNativeSize": 6.4,
+      "groups": {
+        "left": {
+          "edge": 0.08,
+          "cnTop": 0.59,
+          "enTop": 0.66,
+          "maxWidth": 0.82
+        },
+        "right": {
+          "edge": 0.92,
+          "cnTop": 0.71,
+          "enTop": 0.78,
+          "maxWidth": 0.82
+        },
+        "center": {
+          "edge": 0.5,
+          "cnTop": 0.66,
+          "enTop": 0.74,
+          "maxWidth": 0.86
+        }
+      },
+      "titles": [
+        {
+          "x": 0,
+          "y": 0.82
+        },
+        {
+          "x": 0,
+          "y": 0.68
+        }
+      ],
+      "cross": {
+        "x": 0.62,
+        "y": 0.1,
+        "size": 64,
+        "font": "en"
+      },
+      "titleLines": [
+        {
+          "x": 0,
+          "y": 0.79,
+          "scaleX": 0.9,
+          "scaleY": 2.4,
+          "evaluation": "pending_initial_scale_estimate"
+        },
+        {
+          "x": 0,
+          "y": 0.65,
+          "scaleX": 1,
+          "scaleY": 2.7,
+          "evaluation": "pending_initial_scale_estimate"
+        }
+      ],
+      "maxTitleWidth": 0.82
+    },
+    "1:1": {
+      "width": 1920,
+      "height": 1920,
+      "evaluation": "native_font_position_patch_passed_378_checks_and_four_frames;new_title_line_auto_width_pending",
+      "cnSize": 8,
+      "keywordSize": 10.3,
+      "enSize": 4,
+      "titleSizes": [
+        9.6,
+        9.6
+      ],
+      "titleScaleY": [
+        1.08,
+        1.08
+      ],
+      "cnHeightPx": 96,
+      "enHeightPx": 46,
+      "pxPerNativeSize": 11.377777777777778,
+      "groups": {
+        "left": {
+          "edge": 0.1,
+          "cnTop": 0.62,
+          "enTop": 0.695,
+          "maxWidth": 0.8
+        },
+        "right": {
+          "edge": 0.9,
+          "cnTop": 0.75,
+          "enTop": 0.825,
+          "maxWidth": 0.8
+        },
+        "center": {
+          "edge": 0.5,
+          "cnTop": 0.7,
+          "enTop": 0.795,
+          "maxWidth": 0.8
+        }
+      },
+      "titles": [
+        {
+          "x": 0,
+          "y": 0.9
+        },
+        {
+          "x": 0,
+          "y": 0.76
+        }
+      ],
+      "cross": {
+        "x": 0.67,
+        "y": 0.1,
+        "size": 42,
+        "font": "en"
+      },
+      "titleLines": [
+        {
+          "x": 0,
+          "y": 0.87,
+          "scaleX": 1,
+          "scaleY": 1.8
+        },
+        {
+          "x": 0,
+          "y": 0.73,
+          "scaleX": 1,
+          "scaleY": 1.8
+        }
+      ],
+      "maxTitleWidth": 0.8,
+      "nativeCanvasEvidence": "1920x1920 actual draft. Native137-step font/position patch passed378 fresh checks;3/18/33/43s frames show no caption clipping and title below-edge around80px above observed head top95px at540px preview. Existing title-line scale-X retained in this render.",
+      "calibrationEvidence": {
+        "inspection": "work/kaipai/evaluation/red-square-layout-proposal/post-patch-fresh-inspection.json",
+        "expectedPlan": "work/kaipai/evaluation/red-square-layout-proposal/expected-plan.json",
+        "fontWidthFactor": 11.377777777777778,
+        "newDraftTitleLines": "Compiler measures arbitrary title text and will recompute line scale-X; these shorter new widths were NOT applied in137-step patch. Verify render separately."
+      }
+    }
+  },
+  "titleLine": {
+    "text": "——————",
+    "font": "en",
+    "size": 14,
+    "color": "#7C1F12",
+    "outlineColor": "#7C1F12",
+    "outlineWidth": 0,
+    "shadow": false,
+    "shadowAlpha": 0,
+    "bold": false,
+    "widthRatio": 1.075
+  },
+  "defaultSideStrategy": "alternate_left_right",
+  "sideStrategyEvidence": {
+    "status": "our_adaptation_heuristic_not_measured_kaipai_trigger_logic",
+    "explicitSide": "takes_precedence",
+    "timing": "No retain/hold extension; source phrase windows preserved"
+  }
+}

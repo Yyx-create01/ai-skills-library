@@ -1,0 +1,69 @@
+{
+  "skill": "five-stage-sales",
+  "version": "0.1.0",
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "我有一堆卖点但不知道怎么排列组织，哪些放前面哪些放后面？",
+      "expected_behavior": "调用five-stage-sales，用五阶段销售结构指导卖点的排列顺序",
+      "notes": "典型卖点排列组织场景，需要结构化框架"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "我要写一篇完整的销售文案，从标题到最后的行动号召，帮我搭一个结构框架",
+      "expected_behavior": "调用five-stage-sales，提供从标题到CTA的完整五阶段销售文案结构",
+      "notes": "需要完整的销售文案结构框架"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "我写了一篇产品推广文案，但感觉逻辑不通顺，从开头到结尾的过渡很生硬，帮我理一下逻辑",
+      "expected_behavior": "调用five-stage-sales，用五阶段结构诊断现有文案的逻辑问题并给出改进方向",
+      "notes": "文案结构逻辑诊断，需要五阶段框架"
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "我需要写一封长篇销售邮件，卖点很多：省时、省钱、提高效率、易于上手，帮我组织成有说服力的结构",
+      "expected_behavior": "调用five-stage-sales，将多个卖点按五阶段结构编排成长篇销售邮件",
+      "notes": "多卖点需要组织成有说服力的销售结构"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我想一个品牌口号，简短有力，能体现我们公司的价值观",
+      "expected_behavior": "不应触发five-stage-sales，这是品牌口号创作，不需要销售文案结构",
+      "notes": "诱饵：涉及文案但品牌口号不需要五阶段结构"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "帮我写一条朋友圈推广文案，大概两三句话就行",
+      "expected_behavior": "不应触发five-stage-sales，这是社交媒体短文案，不适合五阶段长文案结构",
+      "notes": "诱饵：涉及推广文案但篇幅极短，不需要结构框架"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "帮我写一份产品使用通知，告知用户功能升级了",
+      "expected_behavior": "不应触发five-stage-sales，这是纯通知性质的信息传达，不需要销售说服结构",
+      "notes": "诱饵：涉及文案但属于纯通知而非销售文案"
+    },
+    {
+      "id": "edge-case-01",
+      "type": "edge_case",
+      "prompt": "我要写一个产品详情页，需要从上到下有完整的逻辑，但篇幅不算太长，大概500字",
+      "expected_behavior": "可能触发five-stage-sales，因为需要从上到下的逻辑结构，但篇幅较短，需判断五阶段是否适用",
+      "notes": "边界情况：需要结构但篇幅不长，五阶段可能过于完整"
+    },
+    {
+      "id": "edge-case-02",
+      "type": "edge_case",
+      "prompt": "帮我写一条小红书种草笔记，需要有点说服力但不要太长",
+      "expected_behavior": "可能触发five-stage-sales（需要说服力），也可能不触发（社交媒体短文案），需根据具体内容判断",
+      "notes": "边界情况：种草笔记介于销售文案和社交媒体短文案之间"
+    }
+  ]
+}

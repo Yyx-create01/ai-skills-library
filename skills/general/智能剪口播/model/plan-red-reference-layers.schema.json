@@ -1,0 +1,417 @@
+{
+  "type": "object",
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "studio.edit.speaker-cut.caption-layer-decisions.v1"
+    },
+    "decisionComplete": {
+      "type": "boolean",
+      "const": true
+    },
+    "cues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "cue_id": {
+            "type": "string",
+            "pattern": "^c[1-9][0-9]*$"
+          },
+          "segments": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "from_unit": {
+                  "type": "string",
+                  "pattern": "^u[1-9][0-9]*$"
+                },
+                "to_unit": {
+                  "type": "string",
+                  "pattern": "^u[1-9][0-9]*$"
+                },
+                "role_id": {
+                  "type": "string",
+                  "enum": [
+                    "cn_left",
+                    "cn_right",
+                    "cn_center",
+                    "cn_left_long",
+                    "cn_right_long",
+                    "cn_center_long"
+                  ]
+                },
+                "translation": {
+                  "type": "object",
+                  "properties": {
+                    "role_id": {
+                      "type": "string",
+                      "pattern": "^[A-Za-z_][A-Za-z0-9_-]*$"
+                    },
+                    "text": {
+                      "type": "string",
+                      "minLength": 1,
+                      "pattern": "\\S"
+                    }
+                  },
+                  "required": [
+                    "role_id",
+                    "text"
+                  ],
+                  "additionalProperties": false
+                },
+                "keywords": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "from_anchor": {
+                        "type": "string",
+                        "pattern": "^c[1-9][0-9]*k[1-9][0-9]*$",
+                        "description": "First inclusive character anchor copied from the current cue keyword_anchors."
+                      },
+                      "to_anchor": {
+                        "type": "string",
+                        "pattern": "^c[1-9][0-9]*k[1-9][0-9]*$",
+                        "description": "Last inclusive character anchor copied from the current cue keyword_anchors."
+                      }
+                    },
+                    "required": [
+                      "from_anchor",
+                      "to_anchor"
+                    ],
+                    "additionalProperties": false
+                  }
+                },
+                "emphasis": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "properties": {
+                      "role_id": {
+                        "type": "string",
+                        "const": "negation_cross"
+                      },
+                      "from_unit": {
+                        "type": "string",
+                        "pattern": "^u[1-9][0-9]*$"
+                      },
+                      "to_unit": {
+                        "type": "string",
+                        "pattern": "^u[1-9][0-9]*$"
+                      }
+                    },
+                    "required": [
+                      "role_id",
+                      "from_unit",
+                      "to_unit"
+                    ],
+                    "additionalProperties": false
+                  },
+                  "maxItems": 1,
+                  "description": "Optional negation/correction cross only. Ordinary key phrases belong in keywords; default empty."
+                },
+                "hold_to_cue_end": {
+                  "type": "boolean"
+                },
+                "hold_through_cue_id": {
+                  "type": "string",
+                  "pattern": "^c[1-9][0-9]*$"
+                }
+              },
+              "required": [
+                "from_unit",
+                "to_unit",
+                "role_id",
+                "keywords",
+                "emphasis",
+                "hold_to_cue_end",
+                "translation"
+              ],
+              "additionalProperties": false,
+              "allOf": [
+                {
+                  "if": {
+                    "properties": {
+                      "role_id": {
+                        "const": "cn_left"
+                      }
+                    },
+                    "required": [
+                      "role_id"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "translation": {
+                        "type": "object",
+                        "properties": {
+                          "role_id": {
+                            "const": "en_left"
+                          }
+                        },
+                        "required": [
+                          "role_id",
+                          "text"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "translation"
+                    ]
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "role_id": {
+                        "const": "cn_right"
+                      }
+                    },
+                    "required": [
+                      "role_id"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "translation": {
+                        "type": "object",
+                        "properties": {
+                          "role_id": {
+                            "const": "en_right"
+                          }
+                        },
+                        "required": [
+                          "role_id",
+                          "text"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "translation"
+                    ]
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "role_id": {
+                        "const": "cn_center"
+                      }
+                    },
+                    "required": [
+                      "role_id"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "translation": {
+                        "type": "object",
+                        "properties": {
+                          "role_id": {
+                            "const": "en_center"
+                          }
+                        },
+                        "required": [
+                          "role_id",
+                          "text"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "translation"
+                    ]
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "role_id": {
+                        "const": "cn_left_long"
+                      }
+                    },
+                    "required": [
+                      "role_id"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "translation": {
+                        "type": "object",
+                        "properties": {
+                          "role_id": {
+                            "const": "en_left_long"
+                          }
+                        },
+                        "required": [
+                          "role_id",
+                          "text"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "translation"
+                    ]
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "role_id": {
+                        "const": "cn_right_long"
+                      }
+                    },
+                    "required": [
+                      "role_id"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "translation": {
+                        "type": "object",
+                        "properties": {
+                          "role_id": {
+                            "const": "en_right_long"
+                          }
+                        },
+                        "required": [
+                          "role_id",
+                          "text"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "translation"
+                    ]
+                  }
+                },
+                {
+                  "if": {
+                    "properties": {
+                      "role_id": {
+                        "const": "cn_center_long"
+                      }
+                    },
+                    "required": [
+                      "role_id"
+                    ]
+                  },
+                  "then": {
+                    "properties": {
+                      "translation": {
+                        "type": "object",
+                        "properties": {
+                          "role_id": {
+                            "const": "en_center_long"
+                          }
+                        },
+                        "required": [
+                          "role_id",
+                          "text"
+                        ]
+                      }
+                    },
+                    "required": [
+                      "translation"
+                    ]
+                  }
+                }
+              ]
+            }
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "required": [
+          "cue_id",
+          "segments",
+          "reason"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "titles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "role_id": {
+            "type": "string",
+            "enum": [
+              "title_top",
+              "title_bottom"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "parent_cue_id": {
+            "type": "string",
+            "pattern": "^c[1-9][0-9]*$"
+          },
+          "from_cue_id": {
+            "type": "string",
+            "pattern": "^c[1-9][0-9]*$"
+          },
+          "to_cue_id": {
+            "type": "string",
+            "pattern": "^c[1-9][0-9]*$"
+          },
+          "start_at_video_start": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "role_id",
+          "text",
+          "parent_cue_id",
+          "from_cue_id",
+          "to_cue_id",
+          "start_at_video_start"
+        ],
+        "additionalProperties": false
+      },
+      "maxItems": 2
+    },
+    "user_labels": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "user_text_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "from_cue_id": {
+            "type": "string",
+            "pattern": "^c[1-9][0-9]*$"
+          },
+          "to_cue_id": {
+            "type": "string",
+            "pattern": "^c[1-9][0-9]*$"
+          }
+        },
+        "required": [
+          "user_text_id",
+          "from_cue_id",
+          "to_cue_id"
+        ],
+        "additionalProperties": false
+      }
+    }
+  },
+  "required": [
+    "schema",
+    "decisionComplete",
+    "cues",
+    "titles",
+    "user_labels"
+  ],
+  "additionalProperties": false,
+  "title": "Red reference bilingual caption decisions",
+  "description": "Red bilingual decisions: inline keywords and optional sparse negation_cross are distinct; every segment has paired English; titles at most two."
+}

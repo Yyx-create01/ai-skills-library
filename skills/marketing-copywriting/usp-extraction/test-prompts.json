@@ -1,0 +1,76 @@
+{
+  "skill": "usp-extraction",
+  "version": "0.1.0",
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "我们做的是护肤品，市面上同类产品太多了，感觉跟竞品没什么区别，怎么让消费者选我们？",
+      "expected_behavior": "触发usp-extraction skill，引导用户通过产品差异分析提取独特卖点",
+      "notes": "典型产品同质化场景，用户需要找到差异化定位"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "我们公司要推出一款新的SaaS产品，需要做一个产品定位，但还不清楚核心卖点是什么",
+      "expected_behavior": "触发usp-extraction skill，帮助用户从零开始梳理新产品的独特价值主张",
+      "notes": "新产品定位场景，USP尚未明确"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "客户说我们的产品和别人都一样，我该怎么说服他我们不一样？我们到底哪里特别？",
+      "expected_behavior": "触发usp-extraction skill，帮助用户系统性地提取并表达产品独特卖点",
+      "notes": "找不到独特卖点的痛点场景"
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "品牌要重新定位，之前的卖点已经过时了，需要重新挖掘差异化优势",
+      "expected_behavior": "触发usp-extraction skill，引导品牌重新定位流程中的USP提取",
+      "notes": "品牌定位迭代场景，需要更新USP"
+    },
+    {
+      "id": "should-trigger-05",
+      "type": "should_trigger",
+      "prompt": "我开了一家咖啡店，周围有5家竞争对手，我的咖啡豆确实是从云南直采的，但不知道怎么把这个变成卖点",
+      "expected_behavior": "触发usp-extraction skill，帮助将已有产品特征转化为可传播的独特卖点",
+      "notes": "有差异化特征但不知如何提炼为USP"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "我们的USP已经很明确了——'30秒极速出餐'，现在需要把它写成落地页文案",
+      "expected_behavior": "不应触发usp-extraction，应引导至文案撰写相关skill",
+      "notes": "USP已明确，只需执行文案写作，无需再提取"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "我们是这个细分领域唯一的公司，暂时没有竞争对手，怎么扩大市场份额？",
+      "expected_behavior": "不应触发usp-extraction，这是市场扩张问题而非差异化问题",
+      "notes": "垄断/蓝海市场，差异化不是核心问题"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "帮我写一个'全网最低价'的促销海报文案",
+      "expected_behavior": "不应触发usp-extraction，这是价格促销文案任务",
+      "notes": "以低价为核心策略，不需要USP提炼"
+    },
+    {
+      "id": "edge-case-01",
+      "type": "edge_case",
+      "prompt": "我们的产品质量确实比竞品好，但消费者好像不买账，是不是我们的卖点表达有问题？",
+      "expected_behavior": "可能触发usp-extraction，也可能触发文案优化相关skill。核心问题是卖点表达而非卖点本身，但如果表达问题源于卖点提炼不清晰则应触发",
+      "notes": "边界场景：已有卖点但表达效果差，问题可能在卖点提炼层面也可能在表达层面"
+    },
+    {
+      "id": "edge-case-02",
+      "type": "edge_case",
+      "prompt": "我们有3个卖点都挺不错的，但不知道应该主推哪一个",
+      "expected_behavior": "可触发usp-extraction，因为需要从多个卖点中筛选出最核心的USP",
+      "notes": "边界场景：卖点很多但核心USP不清晰，属于USP筛选和聚焦问题"
+    }
+  ]
+}

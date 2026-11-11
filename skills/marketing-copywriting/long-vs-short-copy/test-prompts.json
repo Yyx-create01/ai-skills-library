@@ -1,0 +1,69 @@
+{
+  "skill": "long-vs-short-copy",
+  "version": "0.1.0",
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "我写了一篇产品介绍，2000多字，会不会太长了没人看？但又怕删了关键信息",
+      "expected_behavior": "触发long-vs-short-copy skill，帮助用户理解文案篇幅的判断原则——该长则长，该短则短",
+      "notes": "典型纠结文案篇幅的场景"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "老板说文案要简短有力，我觉得产品这么复杂三句话说不清楚，到底写长还是写短？",
+      "expected_behavior": "触发long-vs-short-copy skill，根据产品复杂度和说服需要判断合适篇幅",
+      "notes": "产品复杂不知写多少的场景"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "同行都用长文案做详情页，但我们行业是不是短文案更好？怎么判断？",
+      "expected_behavior": "触发long-vs-short-copy skill，提供长文案与短文案的判断框架",
+      "notes": "对篇幅选择有疑惑，需要方法论指导"
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "我们的落地页文案只有3段，转化率很低，是不是因为写得太短了没说服力？",
+      "expected_behavior": "触发long-vs-short-copy skill，分析篇幅是否是影响转化的因素",
+      "notes": "怀疑文案太短导致效果差，需要篇幅判断指导"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我写一条微博文案，不超过140字，要带话题标签",
+      "expected_behavior": "不应触发long-vs-short-copy，微博篇幅由平台规则决定，不存在篇幅选择问题",
+      "notes": "社交媒体帖子，篇幅由平台硬性限制，无需讨论长短"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "我们需要一个品牌slogan，简短有力的那种，一句话记住我们",
+      "expected_behavior": "不应触发long-vs-short-copy，品牌口号天生就是短文案，没有篇幅选择空间",
+      "notes": "品牌口号/slogan属于超短文案，不需要长vs短的判断"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "帮我写一个15秒的短视频脚本",
+      "expected_behavior": "不应触发long-vs-short-copy，视频脚本长度由视频时长决定，不是文案篇幅问题",
+      "notes": "短视频脚本篇幅由时长硬约束决定"
+    },
+    {
+      "id": "edge-case-01",
+      "type": "edge_case",
+      "prompt": "我们要在小红书发种草笔记，不确定写500字够不够，还是应该写到1500字？",
+      "expected_behavior": "可能触发long-vs-short-copy，虽然小红书有平台特性，但用户确实在纠结内容篇幅的判断标准",
+      "notes": "边界场景：社交媒体但平台对篇幅限制不严格，用户确实在面临长短选择"
+    },
+    {
+      "id": "edge-case-02",
+      "type": "edge_case",
+      "prompt": "我们的产品说明书和宣传册都用同一套文案，说明书需要详细参数，宣传册要简洁，怎么处理？",
+      "expected_behavior": "可触发long-vs-short-copy，因为涉及不同场景下的篇幅策略，但本质是内容分层问题",
+      "notes": "边界场景：同一产品不同用途的文案篇幅需求不同，涉及篇幅策略"
+    }
+  ]
+}

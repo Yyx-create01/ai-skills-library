@@ -1,0 +1,9 @@
+{
+  "schema": "custom-agent.skill-runtime.v1",
+  "skill_id": "studio.edit.speaker_cut",
+  "version": "3.1.7",
+  "entrypoint": "scripts/speaker_cut_cli.mjs",
+  "output_types": [
+    "text"
+  ]
+}

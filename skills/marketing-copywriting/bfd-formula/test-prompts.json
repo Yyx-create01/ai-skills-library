@@ -1,0 +1,69 @@
+{
+  "skill": "bfd-formula",
+  "version": "0.1.0",
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "我想了解购买我们护肤品的客户到底是什么心理，为什么买、怕什么、渴望什么",
+      "expected_behavior": "调用bfd-formula，用信念-感受-渴望框架分析护肤品客户的心理画像",
+      "notes": "典型客户心理分析场景"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "我写的文案总觉得干巴巴的没有感情，客户看了不会被打动，怎么办？",
+      "expected_behavior": "调用bfd-formula，通过BFD分析找到情感切入点，增强文案的情感共鸣",
+      "notes": "文案缺乏情感共鸣，需要从客户心理出发改进"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "我们的目标客户是30-40岁的职场妈妈，帮我分析一下她们购买教育产品时的心理",
+      "expected_behavior": "调用bfd-formula，用BFD框架深入分析职场妈妈对教育产品的信念、感受和渴望",
+      "notes": "特定人群的心理分析"
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "我在给一款高端宠物食品写文案，但我不太了解养宠人群的心理，他们到底在意什么？",
+      "expected_behavior": "调用bfd-formula，用BFD框架分析养宠人群对宠物食品的信念、感受和渴望",
+      "notes": "不了解目标客户心理，需要BFD分析"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我写一份企业级ERP系统的技术方案文档，面向IT决策者",
+      "expected_behavior": "不应触发bfd-formula，这是B2B技术文档，以理性论证为主，不适用情感共鸣框架",
+      "notes": "诱饵：B2B技术文档以功能和逻辑为主，不需要BFD情感分析"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "明天就是双11了，帮我赶一份限时促销海报的文案，要突出打折力度",
+      "expected_behavior": "不应触发bfd-formula，这是紧急促销场景，需要的是紧迫感和折扣信息，不适合做心理分析",
+      "notes": "诱饵：涉及文案但紧急促销重在折扣力度而非情感分析"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "帮我写一份医疗器械产品说明书，需要符合FDA的法规要求",
+      "expected_behavior": "不应触发bfd-formula，法规限制行业的文案以合规和事实陈述为主，不适用情感框架",
+      "notes": "诱饵：涉及文案但属于法规限制行业，不能用情感化手法"
+    },
+    {
+      "id": "edge-case-01",
+      "type": "edge_case",
+      "prompt": "我要给一款高端婴儿推车写文案，目标客户是新手妈妈，既要讲功能也要有情感",
+      "expected_behavior": "可能触发bfd-formula用于分析新手妈妈心理，但文案也涉及功能介绍，需判断情感部分是否为主要需求",
+      "notes": "边界情况：同时需要功能说明和情感共鸣，BFD适用于心理分析部分"
+    },
+    {
+      "id": "edge-case-02",
+      "type": "edge_case",
+      "prompt": "我们的B2B软件也想在官网上加点情感化的内容，不要那么冷冰冰，怎么做？",
+      "expected_behavior": "可能触发bfd-formula，虽然是B2B但用户明确要求加入情感化元素，BFD可用于分析决策者心理",
+      "notes": "边界情况：B2B场景但明确需要情感化，需谨慎判断适用性"
+    }
+  ]
+}

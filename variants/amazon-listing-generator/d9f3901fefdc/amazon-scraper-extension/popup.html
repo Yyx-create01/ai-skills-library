@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=420, initial-scale=1.0">
+<title>Amazon Listing Scraper</title>
+<style>
+  /* ─── Reset & Base ──────────────────────────────── */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    width: 420px;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    font-size: 13px;
+    color: #1a1a2e;
+    background: #f8f9fa;
+    overflow-x: hidden;
+  }
+
+  /* ─── Header ────────────────────────────────────── */
+  .header {
+    background: linear-gradient(135deg, #232f3e 0%, #37475a 100%);
+    color: #fff;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .header .logo {
+    width: 24px;
+    height: 24px;
+    background: #ff9900;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 14px;
+    color: #232f3e;
+    flex-shrink: 0;
+  }
+  .header h1 { font-size: 15px; font-weight: 600; letter-spacing: -0.3px; }
+  .header .sub { font-size: 10px; color: #a8b6c4; margin-top: 1px; }
+
+  /* ─── Body ──────────────────────────────────────── */
+  .body { padding: 16px 18px; }
+
+  /* ─── Config Section ────────────────────────────── */
+  .field { margin-bottom: 12px; }
+  .field label {
+    display: block;
+    font-size: 11px;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  .field input, .field select {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d5d9dd;
+    border-radius: 6px;
+    font-size: 13px;
+    color: #1a1a2e;
+    background: #fff;
+    transition: border-color 0.15s;
+  }
+  .field input:focus, .field select:focus {
+    outline: none;
+    border-color: #ff9900;
+    box-shadow: 0 0 0 3px rgba(255,153,0,0.12);
+  }
+  .field-row {
+    display: flex;
+    gap: 10px;
+  }
+  .field-row .field { flex: 1; }
+
+  /* ─── Buttons ───────────────────────────────────── */
+  .btn-row { display: flex; gap: 8px; margin-top: 16px; }
+  .btn {
+    flex: 1;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.15s;
+  }
+  .btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  .btn-primary {
+    background: #ff9900;
+    color: #fff;
+  }
+  .btn-primary:hover:not(:disabled) { background: #e88b00; }
+  .btn-danger {
+    background: #fff;
+    color: #d13212;
+    border: 1px solid #d13212;
+  }
+  .btn-danger:hover:not(:disabled) { background: #fef3f1; }
+  .btn-secondary {
+    background: #fff;
+    color: #232f3e;
+    border: 1px solid #d5d9dd;
+  }
+  .btn-secondary:hover:not(:disabled) { background: #f0f2f4; }
+  .btn-download {
+    background: #232f3e;
+    color: #fff;
+  }
+  .btn-download:hover:not(:disabled) { background: #37475a; }
+
+  /* ─── Progress Section ──────────────────────────── */
+  .progress-wrap {
+    margin-top: 16px;
+    padding: 12px;
+    background: #fff;
+    border: 1px solid #e8eaed;
+    border-radius: 8px;
+  }
+  .progress-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+  }
+  .progress-phase {
+    font-size: 11px;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #ff9900;
+    letter-spacing: 0.5px;
+  }
+  .progress-count {
+    font-size: 11px;
+    color: #777;
+  }
+  .progress-bar {
+    height: 6px;
+    background: #e8eaed;
+    border-radius: 3px;
+    overflow: hidden;
+    margin-bottom: 6px;
+  }
+  .progress-bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #ff9900, #ffb84d);
+    border-radius: 3px;
+    width: 0%;
+    transition: width 0.3s ease;
+  }
+  .progress-msg {
+    font-size: 11px;
+    color: #666;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* ─── Status Badge ──────────────────────────────── */
+  .status-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    border-radius: 10px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+  }
+  .status-badge.idle     { background: #e8eaed; color: #777; }
+  .status-badge.searching { background: #fff3e0; color: #e65100; }
+  .status-badge.detailing { background: #e3f2fd; color: #1565c0; }
+  .status-badge.done     { background: #e8f5e9; color: #2e7d32; }
+  .status-badge.error    { background: #fce4ec; color: #c62828; }
+  .status-badge.cancelled { background: #f3e5f5; color: #6a1b9a; }
+
+  /* ─── Summary ───────────────────────────────────── */
+  .summary {
+    margin-top: 12px;
+    padding: 10px 12px;
+    background: #f0f7ff;
+    border: 1px solid #cce5ff;
+    border-radius: 6px;
+    font-size: 11px;
+    color: #1a5588;
+    display: none;
+    line-height: 1.6;
+  }
+  .summary.show { display: block; }
+  .summary strong { color: #0d3b66; }
+
+  /* ─── Error List ────────────────────────────────── */
+  .error-list {
+    margin-top: 10px;
+    max-height: 100px;
+    overflow-y: auto;
+    font-size: 10px;
+    color: #c62828;
+    background: #fff5f5;
+    border: 1px solid #ffcdd2;
+    border-radius: 4px;
+    padding: 6px 8px;
+    display: none;
+  }
+  .error-list.show { display: block; }
+  .error-list .err-item {
+    padding: 2px 0;
+    border-bottom: 1px solid #ffebee;
+  }
+  .error-list .err-item:last-child { border-bottom: none; }
+
+  /* ─── Quick Links ───────────────────────────────── */
+  .quick-links {
+    margin-top: 12px;
+    display: flex;
+    gap: 6px;
+    font-size: 10px;
+    color: #888;
+  }
+  .quick-links a {
+    color: #ff9900;
+    text-decoration: none;
+  }
+  .quick-links a:hover { text-decoration: underline; }
+
+  /* ─── Mode selector ─────────────────────────────── */
+  .mode-tabs {
+    display: flex;
+    gap: 4px;
+    margin-bottom: 14px;
+    background: #e8eaed;
+    border-radius: 6px;
+    padding: 3px;
+  }
+  .mode-tab {
+    flex: 1;
+    padding: 6px 10px;
+    text-align: center;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    color: #666;
+    border: none;
+    background: transparent;
+    transition: all 0.15s;
+  }
+  .mode-tab.active {
+    background: #fff;
+    color: #232f3e;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+  }
+  .mode-tab:hover:not(.active) { color: #333; }
+
+  /* --- Webclaw Toggle --- */
+  .webclaw-toggle {
+    margin-bottom: 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #fff;
+    border: 1px solid #d5d9dd;
+    border-radius: 6px;
+    padding: 10px 12px;
+  }
+  .toggle-switch {
+    position: relative;
+    display: inline-block;
+    width: 40px;
+    height: 22px;
+    flex-shrink: 0;
+  }
+  .toggle-switch input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+  }
+  .toggle-slider {
+    position: absolute;
+    cursor: pointer;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: #ccc;
+    border-radius: 22px;
+    transition: 0.3s;
+  }
+  .toggle-slider::before {
+    content: '';
+    position: absolute;
+    height: 16px;
+    width: 16px;
+    left: 3px;
+    bottom: 3px;
+    background: #fff;
+    border-radius: 50%;
+    transition: 0.3s;
+  }
+  .toggle-switch input:checked + .toggle-slider {
+    background: #ff9900;
+  }
+  .toggle-switch input:checked + .toggle-slider::before {
+    transform: translateX(18px);
+  }
+  .webclaw-status-dot {
+    display: inline-block;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    margin-right: 4px;
+  }
+  .webclaw-status-dot.online { background: #2e7d32; }
+  .webclaw-status-dot.offline { background: #c62828; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div class="logo">A</div>
+  <div>
+    <h1>Amazon Listing Scraper</h1>
+    <div class="sub">for listing-generator · Phase 1-3 MVP</div>
+  </div>
+</div>
+
+<div class="body">
+
+  <!-- Mode Tabs -->
+  <div class="mode-tabs">
+    <button class="mode-tab active" data-mode="A">Mode A · Keyword</button>
+    <button class="mode-tab" data-mode="B">Mode B · Keyword+Attrs</button>
+    <button class="mode-tab" data-mode="C">Mode C · ASIN</button>
+  </div>
+
+  
+  <!-- Webclaw Mode Toggle -->
+  <div class="webclaw-toggle">
+    <label class="toggle-switch">
+      <input type="checkbox" id="webclaw-mode">
+      <span class="toggle-slider"></span>
+    </label>
+    <div>
+      <div style="font-size: 12px; font-weight: 600; color: #232f3e;">Webclaw Mode</div>
+      <div style="font-size: 10px; color: #777;">Proxy rotation + browser fingerprinting (requires local server)</div>
+    </div>
+    <div id="webclaw-status" style="font-size: 10px; margin-left: auto; white-space: nowrap;"></div>
+  </div>
+  <!-- Config Fields -->
+  <div id="config-area">
+    <div class="field" id="field-keyword">
+      <label for="keyword">Search Keyword</label>
+      <input type="text" id="keyword" placeholder="e.g. yoga mat"
+             value="" autocomplete="off">
+    </div>
+    <div class="field" id="field-attrs" style="display:none;">
+      <label for="attrs">Attribute Filters (comma-separated)</label>
+      <input type="text" id="attrs" placeholder="e.g. natural rubber, 8mm, extra thick">
+    </div>
+    <div class="field" id="field-asin" style="display:none;">
+      <label for="asin">Anchor ASIN</label>
+      <input type="text" id="asin" placeholder="B0XXXXX" maxlength="10">
+    </div>
+
+    <div class="field-row">
+      <div class="field">
+        <label for="search-target">Search Results</label>
+        <select id="search-target">
+          <option value="48" selected>48 (recommended)</option>
+          <option value="36">36</option>
+          <option value="60">60 (max)</option>
+          <option value="24">24 (quick)</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="detail-target">Detail Pages</label>
+        <select id="detail-target">
+          <option value="15" selected>15 (recommended)</option>
+          <option value="10">10</option>
+          <option value="5">5 (quick test)</option>
+          <option value="2">2 (smoke test)</option>
+          <option value="20">20</option>
+          <option value="30">30 (max)</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="field">
+      <label for="marketplace">Marketplace</label>
+      <select id="marketplace">
+        <option value="amazon.com" selected>amazon.com (US)</option>
+        <option value="amazon.ca">amazon.ca (CA)</option>
+        <option value="amazon.co.uk">amazon.co.uk (UK)</option>
+        <option value="amazon.de">amazon.de (DE)</option>
+        <option value="amazon.fr">amazon.fr (FR)</option>
+        <option value="amazon.it">amazon.it (IT)</option>
+        <option value="amazon.es">amazon.es (ES)</option>
+        <option value="amazon.co.jp">amazon.co.jp (JP)</option>
+        <option value="amazon.in">amazon.in (IN)</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label style="display:flex;align-items:center;gap:8px;cursor:pointer;">
+        <input type="checkbox" id="enable-screenshots" style="width:auto;accent-color:#ff9900;">
+        Enable Screenshots (briefly switches tabs to capture)
+      </label>
+      <span style="font-size:10px;color:#888;margin-top:2px;display:block;">
+        Auto-restores your tab after each capture.
+      </span>
+    </div>
+  </div>
+
+  <!-- Buttons -->
+  <div class="btn-row" id="btn-row-start">
+    <button class="btn btn-primary" id="btn-start">Start Scraping</button>
+    <button class="btn btn-secondary" id="btn-load">Load JSON</button>
+    <button class="btn btn-secondary" id="btn-restore" title="Restore previous session">Restore</button>
+  </div>
+  <div class="btn-row" id="btn-row-cancel" style="display:none;">
+    <button class="btn btn-danger" id="btn-cancel">Cancel</button>
+  </div>
+  <div class="btn-row" id="btn-row-done" style="display:none;">
+    <button class="btn btn-download" id="btn-download-json">JSON</button>
+    <button class="btn btn-download" id="btn-download-csv">CSV</button>
+    <button class="btn btn-download" id="btn-download-zip">ZIP</button>
+    <button class="btn btn-secondary" id="btn-reset">New Search</button>
+  </div>
+
+  <!-- Progress -->
+  <div class="progress-wrap" id="progress-wrap" style="display:none;">
+    <div class="progress-header">
+      <span class="progress-phase" id="progress-phase">—</span>
+      <span class="progress-count" id="progress-count">0 / 0</span>
+    </div>
+    <div class="progress-bar">
+      <div class="progress-bar-fill" id="progress-bar-fill"></div>
+    </div>
+    <div class="progress-msg" id="progress-msg">Initializing...</div>
+    <div style="margin-top:6px;">
+      <span class="status-badge idle" id="status-badge">Idle</span>
+    </div>
+  </div>
+
+  <!-- Summary -->
+  <div class="summary" id="summary"></div>
+
+  <!-- Errors -->
+  <div class="error-list" id="error-list"></div>
+
+  <!-- Quick Links -->
+  <div class="quick-links">
+    <span>Powered by listing-generator SKILL.md v1.0</span>
+    <a href="#" id="btn-export-cookies" style="font-size:10px;cursor:pointer;" title="Export Amazon cookies for scraper-server login">🍪 Export Cookies</a>
+    <a href="#" id="btn-diagnose" style="margin-left:8px;cursor:pointer;">🔍 Review</a>
+    <a href="#" id="btn-diagnose-aplus" style="margin-left:8px;cursor:pointer;">🔍 A+</a>
+  </div>
+  <div style="font-size:9px;color:#888;margin-top:6px;border-top:1px solid #eee;padding-top:4px;">
+    💡 <b>Review Deep (Phase 2.5):</b> Export CSV from third-party tool → place in <code>listing-generator/data/</code> → run <code>review-normalizer</code>
+  </div>
+  <div id="diagnose-result" style="display:none;margin-top:8px;padding:8px;background:#f5f5f5;border-radius:4px;font-size:10px;max-height:120px;overflow-y:auto;"></div>
+</div>
+
+<script src="vendor/jszip.min.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+{
+  "skill": "pseudo-logic-persuasion",
+  "version": "0.1.0",
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "我们说产品效果很好，但客户就是不信，觉得是在吹牛，怎么让文案更有说服力？",
+      "expected_behavior": "触发pseudo-logic-persuasion skill，引导使用伪逻辑说服技巧让承诺可信化",
+      "notes": "典型客户不信产品承诺的场景，需要用逻辑结构增强可信度"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "我们的课程真的能帮人涨薪30%，但怎么在文案里证明这一点？直接说感觉没人信",
+      "expected_behavior": "触发pseudo-logic-persuasion skill，帮助用逻辑链条证明产品效果",
+      "notes": "需要证明产品好的场景，产品有真实效果但缺乏说服力"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "竞品比我们便宜一半，我要怎么写文案让客户觉得我们更值得买？",
+      "expected_behavior": "触发pseudo-logic-persuasion skill，通过逻辑论证对比凸显价值优势",
+      "notes": "竞品对比场景，需要用逻辑论证证明更高价值的合理性"
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "我们的产品定价是同行的3倍，客户觉得太贵了，怎么在文案里把贵的理由说清楚？",
+      "expected_behavior": "触发pseudo-logic-persuasion skill，帮助用逻辑推导证明高定价的合理性",
+      "notes": "定价高需要证价值的场景，是伪逻辑说服的经典应用"
+    },
+    {
+      "id": "should-trigger-05",
+      "type": "should_trigger",
+      "prompt": "我写了很多产品优点，但总觉得缺少一种让人不得不信的力量，文案说服力不够",
+      "expected_behavior": "触发pseudo-logic-persuasion skill，增强文案的逻辑说服力",
+      "notes": "说服力不足的泛化场景，需要逻辑论证框架"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "我们要做一轮品牌形象升级，新的品牌TVC需要传递温暖、关怀的品牌调性",
+      "expected_behavior": "不应触发pseudo-logic-persuasion，这是品牌形象传播任务，需要的是情感调性而非逻辑论证",
+      "notes": "品牌形象传播侧重情感共鸣，不需要逻辑说服"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "帮我想几个夸张一点的广告词，越吸引眼球越好，不用管是不是完全真实",
+      "expected_behavior": "不应触发pseudo-logic-persuasion，这是虚假宣传倾向，伪逻辑说服不是编造谎言",
+      "notes": "虚假宣传需求，与伪逻辑说服的本质（用逻辑框架让真实信息更可信）相悖"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "我们品牌的slogan已经确定了，现在需要设计一套品牌视觉VI系统",
+      "expected_behavior": "不应触发pseudo-logic-persuasion，这是视觉设计任务",
+      "notes": "视觉设计任务，与文案说服力无关"
+    },
+    {
+      "id": "edge-case-01",
+      "type": "edge_case",
+      "prompt": "我们的产品介绍页转化率很低，用户看了不购买，可能是哪里有问题？",
+      "expected_behavior": "可能触发pseudo-logic-persuasion（如果原因是说服力不足），也可能触发其他转化优化相关skill。需要先诊断问题再决定",
+      "notes": "边界场景：转化率低的原因很多，说服力不足只是其中一种可能"
+    },
+    {
+      "id": "edge-case-02",
+      "type": "edge_case",
+      "prompt": "我们需要做一轮品牌传播，既要让消费者感受到品牌温度，又要在关键时刻用数据说服他们购买",
+      "expected_behavior": "可触发pseudo-logic-persuasion，因为包含说服性购买的逻辑论证需求，但应与其他skill（如品牌传播）结合使用",
+      "notes": "边界场景：同时包含情感传播和逻辑说服需求，需要判断主要矛盾"
+    }
+  ]
+}

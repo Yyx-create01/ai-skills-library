@@ -1,0 +1,42 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "recallComplete",
+    "assignments"
+  ],
+  "properties": {
+    "schema": {
+      "const": "studio.edit.speaker-cut.topic-recall.v2"
+    },
+    "recallComplete": {
+      "const": true
+    },
+    "assignments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "unitId",
+          "topics"
+        ],
+        "properties": {
+          "unitId": {
+            "type": "string",
+            "pattern": "^u[1-9][0-9]*$"
+          },
+          "topics": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          }
+        }
+      }
+    }
+  }
+}

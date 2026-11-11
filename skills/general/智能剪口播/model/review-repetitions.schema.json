@@ -1,0 +1,62 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "flow",
+    "stage",
+    "reviewComplete",
+    "unitCuts"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "studio.edit.speaker-cut.repetition-plan.v5"
+    },
+    "flow": {
+      "type": "string",
+      "const": "repetition"
+    },
+    "stage": {
+      "type": "string",
+      "const": "initial"
+    },
+    "reviewComplete": {
+      "type": "boolean",
+      "const": true
+    },
+    "unitCuts": {
+      "type": "array",
+      "maxItems": 256,
+      "items": {
+        "type": "object",
+        "required": [
+          "from",
+          "to",
+          "kind"
+        ],
+        "properties": {
+          "from": {
+            "type": "string",
+            "pattern": "^u[1-9][0-9]*$",
+            "maxLength": 16
+          },
+          "to": {
+            "type": "string",
+            "pattern": "^u[1-9][0-9]*$",
+            "maxLength": 16
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "repeat",
+              "retake",
+              "abandoned"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

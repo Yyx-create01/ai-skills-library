@@ -1,0 +1,300 @@
+{
+  "schema": "red-reference-recovery-manifest/v1",
+  "capturedAt": "2026-09-15T10:23:12.706Z",
+  "liveReadSha256": "2c543d92d683f2168d159e8ddcd212146235944766a3a4b8773c2a850cb969eb",
+  "supportedRatio": "9:16",
+  "supportedRatios": [
+    "9:16",
+    "16:9",
+    "3:4"
+  ],
+  "observedCounts": {
+    "text": 83,
+    "video": 12
+  },
+  "prototypes": {
+    "short": {
+      "cn": {
+        "font": "vimo://7501667885752831286",
+        "style": {
+          "size": 12,
+          "color": "#FFFFFF",
+          "outlineColor": "#000000",
+          "outlineWidth": 0.02,
+          "bold": false,
+          "shadow": true,
+          "shadowColor": "#000000",
+          "shadowAlpha": 0.65,
+          "shadowDistance": 1,
+          "shadowDiffuse": 0.008,
+          "alignment": 1
+        },
+        "position": {
+          "x": -0.479999,
+          "y": -0.279167
+        }
+      },
+      "en": {
+        "font": "vimo://7267742759698567717",
+        "style": {
+          "size": 5.4,
+          "color": "#FFFFFF",
+          "outlineColor": "#000000",
+          "outlineWidth": 0.02,
+          "bold": false,
+          "shadow": true,
+          "shadowColor": "#000000",
+          "shadowAlpha": 0.65,
+          "shadowDistance": 1,
+          "shadowDiffuse": 0.008,
+          "alignment": 1
+        },
+        "position": {
+          "x": -0.572603,
+          "y": -0.385938
+        }
+      },
+      "keyword": {
+        "size": 16.2,
+        "color": "#8A1E1E",
+        "outlineColor": "#FFFFFF",
+        "outlineWidth": 0.04,
+        "bold": true,
+        "shadow": true,
+        "shadowColor": "#000000",
+        "shadowAlpha": 0.65,
+        "shadowDistance": 1,
+        "shadowDiffuse": 0.008,
+        "alignment": 1
+      }
+    },
+    "long": {
+      "cn": {
+        "font": "vimo://7501667885752831286",
+        "style": {
+          "size": 9,
+          "color": "#FFFFFF",
+          "outlineColor": "#FFFFFF",
+          "outlineWidth": 0.01,
+          "bold": false,
+          "shadow": true,
+          "shadowColor": "#666666",
+          "shadowAlpha": 0.8,
+          "shadowDistance": 5,
+          "shadowDiffuse": 0.025,
+          "alignment": 0
+        },
+        "position": {
+          "x": -0.009923,
+          "y": -0.266191
+        }
+      },
+      "en": {
+        "font": "vimo://7267742759698567717",
+        "style": {
+          "size": 4.5,
+          "color": "#FFFFFF",
+          "outlineColor": "#222222",
+          "outlineWidth": 0,
+          "bold": false,
+          "shadow": true,
+          "shadowColor": "#666666",
+          "shadowAlpha": 0.8,
+          "shadowDistance": 5,
+          "shadowDiffuse": 0.025,
+          "alignment": 0
+        },
+        "position": {
+          "x": -0.133165,
+          "y": -0.38086
+        }
+      },
+      "keyword": {
+        "size": 12.15,
+        "color": "#8A1E1E",
+        "outlineColor": "#FFFFFF",
+        "outlineWidth": 0.02,
+        "bold": true,
+        "shadow": true,
+        "shadowColor": "#666666",
+        "shadowAlpha": 0.8,
+        "shadowDistance": 5,
+        "shadowDiffuse": 0.025,
+        "alignment": 0
+      }
+    },
+    "title1": {
+      "font": "vimo://7501667885752831286",
+      "style": {
+        "size": 13.1,
+        "color": "#7C1F12",
+        "outlineColor": "#FFFFFF",
+        "outlineWidth": 0.055,
+        "bold": true,
+        "shadow": true,
+        "shadowColor": "#000000",
+        "shadowAlpha": 0.4,
+        "shadowDistance": 1,
+        "shadowDiffuse": 0.008,
+        "alignment": 1
+      },
+      "position": {
+        "x": -0.004168,
+        "y": 0.786645
+      }
+    },
+    "title2": {
+      "font": "vimo://7501667885752831286",
+      "style": {
+        "size": 13.7,
+        "color": "#7C1F12",
+        "outlineColor": "#FFFFFF",
+        "outlineWidth": 0.055,
+        "bold": true,
+        "shadow": true,
+        "shadowColor": "#000000",
+        "shadowAlpha": 0.4,
+        "shadowDistance": 1,
+        "shadowDiffuse": 0.008,
+        "alignment": 1
+      },
+      "position": {
+        "x": 0.004166,
+        "y": 0.663354
+      }
+    },
+    "line1": {
+      "font": "vimo://7267742759698567717",
+      "style": {
+        "size": 14,
+        "color": "#7C1F12",
+        "outlineColor": "#7C1F12",
+        "outlineWidth": 0,
+        "bold": false,
+        "shadow": false,
+        "shadowColor": "#000000",
+        "shadowAlpha": 0,
+        "shadowDistance": 1,
+        "shadowDiffuse": 0.008,
+        "alignment": 1
+      },
+      "position": {
+        "x": -0.004168,
+        "y": 0.760416
+      }
+    },
+    "line2": {
+      "font": "vimo://7267742759698567717",
+      "style": {
+        "size": 14,
+        "color": "#7C1F12",
+        "outlineColor": "#7C1F12",
+        "outlineWidth": 0,
+        "bold": false,
+        "shadow": false,
+        "shadowColor": "#000000",
+        "shadowAlpha": 0,
+        "shadowDistance": 1,
+        "shadowDiffuse": 0.008,
+        "alignment": 1
+      },
+      "position": {
+        "x": 0.004166,
+        "y": 0.651042
+      }
+    },
+    "cross": {
+      "font": "vimo://7267742759698567717",
+      "style": {
+        "size": 84,
+        "color": "#7C1F12",
+        "outlineColor": "#FFFFFF",
+        "outlineWidth": 0.025,
+        "bold": true,
+        "shadow": true,
+        "shadowColor": "#000000",
+        "shadowAlpha": 0.4,
+        "shadowDistance": 1,
+        "shadowDiffuse": 0.008,
+        "alignment": 1
+      },
+      "position": {
+        "x": 0.6,
+        "y": 0.075
+      }
+    }
+  },
+  "motionEvidence": {
+    "currentExtractIncludesKeyframes": false,
+    "policy": "Reuse existing native profile entry160/exit120/scale.97; current curve identity remains unverified.",
+    "titleScaleY": [
+      1.18,
+      1.12
+    ],
+    "lineScaleX": [
+      0.855,
+      1.02
+    ],
+    "lineScaleY": [
+      3.25,
+      3.75
+    ],
+    "status": "historical_write_evidence_not_current_keyframe_readback"
+  },
+  "dependencies": {
+    "scripts/templates/native-template.mjs": "c87264f2532f608fe65c2e12027e4818ef2a114498761d6a7e3213338e004086",
+    "scripts/templates/native-profiles/kaipai_advanced_red.json": "72f59c665bd4fd9acc92b7f2b6fae17bdb45b52c05bd2665b2958c73545fbda3",
+    "scripts/templates/catalog/kaipai_advanced_red.json": "670fae28cbd25232dc8ea1c57bb07187db6aac6486263ed2030adb5635788d33",
+    "scripts/semantic-pipeline/lib/pipeline.mjs": "dc41b4df0e57bfb252c2a8c3cc07c1f8926f4e7757402862ceb44b8849a93d03"
+  },
+  "evaluation": "offline_recovery_proposal_not_executed",
+  "fontFileSha256": {
+    "cn": "04cd127eef790a7bf1b6320586cbd8282a520005f0fcde7296b6612c4c0a6468",
+    "en": "bb811af889b6a3984944678f04b033a4805c49a66f06cde62ef29902e8f0f06f"
+  },
+  "metricFontRelativePaths": {
+    "cn": "assets/fonts/source-han-serif-cn-bold.ttf",
+    "en": "assets/fonts/clear-sans-regular.ttf"
+  },
+  "reference": {
+    "sourceDraftRef": "local://kaipai-red-reference-9x16-v1-20260915",
+    "kind": "observed_saved_reference",
+    "baselineOnly": true
+  },
+  "titleTimingPolicy": {
+    "startMs": 0,
+    "endMs": 4300,
+    "clampToMainDuration": true,
+    "evidence": {
+      "sourceDraftRef": "local://kaipai-red-reference-9x16-v1-20260915",
+      "liveFullSha256": "2c543d92d683f2168d159e8ddcd212146235944766a3a4b8773c2a850cb969eb",
+      "relativeSourcePath": "outputs/红白模板-标杆工程恢复/live-full.json",
+      "nodes": [
+        {
+          "nativeId": "BA7404A1-ED3B-46AB-A2F8-B2FD434BA9EE",
+          "text": "——————",
+          "startMs": 0,
+          "endMs": 4300
+        },
+        {
+          "nativeId": "24A3DD01-A225-4A2D-9623-884F7B071A4D",
+          "text": "AI不是股神",
+          "startMs": 0,
+          "endMs": 4300
+        },
+        {
+          "nativeId": "A7E88850-46DC-41A8-A168-BF003FE24F89",
+          "text": "——————",
+          "startMs": 0,
+          "endMs": 4300
+        },
+        {
+          "nativeId": "595D4A5A-CEC2-4F63-A3EA-468EA80EAD9D",
+          "text": "却是选股利器",
+          "startMs": 0,
+          "endMs": 4300
+        }
+      ]
+    }
+  }
+}

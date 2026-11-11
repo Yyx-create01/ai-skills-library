@@ -1,0 +1,69 @@
+{
+  "skill": "guide-desire",
+  "version": "0.1.0",
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "我们到底应该去发现消费者已有的需求然后满足它，还是应该创造一个新的需求出来？",
+      "expected_behavior": "触发guide-desire skill，引导用户理解引导欲望的方法论——不是创造需求也不是被动满足，而是引导已有欲望",
+      "notes": "经典创造需求vs满足需求的讨论场景"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "我们的营销策略应该怎么做？是先找目标用户群体，还是先确定产品定位？",
+      "expected_behavior": "触发guide-desire skill，从欲望引导的角度帮助梳理营销策略方向",
+      "notes": "营销策略方向选择的场景，需要底层方法论指导"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "感觉我们的营销一直在追着消费者跑，他们要什么我们做什么，有没有更主动的方法论？",
+      "expected_behavior": "触发guide-desire skill，介绍欲望引导的核心思想——主动引导而非被动跟随",
+      "notes": "寻求文案底层方法论的升级思考"
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "为什么有的产品广告让人看了就特别想要，有的却毫无感觉？背后的底层逻辑是什么？",
+      "expected_behavior": "触发guide-desire skill，帮助用户理解欲望引导的底层机制",
+      "notes": "探讨文案底层方法论的求知型场景"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "帮我的这个产品写5个吸引人的标题，要有点击欲的那种",
+      "expected_behavior": "不应触发guide-desire，这是具体文案执行任务（写标题），不是方法论讨论",
+      "notes": "具体文案执行任务，不需要底层方法论"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "我需要写一条朋友圈带货文案，卖的是面膜，今天发",
+      "expected_behavior": "不应触发guide-desire，这是具体文案撰写任务，应引导至文案撰写相关skill",
+      "notes": "具体文案创作需求，不是策略讨论"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "帮我分析一下这个标题哪个好：A.'限时5折' B.'年度最大优惠'",
+      "expected_behavior": "不应触发guide-desire，这是标题对比优化任务",
+      "notes": "标题选择测试，属于文案优化执行层面"
+    },
+    {
+      "id": "edge-case-01",
+      "type": "edge_case",
+      "prompt": "我要写一个产品详情页，但不想只是罗列卖点，想从消费者内心渴望出发来组织内容，应该怎么思考？",
+      "expected_behavior": "可能触发guide-desire，因为用户想从底层方法论出发来组织文案，但同时也涉及具体文案执行",
+      "notes": "边界场景：具体文案任务但用户主动寻求方法论指导"
+    },
+    {
+      "id": "edge-case-02",
+      "type": "edge_case",
+      "prompt": "我们的品牌想从'功能性传播'转型到'情感驱动传播'，文案策略应该怎么调整？",
+      "expected_behavior": "可触发guide-desire，因为涉及营销策略方向的底层转变，欲望引导是情感驱动传播的核心方法论",
+      "notes": "边界场景：既有策略层面思考，也涉及文案执行方向调整"
+    }
+  ]
+}

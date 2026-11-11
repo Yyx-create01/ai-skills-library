@@ -1,0 +1,71 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "flow",
+    "stage",
+    "reviewComplete",
+    "cuts",
+    "pauseCuts"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "studio.edit.speaker-cut.xml-edit-plan.v3"
+    },
+    "flow": {
+      "type": "string",
+      "const": "local"
+    },
+    "stage": {
+      "type": "string",
+      "const": "initial"
+    },
+    "reviewComplete": {
+      "type": "boolean",
+      "const": true
+    },
+    "cuts": {
+      "type": "array",
+      "maxItems": 256,
+      "items": {
+        "type": "object",
+        "required": [
+          "from",
+          "to",
+          "kind"
+        ],
+        "properties": {
+          "from": {
+            "type": "string",
+            "pattern": "^w[1-9][0-9]*$",
+            "maxLength": 16
+          },
+          "to": {
+            "type": "string",
+            "pattern": "^w[1-9][0-9]*$",
+            "maxLength": 16
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "filler",
+              "misspeak"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "pauseCuts": {
+      "type": "array",
+      "maxItems": 256,
+      "items": {
+        "type": "string",
+        "pattern": "^p[1-9][0-9]*$",
+        "maxLength": 16
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,145 @@
+{
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "reviewComplete",
+    "status",
+    "orderIntent",
+    "sections",
+    "missingTopics",
+    "issues"
+  ],
+  "allOf": [
+    {
+      "if": { "properties": { "status": { "enum": ["ready", "incomplete"] } } },
+      "then": {
+        "properties": {
+          "sections": {
+            "minItems": 1,
+            "items": {
+              "properties": {
+                "paragraphs": {
+                  "items": {
+                    "properties": {
+                      "speechCheck": {
+                        "properties": {
+                          "opening": { "enum": ["standalone", "contextual"] },
+                          "closure": { "const": "complete" },
+                          "meaning": { "const": "preserved" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": { "properties": { "status": { "const": "ready" } } },
+      "then": { "properties": { "missingTopics": { "maxItems": 0 } } }
+    },
+    {
+      "if": { "properties": { "status": { "const": "blocked" } } },
+      "then": { "properties": { "issues": { "minItems": 1 } } }
+    }
+  ],
+  "properties": {
+    "schema": {
+      "const": "studio.edit.speaker-cut.topic-review.v3"
+    },
+    "reviewComplete": {
+      "const": true
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "ready",
+        "incomplete",
+        "blocked"
+      ]
+    },
+    "orderIntent": {
+      "type": "string",
+      "enum": [
+        "preserve_source",
+        "follow_requested_structure",
+        "organize_by_topic"
+      ]
+    },
+    "sections": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "title",
+          "paragraphs"
+        ],
+        "properties": {
+          "title": {
+            "type": "string",
+            "minLength": 1
+          },
+          "paragraphs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "unitIds",
+                "speechCheck"
+              ],
+              "properties": {
+                "speechCheck": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": ["opening", "contextUnitIds", "closure", "meaning"],
+                  "properties": {
+                    "opening": { "enum": ["standalone", "contextual", "unresolved"] },
+                    "contextUnitIds": {
+                      "type": "array",
+                      "items": { "type": "string", "pattern": "^u[1-9][0-9]*$" },
+                      "uniqueItems": true
+                    },
+                    "closure": { "enum": ["complete", "unresolved"] },
+                    "meaning": { "enum": ["preserved", "unresolved"] }
+                  }
+                },
+                "unitIds": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "missingTopics": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "issues": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    }
+  }
+}

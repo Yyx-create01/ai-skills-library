@@ -1,0 +1,230 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "speaker_cut_cli red-reference planning operations",
+  "description": "Request contract enforced by the registered dispatcher processor; no separate tool or permission registration.",
+  "type": "object",
+  "required": [
+    "arguments",
+    "input_refs"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "arguments": {
+      "type": "object",
+      "required": [
+        "operation"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "operation": {
+          "enum": [
+            "red_reference_prepare",
+            "red_reference_compile",
+            "red_reference_apply_batches"
+          ]
+        },
+        "source_mode": {
+          "enum": [
+            "official_current_caption_snapshot",
+            "asr"
+          ],
+          "default": "official_current_caption_snapshot"
+        },
+        "subtitle_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "allow_cross_cue_hold": {
+          "type": "boolean"
+        },
+        "page": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "max_text_tracks": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 64
+        }
+      }
+    },
+    "input_refs": {
+      "type": "object",
+      "additionalProperties": false,
+      "patternProperties": {
+        "^r[0-9]{3}$": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "properties": {
+        "context": {
+          "type": "string"
+        },
+        "caption_provenance": {
+          "type": "string"
+        },
+        "cleanup_result": {
+          "type": "string"
+        },
+        "word_alignment": {
+          "type": "string"
+        },
+        "source_word_records": {
+          "type": "string"
+        },
+        "prepared": {
+          "type": "string"
+        },
+        "decoration_choices": {
+          "type": "string"
+        },
+        "workspace_state": {
+          "type": "string"
+        },
+        "id_map": {
+          "type": "string"
+        },
+        "native_full": {
+          "type": "string"
+        },
+        "native_summary": {
+          "type": "string"
+        },
+        "previous_ownership": {
+          "type": "string"
+        },
+        "previous_plan": {
+          "type": "string"
+        },
+        "selection_ownership": {
+          "type": "string"
+        },
+        "batch_state": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "dependentRequired": {
+        "word_alignment": [
+          "source_word_records"
+        ],
+        "source_word_records": [
+          "word_alignment"
+        ],
+        "workspace_state": [
+          "id_map",
+          "native_full",
+          "native_summary"
+        ],
+        "id_map": [
+          "workspace_state",
+          "native_full",
+          "native_summary"
+        ],
+        "native_full": [
+          "workspace_state",
+          "id_map",
+          "native_summary"
+        ],
+        "native_summary": [
+          "workspace_state",
+          "id_map",
+          "native_full"
+        ],
+        "previous_ownership": [
+          "previous_plan",
+          "workspace_state",
+          "id_map",
+          "native_full",
+          "native_summary"
+        ],
+        "previous_plan": [
+          "previous_ownership"
+        ]
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "arguments": {
+            "properties": {
+              "operation": {
+                "const": "red_reference_compile"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "input_refs": {
+            "required": [
+              "prepared"
+            ]
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "arguments": {
+            "properties": {
+              "operation": {
+                "const": "red_reference_apply_batches"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "arguments": {
+            "maxProperties": 1
+          },
+          "input_refs": {
+            "required": [
+              "batch_state"
+            ],
+            "maxProperties": 1
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "arguments": {
+            "required": [
+              "source_mode"
+            ],
+            "properties": {
+              "source_mode": {
+                "const": "asr"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "input_refs": {
+            "required": [
+              "context",
+              "caption_provenance",
+              "cleanup_result"
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

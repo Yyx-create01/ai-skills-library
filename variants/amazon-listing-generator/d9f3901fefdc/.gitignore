@@ -1,0 +1,27 @@
+node_modules/
+dist/
+*.js.map
+*.d.ts.map
+
+# Test artifacts
+output/_test_*.json
+output/test_*.json
+output/contract_build_trace.json
+
+# Temp files
+*.bak
+*.tmp
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/

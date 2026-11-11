@@ -1,0 +1,76 @@
+{
+  "schema": "custom-agent.skill-model-tasks.v1",
+  "version": "3.1.7",
+  "querySource": "root-user-messages",
+  "queryPolicy": "strip-asset-mentions",
+  "tokenBudgetPolicy": "provider",
+  "tasks": {
+    "review_deletions": {
+      "prompt": "model/review-deletions.md",
+      "schema": "model/review-deletions.schema.json",
+      "thinking": "disabled"
+    },
+    "organize_semantic_units": {
+      "prompt": "model/organize-semantic-units.md",
+      "schema": "model/organize-semantic-units.schema.json",
+      "thinking": "disabled"
+    },
+    "review_repetitions": {
+      "prompt": "model/review-repetitions.md",
+      "schema": "model/review-repetitions.schema.json",
+      "thinking": "disabled"
+    },
+    "review_retained_repetitions": {
+      "prompt": "model/review-retained-repetitions.md",
+      "schema": "model/review-retained-repetitions.schema.json",
+      "thinking": "disabled"
+    },
+    "review_fillers_pauses": {
+      "prompt": "model/review-fillers-pauses.md",
+      "schema": "model/review-fillers-pauses.schema.json",
+      "thinking": "disabled"
+    },
+    "review_retained_fillers_pauses": {
+      "prompt": "model/review-retained-fillers-pauses.md",
+      "schema": "model/review-retained-fillers-pauses.schema.json",
+      "thinking": "disabled"
+    },
+    "recall_topic_units": {
+      "prompt": "model/recall-topic-units.md",
+      "schema": "model/recall-topic-units.schema.json",
+      "sequenceBinding": {
+        "inputArray": "availableUnits",
+        "outputArray": "assignments",
+        "key": "unitId",
+        "mode": "exact_order"
+      },
+      "thinking": "disabled"
+    },
+    "compose_topic_manuscript": {
+      "prompt": "model/compose-topic-manuscript.md",
+      "schema": "model/compose-topic-manuscript.schema.json",
+      "thinking": "disabled"
+    },
+    "review_topic_manuscript": {
+      "prompt": "model/review-topic-manuscript.md",
+      "schema": "model/review-topic-manuscript.schema.json",
+      "thinking": "disabled"
+    },
+    "plan_red_reference_layers": {
+      "prompt": "model/plan-red-reference-layers.md",
+      "schema": "model/plan-red-reference-layers.schema.json",
+      "sequenceBinding": {
+        "inputArray": "cue_ids",
+        "outputArray": "cues",
+        "key": "cue_id",
+        "mode": "exact_order"
+      },
+      "thinking": "disabled",
+      "paginationBudget": {
+        "maximumInputTokens": 64000,
+        "maximumOutputTokens": 12288,
+        "maximumCuesPerPage": 64
+      }
+    }
+  }
+}

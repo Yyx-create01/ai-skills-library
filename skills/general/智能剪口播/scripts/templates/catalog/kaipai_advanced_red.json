@@ -1,0 +1,525 @@
+{
+  "schema": "hub-caption-layer-template/v1",
+  "id": "kaipai_advanced_red",
+  "name": "高级红·双语",
+  "reference": {
+    "kind": "observed",
+    "product": "开拍",
+    "templateName": "高级红·双语",
+    "evidence": [
+      {
+        "ref": "https://action-public.meitudata.com/video/69379058614825441rRGPn9sF67718.mp4",
+        "time_ms": 1433,
+        "description": "实际开拍演示视频，SHA256=f81f1cce40cc822cbe014ffb6bd4112f639691e314db2be4ac7fd0187cf1f17e；源尺寸960x1280。"
+      }
+    ],
+    "observedBehaviors": [
+      "衬线白字暗影；红色重点词；顶部白色斜体红边/红色白边标题",
+      "左右两组先后出现，后组出现时前组仍保留；中心短句与双组切换；中英和关键词在不同时间变得清晰。"
+    ]
+  },
+  "roles": {
+    "title_top": {
+      "host": "text",
+      "mode": "template",
+      "source_kind": "derived_text",
+      "z_order": 50,
+      "templateSlot": "title_topStyle"
+    },
+    "title_bottom": {
+      "host": "text",
+      "mode": "template",
+      "source_kind": "derived_text",
+      "z_order": 50,
+      "templateSlot": "title_bottomStyle"
+    },
+    "cn_center": {
+      "host": "subtitle",
+      "mode": "plain",
+      "source_kind": "asr",
+      "z_order": 40,
+      "keywordStyle": {
+        "color": "#8D2525",
+        "bold": true
+      },
+      "animations": [
+        {
+          "slot": "cn_centerEntryMotion",
+          "animation_type": "in",
+          "duration_ms": 200
+        }
+      ]
+    },
+    "en_center": {
+      "host": "subtitle",
+      "mode": "plain",
+      "source_kind": "translation",
+      "z_order": 40,
+      "animations": [
+        {
+          "slot": "en_centerEntryMotion",
+          "animation_type": "in",
+          "duration_ms": 200
+        }
+      ]
+    },
+    "cn_left": {
+      "host": "subtitle",
+      "mode": "plain",
+      "source_kind": "asr",
+      "z_order": 40,
+      "keywordStyle": {
+        "color": "#8D2525",
+        "bold": true
+      },
+      "animations": [
+        {
+          "slot": "cn_leftEntryMotion",
+          "animation_type": "in",
+          "duration_ms": 200
+        }
+      ]
+    },
+    "en_left": {
+      "host": "subtitle",
+      "mode": "plain",
+      "source_kind": "translation",
+      "z_order": 40,
+      "animations": [
+        {
+          "slot": "en_leftEntryMotion",
+          "animation_type": "in",
+          "duration_ms": 200
+        }
+      ]
+    },
+    "cn_right": {
+      "host": "subtitle",
+      "mode": "plain",
+      "source_kind": "asr",
+      "z_order": 40,
+      "keywordStyle": {
+        "color": "#8D2525",
+        "bold": true
+      },
+      "animations": [
+        {
+          "slot": "cn_rightEntryMotion",
+          "animation_type": "in",
+          "duration_ms": 200
+        }
+      ]
+    },
+    "en_right": {
+      "host": "subtitle",
+      "mode": "plain",
+      "source_kind": "translation",
+      "z_order": 40,
+      "animations": [
+        {
+          "slot": "en_rightEntryMotion",
+          "animation_type": "in",
+          "duration_ms": 200
+        }
+      ]
+    },
+    "keyword_overlay": {
+      "host": "text",
+      "mode": "template",
+      "source_kind": "asr_emphasis",
+      "z_order": 50,
+      "templateSlot": "keyword_overlayStyle"
+    }
+  },
+  "ratios": {
+    "9:16": {
+      "width": 1080,
+      "height": 1920,
+      "roles": {
+        "title_top": {
+          "style": {},
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "6%",
+            "max_width": "88%",
+            "max_height": "8%",
+            "overflow": "wrap"
+          }
+        },
+        "title_bottom": {
+          "style": {},
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "12%",
+            "max_width": "88%",
+            "max_height": "8%",
+            "overflow": "wrap"
+          }
+        },
+        "cn_center": {
+          "style": {
+            "size": 8,
+            "color": "#FFFFFF",
+            "font": "cnFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 10,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "66%",
+            "max_width": "88%",
+            "max_height": "8%",
+            "overflow": "wrap"
+          }
+        },
+        "en_center": {
+          "style": {
+            "size": 7,
+            "color": "#FFFFFF",
+            "font": "enFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 5,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "73%",
+            "max_width": "88%",
+            "max_height": "5%",
+            "overflow": "wrap"
+          }
+        },
+        "cn_left": {
+          "style": {
+            "size": 8,
+            "color": "#FFFFFF",
+            "font": "cnFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 10,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "start",
+            "align-self": "start",
+            "padding-top": "59%",
+            "max_width": "59%",
+            "max_height": "8%",
+            "overflow": "wrap",
+            "padding-left": "6%"
+          }
+        },
+        "en_left": {
+          "style": {
+            "size": 7,
+            "color": "#FFFFFF",
+            "font": "enFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 5,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "start",
+            "align-self": "start",
+            "padding-top": "66%",
+            "max_width": "59%",
+            "max_height": "5%",
+            "overflow": "wrap",
+            "padding-left": "6%"
+          }
+        },
+        "cn_right": {
+          "style": {
+            "size": 8,
+            "color": "#FFFFFF",
+            "font": "cnFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 10,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "end",
+            "align-self": "start",
+            "padding-top": "70%",
+            "max_width": "59%",
+            "max_height": "8%",
+            "overflow": "wrap",
+            "padding-right": "6%"
+          }
+        },
+        "en_right": {
+          "style": {
+            "size": 7,
+            "color": "#FFFFFF",
+            "font": "enFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 5,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "end",
+            "align-self": "start",
+            "padding-top": "77%",
+            "max_width": "59%",
+            "max_height": "5%",
+            "overflow": "wrap",
+            "padding-right": "6%"
+          }
+        },
+        "keyword_overlay": {
+          "style": {},
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "61%",
+            "max_width": "88%",
+            "max_height": "12%",
+            "overflow": "wrap"
+          }
+        }
+      }
+    },
+    "16:9": {
+      "width": 1920,
+      "height": 1080,
+      "roles": {
+        "title_top": {
+          "style": {},
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "5%",
+            "max_width": "82%",
+            "max_height": "8%",
+            "overflow": "wrap"
+          }
+        },
+        "title_bottom": {
+          "style": {},
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "14%",
+            "max_width": "82%",
+            "max_height": "8%",
+            "overflow": "wrap"
+          }
+        },
+        "cn_center": {
+          "style": {
+            "size": 9,
+            "color": "#FFFFFF",
+            "font": "cnFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 10,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "72%",
+            "max_width": "82%",
+            "max_height": "8%",
+            "overflow": "wrap"
+          }
+        },
+        "en_center": {
+          "style": {
+            "size": 7,
+            "color": "#FFFFFF",
+            "font": "enFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 5,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "85%",
+            "max_width": "82%",
+            "max_height": "5%",
+            "overflow": "wrap"
+          }
+        },
+        "cn_left": {
+          "style": {
+            "size": 9,
+            "color": "#FFFFFF",
+            "font": "cnFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 10,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "start",
+            "align-self": "start",
+            "padding-top": "58%",
+            "max_width": "45%",
+            "max_height": "8%",
+            "overflow": "wrap",
+            "padding-left": "6%"
+          }
+        },
+        "en_left": {
+          "style": {
+            "size": 7,
+            "color": "#FFFFFF",
+            "font": "enFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 5,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "start",
+            "align-self": "start",
+            "padding-top": "70%",
+            "max_width": "45%",
+            "max_height": "5%",
+            "overflow": "wrap",
+            "padding-left": "6%"
+          }
+        },
+        "cn_right": {
+          "style": {
+            "size": 9,
+            "color": "#FFFFFF",
+            "font": "cnFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 10,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "end",
+            "align-self": "start",
+            "padding-top": "75%",
+            "max_width": "45%",
+            "max_height": "8%",
+            "overflow": "wrap",
+            "padding-right": "6%"
+          }
+        },
+        "en_right": {
+          "style": {
+            "size": 7,
+            "color": "#FFFFFF",
+            "font": "enFont",
+            "text_alignment": "center",
+            "text_typesetting": "horizontal",
+            "text_shadow": 1,
+            "text_outline_width": 5,
+            "text_outline_color": "#202020"
+          },
+          "transform": {
+            "justify-self": "end",
+            "align-self": "start",
+            "padding-top": "88%",
+            "max_width": "45%",
+            "max_height": "5%",
+            "overflow": "wrap",
+            "padding-right": "6%"
+          }
+        },
+        "keyword_overlay": {
+          "style": {},
+          "transform": {
+            "justify-self": "center",
+            "align-self": "start",
+            "padding-top": "63%",
+            "max_width": "82%",
+            "max_height": "12%",
+            "overflow": "wrap"
+          }
+        }
+      }
+    }
+  },
+  "resources": {
+    "title_topStyle": {
+      "asset_type": "text_template",
+      "purpose": "匹配开拍「高级红·双语」的 title_top 层：衬线白字暗影；红色重点词；顶部白色斜体红边/红色白边标题。须真实召回、视觉比对；未解析槽位。"
+    },
+    "title_bottomStyle": {
+      "asset_type": "text_template",
+      "purpose": "匹配开拍「高级红·双语」的 title_bottom 层：衬线白字暗影；红色重点词；顶部白色斜体红边/红色白边标题。须真实召回、视觉比对；未解析槽位。"
+    },
+    "cnFont": {
+      "asset_type": "font",
+      "purpose": "匹配开拍「高级红·双语」的中文字形；确切字体未确认。颜色、轮廓和动态不能由字体资源保证。"
+    },
+    "enFont": {
+      "asset_type": "font",
+      "purpose": "匹配开拍「高级红·双语」的英文字形；确切字体未确认。颜色、轮廓和动态不能由字体资源保证。"
+    },
+    "keyword_overlayStyle": {
+      "asset_type": "text_template",
+      "purpose": "匹配开拍「高级红·双语」的 keyword_overlay 层：衬线白字暗影；红色重点词；顶部白色斜体红边/红色白边标题。须真实召回、视觉比对；未解析槽位。"
+    },
+    "cn_centerEntryMotion": {
+      "asset_type": "anim_text",
+      "animation_type": "in",
+      "purpose": "按开拍「高级红·双语」实际演示匹配参考中的字幕进场；必须原生资源和逐帧探针证明，不能拿任意淡入冒充。"
+    },
+    "en_centerEntryMotion": {
+      "asset_type": "anim_text",
+      "animation_type": "in",
+      "purpose": "按开拍「高级红·双语」实际演示匹配参考中的字幕进场；必须原生资源和逐帧探针证明，不能拿任意淡入冒充。"
+    },
+    "cn_leftEntryMotion": {
+      "asset_type": "anim_text",
+      "animation_type": "in",
+      "purpose": "按开拍「高级红·双语」实际演示匹配参考中的字幕进场；必须原生资源和逐帧探针证明，不能拿任意淡入冒充。"
+    },
+    "en_leftEntryMotion": {
+      "asset_type": "anim_text",
+      "animation_type": "in",
+      "purpose": "按开拍「高级红·双语」实际演示匹配参考中的字幕进场；必须原生资源和逐帧探针证明，不能拿任意淡入冒充。"
+    },
+    "cn_rightEntryMotion": {
+      "asset_type": "anim_text",
+      "animation_type": "in",
+      "purpose": "按开拍「高级红·双语」实际演示匹配参考中的字幕进场；必须原生资源和逐帧探针证明，不能拿任意淡入冒充。"
+    },
+    "en_rightEntryMotion": {
+      "asset_type": "anim_text",
+      "animation_type": "in",
+      "purpose": "按开拍「高级红·双语」实际演示匹配参考中的字幕进场；必须原生资源和逐帧探针证明，不能拿任意淡入冒充。"
+    }
+  },
+  "limitations": [
+    "这是按真实演示拆解的试制配置，不是已通过或已安装模板。",
+    "9:16与16:9的数值为独立试排假设，均须正式宿主布局探针和成片评测后调参。",
+    "全部资源字段为召回槽位，不是有效blueprint_ref；不得伪造资源或探针。",
+    "事件源必须是清理后的当前ASR/明确翻译/已提供标题，模板不虚构分句和词时序。",
+    "演示触发逻辑只描述可见规律，不声称取得开拍原始算法。",
+    "逐词显现、动画、贴纸及主轨效果仍有未绑定或未实现项；本配置不能被计为严格复现通过。",
+    "局部词放大不由keyword.color/bold实现；需匹配真实字幕模板或经过组布局检查的分层事件。",
+    "颜色、字号、描边、阴影、字距和动画时长都是参考外观指导下的试排值，非开拍原始参数或已验证测量值。",
+    "标题是有ASR父来源和模型输出引用的派生文案；身份介绍仍要求用户明确提供，不得编造。"
+  ]
+}

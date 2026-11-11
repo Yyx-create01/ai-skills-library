@@ -1,0 +1,88 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "flow",
+    "stage",
+    "reviewComplete",
+    "restorations",
+    "unitCuts"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "studio.edit.speaker-cut.repetition-final-plan.v7"
+    },
+    "flow": {
+      "type": "string",
+      "const": "repetition"
+    },
+    "stage": {
+      "type": "string",
+      "const": "final"
+    },
+    "reviewComplete": {
+      "type": "boolean",
+      "const": true
+    },
+    "restorations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "reason"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^d[1-9][0-9]*$",
+            "maxLength": 16
+          },
+          "reason": {
+            "type": "string",
+            "enum": [
+              "broken_sentence",
+              "missing_information"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "unitCuts": {
+      "type": "array",
+      "maxItems": 256,
+      "items": {
+        "type": "object",
+        "required": [
+          "from",
+          "to",
+          "kind"
+        ],
+        "properties": {
+          "from": {
+            "type": "string",
+            "pattern": "^u[1-9][0-9]*$",
+            "maxLength": 16
+          },
+          "to": {
+            "type": "string",
+            "pattern": "^u[1-9][0-9]*$",
+            "maxLength": 16
+          },
+          "kind": {
+            "type": "string",
+            "enum": [
+              "repeat",
+              "retake",
+              "abandoned"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

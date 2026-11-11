@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "required": [
+    "schema",
+    "organizationComplete",
+    "unitEnds"
+  ],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "studio.edit.speaker-cut.semantic-unit-plan.v6"
+    },
+    "organizationComplete": {
+      "type": "boolean",
+      "const": true
+    },
+    "unitEnds": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "pattern": "^w[1-9][0-9]*$",
+        "maxLength": 16
+      }
+    }
+  },
+  "additionalProperties": false
+}

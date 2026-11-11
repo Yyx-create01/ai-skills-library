@@ -1,0 +1,62 @@
+{
+  "type": "object",
+  "required": ["schema", "reviewMode", "pauseDeletions", "spokenDeletions"],
+  "properties": {
+    "schema": {
+      "type": "string",
+      "const": "studio.edit.speaker-cut.review-deletions.v5"
+    },
+    "reviewMode": {
+      "type": "string",
+      "const": "full_timeline"
+    },
+    "pauseDeletions": {
+      "type": "array",
+      "maxItems": 2048,
+      "items": {
+        "type": "object",
+        "required": ["gapUnitId"],
+        "properties": {
+          "gapUnitId": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 96
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "spokenDeletions": {
+      "type": "array",
+      "maxItems": 2048,
+      "items": {
+        "type": "object",
+        "required": ["startUnitId", "endUnitId", "reasonCode"],
+        "properties": {
+          "startUnitId": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 96
+          },
+          "endUnitId": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 96
+          },
+          "reasonCode": {
+            "type": "string",
+            "enum": [
+              "meaningless_hesitation",
+              "redundant_failed_take",
+              "adjacent_repeat",
+              "verbal_mistake",
+              "query_excluded_content"
+            ]
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

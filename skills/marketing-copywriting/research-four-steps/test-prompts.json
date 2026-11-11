@@ -1,0 +1,69 @@
+{
+  "skill": "research-four-steps",
+  "version": "0.1.0",
+  "test_cases": [
+    {
+      "id": "should-trigger-01",
+      "type": "should_trigger",
+      "prompt": "客户让我给一款智能手环写推广文案，但我对这个产品完全不了解，不知道从哪里下手",
+      "expected_behavior": "触发research-four-steps skill，引导用户按四步研究法系统了解产品后再写文案",
+      "notes": "典型接到文案委托不知怎么开始的场景"
+    },
+    {
+      "id": "should-trigger-02",
+      "type": "should_trigger",
+      "prompt": "我写的文案总是太空洞，客户反馈说缺乏细节和真实感，怎么办？",
+      "expected_behavior": "触发research-four-steps skill，帮助用户通过深入研究补充文案所需的细节和真实素材",
+      "notes": "文案太空洞缺细节，根本原因是研究不够深入"
+    },
+    {
+      "id": "should-trigger-03",
+      "type": "should_trigger",
+      "prompt": "刚接了一个B2B软件的文案项目，之前没接触过这个行业，应该先做什么准备？",
+      "expected_behavior": "触发research-four-steps skill，引导用户对陌生行业/产品进行系统研究",
+      "notes": "对产品和行业都不熟悉的场景，需要先做研究功课"
+    },
+    {
+      "id": "should-trigger-04",
+      "type": "should_trigger",
+      "prompt": "老板让我给公司的新产品写一篇软文，但我只知道产品名字，其他什么信息都没有",
+      "expected_behavior": "触发research-four-steps skill，从零开始的信息收集和研究流程",
+      "notes": "极度缺乏产品知识，需要完整的研究过程"
+    },
+    {
+      "id": "should-not-trigger-01",
+      "type": "should_not_trigger",
+      "prompt": "我在这个行业干了10年，对产品了如指掌，现在需要帮我的旗舰产品写一组朋友圈广告",
+      "expected_behavior": "不应触发research-four-steps，用户已有充分产品知识，应直接进入文案撰写",
+      "notes": "已有充分产品知识，无需额外研究"
+    },
+    {
+      "id": "should-not-trigger-02",
+      "type": "should_not_trigger",
+      "prompt": "这个文案今天下午5点前必须发出去，没时间做研究了，帮我快速出稿",
+      "expected_behavior": "不应触发research-four-steps，紧急情况下不适合启动系统研究流程",
+      "notes": "紧急当天发稿，时间不允许四步研究"
+    },
+    {
+      "id": "should-not-trigger-03",
+      "type": "should_not_trigger",
+      "prompt": "产品调研报告已经做完了，竞品分析和用户画像都有，现在需要根据这些资料写文案",
+      "expected_behavior": "不应触发research-four-steps，研究阶段已完成，应进入文案撰写阶段",
+      "notes": "研究工作已完成，资料齐全"
+    },
+    {
+      "id": "edge-case-01",
+      "type": "edge_case",
+      "prompt": "我大概了解产品，但只知道表面功能，对技术原理和用户真实使用场景不太清楚",
+      "expected_behavior": "可触发research-four-steps，因为了解不够深入，补充研究能提升文案质量",
+      "notes": "边界场景：有一定了解但不深入，是否需要系统研究取决于文案复杂度"
+    },
+    {
+      "id": "edge-case-02",
+      "type": "edge_case",
+      "prompt": "我明天要交稿，还有一个晚上的时间，产品信息我大概看了一些但还不够",
+      "expected_behavior": "可能触发research-four-steps的精简版本，因为时间有限但研究仍然不充分",
+      "notes": "边界场景：时间紧张但信息不足，需要在效率和深度之间权衡"
+    }
+  ]
+}
