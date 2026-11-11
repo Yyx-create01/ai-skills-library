@@ -1,0 +1,249 @@
+[
+  {
+    "review_id": "R1QLCUQ52P0ET5",
+    "tags": {"功能_满意度": "符合预期"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "RMSUIPNDT0KTK",
+    "tags": {"功能_满意度": "符合预期", "复购_复购意愿": "会复购"},
+    "behavior_evidence": {
+      "action": "批量复购同款连接器",
+      "result": "喜欢使用",
+      "evidence_quote": "I use this style of connectors enough to buy more. I like them.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RU9UU4W6ML90T",
+    "tags": {
+      "场景_使用场景": "摩托车/汽车/儿童玩具车/家用电器的电气线路维修",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "压接连接、线规颜色编码识别、热缩管防护",
+      "质量_做工": "精细",
+      "体验_易用性": "简单",
+      "复购_复购意愿": "会复购",
+      "任务_核心任务": "电气线路维修中的导线压接连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "摩托车/汽车/儿童玩具车/家用电器的电气线路维修",
+      "environment": "motorcycles, automotive vehicles, kids ride on toys, and home appliances",
+      "constraint": "需匹配不同线径规格",
+      "action": "使用剥线钳去除线皮，插入连接器，压接，压接前加热缩管",
+      "task": "实现牢固导线连接并防止污染物和腐蚀",
+      "result": "金属压接良好，形成牢固连接",
+      "why_chain": "金属压接良好→牢固连接；加热缩管→防污染物和腐蚀",
+      "evidence_quote": "The metal crimps well, producing a solid connection.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RKFG4E0AM78C7",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_做工": "粗糙",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "action": "压接导线",
+      "result": "导线从压接处滑脱",
+      "why_chain": "金属太薄→压接无法固定导线（待验证）",
+      "evidence_quote": "Metal is to thin. Wires slip out of crimp.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1LY5H3UJ3PYVO",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "result": "连接器无法保持连接，项目被毁",
+      "why_chain": "连接器无法保持连接→项目被毁（连接松脱根因待验证）",
+      "evidence_quote": "These connectors don't stay connected. Ruined a project for me.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RVCG69VZ56HLH",
+    "tags": {"体验_价格感知": "超值"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "RN30U2WG2SSF9",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "压接连接、挂板收纳",
+      "体验_易用性": "简单",
+      "体验_外观设计": "满意"
+    },
+    "behavior_evidence": {
+      "action": "压接连接器，将收纳盒挂到挂板上",
+      "result": "连接器贴合良好，压接简单，收纳盒卡扣牢固",
+      "evidence_quote": "The crimp connectors fit well. Easy to crimp.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3HZKAQH4GHT0Y",
+    "tags": {
+      "场景_使用场景": "汽车/电气线路项目维修备料",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "快速断开连接、线规颜色编码识别",
+      "质量_材质": "优秀",
+      "质量_做工": "精细",
+      "体验_易用性": "简单",
+      "体验_外观设计": "满意",
+      "任务_核心任务": "电气线路维修时的连接器替换与连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车/电气线路项目维修备料",
+      "moment": "When a connector breaks during an automotive or wiring project, it's usually at the worst possible time",
+      "environment": "automotive or wiring project",
+      "constraint": "需常备替换件，需匹配线径规格",
+      "action": "试插公母连接器检查配合公差",
+      "task": "确保连接牢固可靠，在需要时能快速替换损坏的连接器",
+      "result": "公差紧密贴合，连接牢固；收纳盒紧凑不占空间",
+      "why_chain": "紧密公差→连接牢固；黄铜镀锡→耐腐蚀导电；尼龙绝缘比廉价乙烯基绝缘更坚韧；颜色编码→快速选规格",
+      "evidence_quote": "I tried fitting a male and female connector together and the tolerance is nice and snug, which is what you want so the connection stays secure.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R20I0TB1XANVWY",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "精细",
+      "质量_材质": "优秀"
+    },
+    "behavior_evidence": {
+      "action": "压接连接器",
+      "result": "压接效果很好，绝缘良好",
+      "evidence_quote": "Nicely made, crimp very well, & good insulation on connector.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1FUG1KTGLIYWV",
+    "tags": {"功能_满意度": "符合预期", "功能_具体功能": "包含常用规格"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R36K3IC3MHXIY8",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "体验_易用性": "困难",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "action": "使用高品质棘轮压线钳压接触点",
+      "constraint": "已使用高品质棘轮压线钳（排除工具问题）",
+      "result": "触点无法牢固固定在导线上；公端子绝缘套形状独特导致多数对插端子无法匹配",
+      "why_chain": "公端子绝缘套形状独特→多数对插端子无法匹配；压接不牢固根因→待验证",
+      "evidence_quote": "The contacts do not hold firmly to the wire even using good quality ratcheting crimpers. Also, the insulation on the male terminals is shaped in a unique way that most terminals won't fit.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1CB67K1IMPKX0",
+    "tags": {"功能_满意度": "符合预期", "体验_价格感知": "超值"},
+    "behavior_evidence": {
+      "result": "规格组合恰好满足需求",
+      "evidence_quote": "Just what I needed great assortment for the price.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R15ZB7NTMJPH9D",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "任务_核心任务": "全天候环境下的防水电气连接"
+    },
+    "behavior_evidence": {
+      "scene_name": "户外全天候环境电气连接",
+      "environment": "weather exposure applications",
+      "constraint": "需要防水/防风雨连接",
+      "task": "在户外暴露环境中建立电气连接",
+      "result": "虽非完全防水但接近，足以用于全天候场景",
+      "why_chain": "防水性能接近完全→可用于户外暴露场景",
+      "evidence_quote": "Not completely waterproof, but pretty close. I like these and will use them for any weather exposure applications.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RWO6881K23G6Q",
+    "tags": {"功能_满意度": "符合预期", "质量_做工": "精细"},
+    "behavior_evidence": {
+      "action": "已使用约四分之一连接器",
+      "result": "质量良好",
+      "evidence_quote": "Use quarter so far. Good quality.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3S26TO6NSQLTZ",
+    "tags": {"功能_满意度": "符合预期"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R33P63YQGCZXMM",
+    "tags": {"功能_满意度": "低于预期"},
+    "behavior_evidence": {
+      "action": "清点连接器数量",
+      "result": "实际只有99个，少于宣称的100个",
+      "evidence_quote": "Only had 99 hella suspect",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1MDR8Z77K8OAZ",
+    "tags": {"功能_满意度": "符合预期", "体验_易用性": "简单"},
+    "behavior_evidence": {
+      "result": "操作和处理简单",
+      "evidence_quote": "It is easy to handle and work with it",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R384VW195ZMFWS",
+    "tags": {"功能_满意度": "符合预期", "质量_材质": "优秀"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R1RJUCW8K43UKU",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "易坏",
+      "复购_复购意愿": "不会"
+    },
+    "behavior_evidence": {
+      "action": "使用T-Tap连接器进行连接",
+      "result": "T-Tap连接器连接时容易弯曲，铲形端子表现尚可",
+      "why_chain": "T-Tap连接器连接时易弯曲→放弃购买整套产品",
+      "evidence_quote": "knowing how easily they bend when making a connection. I would pass on this set.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RH1C4YVOCQ7T5",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "精细",
+      "质量_材质": "优秀",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "action": "压接连接器，对接公母端子",
+      "result": "绝缘层柔韧适中，公母对接牢固，压接良好",
+      "why_chain": "绝缘层柔韧度适中（不脆不胶）→优于竞品；公母对接牢固+压接良好→性能与过往使用过的任何品牌相当",
+      "evidence_quote": "The insulation is slightly pliable, not too brittle or rubbery. They connect with the mate solidly and crimp nicely.",
+      "confidence": "partial"
+    }
+  }
+]

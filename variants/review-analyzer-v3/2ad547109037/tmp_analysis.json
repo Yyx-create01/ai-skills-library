@@ -1,0 +1,279 @@
+[
+  {
+    "review_id": "R328BICFJ3GGPX",
+    "tags": {},
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R15H92YQODJOMK",
+    "tags": {
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Great Deal!!",
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2UKROIR1IW4FF",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Nice assortment of connecters! I like them",
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RID30U3PFEYVU",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "action": "多次购买已购六次",
+      "result": "仍然喜爱且工作良好",
+      "evidence_quote": "I think I've bought these six times now and I absolutely love them. They work great.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RA35RWELMDQF1",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "热缩",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "constraint": "需要热缩功能",
+      "action": "购买时期望产品具备热缩功能",
+      "task": "使用热缩连接器完成接线",
+      "result": "产品不具热缩功能，不适用于其应用场景",
+      "why_chain": "待验证：Listing描述声称支持热缩，但实际产品不具备该功能",
+      "evidence_quote": "I bought expecting heat shrink as stated in the description.. These ARE NOT heat shrink, unsuitable for my application",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2FWOJI4N83ZIC",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "优秀",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "constraint": "需要16-14规格连接器",
+      "action": "购买后发现尺寸偏大",
+      "task": "使用16-14规格连接器完成接线",
+      "result": "收到的产品实际为22x16规格，不符合需求",
+      "why_chain": "产品规格与标称不符，实物比预期大",
+      "evidence_quote": "these are a bigger size than they should be. They look like 22 x 16 not 16-14 which is what I wanted.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RCMNJ5NLNCKE6",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "一般",
+      "体验_易用性": "简单"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "The product seems to be very user friendly and of average quality.",
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R17UTTRRPL19UX",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "绝缘快接端子、三种线径、公母对接",
+      "体验_易用性": "简单",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "scene_name": "多种电气接线项目",
+      "environment": "电气接线与布线",
+      "constraint": "需要一把好的电工钳进行压接",
+      "action": "使用电工钳将端子压接到电线上",
+      "task": "完成多种电气连接和布线项目",
+      "why_chain": "产品提供三种线径规格和公母头，用途多样",
+      "evidence_quote": "This is a nice one hundred piece insulated speed connector kit. It comes with three different gauge sizes... both the male and female connectors. These spade connectors are pretry versatile and can be used for several different projects when dealing with electrical connections and wiring.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1IEWRMFX1YGM9",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Product as advertised",
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R6YZICGPSTYMT",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "尺寸兼容Arcade 1Up机台改装",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "Arcade 1Up机台改装接线",
+      "environment": "Arcade 1Up街机机台",
+      "constraint": "需适配HAPP按钮和摇杆的端子尺寸",
+      "action": "用本产品替代原装端子连接HAPP按钮和摇杆",
+      "task": "将HAPP按钮和摇杆接入Arcade 1Up机台",
+      "result": "完美适配，无需像原装端子那样撑大才能安装",
+      "why_chain": "本产品尺寸适合Arcade 1Up机台，优于需要撑大才能使用的原装端子",
+      "evidence_quote": "Great size for use in the arcade 1up cabs. Way better than trying to stretch the stock connectors to fit HAPP buttons and sticks.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2QF661Z2WGL5F",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "尼龙铲形端子、多规格、全绝缘",
+      "质量_材质": "良好",
+      "质量_做工": "精细",
+      "质量_耐用性": "耐用",
+      "体验_易用性": "简单",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "scene_name": "多种布线项目",
+      "environment": "多种接线应用场景",
+      "action": "用压接工具将端子压接到电线上",
+      "task": "完成不同规格的布线连接",
+      "result": "端子压接容易、夹持牢固不滑脱、安全可靠",
+      "why_chain": "端子坚固且全绝缘，压接容易且夹持牢固",
+      "evidence_quote": "The connectors feel sturdy and fully insulated... They crimp down easily and hold wires securely without slipping. Overall, it's a reliable and affordable set.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2HCCEU2OXC8WT",
+    "tags": {
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Bon rapport qualité/ prix",
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R212TLH17D67QV",
+    "tags": {
+      "体验_价格感知": "合理"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Good price",
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RPQY0LZAAFZYA",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Work fine.",
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3S8KEZ81KBN6P",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车空调控制开关维修",
+      "environment": "2013款现代Veloster汽车",
+      "constraint": "不了解端子存在不同规格",
+      "action": "购买多种规格端子套装用于维修空调控制开关",
+      "task": "修复2013款现代Veloster的空调控制开关",
+      "result": "所有端子均按预期正常工作",
+      "why_chain": "套装包含多种规格，即使事先不了解规格差异也能覆盖需求",
+      "evidence_quote": "Bought these to fix an AC control switch in a 2013 Hyundai Veloster….didn't know there was didn't sizes but they all worked as planned.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1DYNNAXRX3ZJE",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "热缩",
+      "质量_做工": "粗糙",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "constraint": "期望端子具有热缩功能且能自行夹紧",
+      "action": "先用强力胶固定连接，再用热风枪加热试图使其收缩",
+      "task": "完成需要热缩固定的接线连接",
+      "result": "端子无法自行夹紧需借助胶水，热风枪加热后不收缩",
+      "why_chain": "端子不具备热缩功能，夹持力不足导致需额外用胶固定",
+      "evidence_quote": "I used super glue to have them stay connected. I thought they also would be heat shrieked. But I applied heat gun and it didn't shrink.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2MVAJD5X0OH91",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Works good.",
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3T4GMCIPDJ920",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "质量_耐用性": "耐用"
+    },
+    "behavior_evidence": {
+      "scene_name": "鼓风机电机重接线",
+      "action": "使用端子重新连接鼓风机电机线路",
+      "task": "完成鼓风机电机重新布线",
+      "result": "端子连接牢固",
+      "why_chain": "端子结构坚固，适合电机类负载接线",
+      "evidence_quote": "Solid connectors used to rewire blower motor",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R88458KVKA1QA",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_耐用性": "耐用",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车潮湿环境接线",
+      "environment": "汽车潮湿/易受潮区域",
+      "constraint": "潮湿环境存在腐蚀和积水风险",
+      "action": "在汽车潮湿区域使用端子，并额外做密封处理",
+      "task": "在潮湿汽车环境中完成不腐蚀的接线",
+      "result": "端子本身不腐蚀，但会滞留水分，需自行密封",
+      "why_chain": "端子材质耐腐蚀，但结构会积存水分，潮湿环境下需额外防水处理",
+      "evidence_quote": "uses in automotive applications if the area is prone to moisture the conveyer don't corrode but will hold moisture so make sure to seat it up if you can",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R29P1MU7W9XUA4",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "As described",
+      "confidence": "none"
+    }
+  }
+]

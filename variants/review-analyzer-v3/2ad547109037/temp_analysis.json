@@ -1,0 +1,296 @@
+[
+  {
+    "review_id": "R1PGJEIVD24T3O",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "action": "打开套件检查配件",
+      "task": "获取完整的4.8mm金属连接器套件用于接线",
+      "result": "99%的4.8mm金属连接器缺失，配件不全无法使用",
+      "why_chain": "工厂端装配/包装缺陷导致配件缺失 → 产品不可用",
+      "evidence_quote": "99% of the 4.8 mm metal connectors are missing. Something happened at the factory.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R136XDR7YMQYGW",
+    "tags": {
+      "场景_使用场景": "OEM设备维修",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "多种尺寸适配OEM维修",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "OEM设备维修",
+      "environment": "OEM设备",
+      "action": "用连接器维修OEM设备，需额外焊接",
+      "task": "用合适尺寸的连接器修复OEM设备接线",
+      "result": "尺寸方便适配维修，但必须焊接才能有效使用",
+      "why_chain": "连接器非压接式设计，需焊接固定 → 增加操作步骤和难度",
+      "evidence_quote": "The sizes are handy for repairing oem things, but must be soldered.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1VCWX2IYUNZFH",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Decent Spade connector. Nothing wrong with it",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RR7NHRFH5AVTL",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线",
+      "environment": "车库",
+      "constraint": "需要铜制连接器",
+      "action": "收到产品后对照描述和图片核验材质，发现为普通金属而非铜",
+      "task": "购买铜制电气连接器用于接线",
+      "result": "收到非铜制金属连接器，与描述不符，弃置不用",
+      "why_chain": "产品描述/图片标注为铜(copper)，实际材质为普通金属(metal) → 材质与描述不符 → 用户无法按预期用途使用",
+      "evidence_quote": "These are not copper connectors like the picture and description. They are metal. These will end up on a shelf somewhere in the garage.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R28N8UAK6HHPOA",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "多种尺寸可选",
+      "质量_做工": "良好"
+    },
+    "behavior_evidence": {
+      "action": "在多处需要使用连接器的位置进行了接线",
+      "task": "在需要的位置完成电气连接",
+      "result": "连接器按预期工作",
+      "evidence_quote": "Good variety of sizes, seem decent quality, worked where I needed them.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1DCFPJZ993ZNI",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "一般",
+      "质量_耐用性": "易坏",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "接线端子压接",
+      "constraint": "压接时不能施加过大压力，否则端子变形",
+      "action": "用压接工具压接连接器，发现材质偏软偏薄，必须小心控制力度",
+      "task": "将连接器压接到导线上形成可靠连接",
+      "result": "能完成压接但端子容易因压力过大而弯曲",
+      "why_chain": "端子材质偏软/偏薄 → 对压接力度敏感 → 用力稍大即弯曲 → 增加操作难度",
+      "evidence_quote": "a bit soft or thin. Does the job but you have to be careful not to use too much pressure when crimping.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R27G2HGQTYNZMO",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "体验_易用性": "简单"
+    },
+    "behavior_evidence": {
+      "result": "连接器使用顺畅无阻碍",
+      "evidence_quote": "worked like a breeze",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2E4AM096R4EXB",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "易坏"
+    },
+    "behavior_evidence": {
+      "action": "使用了连接器",
+      "constraint": "耐用性存疑，是否能长期使用不确定",
+      "result": "当前可用但做工廉价，长期可靠性未知",
+      "why_chain": "做工廉价 → 短期可用 → 长期耐用性待验证",
+      "evidence_quote": "Cheaply made but they work. How long only time will tell",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1F2MLWVD3V7D9",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "仅适用于低电压低电流场景",
+      "质量_材质": "一般"
+    },
+    "behavior_evidence": {
+      "scene_name": "低压低电流接线",
+      "constraint": "仅适用于低电压/低电流，不适用于240V",
+      "task": "选择适合特定电压电流等级的连接器进行电气接线",
+      "result": "连接器线径轻薄，仅能用于低压低电流场景，不推荐240V使用",
+      "why_chain": "端子金属线径轻薄(light weight gauge) → 载流能力受限 → 仅适用于低电压低电流",
+      "evidence_quote": "Light weight gauge so only use for low voltages/low amps..would not recommend for 240v",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1GN7SZWCPPQS4",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "易坏",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "接线端子压接与插拔",
+      "action": "压接连接器后拉扯导线测试牢固度，并进行了一次插拔循环",
+      "task": "制作牢固可多次插拔的导线连接",
+      "result": "压接后拉线即脱落；仅1次插拔循环后锁止卡扣失效，无法保持连接",
+      "why_chain": "线耳太薄 → 压接后夹持力不足 → 拉线即脱落；锁止卡扣设计或材质缺陷 → 1次插拔即失效 → 连接器不可用",
+      "evidence_quote": "Wire crimps are thin. They do not hold the wire when pulled. After 1 disconnect cycle the holding tab fails and does not stay engaged.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R16ZCNUP7B3P4O",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R33I2HCBTMOQ9",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3BVAFZZ3GXUZO",
+    "tags": {
+      "场景_使用场景": "电子精密接线",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "适用于精密电子连接"
+    },
+    "behavior_evidence": {
+      "scene_name": "电子精密接线",
+      "environment": "电子设备",
+      "constraint": "精密连接，对端子尺寸和可靠性要求高",
+      "task": "在电子设备上完成精密的导线连接",
+      "result": "连接器非常适合精密电子工作",
+      "evidence_quote": "great for electronic work with delicate connections",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RUGHV1RG106GK",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "质量_材质": "差",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "接线端子压接",
+      "action": "分别尝试压接小型公头和母头连接器",
+      "task": "用相同规格的公母头连接器完成配对压接",
+      "result": "公头尺寸正确可正常压接，但母头金属厚度为公头两倍，无法压接",
+      "why_chain": "公母头使用不同厚度的金属板材(female gauge twice as thick as male) → 母头过厚无法压接 → 套件中最小规格的连接器无法配对使用 → 根因为制造商零品控",
+      "evidence_quote": "Small male connectors are the right size and crimp properly, however the gauge of the small female connector is twice as thick as the male and impossible to crimp.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R7FET7LUMJ625",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R150DW5BG9MDKT",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "附带橡胶绝缘护套"
+    },
+    "behavior_evidence": {
+      "action": "收到产品后发现附带了橡胶护套",
+      "result": "满意橡胶护套的附带配置",
+      "evidence_quote": "Like that it comes with rubber covers.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R126WOZLO4OLMW",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R17L366TWPN1X5",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "result": "连接器按说明正常连接",
+      "evidence_quote": "Connect as stated",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RG0AAGKGL07FV",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "多种规格电气连接器组合套装",
+      "质量_做工": "精细",
+      "体验_易用性": "简单",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "action": "使用连接器组合套装进行电气接线，感受手感和配合度",
+      "task": "获取实用可靠的电气连接器套装用于各类接线任务",
+      "result": "连接器手感结实、配合良好、易于使用",
+      "evidence_quote": "feel strudy and fit well. Easy to use and would buy again.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2B9HF4QS6ENKI",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_做工": "粗糙",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "接线端子插接",
+      "action": "将连接器端子插入对配连接器时发现端子弯曲变形",
+      "task": "将连接器可靠插入配对端完成电气连接",
+      "result": "金属太薄，插入时即弯曲，无法形成可靠连接；用户认为连车载音响线这种最基础场景都无法胜任",
+      "why_chain": "金属材质廉价且过薄 → 插入时机械强度不足 → 端子弯曲变形 → 无法完成插接 → 产品不可用",
+      "evidence_quote": "These are such cheap thin metal, they bend when inserting on a connector. I would not even use these for speaker wire connectors in a car.",
+      "confidence": "direct"
+    }
+  }
+]

@@ -1,0 +1,303 @@
+[
+  {
+    "review_id": "RCBUZLQOBGK9X",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "压接连接、公母端子对接/分离",
+      "质量_做工": "精细",
+      "体验_易用性": "简单",
+      "任务_核心任务": "完成电线压接和公母端子对接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "action": "使用压接工具压接电线端子，连接和分离公母端子",
+      "task": "完成电线的牢固压接和端子对接",
+      "result": "绝缘套与端子及压接处紧密贴合，压接后不转动不脱落，公母端子对接牢固",
+      "why_chain": "绝缘套与端子贴合紧密→压接后不转动不脱落→连接牢固",
+      "evidence_quote": "the insulator is snug on the terminal and the crimp, no turning or coming off after the wire is crimped",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R39VW9U28IQ1T0",
+    "tags": {
+      "场景_使用场景": "船舱电气接线",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "多规格端子适配",
+      "质量_耐用性": "待验证",
+      "体验_价格感知": "超值",
+      "任务_核心任务": "在船舱潮湿环境中建立可靠的电气连接",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "船舱电气接线",
+      "environment": "船舱（boat）",
+      "constraint": "船舱潮湿环境对连接器长期耐用性的考验",
+      "action": "在船舱中使用spade连接器进行电气接线",
+      "task": "在船舱潮湿环境中获得持久可靠的电气连接",
+      "result": "目前使用正常，长期耐用性不确定",
+      "why_chain": "待验证",
+      "evidence_quote": "I'm not sure how well these will hold up in the boat. For now they're working well",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2OP5T30ZLYRGU",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R16UA1OUR2F83A",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "压接、防风雨连接保护",
+      "体验_易用性": "简单",
+      "任务_核心任务": "在户外环境中建立防风雨的电气连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "environment": "户外/潮湿环境",
+      "constraint": "需要防风雨的电气连接",
+      "action": "压接端子进行电气接线",
+      "task": "建立防风雨的可靠电气连接",
+      "result": "连接防风雨效果良好",
+      "why_chain": "待验证",
+      "evidence_quote": "great for keeping the connection weather proof",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R39ID0PAQJ3LUX",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_耐用性": "待验证",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R37X6Y3Q5NS760",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2K6QO0CMVAI7E",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_易用性": "简单",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2OOO5EL6KQ9N1",
+    "tags": {
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2N2AFMAUBMVRB",
+    "tags": {},
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3BT0VX75DVT38",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "非铝材质连接",
+      "质量_材质": "良好",
+      "体验_易用性": "简单",
+      "任务_核心任务": "获得非铝材质的可靠电气连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "constraint": "需要非铝材质连接器",
+      "action": "使用非铝连接器进行电气接线",
+      "task": "用非铝连接器建立可靠的电气连接",
+      "result": "连接牢固",
+      "why_chain": "待验证",
+      "evidence_quote": "I needed some good, none aluminum connectors and these fit the bill",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1PJUSDL5LVO3V",
+    "tags": {
+      "功能_具体功能": "多规格端子选择",
+      "体验_易用性": "简单",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R33BVAO1AY0WTK",
+    "tags": {
+      "场景_使用场景": "浮筒船电气重装",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "电气线路对接连接、保护套防护",
+      "质量_材质": "良好",
+      "任务_核心任务": "用对接连接器替代电工胶带重装浮筒船电气系统",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "浮筒船电气重装",
+      "person": "船主（DIY）",
+      "moment": "需要重新布线浮筒船电气系统时",
+      "environment": "浮筒船（pontoon boat）",
+      "constraint": "不想使用电工胶带，要求所有接头都使用对接连接器",
+      "action": "购买此套件用于浮筒船电气重装，用对接连接器替代电工胶带完成所有接线",
+      "task": "用对接连接器（非电工胶带）完成浮筒船电气系统的全部重新接线",
+      "result": "保护套塑料质量好，完美适配项目",
+      "why_chain": "用户偏好对接连接器而非电工胶带→套件提供所需连接器和高质量保护套→完全满足需求",
+      "evidence_quote": "Got these for redoing the electrical on my pontoon boat I do not like using electrical tape I want everything to have spliced but connectors",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1UIOBT05BVVIO",
+    "tags": {},
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3M4BIDSALY9A6",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "体验_价格感知": "超值",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "action": "使用连接器完成接线工作",
+      "task": "快速完成接线工作",
+      "result": "工作快速完成，效果与更贵产品相当",
+      "why_chain": "待验证",
+      "evidence_quote": "Work just fine as more expensive units completed job quickly",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R35AF5QNJPFI4Q",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RWUHC6F7CJA40",
+    "tags": {
+      "功能_具体功能": "多规格端子选择",
+      "功能_满意度": "超出预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2P5853IKA9AAU",
+    "tags": {
+      "场景_使用场景": "拖车灯光接线/船舶电气接线",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "公母端子快速对接、尼龙绝缘套密封防腐蚀、AWG 10-22多规格适配",
+      "质量_做工": "精细",
+      "质量_耐用性": "耐用",
+      "质量_材质": "良好",
+      "体验_易用性": "简单",
+      "任务_核心任务": "在潮湿/户外环境中建立长期可靠防腐蚀的细规格电线连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "拖车灯光接线/船舶电气接线",
+      "person": "注重接线质量的电线连接爱好者",
+      "moment": "看到绞线加电工胶带连接方式时感到不满，寻求更可靠方案",
+      "environment": "拖车、船舶等持续潮湿环境",
+      "constraint": "需要AWG 10-22细规格电线的可靠连接；需防腐蚀防水密封；需避免绞线+电工胶带导致的短路和失效",
+      "action": "使用此spade快接套件，用压接钳或尖嘴钳压接端子，将公母端子对接形成密封连接",
+      "task": "在拖车灯和船舶接线等持续潮湿环境中建立长期可靠、防腐蚀的细规格电线连接",
+      "result": "公母端子对接握持力极强不会松脱，尼龙套密封紧密防止环境腐蚀",
+      "why_chain": "尼龙套密封紧密→隔绝潮湿和元素→防止腐蚀→避免接触不良和短路；公母端子对接握持力强→不会意外松脱→连接长期可靠",
+      "evidence_quote": "I would not hesitate to use these connectors on trailer lights or for marine wiring where wet conditions are a constant",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3GCAQJZXPUBXI",
+    "tags": {
+      "场景_使用场景": "汽车音响灯光接线/家庭HVAC控制接线/工业设备接线",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "多规格端子适配、免完全卸螺丝快装快拆、紧凑空间接线",
+      "质量_做工": "精细",
+      "体验_易用性": "简单",
+      "任务_核心任务": "在汽车紧凑空间、家庭HVAC系统、工业设备等多种场景中建立安全可靠且便于拆装的电气连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车音响灯光接线/家庭HVAC控制接线",
+      "person": "DIY用户/专业维修人员",
+      "environment": "汽车紧凑空间、家庭HVAC系统（温控器/继电器）、工业设备（控制面板/电机/家电）",
+      "constraint": "紧凑空间难以操作螺丝刀；需要快速安装和拆卸；需要匹配不同规格的电线和端子",
+      "action": "在汽车中用于扬声器和灯光接线；在家中用于HVAC控制接线（温控器和继电器）；在工业设备中用于端子排和控制面板连接",
+      "task": "在汽车紧凑空间、家庭HVAC系统和工业设备等多种场景下建立安全可靠且便于拆装的电气连接",
+      "result": "连接牢固可靠，安装拆卸快速无需完全卸下螺丝，紧凑空间中操作方便",
+      "why_chain": "spade端子设计允许不完全卸下螺丝即可安装/拆卸→适合紧凑空间→提供牢固机械连接",
+      "evidence_quote": "spade terminals allow for fast installation or removal without fully removing the screw, they are ideal for tight spaces where maneuvering a screwdriver can be difficult",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3P7JEN5HG43G9",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "压接连接、绝缘套可视识别压接面",
+      "质量_做工": "精细",
+      "体验_易用性": "简单",
+      "任务_核心任务": "完成牢固的电线压接连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "action": "使用连接器进行压接，通过半透明绝缘套分辨压接面方向",
+      "task": "完成牢固的电线压接连接",
+      "result": "压接牢固可靠，绝缘套完好覆盖金属端子",
+      "why_chain": "绝缘套半透明→可见压接面方向→正确压接→连接牢固",
+      "evidence_quote": "The insulation is sheer enough to see which is the crimp side and provides good coverage of the metal connector",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2BTKEZAT8TK8S",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  }
+]

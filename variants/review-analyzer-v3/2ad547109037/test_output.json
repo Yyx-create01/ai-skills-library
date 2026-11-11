@@ -1,0 +1,181 @@
+[
+  {
+    "review_id": "R3SYO1LAFX12N1",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "体验_易用性": "简单"
+    },
+    "behavior_evidence": {
+      "constraint": "压接必须足够紧密才能保证连接可靠",
+      "task": "确保端子压接牢固",
+      "why_chain": "待验证",
+      "evidence_quote": "you must be sure they are crimped tight",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1LF5LJ4HL33CZ",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "不同线径压接、公母对接低电阻连接",
+      "质量_做工": "一般",
+      "质量_耐用性": "一般",
+      "体验_易用性": "适中",
+      "体验_价格感知": "合理",
+      "任务_核心任务": "为不同线径电线制作牢固低电阻的压接连接",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车/摩托/船用线路接线",
+      "person": "自用者",
+      "environment": "汽车;摩托车;船",
+      "constraint": "小线径电线压接困难;绝缘套长度不足;永久安装需明确电流额定值",
+      "action": "使用正确压接工具分别测试不同线径电线的压接效果，并测试公母对插紧密度和电阻",
+      "task": "为不同线径的电线制作牢固低电阻的电气连接",
+      "result": "大线径压接牢固；小线径难以压紧；公母对接牢固低电阻；绝缘套偏短",
+      "why_chain": "小线径压接不牢可能因端子与线径匹配公差过大；绝缘套长度不足影响保护覆盖",
+      "evidence_quote": "struggle to get secure crimps with wires of the smaller stated diameters, however the larger diameters produced good secure crimps",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2Z7NYHJNFHCJ2",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "接插贴合度、接触导电性",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "action": "使用部分端子并与原厂配件效果对比",
+      "task": "获取与原厂配件同等性能的替代端子",
+      "result": "工作正常，贴合良好，接触良好",
+      "why_chain": "待验证",
+      "evidence_quote": "funcionan como las de fábrica ajustan bien con buen contacto",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1WCRR9N6I137X",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "体验_价格感知": "超值",
+      "场景_使用场景": "Bosch继电器插座重新接线"
+    },
+    "behavior_evidence": {
+      "scene_name": "Bosch继电器插座重新接线",
+      "environment": "Bosch继电器插座",
+      "action": "使用端子重新接线Bosch继电器插座",
+      "task": "重新接线Bosch继电器插座",
+      "result": "工作非常好",
+      "why_chain": "待验证",
+      "evidence_quote": "work very well to re-wire Boesche relay sockets",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1I5B6OARL1HWN",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "最大规格端子卡扣保持力",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "易坏",
+      "复购_复购意愿": "不会",
+      "任务_核心任务": "测试端子能否正常使用并复用",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "端子接线测试",
+      "action": "先测试最大规格端子，卡扣断裂后无法复用，最终退货",
+      "task": "测试端子能否正常使用并可能复用",
+      "result": "最大规格端子卡扣断裂，无法复用，退货",
+      "why_chain": "卡扣断裂导致端子无法二次使用，材质或结构设计强度不足",
+      "evidence_quote": "When I tried the big one 1st the retaining tab broke. And then it couldn't be reused.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RECQWJ2QLQMBF",
+    "tags": {
+      "体验_价格感知": "超值",
+      "体验_外观设计": "满意"
+    },
+    "behavior_evidence": {
+      "action": "收到产品后目视检查外观",
+      "result": "外观看起来质量不错",
+      "why_chain": "待验证",
+      "evidence_quote": "looks like quality at this low price",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3Q3PQR361TAIO",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "一般",
+      "体验_外观设计": "不满意",
+      "任务_核心任务": "收到分类整齐的端子套装",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "端子收纳盒运输",
+      "environment": "运输途中",
+      "constraint": "收纳盒盖子附近有巨大缝隙",
+      "action": "收到包裹后发现端子因盒子缝隙在运输中全部混在一起，需要自行分类整理",
+      "task": "收到整齐分类的端子套装",
+      "result": "端子全部混在一起，需要手动分类整理",
+      "why_chain": "盖子附近的缝隙导致端子在运输中自由移动混合",
+      "evidence_quote": "giant gap near the lid that let everything move freely during shipping",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R374C0FS3TSBGB",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "规格齐全"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "nice set, all sizes",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R56QVPDYDZIDG",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "场景_使用场景": "Craftsman割草机PTO开关接线座维修"
+    },
+    "behavior_evidence": {
+      "scene_name": "Craftsman割草机PTO开关接线座维修",
+      "environment": "Craftsman割草机PTO开关接线座",
+      "action": "使用母铲形端子压接于割草机PTO开关接线座",
+      "task": "维修割草机PTO开关的线束连接",
+      "result": "工作良好",
+      "why_chain": "待验证",
+      "evidence_quote": "Worked great in craftsman lawn mower pto switch wire block",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R284AW4TKKW06R",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "公端子尺寸规格、公母对接紧密度、与F2电池端子兼容性",
+      "质量_做工": "粗糙",
+      "质量_材质": "差",
+      "任务_核心任务": "获取尺寸合规、能与F2电池端子和母端子紧密连接的铲形端子",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电池F2端子接线",
+      "environment": "电池F2端子",
+      "constraint": "公端子厚度和宽度不足，不符合F2端子标准规格",
+      "action": "将公端子与电池F2端子对比尺寸，并将公端子插入母端子测试松紧度",
+      "task": "获取尺寸合规、能与F2电池端子和母端子紧密连接的铲形端子",
+      "result": "公端子厚度宽度不达标，与F2端子不匹配；公母对接松动；母端子单独可用",
+      "why_chain": "公端子厚度和宽度小于标准规格导致与F2端子和母端子均无法紧密连接",
+      "evidence_quote": "Thickness and width of the male connectors is less than what it should be",
+      "confidence": "direct"
+    }
+  }
+]

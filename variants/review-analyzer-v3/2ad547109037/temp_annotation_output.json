@@ -1,0 +1,233 @@
+[
+  {
+    "review_id": "RI6IEV0S9L4F9",
+    "tags": {"功能_满意度": "超出预期", "复购_复购意愿": "会复购"},
+    "behavior_evidence": {
+      "result": "worked great",
+      "evidence_quote": "Worked great, will buy again if needed nice item",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R9RWOQ0PKMESY",
+    "tags": {"功能_满意度": "符合预期"},
+    "behavior_evidence": {
+      "result": "work good",
+      "evidence_quote": "Work good",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1Y6WO4NV9B1AD",
+    "tags": {"功能_满意度": "超出预期", "场景_使用场景": "线路重接"},
+    "behavior_evidence": {
+      "scene_name": "线路重接",
+      "action": "rewired using flag terminals",
+      "result": "works great",
+      "evidence_quote": "Rewired using these flag terminals. Works great",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RZBEVY33HS9F1",
+    "tags": {"功能_满意度": "超出预期", "体验_易用性": "简单", "体验_价格感知": "超值", "质量_做工": "精细", "复购_复购意愿": "会复购", "场景_使用场景": "拖拉机拖车设备接线", "体验_外观设计": "满意", "功能_具体功能": "颜色编码区分线规"},
+    "behavior_evidence": {
+      "scene_name": "拖拉机拖车设备接线",
+      "person": "mechanic/DIYer/handyman",
+      "environment": "拖拉机与拖车设备、户外环境",
+      "constraint": "户外使用需额外用电工胶带包裹以确保防水",
+      "action": "使用红蓝黄颜色编码快速匹配合适线规的连接器，户外使用时外加电工胶带缠绕",
+      "task": "完成拖拉机与拖车设备的接线维修",
+      "result": "颜色编码让选型更快捷，价格远优于实体店，连接器实用可靠",
+      "why_chain": "颜色编码降低选型错误率；尼龙绝缘防水抗腐蚀适合多数户外场景；量大价优",
+      "evidence_quote": "I really like the Red, Blue, and Yellow coloring of these which make it much easier to know which connector goes with a specific wire gauge.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1Y4BV7ON4NSSX",
+    "tags": {"功能_满意度": "符合预期", "质量_做工": "精细", "体验_价格感知": "超值", "场景_使用场景": "房车外部照明线路加装", "功能_具体功能": "免剥线快速并线"},
+    "behavior_evidence": {
+      "scene_name": "房车外部照明线路加装",
+      "person": "房车车主",
+      "moment": "夜间在排污口需要照明——一手拿手电一手操作效率低下；夜间抵达营地需查看周围",
+      "environment": "2022款五轮拖挂房车外部、排污阀区域、排污管接口附近",
+      "constraint": "使用12V 14AWG规格线路；需要数量充足且质量可靠的连接器",
+      "action": "使用T-TAP自剥线连接器为房车排污阀区域和排污管位置加装12V照明线路",
+      "task": "在房车外部加装照明系统，解决夜间排污和营地到达时的照明问题",
+      "result": "连接器质量好、性能符合预期、数量超出项目需求",
+      "why_chain": "T-TAP自剥线设计简化了并线操作，质量稳定满足12V低压直流线路需求",
+      "evidence_quote": "I am getting set to do a lighting upgrade on my 2022 5th wheel RV.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R16HRBE8N8WE0Q",
+    "tags": {"功能_满意度": "符合预期"},
+    "behavior_evidence": {
+      "result": "gets the job done",
+      "evidence_quote": "Gets the job done",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1E1M8DLPOK5ZL",
+    "tags": {"功能_满意度": "低于预期", "质量_耐用性": "易坏", "质量_材质": "差"},
+    "behavior_evidence": {
+      "action": "购买后在本地另购替代品",
+      "result": "did not work well",
+      "why_chain": "材质脆性过高导致使用中失效",
+      "evidence_quote": "Very brittle. Did not work well for me. Bought others locally.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R33V7UOPNA1YG5",
+    "tags": {"功能_满意度": "符合预期", "质量_做工": "精细", "功能_具体功能": "1/4英寸母端快速断开连接"},
+    "behavior_evidence": {
+      "constraint": "绝缘额定电压仅400V，若使用600V线缆（如Mil-W-16878）需另选端子",
+      "result": "300V及以下应用场景完全适用，电流余量充足",
+      "why_chain": "红色端子适配22-16AWG线规，16AWG安全载流仅13A，端子19A额定有余量；但400V绝缘额定值限制了高压场景",
+      "evidence_quote": "The only knock on these terminals is that the insulation is only rated at 400V.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R20DNEB2PNIM73",
+    "tags": {"功能_满意度": "低于预期", "质量_做工": "粗糙", "体验_易用性": "困难"},
+    "behavior_evidence": {
+      "action": "用薄刀片螺丝刀逐个撬开每个母端连接器，使其口径扩大至能插入公端",
+      "task": "将公母连接器对接完成电气连接",
+      "result": "无法直接对接，每个母端都需要额外加工",
+      "why_chain": "制造公差导致母端内径过小，公母端无法正常配合",
+      "evidence_quote": "Every female connector is made too tight. You would have to work on each one with a thin blade screwdriver to open them up enough for male side to connect",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2SGDMVNH94ZFM",
+    "tags": {"功能_满意度": "符合预期"},
+    "behavior_evidence": {
+      "result": "good on time",
+      "evidence_quote": "good on time",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3T0WXDZMJESW2",
+    "tags": {"功能_满意度": "超出预期", "质量_做工": "精细", "质量_耐用性": "耐用", "体验_易用性": "适中", "复购_复购意愿": "会复购", "场景_使用场景": "工业控制柜/开关柜接线与汽车/HVAC线路接线", "功能_具体功能": "压接连接、公母端插拔、防水密封"},
+    "behavior_evidence": {
+      "scene_name": "工业控制柜/开关柜接线与汽车/HVAC线路接线",
+      "person": "工业电工/技术人员",
+      "environment": "控制/开关柜体内、汽车、暖通空调设备",
+      "constraint": "需使用棘轮式压线钳确保压接质量；一个下午可消耗一整盒（用量大）",
+      "action": "使用棘轮式压线钳按颜色标记压接连接器，在可能有水溅射的应用中涂抹硅脂做防水处理",
+      "task": "在工业控制柜和汽车/HVAC场景中完成大量高品质接线作业",
+      "result": "公母端配合紧密牢固但可无损分离，连接可靠，能满足半日高强度使用量",
+      "why_chain": "尼龙主体制造精良、公母端公差控制好（紧配但可拆卸）、标准颜色码与压线钳模具颜色对应降低操作错误",
+      "evidence_quote": "When used with a proper ratcheting die crimp tool you'll get a secure, reliable connection! The fit between the male & female halves of these connectors is very tight & secure, but still allows one to separate the connections as needed without tearing up the connector itself.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3EKR38TL5ECH",
+    "tags": {"功能_满意度": "符合预期", "体验_价格感知": "偏贵"},
+    "behavior_evidence": {
+      "result": "assortment is good but quantity per box insufficient",
+      "evidence_quote": "Good assortment!! Would like to see more per box?",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2JEA1SIRLWMXL",
+    "tags": {"体验_易用性": "简单", "体验_外观设计": "满意", "功能_具体功能": "按颜色和类型分区收纳"},
+    "behavior_evidence": {
+      "action": "使用颜色编码和分区快速识别并选取合适连接器",
+      "result": "五格分区+颜色编码使选件快速高效，适配多种电气项目",
+      "why_chain": "分区收纳+颜色编码降低选型时间成本，多规格覆盖增加项目适配性",
+      "evidence_quote": "The connectors are neatly sorted by color and type into five compartments, making it easy to quickly identify and select the right piece for the job.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R8JKGU1VQLPJ0",
+    "tags": {"功能_满意度": "符合预期", "质量_做工": "一般"},
+    "behavior_evidence": {
+      "result": "connectors are standard fit and finish, case arrived damaged (likely shipping issue)",
+      "why_chain": "外壳破损大概率是运输问题而非产品本身质量问题",
+      "evidence_quote": "Connectors are standard fit and finish. The case arrived damaged. Likely a shipping issue not a product issue.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2RCZGVO6ZFV2R",
+    "tags": {"功能_满意度": "符合预期", "场景_使用场景": "制作装配"},
+    "behavior_evidence": {
+      "scene_name": "制作装配",
+      "result": "useful for making/assembly work",
+      "evidence_quote": "Son útiles para las confecciones Gracias",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1B475SA41KY3A",
+    "tags": {"功能_满意度": "符合预期", "体验_易用性": "简单", "质量_做工": "一般", "功能_具体功能": "压接接线"},
+    "behavior_evidence": {
+      "action": "压接连接器进行接线，发现两个连接器压接后线脱落；用户原以为产品是热缩型",
+      "task": "完成电气接线连接",
+      "result": "多数连接正常压接，但有两个线滑出；产品非热缩型，与预期不符",
+      "why_chain": "两个脱落案例待验证（可能是压接操作不当或个别产品公差异常）；非热缩属性是用户自身预期偏差",
+      "evidence_quote": "they crimped easily enough, though I did have two that the wire slipped right out of.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3QAG9JTZHIV3C",
+    "tags": {"功能_满意度": "超出预期", "质量_做工": "精细", "质量_耐用性": "耐用", "体验_易用性": "简单", "体验_价格感知": "超值", "体验_外观设计": "满意", "场景_使用场景": "汽车线路接线", "功能_具体功能": "压接固定、公母端密封连接、AWG颜色编码"},
+    "behavior_evidence": {
+      "scene_name": "汽车线路接线",
+      "person": "汽车电工/DIY爱好者",
+      "environment": "汽车电气系统",
+      "action": "使用颜色编码按AWG范围快速选取连接器进行汽车线路接线压接",
+      "task": "完成汽车电气线路的可靠接线作业",
+      "result": "压接牢固不脱落、尼龙绝缘厚实不薄脆、连接紧密无松动、工作效率因颜色编码提升",
+      "why_chain": "尼龙绝缘材料厚度足+压接结构设计合理→连接牢固且密封紧密；颜色编码减少选型时间→接线效率提升；单价低但质量超出预期→性价比高",
+      "evidence_quote": "Crimp holds firmly without pulling out and the nylon insulation feels substantial, not thin or flimsy. Connections seal snugly with no slop. The color coding by AWG range speeds things up when you're working through a wiring job and the overall quality is well above what you'd expect at this price per connector.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1JDXA6UQBLIIP",
+    "tags": {"质量_做工": "精细", "体验_价格感知": "超值"},
+    "behavior_evidence": {
+      "result": "good quality and well priced",
+      "evidence_quote": "Good quality crimp connectors, well priced.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RM34LUZANK47Y",
+    "tags": {"功能_满意度": "符合预期", "体验_易用性": "简单", "功能_具体功能": "压接接线"},
+    "behavior_evidence": {
+      "action": "压接连接器，无需过度用力即可完成",
+      "result": "压接操作轻松，不会导致手腕劳损",
+      "why_chain": "连接器压接所需力度合理，对比先前经验中压接费力/伤手腕的产品有明显改进",
+      "evidence_quote": "they are easy to crimp without breaking the wrist.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R149TXH0FOHIL3",
+    "tags": {"功能_满意度": "低于预期", "质量_做工": "粗糙", "质量_材质": "差", "质量_耐用性": "易坏", "功能_具体功能": "双点压接固定导线与绝缘层"},
+    "behavior_evidence": {
+      "person": "有经验的电工（熟悉AMP标准和双点压接工艺）",
+      "constraint": "期望产品与美国产AMP同规格产品性能一致；需使用标准AMP绝缘端子压线钳进行双点压接",
+      "action": "使用标准AMP压线钳按颜色标记位置对连接器进行双点压接——先压接导线金属套管，再压接绝缘层部位",
+      "task": "完成可靠且牢固的电气连接——金属套管夹紧铜导线，绝缘套管夹紧线皮以分担应力",
+      "result": "连接器夹不住线、压接后脱落；塑料非热缩型；金属套管厚度不足导致压接保持力差",
+      "why_chain": "金属套管厚度/强度不足以在压接后保持夹紧力→导线脱落；对比美国产AMP端子，本品的金属结构更薄弱，导致压接后形变回弹或夹持力不足",
+      "evidence_quote": "These connectors do not grip wire tightly and fall off. The USA produced version of these connectors has the metal connector with crimp barrel with a substantial thickness which is strong enough to crimp down on the copper inner wire and stay crimped down, holding the wire in place firmly.",
+      "confidence": "direct"
+    }
+  }
+]

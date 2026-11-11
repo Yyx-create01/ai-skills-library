@@ -1,0 +1,290 @@
+[
+  {
+    "review_id": "R1DJNUI63QZC5X",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "易坏",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线/导线压接",
+      "constraint": "需要安全可靠的电气连接",
+      "action": "使用专业压线工具进行压接",
+      "task": "用压接连接器制作安全可靠的电气连接",
+      "result": "连接器断裂、绝缘套滑动或撕裂，可能导致电气故障或短路",
+      "why_chain": "材质易变形→机械强度不足→连接器断裂；绝缘套材质薄→握持力不足→滑动或撕裂",
+      "evidence_quote": "Die gelieferten Steckverbinder sind aus leicht verformbaren Material und dadurch mechanisch m.E. zu weinig belastbar.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RO4CW77GVJ7KS",
+    "tags": {
+      "功能_满意度": "低于预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2VD5316I84NQS",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R1HQC9G3L6HNHC",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "电气连接"
+    },
+    "behavior_evidence": {
+      "constraint": "需要适配特定用途的连接器",
+      "task": "完成电气连接",
+      "result": "连接良好",
+      "evidence_quote": "Good connection.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RC94YOUMV4DBK",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_易用性": "简单",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "action": "操作处理连接器",
+      "result": "易于操作",
+      "evidence_quote": "goed tebehandelen",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RLVNEBK6RD37B",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2Y051T861EV9K",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "体验_易用性": "困难",
+      "体验_价格感知": "偏贵"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气维修/导线压接",
+      "constraint": "公头连接器翼片必须适配标准压线工具，时间紧迫",
+      "action": "尝试用压线工具压接公头连接器",
+      "task": "用压接连接器快速完成电气维修工作",
+      "result": "公头翼片太大无法适配压线工具，无法正确折叠，工作无法完成",
+      "why_chain": "公头连接器翼片尺寸过大→无法适配标准压线工具→压接失败→任务受阻",
+      "evidence_quote": "The \"wings\" on the male part is simply too big to fit in the crimping tool and wont fold over properly.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R20W1T6FMRFHQV",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "HO火车模型/电气接线",
+      "person": "丈夫（火车模型爱好者）",
+      "environment": "HO火车模型",
+      "task": "为HO火车模型进行电气接线",
+      "result": "工作正常",
+      "evidence_quote": "needed these for his trains. They are working great.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3H61QXDXD6RJ0",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "替换现有连接器卡扣",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气连接器维修/更换卡扣",
+      "environment": "现有6.3mm连接器",
+      "constraint": "需要与现有6.3mm连接器兼容",
+      "action": "将卡扣嵌入现有连接器",
+      "task": "替换现有连接器中的卡扣以修复连接",
+      "result": "牢固卡入到位",
+      "evidence_quote": "snap in place solidly.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1W15LQAST65ZG",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_做工": "粗糙",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "船用电气接线/导线压接",
+      "environment": "船用电气环境",
+      "constraint": "需要镀锡铜材质（如产品描述声称），需匹配船用级品质标准",
+      "action": "压接后用拉拽测试导线连接牢固度",
+      "task": "用镀锡铜压接连接器制作可靠的船用电气连接",
+      "result": "导线从连接器两侧滑出，公母对接后有明显前后晃动",
+      "why_chain": "材质为薄黄铜合金（非描述声称的镀锡铜）→表面光滑硬质镀层→压接握持力不足→导线滑出；金属薄→公母对接间隙→晃动",
+      "evidence_quote": "as soon as I try pulling the wire (tin coated copper) comes out from the either side of connection.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2TOPVBCU9VE3D",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3UV1KDC7FWIZ0",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "scene_name": "电子小制作/项目原型",
+      "environment": "电子制作项目",
+      "task": "为电子制作项目储备连接器配件",
+      "evidence_quote": "Great stock item for gadget project.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3HTOB3NP811Z0",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "压接连接",
+      "体验_易用性": "简单",
+      "体验_价格感知": "超值",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车电气/家庭电器维修",
+      "environment": "汽车电气与家庭维修项目",
+      "moment": "厌倦了去大卖场花$10买6个低质量连接器",
+      "constraint": "此前只能从实体店买到高价低质连接器",
+      "action": "用工具压接连接器，对接公母两端听到咔嗒声确认锁紧",
+      "task": "高效可靠地完成汽车电气和家庭维修中的接线工作",
+      "result": "连接器压接轻松，连接牢固，有声学反馈确认锁紧",
+      "why_chain": "易压接→省力高效；公母连接时咔嗒声→物理锁紧反馈机制→连接可靠",
+      "evidence_quote": "These connectors are so easy to crimp on, you can almost do it with tweezers. Once they are crimped, they are solid!",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1G8ULP7EAKRV9",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "电动自行车/线束修复",
+      "environment": "电动自行车线束",
+      "constraint": "金属偏薄→对纯压接可靠性缺乏信心",
+      "action": "将连接器焊接固定以补充压接",
+      "task": "重建电动自行车部分线束",
+      "result": "通过焊接加固后可用",
+      "why_chain": "金属材质偏薄→压接后牢固度存疑→改用焊接加固→待验证（不确定单纯压接是否足够可靠）",
+      "evidence_quote": "My concern with these was that the metal felt pretty thin. I didn't know how well they would survive being crimped on",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RR3JOPQQWL6F7",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "scene_name": "音响改装/扬声器接线适配",
+      "environment": "Katana功放扬声器与Gamma功放",
+      "constraint": "需要自制转接适配器，标准铲形连接器接口",
+      "action": "用该连接器套件自制转接适配器",
+      "task": "将Katana功放扬声器通过转接适配器接入Gamma功放",
+      "result": "套件提供了所需全部连接器，数量远超五金店",
+      "evidence_quote": "I needed to jury-rig a connector adapter to install a Katana amplifier speaker in a Gamma amp with standard spade connectors.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RMCST4RCYSLC2",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "constraint": "绝缘套数量过多导致包装隔层溢出",
+      "evidence_quote": "The insulation sleeves were very packed in, they overflow from their compartments",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RJHZMIVMEDV6W",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "体验_价格感知": "偏贵"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3UPPFICPA5UKJ",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3E3U3T1HMET7D",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "task": "完成接线工作",
+      "result": "连接器正常工作完成任务",
+      "evidence_quote": "They work and get the job done.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3M4KGSH7105NH",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线/导线连接",
+      "constraint": "该连接器不适合压接方式",
+      "action": "改用焊接方式替代压接",
+      "task": "用连接器完成导线连接",
+      "result": "焊接可用，压接不可用",
+      "why_chain": "连接器材质或结构不适配压接→压接失败→改用焊接→焊接可用→待验证（不适配压接的具体根因未说明）",
+      "evidence_quote": "Not suited for crimping. Works fine if solder is used.",
+      "confidence": "direct"
+    }
+  }
+]

@@ -1,0 +1,28 @@
+[
+  {
+    "review_id": "R1NO22GMI9T32F",
+    "evidence_status": "direct",
+    "information_type": "decision_constraint",
+    "person": "",
+    "moment": "before receiving the package, while evaluating the product listing contents",
+    "environment": "",
+    "constraint": "unbalanced male-to-female connector quantities prevent full kit utilization without additional purchase",
+    "action": "reviewed the kit's connector count breakdown per gauge color and identified the male-female quantity mismatch",
+    "main_scene": "unstated",
+    "main_task": "verify_count",
+    "task_outcome": "not_stated",
+    "result": "found that female terminals outnumber male terminals across all gauge colors (blue: 40M/60F, red: 40M/60F, yellow: 20M/40F), meaning not all females can be paired",
+    "consequence": "perceives the mismatch as a deliberate tactic to force wasteful additional spending to use up all included connectors",
+    "alternative_action": "buy individual male connectors separately rather than a duplicate kit, or switch to a brand with even male-female quantities",
+    "signal_polarity": "negative",
+    "failure_stage": "receiving",
+    "primary_issue": "assortment_mix",
+    "secondary_issues": ["packaging_count"],
+    "observed_mechanism": "kit provides more female than male connectors across all gauge colors, so 1:1 pairing is impossible without sourcing additional male ends externally",
+    "root_cause_chain": "manufacturer/packager set unequal male-female connector quantities in the kit → consumers who need 1:1 mating must acquire additional male connectors from another source to use all included females（待验证：是否为故意设计还是批次误差）",
+    "root_cause_confidence": "hypothesis",
+    "value_driver": "assortment_availability",
+    "spec_consumption_signal": "explicit shortage: female connectors outnumber males (e.g. blue 60F vs 40M); user states need to buy another kit to get enough male ends to use all females — clear 缺件/补购 signal",
+    "evidence_quote": "blue male comes with 40 but female is 60, red male 40 and female 60, yellow male is 20 and female 40"
+  }
+]

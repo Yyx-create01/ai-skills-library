@@ -1,0 +1,303 @@
+[
+  {
+    "review_id": "REP8EQ4ZDVQF8",
+    "tags": {"功能_满意度": "符合预期"},
+    "behavior_evidence": {
+      "action": "使用了产品",
+      "result": "产品运行正常",
+      "evidence_quote": "Works well",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1WVUC6VB79213",
+    "tags": {
+      "场景_使用场景": "电气接线",
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "易坏",
+      "体验_易用性": "困难",
+      "体验_外观设计": "不满意",
+      "复购_复购意愿": "不会"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线",
+      "environment": "电气接线场景",
+      "constraint": "需要频繁插拔连接器",
+      "action": "使用硅胶绝缘套发现松动脱落，最终改用热缩管替代",
+      "task": "完成电气接线并使用绝缘保护",
+      "result": "金属太软强度不足；硅胶套太松易脱落；弃用原装硅胶套改用热缩管",
+      "why_chain": "金属材质太薄太软导致强度不足，硅胶套尺寸不匹配导致无法紧密贴合",
+      "evidence_quote": "made of a very inferior and weak material the metal is weak...the little silicone cases that came with them they're too loose yeah they just come off really easy...I ended up using instead as a shrink tubing",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1752HHTTZMS03",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "压接、焊接",
+      "体验_易用性": "简单",
+      "体验_外观设计": "满意",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "action": "压接和焊接连接器",
+      "task": "完成导线连接",
+      "result": "压接牢固、焊接容易上锡、外观好看",
+      "evidence_quote": "Easy to work with, crimp securely and take solder easily. Look nice too.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1T6VJYUVEP9J0",
+    "tags": {
+      "场景_使用场景": "DIY维修接线",
+      "功能_满意度": "符合预期",
+      "质量_做工": "一般",
+      "体验_易用性": "适中"
+    },
+    "behavior_evidence": {
+      "scene_name": "DIY维修接线",
+      "environment": "周末DIY维修工具间",
+      "constraint": "建议使用专用双面卷曲压线钳而非普通压碎式工具",
+      "action": "使用压线工具完成接线",
+      "task": "完成接线维修工作",
+      "result": "质量尚可，足以完成工作",
+      "evidence_quote": "sufficient to get the job done. Would be advised to use a specialized crimping tool that folds both sides in",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RO1SP1A15LRMD",
+    "tags": {
+      "场景_使用场景": "电子项目接线",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "压接、绝缘保护",
+      "质量_做工": "良好",
+      "体验_价格感知": "超值",
+      "体验_外观设计": "满意"
+    },
+    "behavior_evidence": {
+      "scene_name": "电子项目接线",
+      "environment": "电子项目，使用Iwiss 1424b压线钳",
+      "constraint": "需要开口管式压线钳；绝缘压接翼偏长且为直切非斜切",
+      "action": "用Iwiss 1424b压线钳将18AWG线压接到2.8mm窄端子上，用尖嘴钳调整绝缘压接",
+      "task": "为电子项目制作可靠的导线压接连接",
+      "result": "压接通过拉拔测试，透明绝缘套贴合良好，端子配合牢固",
+      "why_chain": "绝缘压接翼直切而非斜切导致无法很好适配不同线径，但压接强度仍通过拉拔测试",
+      "evidence_quote": "this crimp passed the pull test and the clear insulator sleeves fit nicely over the top...the terminals fit together securely enough that I'm not worried about them failing",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R15D1IYGQ9NJ5F",
+    "tags": {
+      "场景_使用场景": "电池端子维修",
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "电池端子维修",
+      "moment": "电池端子损坏需要更换",
+      "environment": "电池端子",
+      "constraint": "需要F1尺寸而非F2（尺寸差异微妙但关键）",
+      "action": "使用产品替换损坏的电池端子",
+      "task": "用正确尺寸端子替换临时修复方案",
+      "result": "获得正确尺寸端子，可替换临时修复",
+      "evidence_quote": "I used the product to fix a battery terminal which had failed. Needed size F1 instead of an F2.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1Q0NXIJ9BZ1L2",
+    "tags": {
+      "场景_使用场景": "14AWG导线连接",
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_耐用性": "易坏"
+    },
+    "behavior_evidence": {
+      "scene_name": "14AWG导线连接",
+      "constraint": "14AWG导线规格",
+      "action": "尝试在14AWG导线上使用连接器",
+      "task": "在14AWG导线上做可靠连接",
+      "result": "连接器无法固定导线",
+      "why_chain": "待验证",
+      "evidence_quote": "Tried to use on 14ga wire, would not hold the wire.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R28Q33FYW2TIL",
+    "tags": {
+      "场景_使用场景": "摩托车电气系统修复",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "压接、消除电压降",
+      "质量_做工": "精细",
+      "质量_耐用性": "耐用"
+    },
+    "behavior_evidence": {
+      "scene_name": "摩托车电气系统修复",
+      "moment": "1982 Suzuki GS650原厂端子氧化腐蚀导致电压降",
+      "environment": "1982 Suzuki GS650摩托车",
+      "constraint": "需要双压接压线钳（普通钳子不可用）",
+      "action": "使用棘轮双压接压线钳将新端子替换掉38年老化腐蚀的原厂端子",
+      "task": "替换老化端子以消除电压降恢复电气性能",
+      "result": "端子完美匹配，消除了38年旧端子造成的电压降",
+      "why_chain": "新端子质量优良且规格匹配原厂设计",
+      "evidence_quote": "They fit perfectly and eliminated the voltage drop across the 38-year-old factory original terminals.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3ML52L9FFSZMM",
+    "tags": {
+      "场景_使用场景": "DIY电子/音频接线",
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "焊接、压接",
+      "质量_材质": "一般",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "一般",
+      "体验_价格感知": "合理"
+    },
+    "behavior_evidence": {
+      "scene_name": "DIY电子/音频接线",
+      "constraint": "最大端子仅0.7mm厚、小尺寸0.3mm；压接翼短小；绝缘套薄且不耐用",
+      "action": "刮开镀锡层检查基材，焊接导线到连接器，绝缘套滑脱",
+      "task": "评估连接器在不同场景下的适用性（汽车引擎舱/音频/DIY实验）",
+      "result": "焊接性能优异但压接不可靠（必须依赖焊接），绝缘套易脱落，不适合汽车引擎舱长期使用",
+      "why_chain": "端子厚度不足（最厚仅0.7mm）导致机械强度差；压接翼过短无法单独固定导线；基材疑似黄铜非纯铜",
+      "evidence_quote": "You have to solder the wire to the connector. In this regard these connectors are excellent, the solder flows onto the tinned connector real good.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1O4ZVAFOUMUNZ",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差"
+    },
+    "behavior_evidence": {
+      "action": "寻找并尝试使用正常厚度连接器",
+      "task": "找到可用厚度的连接器完成接线",
+      "result": "产品厚度不足无法使用",
+      "why_chain": "待验证",
+      "evidence_quote": "Pourquoi ne parvient-on pas à trouver des connecteurs d'une épaisseur normale ?",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RTZO1LE954O83",
+    "tags": {"功能_满意度": "超出预期"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R2SBCXEDF0LRLA",
+    "tags": {
+      "场景_使用场景": "项目接线",
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "项目接线",
+      "environment": "某项目进行中",
+      "action": "在Grainger和Home Depot等大型渠道寻找连接器未果，从此套件获得所需尺寸",
+      "task": "为项目获取合适尺寸的连接器",
+      "result": "在套件中找到完美尺寸的连接器",
+      "evidence_quote": "Large outlets, such as Grainger and the Home Depot did not have the connectors that I was able to get with this kit.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RILLOYW4UOFYK",
+    "tags": {"功能_满意度": "低于预期"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R14FGEYY3O7G0Z",
+    "tags": {"功能_满意度": "符合预期"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R125A582EX51C1",
+    "tags": {
+      "场景_使用场景": "导线压接",
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙"
+    },
+    "behavior_evidence": {
+      "scene_name": "导线压接",
+      "constraint": "使用了正确压接工具",
+      "action": "多次尝试用正确工具压接连接器到导线",
+      "task": "将连接器牢固压接到导线上",
+      "result": "看似压接良好但导线可以拉脱；已拆包使用部分无法退货",
+      "why_chain": "待验证",
+      "evidence_quote": "WILL NOT CRIMP ON WIRE TIGHT WITH CORRECT TOOL...LOOKS A GOOD CRIMP BUTT WIRE JUST PULLS OUT",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3I1OVBPV1ZG47",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R3QJU5SH18DM0X",
+    "tags": {
+      "场景_使用场景": "船拖车电气连接",
+      "功能_满意度": "低于预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "船拖车电气连接",
+      "person": "船主",
+      "environment": "船用拖车flat-four插头",
+      "constraint": "需匹配标准USA拖车flat-four插头规格",
+      "action": "购买两套端子尝试连接船拖车flat-four插头",
+      "task": "为船拖车flat-four插头匹配可用的端子连接器",
+      "result": "端子尺寸太小无法匹配标准USA拖车flat-four插头",
+      "why_chain": "端子规格与标准USA拖车flat-four插头不兼容",
+      "evidence_quote": "Does not fit standard USA trailer flat-four plugs...they are too small.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RYZT7C2NNKM71",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "复购_复购意愿": "不会"
+    },
+    "behavior_evidence": {
+      "action": "使用连接器发现金属异常容易弯曲",
+      "task": "完成接线连接",
+      "result": "金属太软容易弯曲，对比以往用过的所有连接器都偏软",
+      "why_chain": "金属材质过软",
+      "evidence_quote": "The material seems too soft compared to about every connector I've ever used.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RD2WTOJ1XTN63",
+    "tags": {"功能_满意度": "超出预期"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R17TII2J31YUUH",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_做工": "粗糙"
+    },
+    "behavior_evidence": {
+      "action": "将产品与旧件对比",
+      "task": "获取与旧件同等质量的替换连接器",
+      "result": "新产品太薄，质量不如旧件",
+      "why_chain": "材质厚度不足",
+      "evidence_quote": "Too thin, not good quality comparing to my old one.",
+      "confidence": "partial"
+    }
+  }
+]

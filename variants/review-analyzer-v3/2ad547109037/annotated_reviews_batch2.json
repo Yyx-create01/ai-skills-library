@@ -1,0 +1,308 @@
+[
+  {
+    "review_id": "R2LU0UP2BN6OYB",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3GJ9ZP5M9X9ZY",
+    "tags": {
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R20UNAT5KYTG63",
+    "tags": {
+      "场景_使用场景": "家庭音响喇叭接线",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "喇叭端子压接与焊接，兼容14AWG线径，附带硅胶绝缘护套",
+      "质量_做工": "精细",
+      "体验_易用性": "适中"
+    },
+    "behavior_evidence": {
+      "scene_name": "家庭音响喇叭接线",
+      "environment": "音响喇叭系统",
+      "constraint": "12 gauge线太粗无法压接，14 gauge线压接最佳；12 gauge需焊接",
+      "action": "用14 gauge线压接端子，12 gauge线焊接到端子，套上硅胶绝缘护套",
+      "task": "为音响喇叭线制作可靠的电线端子连接",
+      "result": "14 gauge线压接适用，12 gauge线需焊接处理，硅胶护套可用",
+      "why_chain": "端子孔径适配14 gauge线，12 gauge线径超出压接范围但可通过焊接补救",
+      "evidence_quote": "12 gauge wire is a little too thick for these terminals. You can solder 12 gauge wire to these terminals. Best for 14 gauge wire when crimping these terminals.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1W0L8RJC38BQA",
+    "tags": {
+      "场景_使用场景": "汽车音响喇叭替换接线",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "多规格连接器适配不同线径和绝缘尺寸",
+      "体验_价格感知": "合理"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车音响喇叭替换接线",
+      "person": "自己动手维修的车主",
+      "moment": "妻子车里的喇叭不匹配需要替换",
+      "environment": "妻子的汽车",
+      "action": "使用多种规格连接器和绝缘套替换车内不匹配的喇叭",
+      "task": "替换汽车内不匹配的喇叭并完成接线",
+      "result": "连接器工作正常，多种规格满足需求",
+      "why_chain": "多规格套装覆盖不同线径和绝缘尺寸，适配汽车音响替换场景",
+      "evidence_quote": "I used these to replace some mismatched speakers in my wife's car. They worked well. Multiple sizes and connector insulation sizes.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1FLPRIZP7M33E",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_耐用性": "易坏",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "电线连接器压接作业",
+      "action": "尝试用端子做电线连接，压接时连接器被压碎",
+      "task": "制作牢固的电线连接",
+      "result": "连接器夹持力不足，压接时易被压碎，整盒丢弃",
+      "why_chain": "金属极薄→夹持力不足无法固定连接→压接时稍用力即压碎→产品不可用",
+      "evidence_quote": "The metal is extremely thin/light gauge. As a result, there's very little gripping force to hold the connectors together. It's hard not to crush them when making a connection.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R28PZ8OQATOS10",
+    "tags": {
+      "功能_满意度": "低于预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "特定规格连接器选型",
+      "constraint": "需要特定尺寸的连接器",
+      "action": "购买后发现尺寸不符合需求",
+      "task": "获取特定尺寸的连接器",
+      "result": "尺寸不符合预期",
+      "why_chain": "待验证",
+      "evidence_quote": "Wasn't the size I was looking for",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3F9GCVAFD6M1F",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "质量_材质": "优秀",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "scene_name": "精密电气连接器应用",
+      "action": "逐一检查端子一致性",
+      "task": "获取公差一致的高精度连接器",
+      "result": "每个端子完全一致，无公差偏差",
+      "why_chain": "弹簧钢材质+精密制造工艺→公差一致无偏差",
+      "evidence_quote": "Each are exact duplicates, no variance in tolerance. Very precise!",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R108OL4RGGE8UQ",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "精细",
+      "质量_耐用性": "耐用"
+    },
+    "behavior_evidence": {
+      "constraint": "需要正确施加压接才能保证可靠性",
+      "action": "正确压接后使用连接器",
+      "task": "制作可靠的电线连接",
+      "result": "连接可靠",
+      "why_chain": "做工精良+正确压接→连接可靠",
+      "evidence_quote": "well made and reliable connectors when properly applied",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R29DUSBX6NIZTE",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_耐用性": "易坏",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "电线压接连接器材质可靠性检测",
+      "action": "检查镀锡层下材质，尝试连接和分离压接端子",
+      "task": "获取可可靠压接的铜质连接器",
+      "result": "材质为黄铜而非宣称的铜；连接器难以接合和分离，压接线松动脱落",
+      "why_chain": "黄铜（非铜）→材质更便宜且导电性差+硬度高→压接不可靠且接合分离困难→压接线松动脱落",
+      "evidence_quote": "Below the tin plating the material is yellow brass, not copper as stated. Brass is cheaper and inferior to copper. Brass is not suitable for reliable crimp connections.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1SKLA6WIK0L3J",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "易坏",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "电子项目无绝缘连接器接线",
+      "person": "电子项目爱好者",
+      "constraint": "需要无绝缘连接器以便自行加热缩管",
+      "action": "尝试使用连接器绝缘套、做快拆连接、压接线；金属太软需额外焊接固定",
+      "task": "为电子项目找到可配自加热缩管的无绝缘连接器",
+      "result": "绝缘套无效且无法热缩固定；快拆公母端插上后无法分离；母端易从线材断裂；金属太软压接不牢需焊接；仍需继续寻找替代品",
+      "why_chain": "绝缘套材质不可热缩+金属过软→绝缘套无法固定、压接不牢→连接不可靠→快拆功能失效、母端断裂→不适用于电子项目",
+      "evidence_quote": "The sleeving is useless, it doesn't stay put, you can't heat shrink it to fit. If you use a pair of them as a quick disconnect they won't come back apart again, the female end very easily breaks off of the wire, and the metal is too soft to hold a crimp without soldering them.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3L1NY8KNLA7LU",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "顶部锁线卡扣缺失"
+    },
+    "behavior_evidence": {
+      "scene_name": "GM77设备电线连接",
+      "constraint": "需要连接器顶部有小卡扣来固定电线",
+      "action": "购买后发现连接器缺少图片中显示的顶部锁线卡扣",
+      "task": "用带锁线卡扣的连接器为GM77设备接线",
+      "result": "实物缺少锁线卡扣，与Listing图片不符",
+      "why_chain": "实物与Listing图片不一致→缺少关键固定结构→无法完成锁线任务",
+      "evidence_quote": "la petite patte sur le dessus pour barrer le fil Est pas là l'image Est fautive",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2YHR40JP723P4",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R12LNLO0VZN5LR",
+    "tags": {
+      "功能_满意度": "部分满足",
+      "质量_做工": "一般",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "action": "压接端子时难以压紧，需要修剪压接翼以免切穿线皮；拆卸时连接器夹持过紧导致连同线材一起拔出",
+      "task": "制作牢固且可拆卸的电线压接连接",
+      "result": "压接难以紧密，压接翼需额外修剪否则切穿线皮；夹持力够但拆卸时会将线材拔脱",
+      "why_chain": "压接翼过长或设计不当→需手动修剪→压接不够紧密→一旦压紧夹持又过强→拆卸时损坏连接",
+      "evidence_quote": "difficult to get crimped tight and need to trim prongs that crimp on coating or will just cut right into but they hold well almost too well can pull off wire while removing",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R4PS8O9YNSQZV",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_价格感知": "合理"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R1ENSOJQ4N9K6Y",
+    "tags": {
+      "功能_满意度": "部分满足",
+      "质量_做工": "一般",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "action": "用压线钳压接端子时部分端子偏厚无法正常卷曲包裹线材",
+      "task": "用压线钳完成所有端子的标准压接",
+      "result": "部分端子因偏厚无法在压线钳中正常卷曲，其余可用",
+      "why_chain": "部分端子金属偏厚→超出压线钳正常卷曲范围→无法形成标准压接→一致性差",
+      "evidence_quote": "Some of these run thick and won't curl over in the crimper the way they should",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R10UYMRNR1SJZ7",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R26EB92KZKZ6QJ",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_材质": "良好",
+      "质量_做工": "精细",
+      "体验_外观设计": "不满意"
+    },
+    "behavior_evidence": {
+      "constraint": "包装设计无法分隔连接器",
+      "action": "使用连接器接线并观察材质和包装",
+      "task": "获取材质可靠且方便取用的连接器套装",
+      "result": "连接器功能正常、外观为铜质、贴合良好；但包装不便，连接器会混合散落",
+      "why_chain": "包装分隔设计不足→连接器在盒内混合散落→取用不便但产品本身可用",
+      "evidence_quote": "El producto está bien, cumple con su función, a simple vista son de cobre, ajustan bien. El empaque es algo incómodo y seguro se te van a mezclar o salir los conectores.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2ESL6GP27K093",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "体验_价格感知": "合理"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R13VGUMMT1A47R",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R1I7EDA3MVY9LD",
+    "tags": {
+      "场景_使用场景": "室内音响接线",
+      "功能_满意度": "部分满足",
+      "质量_材质": "差",
+      "质量_耐用性": "易坏",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车摩托船舶等严苛环境接线",
+      "moment": "需要为车辆和船舶寻找替代老式硬铜连接器",
+      "environment": "汽车、摩托车、船舶（对比室内音响）",
+      "constraint": "需要刚性铜连接器用于严苛应用环境；Amazon上找不到满足要求的更高质量连接器",
+      "action": "尝试压接薄金属连接器，线材从连接器中滑出",
+      "task": "为汽车、摩托车、船舶等振动环境找到夹持力足够的硬铜连接器",
+      "result": "连接器无刚性、无夹持力，即使压接后线材仍滑出；仅适用于室内音响，不适合车辆船舶",
+      "why_chain": "金属极薄→无刚性→无夹持力→即使压接线材仍滑出→仅适用于低要求的室内音响接线，不适合振动和严苛环境",
+      "evidence_quote": "These are very thin metal connectors. They have virtually no retention strength. They would be fine for inside the house stereo wire? But are totally unsuited for cars and motorcycles and boats. With no rigidity they simply do not grip the wire and it slips out.",
+      "confidence": "direct"
+    }
+  }
+]

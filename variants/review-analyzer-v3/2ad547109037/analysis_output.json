@@ -1,0 +1,361 @@
+[
+  {
+    "review_id": "R2AUDEOI8Y0RPK",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "person": "未提及",
+      "environment": "未提及",
+      "constraint": "材质应为黄铜",
+      "action": "收到产品后发现材质与宣传不符",
+      "task": "获得与广告描述一致的黄铜材质产品",
+      "result": "产品非黄铜，与广告不符",
+      "why_chain": "产品宣传为黄铜但实际材质不是",
+      "evidence_quote": "Not brass as advertised",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1NP6SWQ3CJ7RB",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RVPQ3CZSGR58M",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2XLB54WXAWZAN",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "一般",
+      "质量_耐用性": "一般",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "临时修补/应急接线",
+      "environment": "未提及",
+      "constraint": "材质较薄，仅适合临时使用",
+      "action": "评估端子厚度后判断仅适合临时修补或应急使用",
+      "task": "寻找质量可靠的接线端子",
+      "result": "端子偏薄，质量不理想，仅适合临时用途",
+      "why_chain": "端子材质偏薄导致整体质量不佳，不宜长期使用",
+      "evidence_quote": "these are pretty thin and probably good for a patch or temp. fix. Quality is not that good.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3K8HJ3YPYPANI",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "老车汽车电气接线"
+    },
+    "behavior_evidence": {
+      "scene_name": "老车汽车电气维修",
+      "environment": "老式汽车/经典车",
+      "constraint": "老车电气系统",
+      "action": "将端子用于老式汽车的电气接线",
+      "task": "为老式汽车完成电气线路连接",
+      "result": "产品完美适用于老车电气",
+      "why_chain": "端子规格适配老式汽车的电气系统需求",
+      "evidence_quote": "Perfekt für Autoelektrik bei Oldtimern",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R23G14U5HIYY0Z",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "音箱安装接线",
+      "体验_易用性": "适中"
+    },
+    "behavior_evidence": {
+      "scene_name": "音箱安装接线",
+      "environment": "音箱系统",
+      "constraint": "12号线规导线配大号防水套时贴合不佳",
+      "action": "在音箱安装中使用端子连接，发现大号防水套在12号线规导线上贴合不佳",
+      "task": "为音箱安装完成可靠接线",
+      "result": "端子工作正常，但大号防水套与12号线规导线匹配不佳",
+      "why_chain": "大号防水套内径设计不足以适配12号线规导线",
+      "evidence_quote": "Work great for speaker installs, I do wish the larger weather proof covers fit better on a 12 gauge wire.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RB8NN2SNVATYF",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "体验_价格感知": "未提及"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气维修接线",
+      "environment": "未提及",
+      "constraint": "当地大型五金店不售卖此类端子",
+      "action": "在主要五金店找不到该产品后在线购买，使用后确认效果出色",
+      "task": "获得本地无法购得的接线端子以完成电气连接",
+      "result": "产品完全满足需求，且填补了本地渠道空白",
+      "why_chain": "产品规格在本地区域零售渠道不可得，在线渠道弥补了供应缺口",
+      "evidence_quote": "Excellent and did exactly what was needed. Plus no major hardware store sold these.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2RX59IOEDCORV",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "汽车音箱安装接线",
+      "质量_材质": "优秀",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车音箱安装接线",
+      "person": "车主",
+      "environment": "汽车音响系统",
+      "constraint": "需要为新车载音箱配高品质连接器",
+      "action": "为汽车新音箱寻找高品质连接器并完成安装",
+      "task": "为汽车新音箱找到高品质接线端子完成安装",
+      "result": "端子质量出色，安装成功，用户主动推荐",
+      "why_chain": "端子质量满足汽车音响对可靠连接的要求",
+      "evidence_quote": "Needed a high quality connector for a new set of speakers in my car. These are terrific.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RKVODV02B9DLQ",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "易坏",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气项目接线",
+      "environment": "公母端子对接",
+      "constraint": "端子太薄无法保持形状并卡住公端",
+      "action": "使用端子完成项目接线，因端子过薄无法牢固卡住公端，被迫临时使用；项目完成后丢弃剩余端子并计划全部更换",
+      "task": "完成电气项目的可靠接线连接",
+      "result": "端子勉强支撑完成项目但不牢固，需全部更换，剩余丢弃",
+      "why_chain": "金属端子厚度不足导致无法保持形状、无法夹紧公端",
+      "evidence_quote": "These are so thin they can't hold their shape or grasp on a male terminal. It got me through my project, but I will have to go back and replace them all soon. I threw the rest in the trash",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1OS1OS3K87W2W",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "细线径导线接线"
+    },
+    "behavior_evidence": {
+      "scene_name": "细线径导线接线",
+      "environment": "未提及",
+      "constraint": "仅使用了小号端子，线径为细线",
+      "action": "仅使用套装中小号端子对细线径导线进行压接",
+      "task": "为细线径导线完成可靠压接",
+      "result": "小号端子对细线径导线压接效果完美",
+      "why_chain": "小号端子规格与细线径导线匹配良好",
+      "evidence_quote": "I've only used the smaller ones so far but they worked perfectly for light gauge wire.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3SYO1LAFX12N1",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_易用性": "适中"
+    },
+    "behavior_evidence": {
+      "scene_name": "导线压接接线",
+      "environment": "未提及",
+      "constraint": "必须确保压接牢固",
+      "action": "使用端子进行压接，强调必须确保压紧压实",
+      "task": "完成牢固可靠的压接连接",
+      "result": "端子质量好，但成功与否取决于压接是否到位",
+      "why_chain": "端子性能依赖正确的压接操作，压不紧则连接不可靠",
+      "evidence_quote": "These are great connectors but you must be sure they are crimped tight.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1LF5LJ4HL33CZ",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "多线径导线压接",
+      "质量_做工": "一般",
+      "体验_易用性": "适中",
+      "体验_价格感知": "合理",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车/摩托车/船艇永久性电气接线",
+      "environment": "汽车/摩托车/船艇电气系统",
+      "constraint": "小线径导线难以压牢；绝缘套长度不足；永久安装需明确额定电流的品牌产品",
+      "action": "使用正确压线工具对不同线径导线进行压接测试，发现小线径不易压牢、大线径效果良好；因绝缘套偏短改用热缩管；认为永久性安装应选有明确电流规格的品牌产品",
+      "task": "评估端子是否胜任汽车/摩托车/船艇的永久性电气连接",
+      "result": "端子性价合理，大线径压接可靠，但小线径压接困难，绝缘套偏短，永久安装场景信任度不足",
+      "why_chain": "小线径端子与导线直径匹配不足导致压接不牢；绝缘套长度设计偏短；缺乏明确电流参数降低对永久安装的信任",
+      "evidence_quote": "I did struggle to get secure crimps with wires of the smaller stated diameters, however the larger diameters produced good secure crimps. For permanent use on a car/bike/boat I would personally choose a proper branded product (for more money) where the current rating is clearly specified.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2Z7NYHJNFHCJ2",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车电气维修替换接线",
+      "environment": "汽车电气系统",
+      "constraint": "需要达到原厂端子标准",
+      "action": "使用端子替换原厂连接件，确认贴合度和接触效果与原厂一致",
+      "task": "用非原厂端子替代原厂件实现同等电气连接质量",
+      "result": "端子贴合紧密、接触良好，表现与原厂件相当",
+      "why_chain": "端子尺寸和材质足以匹敌原厂件的配合精度和导电性能",
+      "evidence_quote": "las que use funcionan como las de fábrica ajustan bien con buen contacto",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1WCRR9N6I137X",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "Bosch继电器插座重新接线",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "scene_name": "Bosch继电器插座重新接线",
+      "environment": "Bosch继电器插座",
+      "constraint": "需适配Bosch继电器插座规格",
+      "action": "使用端子对Bosch继电器插座进行重新接线",
+      "task": "完成Bosch继电器插座的重新接线",
+      "result": "端子工作效果非常好，物有所值",
+      "why_chain": "端子规格和连接性能满足继电器插座接线要求",
+      "evidence_quote": "These work very well to re-wire Boesche relay sockets.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1I5B6OARL1HWN",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_耐用性": "易坏",
+      "复购_复购意愿": "不会"
+    },
+    "behavior_evidence": {
+      "scene_name": "端子选型测试",
+      "environment": "未提及",
+      "constraint": "最大号和最小号端子均需测试",
+      "action": "先测试最大号端子时卡扣断裂导致无法复用，退货处理",
+      "task": "测试端子各规格是否满足使用需求",
+      "result": "大号端子首次使用卡扣即断裂，已退货",
+      "why_chain": "大号端子卡扣强度不足，首次插拔即断裂",
+      "evidence_quote": "When I tried the big one 1st the retaining tab broke. And then it couldn't be reused. So I returned them",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RECQWJ2QLQMBF",
+    "tags": {
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "environment": "未提及",
+      "constraint": "低价",
+      "action": "在低价条件下观察产品外观质感",
+      "task": "以低价获得质量尚可的端子",
+      "result": "外观看起来在这个价位具有品质感",
+      "why_chain": "待验证",
+      "evidence_quote": "looks like quality at this low price.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3Q3PQR361TAIO",
+    "tags": {
+      "体验_外观设计": "不满意",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "environment": "运输途中",
+      "constraint": "包装盒盖附近有巨大缝隙",
+      "action": "收到产品发现端子因包装盒缝隙在运输中全部混在一起，需要自行分类整理",
+      "task": "收到完好分类的端子套装",
+      "result": "端子全部混杂需要花时间重新分类",
+      "why_chain": "包装盒盖附近缝隙过大导致运输中端子自由移动并混合",
+      "evidence_quote": "Arrived today with everything mixed, there's a giant gap near the lid that let everything move freely during shipping.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R374C0FS3TSBGB",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "多规格端子套装"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "environment": "未提及",
+      "constraint": "需要涵盖全部规格",
+      "action": "查看套装确认包含所有常用规格",
+      "task": "获得一套覆盖所需全部规格的端子套装",
+      "result": "套装规格齐全",
+      "why_chain": "套装规格组合满足用户多样性需求",
+      "evidence_quote": "nice set, all sizes",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R56QVPDYDZIDG",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "割草机PTO开关接线座接线"
+    },
+    "behavior_evidence": {
+      "scene_name": "割草机PTO开关接线座维修",
+      "environment": "Craftsman割草机PTO开关接线座",
+      "constraint": "需匹配Craftsman割草机PTO开关接线座规格",
+      "action": "使用母铲形端子对Craftsman割草机PTO开关接线座进行接线",
+      "task": "修复Craftsman割草机PTO开关接线座的电线连接",
+      "result": "端子在割草机PTO开关接线座中工作出色",
+      "why_chain": "母铲形端子规格和压接性能匹配割草机PTO开关接线座的需求",
+      "evidence_quote": "Worked great in craftsman lawn mower pto switch wire block",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R284AW4TKKW06R",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_做工": "粗糙",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电池端子接线",
+      "environment": "F2端子电池",
+      "constraint": "公端子需匹配F2电池端子规格，公母对接需紧密",
+      "action": "将公端子与F2电池端子比较厚度和宽度发现不匹配；将公端子插入母端子发现松动；判定仅母端子可用、公端子为废品",
+      "task": "获得规格准确、公母对接紧密的铲形端子",
+      "result": "公端子尺寸偏小，与F2电池端子和母端子均无法紧密配合",
+      "why_chain": "公端子厚度和宽度制造尺寸低于标准规格，导致与标准F2端子和配套母端子均松动",
+      "evidence_quote": "When i compare the male connectors to a battery with F2 terminals the thickness and width dont match. In addition if you try putting a male connector into one of the female connectors its loose, but it should be a tight connection.",
+      "confidence": "direct"
+    }
+  }
+]

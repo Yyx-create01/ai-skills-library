@@ -1,0 +1,28 @@
+[
+  {
+    "review_id": "R29ZH99ZRO3S08",
+    "evidence_status": "insufficient",
+    "information_type": "minimal",
+    "person": "",
+    "moment": "",
+    "environment": "",
+    "constraint": "",
+    "action": "",
+    "main_scene": "unstated",
+    "main_task": "unstated",
+    "task_outcome": "not_stated",
+    "result": "",
+    "consequence": "",
+    "alternative_action": "",
+    "signal_polarity": "positive",
+    "failure_stage": "none",
+    "primary_issue": "insufficient",
+    "secondary_issues": [],
+    "observed_mechanism": "",
+    "root_cause_chain": "",
+    "root_cause_confidence": "insufficient",
+    "value_driver": "no_clear_value",
+    "spec_consumption_signal": "",
+    "evidence_quote": ""
+  }
+]

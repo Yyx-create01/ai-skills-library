@@ -1,0 +1,314 @@
+[
+  {
+    "review_id": "R1IN44M1JF7EOZ",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "快速断开/分离",
+      "质量_做工": "一般",
+      "体验_易用性": "困难",
+      "复购_复购意愿": "不会",
+      "任务_核心任务": "电线连接与快速断开",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "action": "使用介电润滑脂仍尝试分离已对接的公母连接器",
+      "task": "快速断开电线连接器以完成线路调整或维修",
+      "result": "连接器极难分离，即使用介电润滑脂仍是痛点",
+      "why_chain": "公母端配合过紧导致无法快速断开，根因待验证",
+      "evidence_quote": "Rarely do they wanna come apart. Even with die electrical grease they are a pita and separate.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2JZMS72V84A7W",
+    "tags": {
+      "场景_使用场景": "空调压缩机导线维修",
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "大电流导线连接/压缩机电源端子",
+      "质量_材质": "一般",
+      "质量_耐用性": "易坏",
+      "体验_价格感知": "合理",
+      "复购_复购意愿": "不会",
+      "任务_核心任务": "修复3吨空调压缩机电源导线连接",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "空调压缩机导线维修",
+      "person": "自行维修空调的屋主",
+      "moment": "使用10年的Goodman空调压缩机导线发热脱落，需要更换连接端子",
+      "environment": "3吨Goodman家用空调压缩机",
+      "constraint": "需承受压缩机持续运行的大电流负载",
+      "action": "将该连接器安装在3吨空调压缩机导线上，运行过夜",
+      "task": "修复空调压缩机导线连接以恢复空调正常运行",
+      "result": "运行几小时后端子烧毁，剩余可操作导线极少，最终换用DiversiTech重型压缩机导线",
+      "why_chain": "连接器金属材质不够heavy duty，无法承受压缩机持续大电流导致过热烧毁端子",
+      "evidence_quote": "They only lasted a few hours on my 3 ton A/C compressor lead. It ran overnight and pretty much fried the terminals such that I had very little left to work with.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1KWSP8CGMZFT2",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "公母成套连接器",
+      "任务_核心任务": "获取含公母端的完整连接器套件",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "action": "收到产品开箱检查",
+      "task": "购买含公母端的完整连接器套件",
+      "result": "产品仅含母端连接器，与Listing描述不符",
+      "why_chain": "Listing描述未明确仅含单一性别端子，造成期望与实际不符",
+      "evidence_quote": "Description is deceiving. Only included female connections",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RKTXBRXT7J5D",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R28RU7S4IXY8RB",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "一般",
+      "质量_耐用性": "易坏",
+      "体验_易用性": "困难",
+      "体验_价格感知": "超值",
+      "任务_核心任务": "电线压接连接",
+      "任务_任务完成度": "部分满足"
+    },
+    "behavior_evidence": {
+      "environment": "寒冷户外环境",
+      "constraint": "需配备高质量压线钳；低温环境下使用",
+      "action": "使用压线钳压接连接器到电线上",
+      "task": "完成可靠的电线压接连接",
+      "result": "压线钳不够好时连接器频繁从线上滑脱；低温时塑料绝缘层碎裂",
+      "why_chain": "连接器对压接工具质量高度敏感，塑料材质缺乏耐寒性导致低温脆裂",
+      "evidence_quote": "if you don't have a good set of crimpers you will be using a lot of them as they tend to slip off the wire, also if it's very cold out the plastic will shatter.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R38MCCMNGF9PPI",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "12-10 AWG大规格导线安全连接",
+      "质量_材质": "差",
+      "体验_易用性": "困难",
+      "任务_核心任务": "12-10 AWG导线安全承载额定电流的电气连接",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "constraint": "12-10 AWG导线需承载20-30安培额定电流",
+      "action": "尝试用该连接器为12或10 AWG导线创建连接",
+      "task": "为12-10 AWG导线创建能安全承载20-30安培额定电流的可靠连接",
+      "result": "无法形成可靠连接，不信任其能承载导线额定的20-30安培电流",
+      "why_chain": "金属太薄导致压接后接触面积不足/夹持力不够，无法形成安全低阻连接",
+      "evidence_quote": "The metal is very thin. I found it very difficult to create a secure connection.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3COSWTZS6ESFP",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_价格感知": "合理"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R1S6X2VCYLYHLO",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "一般",
+      "任务_核心任务": "电线连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "action": "使用该连接器进行接线作业",
+      "task": "完成电线连接任务",
+      "result": "感觉脆弱但最终完成了接线工作",
+      "why_chain": "待验证",
+      "evidence_quote": "a little fragile but ended up getting the job done",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3P1SPPZBODXZE",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RIWBPRRR8AK5I",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RM1H6POM353BO",
+    "tags": {
+      "场景_使用场景": "家庭电气接线",
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "压接连接",
+      "质量_做工": "粗糙",
+      "体验_易用性": "困难",
+      "任务_核心任务": "家庭电线安全压接连接",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "家庭电气接线",
+      "person": "自行进行家庭电气接线的用户",
+      "environment": "家庭电气环境",
+      "constraint": "安全底线：接头不可靠可能导致房屋火灾",
+      "action": "先后使用两把已知可用的压线钳，对该连接器进行12次压接尝试",
+      "task": "完成可靠的压接连接以确保家庭电气安全",
+      "result": "12次尝试全部无法完成压接，判定该连接器有安全隐患",
+      "why_chain": "连接器金属端子设计或制造缺陷导致标准压线钳无法完成有效压接",
+      "evidence_quote": "Tried two different known good wire crimpers on these. Could not get any connectors out of twelve attempts to clamp.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3M0KHPZPU9R4I",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R1QT9HFY6ZJWLR",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2PYI5RM5BWY23",
+    "tags": {
+      "场景_使用场景": "小型DIY电子项目",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "汽车电子/DIY压接连接",
+      "质量_做工": "精细",
+      "体验_易用性": "简单",
+      "体验_价格感知": "超值",
+      "复购_复购意愿": "会复购",
+      "任务_核心任务": "小型DIY电气项目的电线压接连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "小型DIY电子项目",
+      "person": "非电工的DIY爱好者",
+      "environment": "汽车电子及小型DIY项目",
+      "action": "使用标准压线钳压接了约十几个连接器",
+      "task": "完成小型DIY电气项目中的电线连接",
+      "result": "全部连接正常，无任何问题",
+      "why_chain": "在低功率DIY场景下产品压接可靠、与标准工具兼容良好",
+      "evidence_quote": "I've used about a dozen of these and have had no issues at all with them. I use standard crimpers for them without issue.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R27STA1VBXPL6C",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R24ZGZZJKOQ5O6",
+    "tags": {
+      "场景_使用场景": "汽车音响主机安装及倒车摄像头接线",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "细线分接/汽车电子接线",
+      "体验_价格感知": "超值",
+      "任务_核心任务": "从倒车灯线路分接电源给后置摄像头",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车音响主机安装及倒车摄像头接线",
+      "person": "车载电子DIY安装者",
+      "moment": "安装新车载音响主机时需要为后置摄像头从倒车灯取电",
+      "environment": "汽车电气系统",
+      "constraint": "需从现有倒车灯线路上无损分接细线",
+      "action": "使用该连接器从倒车灯线路分接出电源线连接后置摄像头",
+      "task": "为车载后置摄像头从倒车灯线路取电以完成倒车影像功能",
+      "result": "完美适配，接线成功",
+      "why_chain": "连接器规格适配汽车细线分接场景，压接可靠",
+      "evidence_quote": "I was installing a new head unit in my car and these were perfect for slicing into the reverse light to power the rear camera.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R7AAOOSVB3LDO",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RO4QSZP2U7895",
+    "tags": {
+      "场景_使用场景": "通用电气项目与维修",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "快速断开连接；12-10 AWG通用接线",
+      "质量_做工": "精细",
+      "质量_耐用性": "耐用",
+      "体验_易用性": "简单",
+      "体验_外观设计": "满意",
+      "任务_核心任务": "通用电气维修与项目中的整洁高效接线",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "通用电气项目与维修",
+      "environment": "通用电气项目与维修场景",
+      "constraint": "12-10 AWG线规应用",
+      "task": "完成整洁、有序、高效的电线连接与断开",
+      "why_chain": "全绝缘设计+公母端配套+12-10 AWG适配，上手即用",
+      "evidence_quote": "The connectors feel durable and provide a secure, tight fit for quick disconnects.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3T1X73E29UCXQ",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2HJ9V426M79JQ",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  }
+]

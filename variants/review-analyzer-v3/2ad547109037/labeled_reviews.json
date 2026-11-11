@@ -1,0 +1,302 @@
+[
+  {
+    "review_id": "R277HMYLYZSMQC",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "兼容多种压线钳",
+      "质量_做工": "精细",
+      "体验_外观设计": "满意"
+    },
+    "behavior_evidence": {
+      "action": "使用该端子配合不同压线钳进行压接",
+      "result": "与多款压线钳均能良好配合工作",
+      "why_chain": "待验证",
+      "evidence_quote": "work well with a couple of different crimp tools that I use.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R288VPD77TGUV7",
+    "tags": {
+      "场景_使用场景": "细线规导线非防水连接",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "压接/连接/断开",
+      "质量_做工": "精细",
+      "质量_耐用性": "一般",
+      "体验_易用性": "简单",
+      "体验_外观设计": "满意"
+    },
+    "behavior_evidence": {
+      "scene_name": "细线规导线非防水连接",
+      "action": "压接端子后进行连接和断开操作",
+      "task": "完成细线规导线的非防水连接",
+      "constraint": "非热缩材料，不适用于需要防水密封的场景",
+      "result": "压接容易，连接和断开顺畅",
+      "why_chain": "非热缩材料导致不适用于潮湿/户外环境",
+      "evidence_quote": "easily crimped, easily connected and disconnected",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2HHQ3FKWN7Q41",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RKX6EDDF841EW",
+    "tags": {
+      "场景_使用场景": "摩托车仪表盘改装接线",
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "18-22 AWG线规压接",
+      "质量_做工": "粗糙",
+      "体验_易用性": "困难",
+      "任务_核心任务": "安装副厂转速表和速度表到摩托车",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "摩托车仪表盘改装接线",
+      "person": "摩托车车主/DIY改装者",
+      "environment": "摩托车",
+      "constraint": "主线束18 AWG，仪表线20 AWG，红色端子标称适配18-22 AWG",
+      "action": "先后用两种不同压线钳尝试将红色端子压接到18 AWG和20 AWG导线上",
+      "task": "用压接端子连接摩托车主线束与副厂仪表盘导线",
+      "result": "18 AWG勉强可用，20 AWG完全无法夹紧，安装失败",
+      "why_chain": "红色端子标称适配18-22 AWG但实际无法夹紧20 AWG导线，可能为金属套管公差过大或退火不足 → 待验证",
+      "evidence_quote": "I could not get them to grip the 20 gauge wires, despite trying two different types of crimpers.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R23KHQYOB1TOLH",
+    "tags": {
+      "功能_满意度": "低于预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RHUJLW800N6NR",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "RHM8E31HNANSK",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "action": "检查绝缘套安装效果",
+      "result": "绝缘套紧贴不滑动",
+      "why_chain": "待验证",
+      "evidence_quote": "the insulator, it's doesn't slide off, nice and tight.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3DY90AUE3LFGC",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_价格感知": "合理"
+    },
+    "behavior_evidence": {
+      "action": "购买100个装端子包，实际仅需2个",
+      "result": "获得远超出需求的备用量",
+      "evidence_quote": "I only needed 2 of them I ended up with 100",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2V6OVYOQ2A68J",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "质量_耐用性": "耐用"
+    },
+    "behavior_evidence": {
+      "action": "对比使用此端子与更小号的红蓝色端子",
+      "result": "此端子比红蓝小号端子更结实更好用",
+      "evidence_quote": "These are so much stronger and better that the smaller red and blue ones.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1U7T1D6Z03441",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R1DPUVZDUWOX82",
+    "tags": {
+      "场景_使用场景": "接线端子插拔测试",
+      "功能_满意度": "符合预期",
+      "质量_做工": "一般",
+      "体验_易用性": "困难",
+      "体验_价格感知": "合理"
+    },
+    "behavior_evidence": {
+      "scene_name": "接线端子插拔测试",
+      "constraint": "非UL认证产品，无双压接结构",
+      "action": "将公母插片端子对插测试，尝试拔出",
+      "task": "检验尼龙绝缘插片端子的连接可靠性",
+      "result": "端子对插后极难拔出，且尼龙绝缘层容易从端子上脱落",
+      "why_chain": "端子过紧配合加尼龙绝缘层固定不牢导致拔出困难和绝缘脱落 → 待验证",
+      "evidence_quote": "I tested them by connecting them together, and you can see that they don't want to come apart.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2G7WGV2H1KKLY",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "体验_价格感知": "合理"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3TZWQ5V563AGY",
+    "tags": {
+      "场景_使用场景": "维修店备货补货",
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "维修店备货补货",
+      "person": "店主/维修技师",
+      "task": "为维修店补充端子库存",
+      "evidence_quote": "Great product for restock shop",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R38RKO6VBUUKFM",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "action": "尝试压接端子",
+      "result": "完全无法完成压接",
+      "evidence_quote": "Won't crimp for anything.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1X6K7XRRJTWO1",
+    "tags": {
+      "场景_使用场景": "拖车倒车摄像头可拆卸接线",
+      "功能_满意度": "超出预期",
+      "体验_易用性": "简单",
+      "任务_核心任务": "为拖车倒车摄像头创建可拆卸导线连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "拖车倒车摄像头可拆卸接线",
+      "person": "拖车车主/DIY安装者",
+      "environment": "拖车、可拆卸滑轨",
+      "constraint": "摄像头安装在可拆卸滑轨上，导线必须能够断开",
+      "action": "将线夹扣到主线上，把端子压接到摄像头导线上，然后插入连接",
+      "task": "为安装在可拆卸滑轨上的拖车倒车摄像头创建可拆卸导线连接",
+      "result": "安装完美成功，远优于旧的剥线-焊接-热缩管多步骤方案",
+      "why_chain": "T型线夹端子实现快速可拆卸连接，替代了剥线+焊接+热缩的多步骤流程",
+      "evidence_quote": "Snapped the clip onto the main lead, crimped the connector onto the camera wire, and plugged it in.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1RDLWVLPZ6DO6",
+    "tags": {
+      "场景_使用场景": "12V低压接线",
+      "功能_满意度": "符合预期",
+      "质量_做工": "一般",
+      "质量_耐用性": "一般",
+      "体验_易用性": "适中"
+    },
+    "behavior_evidence": {
+      "scene_name": "12V低压接线",
+      "environment": "12V直流电路",
+      "constraint": "AWG 18细导线，普通大钳子无法压动金属套管",
+      "action": "用专用压线钳将AWG 18导线压接到端子上，加热塑料护套",
+      "task": "完成12V低压电路的导线压接连接",
+      "result": "公母端子配合紧密，压接尚可；塑料护套加热后未收缩",
+      "why_chain": "金属套管硬度过高需专用压线钳；塑料护套可能并非热缩材料 → 待验证",
+      "evidence_quote": "the metal was too hard for me to crimp with a large pair of pliers",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3UIITZFGC5GPS",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "action": "分别尝试压接蓝色、红色和黄色端子/旗型端子",
+      "result": "蓝红色端子极难压接且无延伸，黄色端子正常",
+      "why_chain": "蓝红两色端子与黄色端子存在制造或设计差异 → 待验证",
+      "evidence_quote": "Blue and red connectors / flags are extremely difficult to crimp. Nothing extending out. Yellow looks correct.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1WX7SMHKKL0B6",
+    "tags": {
+      "场景_使用场景": "接线项目与维修",
+      "功能_满意度": "超出预期",
+      "质量_做工": "精细",
+      "功能_具体功能": "母端子止挡定位/护套与压线钳对位"
+    },
+    "behavior_evidence": {
+      "scene_name": "接线项目与维修",
+      "constraint": "搭配Haisstronica压线钳使用",
+      "action": "用Haisstronica压线钳压接端子",
+      "task": "完成日常接线项目和维修中的导线压接",
+      "result": "护套台阶帮助端子与压线钳精确对位，护套压接后未被刺穿",
+      "why_chain": "待验证",
+      "evidence_quote": "The step in the jacket helps line the connector up perfectly with the Haisstronica crimped",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R16E7C7YIWPTIA",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "体验_易用性": "困难",
+      "功能_具体功能": "插片锁定/断开机制"
+    },
+    "behavior_evidence": {
+      "constraint": "插片端有锁定凸起而非快拆孔，断开需用工具刺穿塑料按压解锁片",
+      "action": "反复用力拔已锁定的绝缘压接端子",
+      "task": "断开已锁定的插片端子连接",
+      "result": "绝缘层从端子上脱出并向后退了数英寸，仍然无法断开",
+      "why_chain": "锁定凸起设计在绝缘压接端子上不实用，因刺穿塑料按压解锁片操作极为困难 → 待验证",
+      "evidence_quote": "you pull and pull wondering why in the hell it won't come free, which at that point the insulating crimp has not only pulled back from the terminal but it has also pulled the damn insulation back a few inches!!!",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "ROLFYZL6J8OS1",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  }
+]

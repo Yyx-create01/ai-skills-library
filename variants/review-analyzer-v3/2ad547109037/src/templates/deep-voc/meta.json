@@ -1,0 +1,41 @@
+{
+  "name": "deep-voc",
+  "version": "1.0",
+  "description": "19章VOC深度洞察报告模板 — 四步分析法专用，Mermaid流程图，CSS变量主题系统",
+  "author": "review-analyzer-v3",
+  "sections": [
+    "数据体检",
+    "第一屏判断",
+    "洞察总览",
+    "关键数据概览",
+    "核心用户画像",
+    "典型用户深度解析",
+    "核心卖点与价值验证",
+    "主要痛点与负面归因",
+    "评分与文本情感背离",
+    "假好评分析",
+    "使用场景深度分析",
+    "用户核心任务分析",
+    "关键词与话题聚类",
+    "购买动机归因链",
+    "竞品深度分析",
+    "改进建议与优先级",
+    "潜在机会与差异化",
+    "行动决策仪表盘",
+    "图片策略Brief",
+    "A+内容模块方案",
+    "Listing优化文案"
+  ],
+  "features": [
+    "mermaid",
+    "jinja2",
+    "responsive",
+    "css-variables",
+    "sidebar-nav",
+    "kpi-strip",
+    "card-layout",
+    "user-quotes",
+    "severity-badges"
+  ],
+  "data_schema": "references/deep_voc_data_schema.json"
+}

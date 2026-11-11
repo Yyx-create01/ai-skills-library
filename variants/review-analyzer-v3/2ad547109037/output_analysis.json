@@ -1,0 +1,102 @@
+[
+  {
+    "review_id": "R27C96AVO2VY25",
+    "tags": {"功能_满意度": "符合预期", "体验_价格感知": "超值"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "RS7YA5DBH3LVL",
+    "tags": {"场景_使用场景": "UTV灯具接线", "功能_满意度": "符合预期", "功能_具体功能": "可拆卸式线束连接", "任务_核心任务": "连接UTV灯具线束并保留后续更换灵活性", "任务_任务完成度": "完全满足"},
+    "behavior_evidence": {"scene_name": "UTV灯具接线", "person": "UTV车主", "environment": "UTV", "constraint": "需要保留后续更换灯具的可能性，不能用永久对接方式", "action": "使用该连接器套装替代butt splices连接UTV灯具线束", "task": "连接UTV灯具线束并保留后续更换灯具的灵活性", "result": "运作良好", "why_chain": "待验证", "evidence_quote": "Use to connect wires for UTV light rather than butt splices in case I needed to change out the light", "confidence": "direct"}
+  },
+  {
+    "review_id": "R2JAW1ELUEHOZY",
+    "tags": {"功能_满意度": "符合预期", "功能_具体功能": "卡扣式穿刺接线", "体验_易用性": "简单", "复购_复购意愿": "会复购"},
+    "behavior_evidence": {"scene_name": "线束连接", "action": "将连接器扣到线上并完成接线", "task": "快速可靠地连接导线", "result": "连接器轻松卡入并与导线良好接触，无任何问题", "why_chain": "待验证", "evidence_quote": "They snapped right on and made contact with the wire without any issues.", "confidence": "direct"}
+  },
+  {
+    "review_id": "RURTPEPP5ZVEQ",
+    "tags": {"功能_满意度": "符合预期"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R2GEY5SCXNYO31",
+    "tags": {"体验_易用性": "简单", "质量_做工": "精细"},
+    "behavior_evidence": {"action": "使用了连接器", "result": "觉得好用且材质硬挺结实", "why_chain": "待验证", "evidence_quote": "very easy touse", "confidence": "partial"}
+  },
+  {
+    "review_id": "R1342NG4RASO9W",
+    "tags": {"场景_使用场景": "12V LiFePO4电池端子压接验证", "功能_满意度": "符合预期", "功能_具体功能": "压接导电连接", "质量_做工": "精细", "体验_易用性": "简单", "任务_核心任务": "验证铲形端子压接强度与导电性能，为电池项目选型", "任务_任务完成度": "完全满足"},
+    "behavior_evidence": {"scene_name": "12V LiFePO4电池端子压接验证", "person": "DIY电子爱好者", "environment": "工作台", "constraint": "需要确保端子适配16AWG、12AWG绞合铜线，最终用于12V LiFePO4电池的公插片端子", "action": "分别用16AWG线测试蓝色和红色端子，用12AWG线测试黄色端子，使用棘轮压线钳压接，并测量压接电阻", "task": "验证三种规格铲形端子的压接牢固度和导电性能，确保可用于12V LiFePO4电池项目", "result": "所有压接牢固无法拉出，电阻低于0.01欧姆，形成优秀的冷焊连接", "why_chain": "优质端子和正确压接工具→形成冷焊→低电阻且高拉拔力", "evidence_quote": "both connectors made strong crimps that could not be pulled out of the connector", "confidence": "direct"}
+  },
+  {
+    "review_id": "R9JDT3R6HQ9A9",
+    "tags": {"功能_满意度": "低于预期", "功能_具体功能": "压接固定", "质量_材质": "差", "质量_做工": "粗糙", "体验_价格感知": "合理"},
+    "behavior_evidence": {"scene_name": "线束压接", "constraint": "使用普通压线工具", "action": "用普通工具压接端子", "result": "插片弯曲变形，压接效果差", "why_chain": "金属材质偏薄→压接时插片弯曲变形；插片只能单向插入→使用不便", "evidence_quote": "the spades bend and distort when crimped with a normal tool", "confidence": "direct"}
+  },
+  {
+    "review_id": "R1NIV0GBWBJPL0",
+    "tags": {"场景_使用场景": "汽车电气接线", "功能_满意度": "符合预期"},
+    "behavior_evidence": {"scene_name": "汽车电气接线", "environment": "汽车", "task": "进行汽车电气布线和接线", "result": "实用且有用", "why_chain": "待验证", "evidence_quote": "Very useful very practical for automotive wiring", "confidence": "partial"}
+  },
+  {
+    "review_id": "R3HJA5K0U9H8OZ",
+    "tags": {"体验_价格感知": "超值"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R4TNLGB8E612C",
+    "tags": {"场景_使用场景": "音响扬声器接线", "功能_满意度": "符合预期", "任务_核心任务": "连接扬声器导线", "任务_任务完成度": "完全满足"},
+    "behavior_evidence": {"scene_name": "音响扬声器接线", "constraint": "仅需2个端子用于扬声器引线", "action": "用套装中的2个端子连接了扬声器引线", "task": "连接扬声器导线", "result": "满足当前需求且剩余端子可留待未来项目使用", "why_chain": "待验证", "evidence_quote": "I only needed a couple for 2 speaker lead wires", "confidence": "direct"}
+  },
+  {
+    "review_id": "R2KP3D5Y54TKX9",
+    "tags": {"功能_满意度": "低于预期", "功能_具体功能": "公母对接锁紧", "质量_做工": "粗糙"},
+    "behavior_evidence": {"scene_name": "线束压接与对接", "action": "尝试压接并连接公母端子", "result": "无法完成压接，公母部件无保持力，完全无法使用", "why_chain": "公母部件之间没有保持力→连接失效→产品无用", "evidence_quote": "Did not crimp, male and female parts had no hold in force useless", "confidence": "direct"}
+  },
+  {
+    "review_id": "R1VHWTZBGSZXMV",
+    "tags": {"功能_满意度": "符合预期", "质量_耐用性": "耐用"},
+    "behavior_evidence": {"result": "按设计正常工作且经久耐用", "why_chain": "待验证", "evidence_quote": "Work as designed, durable", "confidence": "partial"}
+  },
+  {
+    "review_id": "R1A5M7AGTTMB1N",
+    "tags": {"功能_满意度": "低于预期", "功能_具体功能": "压接固定", "质量_做工": "粗糙"},
+    "behavior_evidence": {"scene_name": "线束压接", "constraint": "使用标准压线工具", "action": "用标准压线工具压接端子", "result": "导线一拉即脱出，无法固定", "why_chain": "压接区域成型不良（非可压扁的接缝而是重叠金属）+ 压接区域长度约为标准需求的一半→压接无法咬合导线→导线拉脱", "evidence_quote": "Poorly formed crimp area (not a seam that gets crushed when crimped, but overlapping metal) and the crimp area is too small", "confidence": "direct"}
+  },
+  {
+    "review_id": "R2XCS2HC10JYE9",
+    "tags": {"场景_使用场景": "重型设备电气线路维修与改装", "功能_满意度": "符合预期", "功能_具体功能": "公母对接连接", "质量_做工": "良好", "体验_易用性": "简单", "体验_价格感知": "合理", "任务_核心任务": "维修和改装重型设备上的电气线路", "任务_任务完成度": "完全满足"},
+    "behavior_evidence": {"scene_name": "重型设备电气线路维修与改装", "person": "重型设备维修人员", "environment": "重型设备（液压设备为主，含电气线路）", "constraint": "需要在设备上多处走线的电气线路中进行定制化或维修工作", "action": "将导线装入蓝色（16-14 AWG）端子并连接公母部件", "task": "在重型设备电气线路中串接铲形端子以改善线路连接", "result": "端子与导线配合良好，公母两端连接牢固", "why_chain": "尼龙绝缘体足够坚硬→公母部件色标清晰分规格→连接牢固", "evidence_quote": "Installed wire into the blue (16-14 AWG) parts. Connector fit well with the two parts connecting securely.", "confidence": "direct"}
+  },
+  {
+    "review_id": "R2RO80S3HOUT2P",
+    "tags": {"功能_满意度": "低于预期"},
+    "behavior_evidence": {"person": "工具箱使用者", "constraint": "仅凭产品图片判断套装内容，未仔细阅读描述", "action": "根据产品图片下单购买", "task": "为工具箱采购含公母端子的连接器套装", "result": "收到只有母端子的套装，期望落空但仍保留使用", "why_chain": "产品图片未能清晰传达实际内容→买家预期与实际不符", "evidence_quote": "I just went by what I saw in the picture which is telling you nothing because obviously all I got was females.", "confidence": "direct"}
+  },
+  {
+    "review_id": "R1HL68W0THW5JJ",
+    "tags": {"功能_满意度": "符合预期", "质量_材质": "良好"},
+    "behavior_evidence": {"result": "产品非常实用且材质良好", "why_chain": "待验证", "evidence_quote": "Buenos materiales", "confidence": "partial"}
+  },
+  {
+    "review_id": "R1M5ZT5NSNZ1CQ",
+    "tags": {"场景_使用场景": "衣帽间LED灯带直流12V电池接线", "功能_满意度": "符合预期", "功能_具体功能": "压接连接", "质量_做工": "良好", "体验_易用性": "简单", "体验_价格感知": "超值", "任务_核心任务": "连接直流12V电池至衣帽间LED灯带", "任务_任务完成度": "完全满足"},
+    "behavior_evidence": {"scene_name": "衣帽间LED灯带直流12V电池接线", "person": "DIY家居用户", "environment": "衣帽间", "constraint": "使用直流12V电池供电系统，非热缩绝缘型端子", "action": "用Wirefly压线钳将公母铲形端子压接到衣帽间LED灯带和DC 12V电池线路上", "task": "完成衣帽间LED灯带与DC 12V电池的线路连接", "result": "压接轻松，绝缘良好，100对公母端子数量充足，物有所值", "why_chain": "端子压接容易+绝缘尚可→适用于低压直流项目；非热缩型需注意", "evidence_quote": "I used these male and female spade connectors on for my closet light DC 12 volt battery and LED strip light wiring project.", "confidence": "direct"}
+  },
+  {
+    "review_id": "R1ITQEL6CM5LG6",
+    "tags": {"场景_使用场景": "车库电气维修", "功能_满意度": "符合预期", "质量_做工": "一般", "复购_复购意愿": "会复购"},
+    "behavior_evidence": {"scene_name": "车库电气维修", "environment": "车库", "constraint": "无热缩功能，非高端品质", "task": "在车库进行日常电气维修和接线", "result": "能完成任务，规格齐全，会再次购买备用", "why_chain": "非高端但够用→能满足日常车库维修需求→价格合理值得复购", "evidence_quote": "Not high quality, no heat shrink abilities. But all around good quality will get the job done! Will buy again to have around garage.", "confidence": "direct"}
+  },
+  {
+    "review_id": "R22J3NXTM9NPU0",
+    "tags": {"功能_满意度": "符合预期"},
+    "behavior_evidence": {"confidence": "none"}
+  },
+  {
+    "review_id": "R2MYBA8LU10UMK",
+    "tags": {"功能_满意度": "低于预期", "质量_材质": "差", "功能_具体功能": "导电连接"},
+    "behavior_evidence": {"constraint": "预期铜端子，实际为黄铜且极薄", "action": "检查了连接器材质和厚度", "result": "对黄铜材质和金属厚度不满意，建议选用铜端子", "why_chain": "黄铜材质+极薄金属→导电性和耐用性不如纯铜→不推荐", "evidence_quote": "Connectors are made from very thin BRASS.", "confidence": "direct"}
+  }
+]

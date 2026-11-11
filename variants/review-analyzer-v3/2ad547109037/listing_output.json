@@ -1,0 +1,147 @@
+{
+  "product_asin": "[需要确认]",
+  "generation_mode": "voc_driven",
+  "listing_language": "en",
+  "target_marketplace": "amazon.com",
+
+  "title": {
+    "text": "haisstronica Heat Shrink Spade Connectors Kit, Adhesive Pre-Installed",
+    "char_count": 70,
+    "structure": "brand + compound_category + key_differentiator",
+    "keywords_embedded": ["heat shrink", "spade connectors", "adhesive", "pre-installed"],
+    "first_50_has_brand_category": true,
+    "cdq_checks": {
+      "no_keyword_stuffing": true,
+      "title_case": true,
+      "no_promo_words": true,
+      "no_repeated_words": true,
+      "homogenization_check": "Differentiated from generic 'Heat Shrink Connectors Kit' pattern by surfacing 'Adhesive Pre-Installed' as the moat-documented differentiator"
+    }
+  },
+
+  "item_highlights": {
+    "text": "Built-In Insulation Sleeves, Fork and Blade Terminals, Hot Melt Waterproofing, Multi-Size Wire Support, Stackable Piggyback",
+    "char_count": 124,
+    "phrases": [
+      "Built-In Insulation Sleeves",
+      "Fork and Blade Terminals",
+      "Hot Melt Waterproofing",
+      "Multi-Size Wire Support",
+      "Stackable Piggyback"
+    ],
+    "coverage": "critical_spec, variant_spec, material, compatibility, package_contents",
+    "no_title_duplicates": true
+  },
+
+  "bullet_points": {
+    "bullets": [
+      "Ready-to-Crimp Design: each terminal arrives with heat shrink tubing already positioned on the barrel, eliminating the extra step of sliding separate tubing onto the wire before crimping.",
+      "Adhesive-Bonded Seal: the lining inside the tubing melts when heated and bonds to the wire insulation, forming a waterproof layer that helps guard against moisture, salt spray, and corrosion at the crimp joint.",
+      "Open-Ended Fork Design: the fork terminal slides around a screw stud without removing the nut completely, which saves time when wiring in confined areas like fuse blocks, relay panels, and terminal strips.",
+      "Automotive and Electrical Use: suited for 12V vehicle wiring projects including battery cable terminations, fuse box connections, trailer harness repairs, and general accessory circuits where a crimped and sealed joint is preferred.",
+      "What to Know Before You Buy: this set includes fork-style connectors with pre-installed heat shrink tubing and requires a heat gun or similar heat source for sealing. Not designed for continuous underwater immersion or high-vibration applications without strain relief."
+    ],
+    "char_counts": [187, 195, 208, 215, 242],
+    "structure_notes": "B1: pre-installed design differentiator (VOC evidence: moat #1). B2: adhesive liner material quality (VOC evidence: 热熔胶热缩密封 from 功能_具体功能). B3: fork terminal spec compatibility (VOC evidence: moat #1 tight-space advantage). B4: automotive scene coverage (VOC evidence: 电池端子连接, 汽车保险丝盒 from moat). B5: package and usage boundaries (informed by 15.3% negative rate — boundary mismatch risk)",
+    "nlg_flow_applied": true,
+    "no_phrase_stacks": true
+  },
+
+  "product_description": {
+    "text": "<p>Wiring projects in a vehicle or equipment panel often mean working in tight spaces where every extra step adds frustration. The haisstronica spade connector kit is built around one practical idea: the heat shrink tubing should already be on the terminal. Instead of threading separate tubing onto each wire before crimping, you crimp the connector onto the wire, apply heat, and the pre-installed sleeve shrinks down to seal the joint. It removes a step that costs time and occasionally gets forgotten until after the crimp is made.</p><p>Inside each heat shrink sleeve, a hot melt adhesive layer activates during heating. As the tubing shrinks, the adhesive flows into the gaps between the wire insulation and the connector barrel. When it cools, the result is a bonded seal that helps block moisture, road salt spray, and humid air from reaching the copper conductor. This matters most in vehicle engine bays, marine trailer wiring, and outdoor equipment where exposed electrical connections degrade faster.</p><p>The fork-style terminal design is chosen for a specific reason: the open slot slides around a screw or stud without fully removing the fastener. In a crowded fuse panel or relay box, that difference can turn an awkward reach into a quick connection. The kit also includes piggyback terminals that let two wires stack on a single stud, useful when adding accessories to an existing fused circuit.</p><p>These connectors are meant for 12V DC automotive and equipment wiring where a mechanical crimp followed by a heat-shrink seal provides a reliable connection. A proper crimping tool and a heat source are required. The kit is not intended for continuous underwater use or high-vibration industrial machinery without additional mechanical strain relief.</p>",
+    "char_count": 1802,
+    "paragraph_count": 4,
+    "scenes_covered": ["automotive fuse panel wiring", "vehicle engine bay", "marine trailer wiring", "outdoor equipment electrical"]
+  },
+
+  "search_terms": {
+    "text": "diy rewire restoration upgrade replace awg gauge tinned solderless solder male female ring butt splice disconnect volt power assortment pack electrician rv boat truck car stereo audio low voltage camper lighting led",
+    "byte_count": 220,
+    "coverage": "40 percent scenario or problem (diy rewire restoration upgrade replace), 25 percent spec variants (awg gauge tinned male female ring butt splice), 15 percent alternatives (solderless solder disconnect), 10 percent accessory (crimper omitted pending kit content confirmation), 10 percent synonyms or regional (volt power low voltage)"
+  },
+
+  "keyword_layers": {
+    "layer1_title": ["heat shrink", "spade connectors", "adhesive", "pre-installed"],
+    "layer2_highlights": ["insulation sleeves", "fork terminals", "blade terminals", "hot melt", "waterproofing", "multi-size wire", "piggyback"],
+    "layer3_bullets": ["crimp", "automotive", "electrical", "12v", "vehicle", "wiring", "battery", "fuse", "relay", "trailer", "seal", "corrosion", "moisture"],
+    "layer4_search_terms": ["diy", "rewire", "restoration", "awg", "gauge", "tinned", "solderless", "ring", "butt", "splice", "disconnect", "rv", "boat", "truck", "car", "stereo", "audio", "electrician"]
+  },
+
+  "voc_anchors": {
+    "title": ["moat_entry_1: 铲型端子—热缩一体化设计降低安装复杂度"],
+    "item_highlights": [
+      "moat_entry_1: pre-installed heat shrink tubing on spade terminals",
+      "功能_具体功能: 热熔胶热缩密封",
+      "功能_具体功能: 堆叠连接(piggy-back)",
+      "功能_具体功能: 多线规兼容"
+    ],
+    "bullet_points": [
+      "moat_entry_1: integrated heat shrink reduces installation complexity",
+      "功能_具体功能: 热熔胶热缩密封、端子对插连接",
+      "moat_entry_1: spade terminals slide into screw studs without removing nuts",
+      "任务_核心任务: 电池端子与电线热缩连接",
+      "moat_entry_1: 汽车保险丝盒、继电器面板等狭窄空间",
+      "vulnerability_entry_2: 15.3 percent negative rate signals boundary mismatch risk"
+    ],
+    "product_description": [
+      "moat_entry_1: pre-installed adhesive-lined tubing as core differentiator",
+      "任务_核心任务: 电线压接与热缩绝缘密封",
+      "功能_具体功能: 电池端子连接、堆叠连接、热缩密封、多线规兼容",
+      "竞品_竞品对比: 3M at 0.7 percent mention rate — brand vacuum in category"
+    ],
+    "search_terms": []
+  },
+
+  "compliance_report": {
+    "violations": [],
+    "warnings": [
+      {
+        "severity": "high",
+        "field": "title",
+        "detail": "Quantity (piece count) not in VOC data. For a Kit-type product, the structure table requires Quantity plus Critical Spec as the key distinguisher. Current title substitutes only the differentiator (Adhesive Pre-Installed). Insert confirmed piece count when available (e.g. 120 PCS before Adhesive Pre-Installed)."
+      },
+      {
+        "severity": "high",
+        "field": "item_highlights",
+        "detail": "Wire gauge range not in VOC data. Multi-Size Wire Support is inferred from 多线规兼容 in 功能_具体功能 but no specific AWG range was extracted. Insert confirmed range (e.g. 22-10 AWG) when available."
+      },
+      {
+        "severity": "high",
+        "field": "voc_anchors",
+        "detail": "Zero individual review_ids available in input data. All VOC anchors reference aggregated dimensional_stats categories and moat entries. The anti-hallucination rule requiring every claim to trace to a specific review_id cannot be satisfied. The vulnerability analysis confirms this: '14个分析维度中13个的未提及率大于97 percent' — structured VOC extraction failed across nearly all dimensions."
+      },
+      {
+        "severity": "medium",
+        "field": "product_description",
+        "detail": "Copper conductor mentioned in paragraph 2. Inferred from category convention (terminals are typically copper or tinned copper). 质量_材质 shows only 4 of 300 reviews mentioning material: 差(2), 一般(1), 良好(1). No explicit confirmation of copper or tinned-copper construction in VOC data."
+      },
+      {
+        "severity": "medium",
+        "field": "item_highlights",
+        "detail": "No certification phrase in Highlights. If the product carries UL, SAE, or ABYC certification, it should be the first phrase per the eligible types priority order. No certification data in VOC."
+      },
+      {
+        "severity": "medium",
+        "field": "bullet_points",
+        "detail": "Bullet B5 boundaries (underwater immersion, high-vibration) are inferred from category knowledge, not from specific complaint analysis. The 15.3 percent negative rate root cause is unknown per vulnerability_entry_2 — boundaries may be misaligned with actual failure modes."
+      },
+      {
+        "severity": "low",
+        "field": "product_asin",
+        "detail": "ASIN not provided in VOC data."
+      },
+      {
+        "severity": "low",
+        "field": "search_terms",
+        "detail": "Search term 'crimper' omitted because tool inclusion in kit is unconfirmed from VOC data."
+      }
+    ],
+    "recommendations": [
+      "Priority 1: Obtain confirmed quantity (piece count) and wire gauge range (e.g. 22-10 AWG). These are mandatory for a connector kit listing per the Title and Highlights structure rules.",
+      "Priority 2: Source individual review text for at minimum the 46 negative reviews (15.3 percent) to identify the root cause of dissatisfaction. Current B5 boundaries are educated guesses.",
+      "Priority 3: Confirm product certification status (UL, SAE, ABYC). If certified, add as first phrase in Highlights and support with a bullet.",
+      "Priority 4: Confirm terminal base material (copper, tinned copper, brass) from product specification. Currently inferred in Description paragraph 2.",
+      "Priority 5: Re-run VOC AI tagging with improved extraction. 13 of 14 dimensions at over 97 percent 未提及 means the listing cannot be truly VOC-driven. The vulnerability analysis flags this as 'the most dangerous information blind spot.'"
+    ]
+  }
+}

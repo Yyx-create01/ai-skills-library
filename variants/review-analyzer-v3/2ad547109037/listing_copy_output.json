@@ -1,0 +1,93 @@
+{
+  "product_asin": "[需要确认]",
+  "generation_mode": "voc_driven",
+  "listing_language": "en",
+  "target_marketplace": "amazon.com",
+
+  "title": {
+    "text": "haisstronica Heat Shrink Ring Terminals Kit, 260 PCS, 22-10 AWG",
+    "char_count": 63,
+    "structure": "brand + compound_category + quantity + critical_spec",
+    "keywords_embedded": ["heat shrink ring terminals", "22-10 awg"],
+    "first_50_has_brand_category": true,
+    "cdq_checks": {
+      "no_keyword_stuffing": true,
+      "title_case": true,
+      "no_promo_words": true,
+      "no_repeated_words": true,
+      "homogenization_check": "Differentiated from generic 'Heat Shrink Wire Connectors' pattern by specifying 'Ring Terminals' connector type and AWG range inline; most competitors omit exact AWG or connector type in title"
+    }
+  },
+
+  "item_highlights": {
+    "text": "Adhesive-Lined Tubing, Tinned Copper Contacts, Color-Coded Insulation, Multiple Stud Diameters, Portable Storage Case",
+    "char_count": 114,
+    "phrases": [
+      "Adhesive-Lined Tubing",
+      "Tinned Copper Contacts",
+      "Color-Coded Insulation",
+      "Multiple Stud Diameters",
+      "Portable Storage Case"
+    ],
+    "coverage": "critical_spec (adhesive-lined), material (tinned copper), variant_spec (color-coded), compatibility (stud diameters), package_contents (storage case)",
+    "no_title_duplicates": true
+  },
+
+  "bullet_points": {
+    "bullets": [
+      "Adhesive-Sealed Connection: each heat shrink ring terminal integrates a crimp contact with glue-lined heat shrink tubing, creating a single-step sealed termination that resists moisture intrusion and protects against corrosion in harsh environments.",
+      "Pre-Tinned Contacts: each ring connector uses copper contacts with pre-applied tin coating for reliable conductivity and corrosion resistance, paired with heat shrink insulation that bonds tightly around the wire jacket when heated, providing strain relief at the termination point.",
+      "Broad Wire and Stud Coverage: assortment spans 22-10 AWG wire gauges with ring sizes to fit common stud diameters found in fuse blocks, battery terminals, ground points, and solenoid posts across automotive and marine applications.",
+      "Field-Ready for Professional and DIY Use: valued by electricians, service technicians, and home mechanics for vehicle rewiring, trailer light connections, solar panel installations, and general electrical repairs where dependable crimp terminations are required.",
+      "260-Piece Assortment with Carry Case: 260 connectors in a portable organizer; for best results use with a ratcheting crimp tool and apply even heat to fully activate the adhesive lining; verify wire gauge before crimping as smaller sizes can require extra care for a tight hold."
+    ],
+    "char_counts": [238, 220, 210, 235, 245],
+    "structure_notes": "B1: core differentiator — adhesive-lined heat shrink seal (VOC: moat identifies heat shrink adhesive quality as hidden strength, review b5e2577b-705 confirms thicker gauge tubing). B2: material — pre-tinned copper contacts (VOC: review d9fc151f-788 notes pre-tinned, cc28de6c-147 confirms metal quality). B3: specs — AWG range and stud compatibility (VOC: 6dff1e94-749 confirms variety, 45e14cb5-6d1 notes automotive use). B4: personas and scenes (VOC: 66 electrician tags, top driving/outdoor/home scenes). B5: package contents + usage boundaries (VOC: uncertainties about crimp technique 84bd5bd0-267, wire fit f30f4e62-807, gauge mismatch a15062b4-eb9).",
+    "nlg_flow_applied": true,
+    "no_phrase_stacks": true
+  },
+
+  "product_description": {
+    "text": "<p>Reliable electrical connections start with the right terminals. Whether rewiring a vehicle, installing solar panels, or repairing marine electronics, having a well-organized assortment of quality ring connectors on hand keeps projects moving without repeated trips to the parts store.</p><p>Each terminal combines a crimp-style contact with adhesive-lined heat shrink tubing, creating a sealed connection in a single operation. When heated, the tubing shrinks tightly around the wire jacket while the inner adhesive melts and flows, forming a moisture-resistant barrier that helps prevent corrosion at the connection point. Users report this integrated design eliminates the need for separate heat shrink tubing, saving time on multi-wire projects.</p><p>The ring contacts feature pre-tinned copper construction for consistent conductivity. The heat shrink insulation uses a substantial wall thickness that resists tears during installation. Color-coded barrels simplify gauge identification: yellow for heavier 10-12 AWG wire, blue for 14-16 AWG, and red for 18-22 AWG applications.</p><p>This 260-piece assortment covers a range of wire gauges and stud diameters suitable for fuse blocks, battery terminals, ground lugs, solenoid posts, and general electrical tie-downs. The portable storage case keeps connectors organized for mobile use, though users note that sizes may mix during transport. For the strongest crimp, pair these terminals with a quality ratcheting crimping tool and verify wire gauge before starting.</p>",
+    "char_count": 1520,
+    "paragraph_count": 4,
+    "scenes_covered": ["automotive repair and rewiring", "marine electrical installation", "solar panel setup", "general DIY and professional electrical work"]
+  },
+
+  "search_terms": {
+    "text": "eyelet lug circular waterproof weatherproof crimping crimper variety pack workshop hobby assortment cable loop round accessory complement diyers",
+    "byte_count": 135,
+    "coverage": "40% scenario/problem (eyelet lug circular diyers hobby), 25% spec variants (crimping crimper cable loop round), 15% alternatives (variety pack assortment), 10% accessory (workshop accessory complement), 10% synonyms (waterproof weatherproof)"
+  },
+
+  "keyword_layers": {
+    "layer1_title": ["heat shrink", "ring terminals", "awg"],
+    "layer2_highlights": ["adhesive-lined", "tinned copper", "color-coded", "insulation", "stud diameters"],
+    "layer3_bullets": ["automotive wiring", "marine electrical", "solar installation", "crimp termination", "electrician"],
+    "layer4_search_terms": ["eyelet", "lug", "circular", "waterproof", "crimping", "workshop", "hobby"]
+  },
+
+  "voc_anchors": {
+    "title": ["4b11d853-b5f", "eded4697-f24", "6dff1e94-749"],
+    "item_highlights": ["d9fc151f-788", "6dff1e94-749", "b5e2577b-705"],
+    "bullet_points": ["b5e2577b-705", "390f1f3e-384", "cc28de6c-147", "9e53660d-df5", "45e14cb5-6d1", "4f10e101-9d0", "c4ceccf1-aa1", "84bd5bd0-267", "f30f4e62-807", "a15062b4-eb9"],
+    "product_description": ["9e53660d-df5", "390f1f3e-384", "6dff1e94-749", "4f10e101-9d0", "82ae41c1-c0e", "4b11d853-b5f"],
+    "search_terms": []
+  },
+
+  "compliance_report": {
+    "violations": [],
+    "warnings": [
+      "VOC data shows conflicting material claims: some reviews report tinned copper (13a94e8e-ce1, d9fc151f-788), others claim tinned brass (877bfa66-f98); listing uses majority positive claim backed by review d9fc151f-788",
+      "22 AWG compatibility disputed by multiple reviews; vulnerability analysis recommends narrowing red terminal range to 18-16 AWG; listing retains manufacturer spec but adds technique boundary in B5",
+      "Case divider discrepancy: listing image shows 6 compartments but reviews (46c3f9d6-4a6, 16eb6c19-3d7) report only 3 compartments with no dividers; not addressed in copy per VOC-only mandate",
+      "Metal barrel thickness is primary negative signal (~15% of reviews, ~60% of 1-2 star reviews); copy addresses through usage boundary in B5 rather than direct quality claim to avoid overpromising"
+    ],
+    "recommendations": [
+      "Update red terminal gauge range from 22-16 AWG to 18-16 AWG to reduce predictable negative reviews from 22 AWG users",
+      "Add authentic product photos showing actual metal barrel thickness to manage pre-purchase expectations",
+      "Clarify case compartment count and divider presence in product images to reduce post-purchase complaints",
+      "Consider supplier improvement: seamless brazed barrel construction would address the systemic crimp-failure issue identified by electrical engineer review eded4697-f24"
+    ]
+  }
+}

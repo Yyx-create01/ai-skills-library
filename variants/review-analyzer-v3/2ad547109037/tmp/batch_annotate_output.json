@@ -1,0 +1,310 @@
+[
+  {
+    "review_id": "R2NKJLRMB8U16U",
+    "tags": {
+      "场景_使用场景": "车辆与拖拉机线路维修",
+      "功能_满意度": "超出预期",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "scene_name": "车辆与拖拉机线路维修",
+      "environment": "vehicles and tractors",
+      "action": "在车辆和拖拉机上使用端子套件接线",
+      "task": "维修车辆和拖拉机的电气线路连接",
+      "result": "Great kit for the price",
+      "why_chain": "待验证",
+      "evidence_quote": "Great kit for the price. I've used it for my vehicles and my tractors.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R363YYLSZICGNU",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "任务_核心任务": "压接电线端子形成牢固连接",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "action": "尝试用端子压接电线",
+      "task": "压接电线端子以形成牢固连接",
+      "result": "无法形成牢固压接",
+      "why_chain": "金属材质过薄导致压接时无法形成足够的机械咬合力",
+      "evidence_quote": "Extremely thin metal material. Impossible to make a strong crimp.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1AI51VQ14DJMD",
+    "tags": {
+      "场景_使用场景": "汽车电气线路连接",
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_耐用性": "易坏",
+      "复购_复购意愿": "不会",
+      "任务_核心任务": "制作安全可靠的汽车电气连接",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车电气线路连接",
+      "action": "使用多个端子连接器进行压接接线",
+      "task": "在汽车应用中制作可靠的电线压接连接",
+      "result": "金属端子弯曲变形，压接后连接不牢固；塑料护套过薄无法提供充分保护",
+      "why_chain": "金属端子材质过薄导致压接时弯曲变形无法形成牢固连接；塑料护套过薄、做工粗糙导致保护不足和耐久性差",
+      "evidence_quote": "The metal connectors are very thin. They bend more easily than other brands I've used, making them feel less secure when crimped onto a wire. The plastic connector covers are also very thin and flimsy.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1E2NKNJ09JHJ6",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "质量_做工": "精细",
+      "体验_价格感知": "合理",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "action": "使用了端子套件",
+      "task": "完成电气接线连接",
+      "result": "Worked great, build quality exceptional, would buy again",
+      "why_chain": "待验证",
+      "evidence_quote": "Works great. The price was reasonable and the build quality was exceptional. Would buy again when needed.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3IFT31VHYTK4I",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "result": "works good",
+      "evidence_quote": "works good!",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2R54EKXP78KYH",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "constraint": "没有其他端子可用时的替代方案",
+      "task": "替代原厂端子接线",
+      "result": "不如原厂端子但可用",
+      "evidence_quote": "not quite as good as a factory end but work if you don't have anything else around",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R37OBQH23DABXB",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3HOUGWUKB9PSF",
+    "tags": {
+      "场景_使用场景": "经典车保险丝盒翻新接线",
+      "功能_满意度": "超出预期",
+      "质量_材质": "优秀",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "scene_name": "经典车保险丝盒翻新接线",
+      "person": "经典车车主（自己动手翻新）",
+      "environment": "classic car fusebox",
+      "constraint": "需要匹配原厂规格的端子",
+      "action": "翻新保险丝盒，使用该套件添加和替换原厂保险丝盒上的大量连接",
+      "task": "翻新经典车的保险丝盒电气连接并替换老旧端子",
+      "result": "端子材质（铜/黄铜）比通常Amazon上买到的更厚，塑料插头能像原厂端子一样卡入到位",
+      "why_chain": "更厚的铜/黄铜材质提升了端子质量；设计与原厂规格匹配确保安装兼容性",
+      "evidence_quote": "I'm currently restoring a fusebox for my classic car...These are a good quality, and are made from a thicker copper/brass than the usual stuff on Amazon. They also click into place on the plastic plugs like the factory connectors.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R3N7IACIJM1ZHO",
+    "tags": {
+      "场景_使用场景": "汽车音响安装与安防系统接线",
+      "功能_满意度": "超出预期",
+      "质量_耐用性": "耐用",
+      "体验_易用性": "简单",
+      "体验_价格感知": "超值",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车音响安装与安防系统接线",
+      "person": "汽车音响店安装技师",
+      "environment": "audio shop workbench",
+      "moment": "每天都需要用到端子做安装工作",
+      "constraint": "需适配20awg到10awg不同线径、2000w以上大功率音响系统、标准40a继电器",
+      "action": "日常在音响安装、警报器和免钥匙进入安装中使用该端子套件；放到公共工作台上供所有技师使用",
+      "task": "高效完成售后音响喇叭、警报系统、免钥匙进入等电气接线安装",
+      "result": "端子压接牢固、保持在线缆上不松脱；导电性无问题；适配多种线径和安装场景；已推荐给老板采购作为店铺公用",
+      "why_chain": "端子设计使压接后保持牢固咬合力；材质导电性满足大功率音响需求；多种尺寸覆盖日常安装场景",
+      "evidence_quote": "I work at an audio shop and these terminals are used almost every day...These terminals crimp well and stay on the wire securely...I have used these on everything from 20awg to 10awg wires with no issues...I have installed these on sound systems in excess of 2000w...I will be ordering more for my personal toolbox and the boss man is ordering some for shop use.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2RMYO97KKHL2B",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "任务_核心任务": "插头连接"
+    },
+    "behavior_evidence": {
+      "task": "完成插头连接",
+      "result": "muy a doc (很合适)",
+      "evidence_quote": "Muy a doc. Para conexión de plug",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RLXMA83E8TARQ",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R19BE4KQT50DEZ",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "质量_做工": "精细"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "task": "制作外观专业且牢固的电气连接",
+      "result": "连接更牢固且外观更专业",
+      "evidence_quote": "They make a more secure attachment and a professionally looking job.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2C6H3LCN7UZ04",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "体验_易用性": "困难",
+      "任务_核心任务": "压接电线端子",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "未提及",
+      "constraint": "端子规格未标注、护套过紧、尝试了多种压线钳",
+      "action": "尝试用多种压线钳压接端子，护套难以压合到连接器上，半数压接从线缆上脱落",
+      "task": "使用端子套件完成电线压接",
+      "result": "半数压接失败脱落，无法获得足够强度的压接",
+      "why_chain": "端子规格未标注导致无法匹配正确工具和线径；护套过紧且材质导致压线钳无法充分压合",
+      "evidence_quote": "the gauges of the connectors aren't listed, the sheath is very tight, and half the time the crimps would pull off the wire. I tried multiple crimpers, and none could get a strong enough crimp to squeeze the shielding over the connector.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RR0MAG00737G2",
+    "tags": {
+      "场景_使用场景": "车辆维修",
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "车辆维修",
+      "person": "父亲（为儿子修车）",
+      "environment": "son's car",
+      "action": "在儿子的车上使用端子套件",
+      "task": "维修儿子汽车的电气线路",
+      "result": "worked well",
+      "evidence_quote": "Worked well with my sons car",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2V3QN1J2DEHP6",
+    "tags": {
+      "体验_外观设计": "满意"
+    },
+    "behavior_evidence": {
+      "action": "查看了端子套件的种类和外观",
+      "result": "variety looks good but hasn't been used yet",
+      "evidence_quote": "Nice variety. Haven't used any yet but look good.",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R24CGD4WY74U2W",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "result": "good variety and selection",
+      "evidence_quote": "good variety and selection",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2FK07OJKANZ9G",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "result": "Works",
+      "evidence_quote": "Works",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1CGB7X7YZASN8",
+    "tags": {
+      "场景_使用场景": "扬声器接线",
+      "体验_易用性": "简单",
+      "任务_核心任务": "连接扬声器线缆"
+    },
+    "behavior_evidence": {
+      "scene_name": "扬声器接线",
+      "task": "连接扬声器线缆",
+      "result": "easy to use",
+      "evidence_quote": "easy to use speaker clips",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R14J96ALO6E3LS",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_耐用性": "耐用"
+    },
+    "behavior_evidence": {
+      "action": "弯曲了端子",
+      "result": "端子弯曲但不折断",
+      "why_chain": "材质具有一定柔韧性，弯曲后不折断",
+      "evidence_quote": "Très bien pli un peu mais ne casse pas",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1NVSZ8AW0E0AM",
+    "tags": {
+      "场景_使用场景": "汽车电气维修",
+      "功能_满意度": "低于预期",
+      "任务_核心任务": "为汽车电气线缆匹配正确尺寸的接线端子",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车电气维修",
+      "constraint": "线径以mm标注而非AWG，导致尺寸判断错误",
+      "action": "下单购买该端子套件，收到后发现所有端子都太小",
+      "task": "为汽车或标准电气线缆选购尺寸匹配的接线端子",
+      "result": "全部端子尺寸偏小，无法使用，造成浪费",
+      "why_chain": "产品页面以mm标注线径而非汽车/标准电气行业通用的AWG规格，导致用户对尺寸产生误解，购买了不匹配的规格",
+      "evidence_quote": "Ordered this pack for a great deal and received immediately to find everything was to small! The confusion was due to no one I know uses mm to measure thickness of wire for automotive or standard electrical!",
+      "confidence": "direct"
+    }
+  }
+]

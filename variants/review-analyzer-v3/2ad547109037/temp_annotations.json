@@ -1,0 +1,306 @@
+[
+  {
+    "review_id": "RIGLTUNZ592PS",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_易用性": "困难",
+      "质量_做工": "精细",
+      "功能_具体功能": "压接端子",
+      "任务_核心任务": "压接接线端子",
+      "任务_任务完成度": "完全满足",
+      "场景_使用场景": "电气接线端子压接"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线端子压接",
+      "person": "electricians",
+      "constraint": "需要开口筒式压接钳（OPEN BARREL crimp tool），普通压接钳不适用",
+      "action": "压接遇到困难后咨询电工，经研究找到正确的开口筒式压接钳",
+      "task": "用正确工具完成端子压接",
+      "result": "使用正确工具后获得优质的工厂级压接效果",
+      "why_chain": "普通压接钳不适用于开口筒式端子→咨询无果→自行发现需专用工具→工具正确后压接质量优秀",
+      "evidence_quote": "I struggled crimping and asked electricians what crimp tool I needed. No one had an answer. After much frustration I found out they require and OPEN BARREL crimp tool. Super nice factory crimps after getting the correct tool.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1SD4ELE8VN3C0",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "体验_易用性": "简单",
+      "质量_材质": "一般",
+      "功能_具体功能": "压接、插入、连接",
+      "场景_使用场景": "家用/车载音响接线",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "家用/车载音响接线",
+      "environment": "家庭音响和汽车音响",
+      "action": "压接、插入并连接端子；为确保可靠性额外焊接了部分连接点",
+      "task": "完成家用及车载音响系统的线路连接",
+      "result": "连接完全可用，焊接加固让自己更放心",
+      "why_chain": "材质虽薄但功能正常→为安心额外焊接加固→家/车双场景均可用",
+      "evidence_quote": "easy to crimp, insert, and connect. I soldered some of the connections for my own peace of mind. Have used in stereo connections both at home and in car.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2Q07KXFV8QJLH",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3BKVTGN4REXIP",
+    "tags": {},
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R28MD8S5FHUF4C",
+    "tags": {},
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2T0X9TDJJKZ21",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R3B7EJV9LB2NX1",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "公母头对插连接",
+      "质量_做工": "粗糙",
+      "体验_价格感知": "偏贵",
+      "复购_复购意愿": "不会",
+      "场景_使用场景": "电气接线连接",
+      "任务_核心任务": "公母端子对插完成电气连接",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线连接",
+      "constraint": "公母端子需要对插紧密且可分离",
+      "action": "尝试将公头与母头端子对接，能接上的难以拔开",
+      "task": "完成可靠的公母端子电气连接",
+      "result": "大量公母头无法正确对接，能接上的也难以分离；最终购买2倍价格的更高质量套装",
+      "why_chain": "待验证（QC问题导致公母头尺寸公差不良→无法对接或卡死）",
+      "evidence_quote": "a lot of male and female ends not fitting together correctly, the ones that did were a bear to get apart. Ended up buying a higher quality set for 2x the price of these, but zero hassle, which to me was worth it.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R26T133DEB5HJO",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_耐用性": "易坏",
+      "复购_复购意愿": "不会",
+      "场景_使用场景": "电气接线连接"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线连接",
+      "constraint": "退货窗口已过",
+      "action": "放置太久未及时使用，最终丢弃",
+      "task": "使用端子完成电气接线",
+      "result": "因质量太差无法使用，丢弃至垃圾填埋场",
+      "why_chain": "待验证（产品质量差→拖延使用→错过退货窗口→丢弃）",
+      "evidence_quote": "If I could I would have returned these. Cheap junk but waited to long to use these so they are now in a landfill somewhere.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1K0FSN15H48E0",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_材质": "一般",
+      "质量_耐用性": "易坏",
+      "体验_价格感知": "合理",
+      "功能_具体功能": "绝缘护套、端子连接",
+      "任务_任务完成度": "部分满足",
+      "场景_使用场景": "电气接线连接"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线连接",
+      "constraint": "不适合需要频繁插拔的应用场景",
+      "task": "完成能承受反复插拔的电气连接",
+      "why_chain": "金属片太薄→频繁插拔会导致损坏→仅适合固定连接场景",
+      "evidence_quote": "The gauge of metal used is a bit thin. I wouldn't use them on anything that was going to be disconnected more than a couple of times. You get what you pay for!",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1GKN94C2C8TM7",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "收货验收",
+      "action": "收到包裹打开后发现所有端子混在一起",
+      "result": "因包装不良导致端子全部混杂",
+      "why_chain": "包装不良→运输中端子混杂→但连接器本身质量好",
+      "evidence_quote": "all was mixed because of bad packing but the quality of connectors is good",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2JUTM4GK5T6J1",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "as adverised",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3HP5P5T6QGTBB",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Buena calidad..recomendado",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3IBN8FRK7UQ04",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_材质": "一般",
+      "体验_价格感知": "超值",
+      "质量_耐用性": "易坏",
+      "功能_具体功能": "端子连接、热缩管绝缘",
+      "场景_使用场景": "电气接线连接"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线连接",
+      "constraint": "操作力度不能太大，金属和橡胶热缩管都偏软",
+      "task": "完成电气端子连接",
+      "why_chain": "金属偏软+橡胶热缩管偏软易破→操作需轻柔→但品种齐全性价比高",
+      "evidence_quote": "Metal is a little soft, don't get too rough with them. The rubber shrink wrap is the same, kinda soft and a little easy to break.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2U5SMLNF7P4QO",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "质量_材质": "一般"
+    },
+    "behavior_evidence": {
+      "evidence_quote": "Material etwas dünn, sonst in Ordnung",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1NIFH4W2Z8E9I",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "质量_材质": "优秀",
+      "体验_价格感知": "超值",
+      "功能_具体功能": "紫铜端子连接、绝缘护套",
+      "场景_使用场景": "电气接线连接",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线连接",
+      "constraint": "市场上唯一能找到的实心紫铜端子",
+      "action": "因绝缘护套偏松，用绝缘胶带包裹整个连接处作为补偿",
+      "task": "找到并使用实心紫铜端子完成电气连接",
+      "result": "连接可用，绝缘胶带弥补护套松动问题，搭配收纳盒性价比高",
+      "why_chain": "绝缘护套偏松→用户自行用电工胶带包裹加固→紫铜材质稀缺→综合性价比高",
+      "evidence_quote": "They are the only solid copper connectors I could find. The insulated boots are a bit loose but I wrapped entire connection in electrical tape anyway.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RRYYCOIBGIITM",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "继电器座接线",
+      "场景_使用场景": "继电器座接线",
+      "任务_核心任务": "为继电器座接线",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "继电器座接线",
+      "environment": "继电器座（relay holders）",
+      "constraint": "可容纳10AWG线径但较紧",
+      "task": "用端子为继电器座完成接线",
+      "result": "工作完美",
+      "why_chain": "端子适配继电器座→10AWG线可容纳但偏紧→整体效果优秀",
+      "evidence_quote": "Worked great for relay holders, can accommodate 10ga wiring but it is tight",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2VCUMCXVT8JVM",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "scene_name": "收货验收",
+      "constraint": "包装设计有缺陷",
+      "action": "收到快递打开包装",
+      "result": "运输中端子全部混杂，但产品质量好",
+      "why_chain": "包装设计缺陷→运输中内容物混杂→产品本体质量不受影响",
+      "evidence_quote": "the packaging is flawed and during shipping everything got all mixed up. Good quality though",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2V7PGET8IGSN",
+    "tags": {},
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R221XRREEH9O05",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "质量_耐用性": "易坏",
+      "功能_具体功能": "端子压接连接",
+      "场景_使用场景": "电气接线连接"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线连接",
+      "task": "获得足够坚固耐用的端子用于电气连接",
+      "why_chain": "材质太薄→端子脆弱→无法满足坚固性需求",
+      "evidence_quote": "Les cosses sont fabriquées dans un matériaux trop fin, et la cosse est assez fragile. J'aurais préféré une cosse plus solide.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R8DQEMKCZ90KM",
+    "tags": {
+      "功能_满意度": "低于预期",
+      "质量_做工": "粗糙",
+      "质量_耐用性": "易坏",
+      "体验_价格感知": "偏贵",
+      "功能_具体功能": "母头端子对插连接",
+      "场景_使用场景": "电气接线连接",
+      "任务_核心任务": "完成母头端子的可靠电气连接",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线连接",
+      "action": "尝试使用端子进行连接",
+      "task": "完成可靠的母头端子电气连接",
+      "result": "母头端子轻微移动即变形松动脱落，完全无法使用",
+      "why_chain": "母头端子金属太软→轻微移动即变形→变形后松动→松动后断开→无法使用",
+      "evidence_quote": "Female connectors deform easily and loosen with minor movement. I can't use these.",
+      "confidence": "direct"
+    }
+  }
+]

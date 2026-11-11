@@ -1,0 +1,28 @@
+[
+  {
+    "review_id": "R1IGIBP6TYXHXW",
+    "evidence_status": "insufficient",
+    "information_type": "minimal",
+    "person": "",
+    "moment": "",
+    "environment": "",
+    "constraint": "",
+    "action": "",
+    "main_scene": "unstated",
+    "main_task": "verify_count",
+    "task_outcome": "not_stated",
+    "result": "",
+    "consequence": "",
+    "alternative_action": "",
+    "signal_polarity": "negative",
+    "failure_stage": "receiving",
+    "primary_issue": "insufficient",
+    "secondary_issues": [],
+    "observed_mechanism": "",
+    "root_cause_chain": "",
+    "root_cause_confidence": "insufficient",
+    "value_driver": "price_quantity",
+    "spec_consumption_signal": "",
+    "evidence_quote": "Product short yellow connectors"
+  }
+]

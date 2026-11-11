@@ -1,0 +1,321 @@
+[
+  {
+    "review_id": "R25RMB9FM5EOBZ",
+    "tags": {
+      "质量_耐用性": "易坏",
+      "功能_满意度": "低于预期"
+    },
+    "behavior_evidence": {
+      "result": "产品反复断裂",
+      "why_chain": "待验证",
+      "evidence_quote": "Kept breaking",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2YH1IS0K7QWMF",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "action": "替换了容器/包装",
+      "result": "对产品非常满意",
+      "evidence_quote": "I replaced the container but the product was great",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R3UEYF90VCX4WO",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "result": "工作性能良好，不逊于以往用过的任何同类产品",
+      "why_chain": "待验证",
+      "evidence_quote": "These work great are good as any that I have ever used",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R295I9YPWMWP02",
+    "tags": {
+      "场景_使用场景": "电气接线压接",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "压接连接",
+      "质量_做工": "精细",
+      "体验_易用性": "简单",
+      "复购_复购意愿": "会复购"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线压接",
+      "action": "压接连接器并完成安装",
+      "task": "完成电气线路的可靠压接连接",
+      "result": "安装顺利无问题",
+      "why_chain": "产品质量好，但压接效果取决于操作者技术水平",
+      "evidence_quote": "They work & install great with no issues, depending upon the person who is crimping the connectors",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "REPWSPW6LYI73",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "result": "达到预期效果",
+      "evidence_quote": "They worked just as I had hoped they would",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R1HFYP1VZ5P167",
+    "tags": {
+      "场景_使用场景": "汽车及通用电气接线项目",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "压接连接/公母端配合/绝缘保护/线缆整理",
+      "质量_材质": "优秀",
+      "质量_做工": "精细",
+      "质量_耐用性": "耐用",
+      "体验_易用性": "简单",
+      "任务_核心任务": "完成各类接线项目",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "汽车及通用电气接线项目",
+      "environment": "汽车及通用电气应用场景",
+      "constraint": "需要合适的压接工具",
+      "action": "压接连接器并安装接线",
+      "task": "完成牢固、安全、有序的接线项目",
+      "result": "连接牢固稳定，公母端配合紧密一致，接线整齐安全",
+      "why_chain": "尼龙绝缘提供保护与耐用性，公母端设计确保配合一致紧密，正确压接形成牢固连接",
+      "evidence_quote": "Crimping them properly results in a strong and stable connection. They work well in both automotive and general electrical applications.",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R9OSTM1VFQO81",
+    "tags": {
+      "场景_使用场景": "学校电气教学实训",
+      "功能_满意度": "超出预期",
+      "质量_材质": "优秀",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "scene_name": "学校电气教学实训",
+      "environment": "学校",
+      "constraint": "公母套装中母端子消耗速度远快于公端子",
+      "action": "单独购买母端子补充套装以平衡消耗",
+      "task": "平衡公母端子使用消耗，维持教学实训物料供应",
+      "result": "物超所值，质量出色",
+      "why_chain": "母端子在实训中使用频率更高导致先耗尽，单独补充装解决了供需不平衡",
+      "evidence_quote": "the female terminals in the male/female kits get used up first. So the value of this kit balances out the usage",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1UFX5PO9TMVIO",
+    "tags": {
+      "场景_使用场景": "电气接线压接",
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "压接连接",
+      "质量_做工": "粗糙",
+      "体验_易用性": "困难",
+      "任务_核心任务": "完成电气线路压接连接",
+      "任务_任务完成度": "未满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线压接",
+      "action": "对8个连接器进行压接操作，接连失败后放弃并改用其他品牌连接系统",
+      "task": "完成可靠的电气压接连接",
+      "result": "8次操作中6次出现问题：塑料外壳压接时破裂、压接后外壳沿电线滑脱暴露金属、公端子偏斜抵住塑料外壳无法插入母端",
+      "why_chain": "塑料外壳材质脆弱导致压接时破裂；外壳与端子内芯固定不牢导致滑脱；公端子与外壳装配角度偏差导致无法对接母端",
+      "evidence_quote": "In one instance, when crimping, the plastic housing broke, another time, after crimped, the housing slid up the wire leaving the metal exposed and in another instance, when crimped, the male spade angled against the plastic housing",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RTVYBHDBDTR2",
+    "tags": {
+      "功能_满意度": "超出预期"
+    },
+    "behavior_evidence": {
+      "result": "零件质量好，发货快",
+      "evidence_quote": "Good quality parts and fast shipment",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2EOYEIP7C62NV",
+    "tags": {
+      "场景_使用场景": "电线连接",
+      "功能_满意度": "低于预期",
+      "质量_材质": "差",
+      "体验_易用性": "困难"
+    },
+    "behavior_evidence": {
+      "scene_name": "电线连接",
+      "constraint": "连接器塑料外壳材质过硬",
+      "action": "尝试将电线接入连接器",
+      "task": "完成电线与连接器的可靠连接",
+      "result": "连接困难甚至无法使用",
+      "why_chain": "硬质塑料外壳缺乏弹性，无法有效夹持并固定电线",
+      "evidence_quote": "The connectors are a hard plastic making the connection to your wire difficulty, if not useless",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "RSEVGS1KRSICR",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "result": "连接器质量好",
+      "evidence_quote": "Good quality connector",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R2HOVG0ASK5FLN",
+    "tags": {
+      "场景_使用场景": "电气接线压接",
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "压接/外壳颜色兼容",
+      "质量_做工": "一般",
+      "体验_易用性": "一般"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线压接",
+      "constraint": "外壳与套装内其他颜色规格不兼容",
+      "action": "压接连接器",
+      "task": "完成兼容一致的压接连接",
+      "result": "压接效果欠佳，外壳颜色间无法通用",
+      "why_chain": "外壳设计或规格在不同颜色间存在差异，导致无法互换使用",
+      "evidence_quote": "Could crimp better and would be nice if the housing would work with the other colors in this box",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R1PBFF2OTH2ZIJ",
+    "tags": {
+      "功能_满意度": "符合预期",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "result": "完全满足需求",
+      "evidence_quote": "They Did Exactly Wat I Needed Them To Do",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "R32AW0W5PSJQIO",
+    "tags": {
+      "功能_满意度": "超出预期",
+      "质量_材质": "优秀",
+      "体验_价格感知": "超值"
+    },
+    "behavior_evidence": {
+      "result": "质量出色且经济实惠",
+      "evidence_quote": "excellent quality electrical connectors and are economical",
+      "confidence": "partial"
+    }
+  },
+  {
+    "review_id": "RO4QSZP2U7895",
+    "tags": {
+      "场景_使用场景": "电气项目与维修接线",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "快速断开/公母端配对/绝缘保护",
+      "质量_材质": "优秀",
+      "质量_耐用性": "耐用",
+      "体验_易用性": "简单",
+      "任务_核心任务": "完成电气项目与维修接线",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气项目与维修接线",
+      "environment": "多种常见电气应用场景",
+      "constraint": "12-10 AWG线规",
+      "action": "使用公母套件进行接线安装",
+      "task": "完成安全、有序、高效的电线连接与维修",
+      "result": "连接牢固紧密，快速断开操作便捷，接线整齐安全",
+      "why_chain": "全绝缘设计增加安全性，材质耐用提供紧密配合，公母配对设计方便拆装",
+      "evidence_quote": "The fully insulated design adds safety... The connectors feel durable and provide a secure, tight fit for quick disconnects. Having both male and female pieces in one kit makes it convenient and versatile",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2ZB24I04NTLX1",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "confidence": "none"
+    }
+  },
+  {
+    "review_id": "R2U996S7GGHQ9U",
+    "tags": {
+      "场景_使用场景": "电气接线断开",
+      "功能_满意度": "低于预期",
+      "功能_具体功能": "断开连接",
+      "质量_做工": "粗糙"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线断开",
+      "action": "断开连接器",
+      "task": "安全地断开电气连接",
+      "result": "端子金属片与绝缘护套分离",
+      "why_chain": "端子金属片与绝缘护套之间粘合或固定不牢，断开时受力导致分离",
+      "evidence_quote": "tabs separate from insulating jackets when disconnecting",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R376U3UOCW3SPO",
+    "tags": {
+      "场景_使用场景": "电气接线防交叉短路",
+      "功能_满意度": "超出预期",
+      "功能_具体功能": "公母配对防交叉",
+      "任务_核心任务": "防止线路交叉短路",
+      "任务_任务完成度": "完全满足"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线防交叉短路",
+      "task": "确保电线正确连接、防止线路交叉导致短路",
+      "result": "公母配对设计确保线序正确，避免交叉",
+      "evidence_quote": "I can make sure wires are together in can't be crossed",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R26F25QDMVDRI6",
+    "tags": {
+      "场景_使用场景": "电气接线免焊连接",
+      "功能_满意度": "符合预期",
+      "功能_具体功能": "免焊压接/绝缘保护",
+      "质量_材质": "良好"
+    },
+    "behavior_evidence": {
+      "scene_name": "电气接线免焊连接",
+      "constraint": "仅有公端子，母端子已有",
+      "action": "使用公端子与已有母端子配合完成接线",
+      "task": "完成免焊电气压接连接",
+      "result": "工作正常",
+      "why_chain": "待验证",
+      "evidence_quote": "Good quality solderless spade electrical connectors with good insulation, they work fine",
+      "confidence": "direct"
+    }
+  },
+  {
+    "review_id": "R2V5IHNW8WIHDT",
+    "tags": {
+      "功能_满意度": "符合预期"
+    },
+    "behavior_evidence": {
+      "result": "快速送达，满足需求",
+      "evidence_quote": "Quickly delivered, just what I needed",
+      "confidence": "partial"
+    }
+  }
+]
