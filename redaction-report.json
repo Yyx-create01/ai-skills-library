@@ -1,0 +1,157 @@
+[
+  {
+    "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\test\\brain-sync.test.ts",
+    "kind": "github-token",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\test\\brain-sync.test.ts",
+    "kind": "github-token",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\test\\brain-sync.test.ts",
+    "kind": "openai-token",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\test\\brain-sync.test.ts",
+    "kind": "aws-access-key",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\test\\brain-sync.test.ts",
+    "kind": "jwt",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\test\\secret-sink-harness.test.ts",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\test\\skill-e2e-cso.test.ts",
+    "kind": "openai-token",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\browse\\test\\cookie-picker-routes.test.ts",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\browse\\test\\server-factory.test.ts",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\skills\\cloudflare\\references\\bindings\\patterns.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\skills\\cloudflare\\references\\bindings\\patterns.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\skills\\cloudflare\\references\\zaraz\\gotchas.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\skills\\workers-best-practices\\references\\rules.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rest-api\\concepts\\authentication-flows.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rest-api\\references\\authentication.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rest-api\\references\\authentication.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rest-api\\references\\full-guide.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\vendor_imports\\skills\\skills\\.curated\\cloudflare-deploy\\references\\bindings\\patterns.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\vendor_imports\\skills\\skills\\.curated\\cloudflare-deploy\\references\\bindings\\patterns.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "C:\\Users\\Administrator\\.codex\\vendor_imports\\skills\\skills\\.curated\\cloudflare-deploy\\references\\zaraz\\gotchas.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\skills\\cloudflare\\references\\bindings\\patterns.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\skills\\cloudflare\\references\\bindings\\patterns.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\skills\\cloudflare\\references\\zaraz\\gotchas.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\cloudflare\\skills\\workers-best-practices\\references\\rules.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rest-api\\concepts\\authentication-flows.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rest-api\\references\\authentication.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rest-api\\references\\authentication.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\zoom\\skills\\rest-api\\references\\full-guide.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\vendor_imports\\skills\\skills\\.curated\\cloudflare-deploy\\references\\bindings\\patterns.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\vendor_imports\\skills\\skills\\.curated\\cloudflare-deploy\\references\\bindings\\patterns.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  },
+  {
+    "path": "D:\\CodexData\\.codex\\vendor_imports\\skills\\skills\\.curated\\cloudflare-deploy\\references\\zaraz\\gotchas.md",
+    "kind": "credential-assignment",
+    "action": "redacted"
+  }
+]

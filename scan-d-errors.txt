@@ -1,0 +1,3 @@
+rg: D:\$RECYCLE.BIN\S-1-5-21-4039753191-292297065-851261894-500: 拒绝访问。 (os error 5)
+rg: D:\System Volume Information: 拒绝访问。 (os error 5)
+rg: D:\$RECYCLE.BIN\S-1-5-18: 拒绝访问。 (os error 5)
