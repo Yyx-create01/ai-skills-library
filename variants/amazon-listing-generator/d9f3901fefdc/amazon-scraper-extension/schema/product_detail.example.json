@@ -1,0 +1,128 @@
+{
+  "asin": "B0D41FPLY2",
+  "marketplace": "amazon.com",
+  "captured_at": "2026-06-16T10:32:00Z",
+  "title": "Haisstronica 220PCS Battery Cable Lug Kit with Heat Shrink, AWG 8-1/0...",
+  "brand": "Haisstronica",
+  "price": "24.99",
+  "original_price": "29.99",
+  "rating": 4.7,
+  "review_count": 3742,
+  "bullet_points": [
+    "99.9% Pure Copper: Tinned copper construction provides superior conductivity and corrosion resistance",
+    "UL Listed & ABYC Certified: Meets marine and automotive safety standards",
+    "3:1 Heat Shrink Ratio: Provides a tight, waterproof seal on each connector",
+    "Flared Barrel Design: Easy wire insertion without fraying or damage",
+    "Quick-Find Storage Toolbox: Organized layout with clear labeling for each size"
+  ],
+  "product_details": {
+    "Material": "Tinned Copper",
+    "Gauge": "8 AWG - 1/0 AWG",
+    "Number of Items": "220",
+    "Connector Type": "Ring Terminal",
+    "Heat Shrink Ratio": "3:1",
+    "UL Listed": "Yes",
+    "Country of Origin": "China",
+    "Item Weight": "2.3 pounds",
+    "Product Dimensions": "12 x 9 x 3 inches",
+    "Manufacturer": "Haisstronica",
+    "Item model number": "HS-220R-HT"
+  },
+  "technical_details": {
+    "Wire Gauge Range": "22-10 AWG",
+    "Stud Size Range": "#8, #10, 1/4, 5/16, 3/8",
+    "Quantity per Size": "10-20 pieces each",
+    "Insulation Material": "Polyolefin",
+    "Shrink Temperature": "125°C / 257°F"
+  },
+  "images": [
+    "https://m.media-amazon.com/images/I/71xxx._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/71yyy._AC_SL1500_.jpg",
+    "https://m.media-amazon.com/images/I/61zzz._AC_SL1500_.jpg"
+  ],
+  "a_plus": {
+    "text_blocks": [
+      "Premium Tinned Copper Construction",
+      "3:1 Heat Shrink for Waterproof Seal",
+      "Organized Storage Toolbox Included",
+      "UL Listed and ABYC Certified for Safety"
+    ],
+    "image_urls": [
+      "https://m.media-amazon.com/images/S/aplus-media/xxx.jpg",
+      "https://m.media-amazon.com/images/S/aplus-media/yyy.jpg"
+    ]
+  },
+  "variations": [],
+  "bsr": [
+    { "rank": 127, "category": "Ring Terminals" },
+    { "rank": 8903, "category": "Automotive Replacement Parts" }
+  ],
+  "category_path": [
+    "Automotive", "Replacement Parts", "Electrical", "Terminals & Connectors", "Ring Terminals"
+  ],
+  "pack_quantity": 220,
+  "material": "Tinned Copper",
+  "size": "",
+  "color": "",
+  "item_weight": "2.3 pounds",
+  "dimensions": "12 x 9 x 3 inches",
+  "model_number": "HS-220R-HT",
+  "country_of_origin": "China",
+  "availability": "In Stock",
+  "coupon": "",
+  "answered_questions": 42,
+  "review_lite": {
+    "customers_say": "Customers like the quality, heat shrink performance, and organized case. They appreciate the solid crimp connection and clear labeling...",
+    "review_keywords": [
+      "quality", "heat shrink", "easy to use", "sturdy", "well organized",
+      "crimp well", "value", "adhesion", "fit", "appearance"
+    ],
+    "rating_distribution": {
+      "5": 78,
+      "4": 12,
+      "3": 5,
+      "2": 2,
+      "1": 3
+    },
+    "top_reviews": [
+      {
+        "rating": 5,
+        "title": "Great kit, very well organized",
+        "body": "This kit has everything you need. The heat shrink works perfectly and the case keeps everything organized. Highly recommend for any DIY automotive work.",
+        "author": "JohnD",
+        "date": "July 15, 2026",
+        "is_verified_purchase": true,
+        "helpful_count": 24
+      },
+      {
+        "rating": 5,
+        "title": "Professional grade connectors",
+        "body": "Used these for a complete rewire of my boat trailer. Every single connector crimped perfectly and the heat shrink sealed tight...",
+        "author": "BoatGuy22",
+        "date": "June 28, 2026",
+        "is_verified_purchase": true,
+        "helpful_count": 18
+      }
+    ],
+    "critical_reviews": [
+      {
+        "rating": 1,
+        "title": "Heat shrink doesn't shrink enough",
+        "body": "Followed the instructions but the heat shrink tubing didn't fully seal around 22AWG wire. Had to use additional heat shrink on top.",
+        "date": "May 10, 2026"
+      }
+    ],
+    "qa": [
+      {
+        "question": "Will these work with 16 gauge wire?",
+        "answer": "Yes, the kit includes terminals for 22-10 AWG wire. 16 gauge is within this range.",
+        "votes": 15
+      },
+      {
+        "question": "Are the ring terminals pure copper or copper coated?",
+        "answer": "The seller states these are 99.9% pure tinned copper, not copper coated aluminum.",
+        "votes": 12
+      }
+    ]
+  }
+}

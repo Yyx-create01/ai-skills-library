@@ -1,0 +1,150 @@
+{
+  "title_keywords": [
+    {
+      "keyword": "Nylon Spade Connectors",
+      "intent_level": "highest",
+      "search_volume": "high",
+      "assigned_module": "title"
+    },
+    {
+      "keyword": "UL Listed",
+      "intent_level": "highest",
+      "search_volume": "medium",
+      "assigned_module": "title"
+    },
+    {
+      "keyword": "Tinned Copper",
+      "intent_level": "highest",
+      "search_volume": "low",
+      "assigned_module": "title"
+    }
+  ],
+  "highlights_keywords": [
+    {
+      "keyword": "22-10 AWG",
+      "intent_level": "attribute_long_tail",
+      "search_volume": "high",
+      "assigned_module": "item_highlights"
+    },
+    {
+      "keyword": "Male and Female",
+      "intent_level": "attribute_long_tail",
+      "search_volume": "high",
+      "assigned_module": "item_highlights"
+    },
+    {
+      "keyword": "Quick Disconnect",
+      "intent_level": "attribute_long_tail",
+      "search_volume": "high",
+      "assigned_module": "item_highlights"
+    }
+  ],
+  "bullet_keywords": [
+    {
+      "keyword": "automotive wiring connectors",
+      "intent_level": "scene_detail",
+      "search_volume": "medium",
+      "assigned_module": "bullet_3"
+    },
+    {
+      "keyword": "marine electrical terminals",
+      "intent_level": "scene_detail",
+      "search_volume": "low",
+      "assigned_module": "bullet_3"
+    },
+    {
+      "keyword": "car audio spade connectors",
+      "intent_level": "scene_detail",
+      "search_volume": "low",
+      "assigned_module": "bullet_3"
+    }
+  ],
+  "backend_keywords": [
+    {
+      "keyword": "spade terminal",
+      "intent_level": "synonym_backfill",
+      "search_volume": "high",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "wire connector",
+      "intent_level": "synonym_backfill",
+      "search_volume": "high",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "quick disconnect",
+      "intent_level": "synonym_backfill",
+      "search_volume": "high",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "insulated crimp",
+      "intent_level": "synonym_backfill",
+      "search_volume": "medium",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "fork terminal",
+      "intent_level": "synonym_backfill",
+      "search_volume": "medium",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "electrical automotive",
+      "intent_level": "synonym_backfill",
+      "search_volume": "medium",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "speaker wiring",
+      "intent_level": "synonym_backfill",
+      "search_volume": "low",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "tinned copper kit",
+      "intent_level": "synonym_backfill",
+      "search_volume": "low",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "wire terminals",
+      "intent_level": "synonym_backfill",
+      "search_volume": "medium",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "crimp connectors",
+      "intent_level": "synonym_backfill",
+      "search_volume": "high",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "quick connect",
+      "intent_level": "synonym_backfill",
+      "search_volume": "medium",
+      "assigned_module": "backend_search_terms"
+    },
+    {
+      "keyword": "terminales electricos",
+      "intent_level": "synonym_backfill",
+      "search_volume": "low",
+      "assigned_module": "backend_search_terms"
+    }
+  ],
+  "forbidden_pool_keywords": [
+    "TICONN",
+    "Twidec",
+    "AIRIC",
+    "3M",
+    "Sta-Kon",
+    "Klein",
+    "heat shrink",
+    "waterproof",
+    "flag terminal",
+    "cheapest",
+    "best spade",
+    "guaranteed"
+  ]
+}

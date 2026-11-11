@@ -1,0 +1,56 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-06-25",
+    "variant_type": "low_price_entry_skus",
+    "parent_asin": "B08BZ972B5",
+    "parent_product": "haisstronica Nylon Spade Connectors Kit",
+    "review_signal_strength": "medium",
+    "key_review_insight": "Multiple reviews: 'yellow connectors use same metal thickness as red/blue', '18-22AWG inner diameter too large for 20AWG', 'just need one size, don't want to buy a full kit'. Single-gauge kits solve the metal thickness mismatch AND capture low-budget entry buyers.",
+    "strategy_note": "Three standalone SKUs at low price points. Serve dual purpose: (1) fix the 12-10 AWG metal thickness complaint by using thicker copper on yellow kits, (2) capture Add-on Item traffic from budget-conscious buyers who only need one gauge. All three cross-link to the full kit."
+  },
+  "variants": {
+    "v5a_red_kit": {
+      "product_name": "haisstronica 22-18 AWG Spade Connectors, Red, 100 PCS",
+      "awg": "22-18 AWG",
+      "color": "Red",
+      "contents": "100 pcs (50 male + 50 female)",
+      "metal_thickness": "0.4mm Tinned Copper",
+      "insulation": "Nylon Insulated",
+      "packaging": "Resealable zip bag",
+      "price": "$5.99",
+      "target_use": "Car stereo, trailer lights, signal wires, small electronics, hobby projects",
+      "search_terms": "22-18 awg spade connectors, red wire connectors, small crimp terminals, car stereo wiring connectors, 18 gauge quick disconnect"
+    },
+    "v5b_blue_kit": {
+      "product_name": "haisstronica 16-14 AWG Spade Connectors, Blue, 100 PCS",
+      "awg": "16-14 AWG",
+      "color": "Blue",
+      "contents": "100 pcs (50 male + 50 female)",
+      "metal_thickness": "0.5mm Tinned Copper",
+      "insulation": "Nylon Insulated",
+      "packaging": "Resealable zip bag",
+      "price": "$5.99",
+      "target_use": "General automotive, boat wiring, solar panels, accessory circuits, power windows",
+      "search_terms": "16-14 awg spade connectors, blue wire terminals, automotive crimp connectors, 14 gauge quick disconnect, boat wiring terminals"
+    },
+    "v5c_yellow_kit": {
+      "product_name": "haisstronica 12-10 AWG Heavy-Duty Spade Connectors, Yellow, 50 PCS",
+      "awg": "12-10 AWG",
+      "color": "Yellow",
+      "contents": "50 pcs (25 male + 25 female)",
+      "metal_thickness": "0.8mm Heavy-Gauge Tinned Copper — 2× thicker than standard",
+      "insulation": "PA66 Flame-Retardant Nylon (thick-wall, V-0 rated)",
+      "packaging": "Resealable zip bag",
+      "price": "$7.99",
+      "target_use": "Battery connections, high-current circuits, starter wiring, winch electrical, heavy gauge solar",
+      "search_terms": "12-10 awg spade connectors, heavy duty wire terminals, yellow crimp connectors, battery terminal connectors, 10 gauge quick disconnect, high current spade terminals",
+      "differentiation_note": "THIS is the SKU that directly addresses the #1 material complaint: 'yellow connectors should use thicker metal'. The 0.8mm copper + V-0 nylon differentiates from economy yellow terminals. Price is 33% higher than red/blue but justified by heavier materials."
+    }
+  },
+  "cross_sell_strategy": {
+    "on_each_single_gauge_listing": "Bullet 5: 'ONLY NEED ONE SIZE? This single-gauge pack gives you exactly the connectors you need without paying for sizes you won't use. Need all three? → haisstronica Nylon Spade Connectors Kit (120/220/420/650 PCS)'",
+    "amazon_advertising": "Bid on long-tail single-gauge terms: 'red spade connectors', 'blue crimp terminals', 'yellow 12 awg connectors', '22 awg wire terminals', '10 gauge spade connectors'",
+    "add_on_item_strategy": "Price all three below $10 to qualify as Add-on Items — captures impulse buyers who need just one size for a specific project"
+  }
+}

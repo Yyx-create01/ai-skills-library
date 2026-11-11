@@ -1,0 +1,54 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-06-25",
+    "variant_type": "ratio_optimization + refill_skus",
+    "parent_asin": "B08BZ972B5",
+    "parent_product": "haisstronica Nylon Spade Connectors Kit",
+    "review_signal_strength": "medium",
+    "key_review_insight": "Phase 1 analysis: '多数kit公母均衡，但Review抱怨母头不够用' — female connectors are consumed faster in automotive/marine applications where one male terminal feeds multiple female branches",
+    "strategy_note": "These are NOT new product lines. V4-A is a new variant value on the existing parent ASIN. V4-B/C are low-price refill SKUs that drive repeat purchases and capture 'I just need more female connectors' search traffic."
+  },
+  "variants": {
+    "v4a_female_majority_kit": {
+      "type": "new_variant_value",
+      "add_to_parent_asin": "B08BZ972B5",
+      "product_name": "haisstronica Nylon Spade Connectors Kit — Female Majority",
+      "variation_theme": "quantity",
+      "variant_values": ["150", "300"],
+      "gender_ratio": "70% Female / 30% Male",
+      "shared_specs": "Same as parent: 22-10 AWG, Tinned Copper, Nylon Insulated, UL Listed, Color-Coded, Compartmented Case",
+      "price_band": "$8.99-14.99",
+      "listing_strategy": "Same parent listing — only image_1 and bullet_4 differ. All other modules shared.",
+      "bullet_4_override": "Female-majority kit with 70% female and 30% male spade connectors in 3 sizes — ideal for automotive and marine wiring where female terminals get used faster. Packed in a compartmented storage case.",
+      "search_term_additions": "female connector kit, female spade terminals bulk, extra female wire connectors"
+    },
+    "v4b_female_only_refill": {
+      "type": "standalone_sku",
+      "product_name": "haisstronica Female Spade Connectors Refill Pack",
+      "variation_theme": "single",
+      "contents": "100 female spade connectors only (no male, no case)",
+      "awg_range": "22-10 AWG (red/blue/yellow mixed per standard distribution: 40/35/25)",
+      "packaging": "Resealable zip bag",
+      "price": "$5.99",
+      "listing_strategy": "Low-price add-on item. Title: 'haisstronica 100PCS Female Spade Connectors, 22-10 AWG, Nylon Insulated, Red Blue Yellow'",
+      "search_terms": "female spade connectors, female quick disconnect terminals, female crimp connectors 22-10, replacement wire connectors"
+    },
+    "v4c_male_only_refill": {
+      "type": "standalone_sku",
+      "product_name": "haisstronica Male Spade Connectors Refill Pack",
+      "variation_theme": "single",
+      "contents": "100 male spade connectors only (no female, no case)",
+      "awg_range": "22-10 AWG (red/blue/yellow mixed: 40/35/25)",
+      "packaging": "Resealable zip bag",
+      "price": "$5.99",
+      "listing_strategy": "Low-price add-on item. Title: 'haisstronica 100PCS Male Spade Connectors, 22-10 AWG, Nylon Insulated, Red Blue Yellow'",
+      "search_terms": "male spade connectors, male quick disconnect terminals, male crimp connectors 22-10, male spade terminals bulk"
+    }
+  },
+  "cross_sell_strategy": {
+    "on_parent_listing": "A+ Module 3 adds: 'Need refills? → Female-Only Refill Pack / Male-Only Refill Pack / Female-Majority Kit'",
+    "on_refill_listings": "A+ Module 1 adds: 'This is a refill pack. Need a full kit with case? → haisstronica Nylon Spade Connectors Kit'",
+    "amazon_advertising": "Target 'female spade connectors' and 'male spade terminals' search terms — capture refill demand from competitors' buyers who ran out of one gender"
+  }
+}

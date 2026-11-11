@@ -1,0 +1,43 @@
+{
+  "keyword": "heat shrink ring terminals",
+  "marketplace": "amazon.com",
+  "captured_at": "2026-06-16T10:30:00Z",
+  "items": [
+    {
+      "rank": 1,
+      "asin": "B0D41FPLY2",
+      "title": "Haisstronica 220PCS Heat Shrink Ring Terminals, 22-10 AWG...",
+      "price": "24.99",
+      "original_price": "29.99",
+      "rating": 4.7,
+      "review_count": 3742,
+      "is_sponsored": false,
+      "image_url": "https://m.media-amazon.com/images/I/71xxx._AC_SL1500_.jpg",
+      "product_url": "https://www.amazon.com/dp/B0D41FPLY2",
+      "coupon": "",
+      "is_prime": true,
+      "is_best_seller": false,
+      "is_amazon_choice": true,
+      "category_hint": "Ring Terminals",
+      "delivery_info": "FREE delivery Thu, Jul 31"
+    },
+    {
+      "rank": 2,
+      "asin": "B0C7P8TXYZ",
+      "title": "TICONN 250PCS Heat Shrink Ring Connectors Kit, 22-10 AWG...",
+      "price": "19.99",
+      "original_price": "",
+      "rating": 4.5,
+      "review_count": 12800,
+      "is_sponsored": false,
+      "image_url": "https://m.media-amazon.com/images/I/81yyy._AC_SL1500_.jpg",
+      "product_url": "https://www.amazon.com/dp/B0C7P8TXYZ",
+      "coupon": "5% off",
+      "is_prime": true,
+      "is_best_seller": true,
+      "is_amazon_choice": false,
+      "category_hint": "Ring Terminals",
+      "delivery_info": "FREE delivery Thu, Jul 31"
+    }
+  ]
+}

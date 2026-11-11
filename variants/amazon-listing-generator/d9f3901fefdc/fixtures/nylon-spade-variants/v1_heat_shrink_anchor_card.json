@@ -1,0 +1,178 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-06-25",
+    "variant_type": "new_product_line",
+    "parent_asin": "B08BZ972B5",
+    "parent_product": "haisstronica Nylon Spade Connectors Kit",
+    "review_signal_strength": "high",
+    "key_review_insight": "11+ competitor reviews complain 'not heat shrink', 15+ own reviews mention heat shrink expectations — clear unmet demand"
+  },
+  "anchor_card": {
+    "product_identity": {
+      "product_name": "haisstronica Heat Shrink Spade Connectors Kit",
+      "variant_form": "Compartmented plastic storage case with labeled dividers, heat shrink connectors",
+      "category_path": [
+        "Industrial & Scientific",
+        "Electrical Equipment",
+        "Heat Shrink Terminals"
+      ],
+      "cluster_id": "heat-shrink-spade",
+      "variation_structure": {
+        "mode": "multi",
+        "axis": "quantity",
+        "values": ["120", "220", "420"]
+      }
+    },
+    "confirmed_hard_specs": [
+      {
+        "param_name": "Contact Material",
+        "param_value": "Tinned Copper",
+        "source": ["supplier"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "AWG Range",
+        "param_value": "22-10 AWG",
+        "source": ["supplier", "competitor_product_details"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "UL Listed",
+        "param_value": "UL Listed",
+        "source": ["user", "UL_certificate"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Insulation Material",
+        "param_value": "Polyolefin Heat Shrink Tubing (3:1 ratio)",
+        "source": ["supplier"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Waterproof Rating",
+        "param_value": "IP67 (after heat shrink)",
+        "source": ["supplier"],
+        "confidence": "medium",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Temperature Range",
+        "param_value": "-55°C to 125°C (-67°F to 257°F)",
+        "source": ["supplier"],
+        "confidence": "medium",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Connector Gender",
+        "param_value": "Male and Female",
+        "source": ["user"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Connector Type",
+        "param_value": "Spade (铲型)",
+        "source": ["user"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Shrink Ratio",
+        "param_value": "3:1",
+        "source": ["supplier"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Adhesive Lined",
+        "param_value": "Dual-wall adhesive lined",
+        "source": ["supplier"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Color Coding",
+        "param_value": "Red (22-18 AWG) / Blue (16-14 AWG) / Yellow (12-10 AWG)",
+        "source": ["supplier"],
+        "confidence": "high",
+        "participate_in_competitor_matching": false
+      },
+      {
+        "param_name": "Storage",
+        "param_value": "Compartmented plastic storage case",
+        "source": ["user"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      }
+    ],
+    "pending_verification": [
+      {
+        "param_name": "UL Listing scope for heat shrink variant",
+        "evidence_gap": "Need to confirm UL listing covers heat shrink version, not just nylon",
+        "suggestion": "Check with UL file number or supplier certification"
+      },
+      {
+        "param_name": "Adhesive melting point",
+        "evidence_gap": "Need exact temperature at which inner adhesive activates",
+        "suggestion": "Request material datasheet from tubing supplier"
+      },
+      {
+        "param_name": "Salt spray test hours",
+        "evidence_gap": "Can claim corrosion resistance but no quantified salt spray data yet",
+        "suggestion": "Consider ASTM B117 testing for marketing advantage"
+      }
+    ],
+    "differentiation": {
+      "core_selling_point": "Heat-shrink seal = permanent waterproof connection in one step",
+      "supporting_points": [
+        "3:1 shrink ratio ensures tight seal on irregular wire shapes",
+        "Dual-wall adhesive lining flows into wire strands for 360° protection",
+        "UL Listed + IP67 rated — meets professional marine & automotive standards",
+        "Compartmented case keeps sizes organized (not a jumbled bag like most heat shrink kits)"
+      ],
+      "differentiation_strategy": "dimension_reframe",
+      "differentiation_internal": "将品类从「尼龙绝缘连接器」重构为「热缩密封连接器」——用防水/防潮/防腐蚀替代现款的「防短路」定位，锁定需要户外/发动机舱/船舶永久连接的买家",
+      "differentiation_external_safe": "Designed for permanent, weather-tight connections — heat shrink tubing seals out moisture, salt, and vibration in automotive, marine, and outdoor electrical projects",
+      "vs_competitor_positioning": "Most heat shrink connector kits ship in plastic bags — haisstronica includes a compartmented storage case. UL Listed certification is rare in this segment.",
+      "blank_axis": "compartmented_case + UL Listed + 3:1 ratio — three differentiators no single competitor combines"
+    },
+    "target_user": {
+      "primary_audience": "DIY auto enthusiasts, marine electricians, outdoor equipment maintainers",
+      "primary_scenario": "Automotive engine bay wiring, boat/trailer electrical, outdoor solar/lighting, RV/camper electrical",
+      "secondary_scenario": "Home appliance repair in damp areas, garage/shop wiring, off-road vehicle electrical",
+      "purchase_motivation": "Permanent, weatherproof connection that won't corrode or fail in harsh environments",
+      "excluded_scenarios": [
+        "Frequent disconnect/reconnect applications",
+        "Underwater or direct burial use",
+        "High-voltage (>600V) industrial applications",
+        "Non-heat-gun users (requires heat source)"
+      ]
+    },
+    "competition_boundary": {
+      "direct_competitor_rules": "Same category: Heat shrink spade terminals, 22-10 AWG, male+female kit, $10-30 price band",
+      "weak_competitor_rules": "Nylon spade connectors (different insulation type), single-gender bulk packs, flag/90° terminals",
+      "excluded_product_types": "Nylon-only connectors, non-spade terminals (ring/butt/bullet), non-insulated terminals, wire nuts, solder connectors",
+      "price_positioning": "$12.99-22.99 — premium over nylon, competitive within heat shrink segment",
+      "key_competitors": ["TICONN Heat Shrink", "haisstronica Heat Shrink (existing line)", "Wirefy", "Kuject"]
+    },
+    "opportunity_gaps": [
+      {
+        "gap": "No competitor combines heat shrink + compartmented case + UL Listed",
+        "action": "Make this the hero message on image_2 and all A+ modules"
+      },
+      {
+        "gap": "Most heat shrink kits don't explain the 'before vs after' visual",
+        "action": "Dedicate image_4 to a cutaway showing adhesive flow into wire strands"
+      },
+      {
+        "gap": "Buyers don't know which AWG = which color in heat shrink",
+        "action": "Include a printed color-code reference card inside the case"
+      }
+    ]
+  }
+}

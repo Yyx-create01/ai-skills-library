@@ -1,0 +1,40 @@
+{
+  "meta": {
+    "version": "v2",
+    "base_contract_id": "stage3_contract_v1",
+    "delta_source": "review_deep_csv",
+    "generated_at": "2026-06-18T07:30:00Z",
+    "review_scope": { "p0_asin_count": 1, "total_reviews": 367, "english_reviews_used": 367, "recent_12m_reviews": 136 },
+    "confidence": "high"
+  },
+  "signal_summary": {
+    "upgraded_decision_factors": [
+      { "factor": "material_quality", "old_importance": "medium", "new_importance": "high", "reason": "57% crimp failure complaints in TICONN 1-2★ reviews — buyers blame thin Brass for unreliable connections" },
+      { "factor": "corrosion_resistance", "old_importance": "medium", "new_importance": "high", "reason": "Multiple reviews mention rust/corrosion concerns with Brass terminals" }
+    ],
+    "new_purchase_triggers": ["Tinned Copper (not Brass)", "UL Listed safety certification"],
+    "new_purchase_blockers": ["Will the crimp hold or wire pull out?", "Is this Brass or Copper?"],
+    "new_misuse_risks": ["Buyer assumes heat shrink — applies heat gun, leaves bad review"],
+    "buyer_language_terms": ["crimp connectors", "wire terminals", "quick connect"],
+    "risk_flags": ["TICNON 1★ safety reviews mention fire/overheating — amplifies haisstronica UL Listing value"]
+  },
+  "routing_table_updates": [
+    { "op": "add", "info_unit_id": "buyer_lang_crimp_connectors", "pool_target": "keyword_pool", "content": "crimp connectors", "type": "search_synonym", "type_tags": ["search_synonym"], "allowed_modules": ["backend_search_terms"], "priority": 6, "source_summary": { "review_count": 107, "asin_coverage": "1/1", "rating_distribution": "all ratings", "recency": "last 12 months" }, "confidence": "high" },
+    { "op": "add", "info_unit_id": "buyer_lang_wire_terminals", "pool_target": "keyword_pool", "content": "wire terminals", "type": "search_synonym", "type_tags": ["search_synonym"], "allowed_modules": ["backend_search_terms"], "priority": 5, "source_summary": { "review_count": 19, "asin_coverage": "1/1", "rating_distribution": "all ratings", "recency": "last 12 months" }, "confidence": "high" },
+    { "op": "add", "info_unit_id": "misuse_not_heat_shrink", "pool_target": "verified_pool", "content": "Not heat shrink compatible", "type": "usage_boundary", "type_tags": ["usage_boundary"], "allowed_modules": ["bullet_5", "product_description"], "forbidden_modules": ["title", "item_highlights", "bullet_1", "bullet_2", "bullet_3", "bullet_4", "image_1", "image_2"], "priority": 8, "confidence": "high" }
+  ],
+  "module_contract_patches": [
+    { "op": "append", "path": "bullet_2.required_info_units", "value": ["spec_contact_material"], "reason": "Review Deep: 57% crimp failure complaints — Tinned Copper material advantage must be explicit" },
+    { "op": "append", "path": "bullet_5.required_info_units", "value": ["misuse_not_heat_shrink"], "reason": "TICONN reviews: 4% of all negatives mention heat shrink confusion" }
+  ],
+  "pending_pool_updates": [
+    { "info_unit_id": "pending_temperature_rating", "old_status": "pending", "new_status": "still_pending", "reason": "Review Deep cannot verify objective temperature rating" }
+  ],
+  "forbidden_pool_updates": [],
+  "affected_modules": [
+    { "module": "bullet_2", "priority": "high", "change_type": "buyer_language_update", "reason": "Tinned Copper material advantage backed by 57% competitor complaint rate" },
+    { "module": "bullet_5", "priority": "high", "change_type": "misuse_risk", "reason": "Heat shrink confusion confirmed in competitor reviews" },
+    { "module": "backend_search_terms", "priority": "medium", "change_type": "search_synonym", "reason": "Buyer language terms added from Review Deep" }
+  ],
+  "validation_requirements": ["affected_module_self_check", "semantic_duplicate_check", "forbidden_pool_scan", "anti_positioning_scan", "claim_traceability_check", "required_info_coverage_check"]
+}

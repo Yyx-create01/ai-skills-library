@@ -1,0 +1,58 @@
+{
+  "p0_positioning_map": {
+    "B08BZ972B5 (TICONN)": "Brass contacts, no certification, plastic bag, #1 BSR with 11k reviews — 'cheap but popular'",
+    "B09QWZ2V2G (Twidec)": "Untinned copper, no certification, infographic-heavy images — 'copper but unverified'"
+  },
+  "battlefield_axes": [
+    "Contact material (Brass vs Copper vs Tinned Copper)",
+    "Safety certification (None vs CE/RoHS vs UL Listed)",
+    "Packaging quality (plastic bag vs box vs compartmented case)"
+  ],
+  "gap_axes": [
+    {
+      "axis": "UL Certification visualization — no competitor shows certification mark",
+      "buyer_care": 8,
+      "our_advantage": 10,
+      "competitor_absence": 10,
+      "passed_threshold": true
+    },
+    {
+      "axis": "Copper cross-section material diagram — no competitor visualizes internal structure",
+      "buyer_care": 7,
+      "our_advantage": 8,
+      "competitor_absence": 10,
+      "passed_threshold": true
+    }
+  ],
+  "strategy": "trust_clarity",
+  "internal_statement": "Target buyers who need reliable automotive/marine connections. Use UL Listed certification + Tinned Copper material as dual trust anchors against TICONN's 'Brass with no certification' and Twidec's 'untinned copper with no certification'. Do not compete on price or review count.",
+  "external_safe_statement": "Designed for automotive, marine, and electronics wiring, this UL Listed spade connector kit combines tinned copper contacts with full nylon insulation for reliable crimp connections across 22-10 AWG applications.",
+  "anti_positioning": [
+    {
+      "direction": "Not the cheapest option — quality materials and certification cost more",
+      "reason": "Tinned Copper costs more than Brass. UL testing costs money. This is a feature, not a bug."
+    },
+    {
+      "direction": "Not for heat shrink applications",
+      "reason": "Nylon insulation only. Heat shrink connectors are a different product category."
+    },
+    {
+      "direction": "Not for outdoor direct-burial or permanent submersion",
+      "reason": "Nylon provides excellent protection for enclosed applications but is not waterproof-rated."
+    },
+    {
+      "direction": "Not flag/right-angle spade connectors",
+      "reason": "Straight spade form factor. Flag connectors are for space-constrained installations."
+    },
+    {
+      "direction": "Not industrial-grade or military-grade",
+      "reason": "No MIL-SPEC or industrial certification. Claims must stay within verified specs."
+    }
+  ],
+  "statement_evidence": [
+    "TICONN Tinned Copper is actually Brass per product details",
+    "UL Listed certificate on file",
+    "TICONN 371 reviews analyzed: 51% 1-2★ complaints about crimp failure from thin metal",
+    "Twidec product details show 'Copper' not 'Tinned Copper'"
+  ]
+}

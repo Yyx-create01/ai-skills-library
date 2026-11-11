@@ -1,0 +1,19 @@
+{
+  "name": "listing-generator",
+  "version": "1.0.0",
+  "description": "Contract-Driven Listing Generator — reads Stage 3 Contract, generates complete Amazon Listing Pack. No new info units introduced beyond Contract.",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx ts-node index.ts"
+  },
+  "keywords": ["amazon", "listing", "generation", "contract-driven"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "typescript": "^6.0.3"
+  }
+}

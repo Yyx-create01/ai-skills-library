@@ -1,0 +1,168 @@
+{
+  "product_identity": {
+    "product_name": "haisstronica Nylon Spade Connectors Kit",
+    "variant_form": "Compartmented plastic storage case with labeled dividers",
+    "category_path": ["Industrial & Scientific", "Electrical Equipment", "Spade Terminals"],
+    "cluster_id": "A+E",
+    "variation_structure": {
+      "piece_count": ["120", "220", "420", "650", "1000"]
+    }
+  },
+  "confirmed_hard_specs": [
+    {
+      "param_name": "Contact Material",
+      "param_value": "Tinned Copper",
+      "source": ["user"],
+      "confidence": "high",
+      "participate_in_competitor_matching": true
+    },
+    {
+      "param_name": "AWG Range",
+      "param_value": "22-10 AWG",
+      "source": ["user", "competitor_product_details"],
+      "confidence": "high",
+      "participate_in_competitor_matching": true
+    },
+    {
+      "param_name": "UL Listed",
+      "param_value": "UL Listed",
+      "source": ["user", "UL_certificate"],
+      "confidence": "high",
+      "participate_in_competitor_matching": true
+    },
+    {
+      "param_name": "Insulation Material",
+      "param_value": "Nylon Insulated",
+      "source": ["user"],
+      "confidence": "high",
+      "participate_in_competitor_matching": true
+    },
+    {
+      "param_name": "Heat Resistance",
+      "param_value": "Heat Resistant",
+      "source": ["user"],
+      "confidence": "high",
+      "participate_in_competitor_matching": true
+    },
+    {
+      "param_name": "Wear Resistance",
+      "param_value": "Wear Resistant",
+      "source": ["user"],
+      "confidence": "medium",
+      "participate_in_competitor_matching": false
+    },
+    {
+      "param_name": "Dielectric Strength",
+      "param_value": "High Dielectric Insulation",
+      "source": ["user"],
+      "confidence": "medium",
+      "participate_in_competitor_matching": false
+    },
+    {
+      "param_name": "Connector Gender",
+      "param_value": "Male and Female",
+      "source": ["user", "competitor_product_details"],
+      "confidence": "high",
+      "participate_in_competitor_matching": true
+    },
+    {
+      "param_name": "Connector Type",
+      "param_value": "Quick Disconnect Crimp",
+      "source": ["user", "competitor_product_details"],
+      "confidence": "high",
+      "participate_in_competitor_matching": false
+    },
+    {
+      "param_name": "Color Coding",
+      "param_value": "Red, Blue, Yellow",
+      "source": ["competitor_product_details"],
+      "confidence": "high",
+      "participate_in_competitor_matching": true
+    },
+    {
+      "param_name": "Stud Size Range",
+      "param_value": "2.8mm, 4.8mm, 6.3mm",
+      "source": ["competitor_product_details"],
+      "confidence": "high",
+      "participate_in_competitor_matching": false
+    },
+    {
+      "param_name": "Packaging",
+      "param_value": "Compartmented Storage Case",
+      "source": ["user"],
+      "confidence": "high",
+      "participate_in_competitor_matching": true
+    },
+    {
+      "param_name": "Maximum Voltage",
+      "param_value": "300V",
+      "source": ["competitor_product_details"],
+      "confidence": "medium",
+      "participate_in_competitor_matching": false
+    }
+  ],
+  "pending_verification": [
+    {
+      "param_name": "Maximum Voltage Exact",
+      "param_value": "300V",
+      "ai_inferred_value": "300V (TICONN has 400V — verify ours)",
+      "inference_basis": "Competitor product details show 300-400V range for nylon spade connectors",
+      "requires_user_confirmation": true
+    },
+    {
+      "param_name": "Temperature Rating",
+      "param_value": "Unknown",
+      "ai_inferred_value": "-40°C to 105°C (category baseline)",
+      "inference_basis": "Competitor listings all show similar temperature ranges",
+      "requires_user_confirmation": true
+    }
+  ],
+  "differentiation": {
+    "core_selling_point": "UL Listed + Tinned Copper (vs competitor Brass)",
+    "supporting_points": [
+      "Heat-resistant nylon insulation",
+      "Organized compartmented storage case",
+      "Full AWG 22-10 coverage",
+      "5 kit sizes from 120 to 1000 pcs"
+    ],
+    "diff_axis_position": "material_quality + certification",
+    "vs_competitor_statement": "TICONN uses Brass with no UL certification. haisstronica uses Tinned Copper with UL Listed — better conductivity, corrosion resistance, and independently tested safety."
+  },
+  "target_user_scenario": {
+    "user_profile": "DIY electrical repair enthusiasts, car audio installers, marine electricians, professional workshop technicians",
+    "primary_scenario": "Automotive wiring harness repair and modification",
+    "secondary_scenarios": [
+      "Marine electronics installation",
+      "Car audio and speaker wiring",
+      "Trailer light and brake controller wiring",
+      "General workshop electrical projects"
+    ],
+    "purchase_motivation": "One-stop kit with all needed spade connector sizes in an organized case — reliable crimp connections without soldering",
+    "excluded_scenarios": [
+      "Outdoor direct-burial or exposed installations",
+      "Permanent underwater/submersion applications",
+      "Heat shrink sealed connector applications",
+      "Flag/right-angle space-constrained installations"
+    ]
+  },
+  "competition_boundary": {
+    "direct_competitor_rules": "Nylon spade connector kit, male+female, AWG 22-10 coverage, piece count 50-1000, price $5-$50",
+    "weak_competitor_rules": "Single-AWG female-only spade connectors, non-nylon insulation, heat shrink variants",
+    "excluded_product_types": [
+      "Flag spade connectors (90° right angle)",
+      "Heat shrink spade connectors",
+      "Fork terminals",
+      "Ring terminals",
+      "Butt connectors",
+      "Crimping tools (without connectors)"
+    ],
+    "price_band": "$9.99 - $46.99",
+    "brand_tone": "Professional, trustworthy, quality-first. Not budget/cheap. Technical but approachable."
+  },
+  "brand_perspective": {
+    "brand_story_angle": "Engineering-driven connector manufacturer focused on material quality and safety certification",
+    "tone_constraints": ["clear", "factual", "non-promotional", "technical but accessible"],
+    "banned_words": ["cheap", "budget", "bargain", "lowest price", "discount"],
+    "visual_content_style": "haisstronica green primary color, clean product photography, technical diagrams"
+  }
+}

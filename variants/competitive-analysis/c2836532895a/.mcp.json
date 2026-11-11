@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seller-sprite": {
+      "type": "url",
+      "url": "https://mcp.sellersprite.com/mcp?secret-key=06594abb126c497aa42ccb9286ec6b66"
+    }
+  }
+}

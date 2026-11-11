@@ -1,0 +1,19 @@
+{
+  "name": "contract-generator",
+  "version": "1.0.0",
+  "description": "Stage 3 Generation Contract Builder — converts Phase 2 analysis outputs into structured Contract JSON",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx ts-node index.ts"
+  },
+  "keywords": ["amazon", "listing", "contract", "generation"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "typescript": "^6.0.3"
+  }
+}

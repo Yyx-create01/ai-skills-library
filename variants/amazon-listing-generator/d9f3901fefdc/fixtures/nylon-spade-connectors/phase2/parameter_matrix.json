@@ -1,0 +1,143 @@
+{
+  "main_matrix": [
+    {
+      "param_name": "Contact Material",
+      "our_value": "Tinned Copper",
+      "p0_values": {
+        "B08BZ972B5": "Brass",
+        "B09QWZ2V2G": "Copper (untinned)"
+      },
+      "direction_rule": "higher_better",
+      "result": "advantage",
+      "buyer_importance": "high",
+      "comprehensive_rating": "core_selling_point"
+    },
+    {
+      "param_name": "UL Certification",
+      "our_value": "UL Listed",
+      "p0_values": {
+        "B08BZ972B5": "None",
+        "B09QWZ2V2G": "None"
+      },
+      "direction_rule": "match_better",
+      "result": "advantage",
+      "buyer_importance": "high",
+      "comprehensive_rating": "core_selling_point"
+    },
+    {
+      "param_name": "AWG Range",
+      "our_value": "22-10 AWG",
+      "p0_values": {
+        "B08BZ972B5": "22-10 AWG",
+        "B09QWZ2V2G": "22-10 AWG"
+      },
+      "direction_rule": "range_better",
+      "result": "parity",
+      "buyer_importance": "high",
+      "comprehensive_rating": "category_must_answer"
+    },
+    {
+      "param_name": "Insulation Type",
+      "our_value": "Nylon — heat resistant, wear resistant, high dielectric",
+      "p0_values": {
+        "B08BZ972B5": "Nylon",
+        "B09QWZ2V2G": "Nylon"
+      },
+      "direction_rule": "match_better",
+      "result": "parity",
+      "buyer_importance": "high",
+      "comprehensive_rating": "category_must_answer"
+    },
+    {
+      "param_name": "Packaging",
+      "our_value": "Compartmented plastic storage case",
+      "p0_values": {
+        "B08BZ972B5": "Plastic bag / pill-style case (fragile)",
+        "B09QWZ2V2G": "Plastic box"
+      },
+      "direction_rule": "positional",
+      "result": "advantage",
+      "buyer_importance": "medium",
+      "comprehensive_rating": "supporting_point"
+    },
+    {
+      "param_name": "Kit Size Range",
+      "our_value": "120 / 220 / 420 / 650 / 1000 pcs",
+      "p0_values": {
+        "B08BZ972B5": "100 / 200 / 400 pcs",
+        "B09QWZ2V2G": "100 pcs only"
+      },
+      "direction_rule": "more_options_better",
+      "result": "advantage",
+      "buyer_importance": "medium",
+      "comprehensive_rating": "supporting_point"
+    },
+    {
+      "param_name": "Price (per unit at mid-range)",
+      "our_value": "$0.062/pc (420pcs @ $25.99)",
+      "p0_values": {
+        "B08BZ972B5": "$0.062/pc (400pcs @ $24.99)",
+        "B09QWZ2V2G": "$0.08/pc (100pcs @ $7.99)"
+      },
+      "direction_rule": "lower_better",
+      "result": "parity",
+      "buyer_importance": "high",
+      "comprehensive_rating": "strategic_weakness"
+    },
+    {
+      "param_name": "Review Count",
+      "our_value": "50 (420pcs variant)",
+      "p0_values": {
+        "B08BZ972B5": "11,175",
+        "B09QWZ2V2G": "1,000"
+      },
+      "direction_rule": "higher_better",
+      "result": "disadvantage",
+      "buyer_importance": "medium",
+      "comprehensive_rating": "strategic_weakness"
+    },
+    {
+      "param_name": "Maximum Voltage",
+      "our_value": "300V",
+      "p0_values": {
+        "B08BZ972B5": "400V",
+        "B09QWZ2V2G": "Unknown"
+      },
+      "direction_rule": "higher_better",
+      "result": "disadvantage",
+      "buyer_importance": "low",
+      "comprehensive_rating": "ignorable"
+    }
+  ],
+  "reference_matrix": [
+    {
+      "param_name": "Connector Gender",
+      "our_value": "Male and Female",
+      "p0_values": { "B08BZ972B5": "Male+Female", "B09QWZ2V2G": "Male+Female" },
+      "direction_rule": "match_better",
+      "result": "parity",
+      "buyer_importance": "high",
+      "comprehensive_rating": "category_must_answer"
+    },
+    {
+      "param_name": "Stud Size Compatibility",
+      "our_value": "2.8mm / 4.8mm / 6.3mm",
+      "p0_values": { "B08BZ972B5": "2.8/4.8/6.3mm", "B09QWZ2V2G": "2.8/4.8/6.3mm" },
+      "direction_rule": "range_better",
+      "result": "parity",
+      "buyer_importance": "medium",
+      "comprehensive_rating": "supporting_point"
+    }
+  ],
+  "risk_matrix": [
+    {
+      "param_name": "Case Durability",
+      "our_value": "Unknown — not tested",
+      "p0_values": { "B08BZ972B5": "Case cracks during shipping (5 reviews mention)" },
+      "direction_rule": "higher_better",
+      "result": "unconfirmed",
+      "buyer_importance": "medium",
+      "comprehensive_rating": "pending_verification"
+    }
+  ]
+}

@@ -1,0 +1,216 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://listing-generator/phase2-output-builder/schemas/phase2Output.schema.json",
+  "title": "Phase 2 Analysis Output",
+  "description": "The single machine-readable output of Phase 2 AI analysis. This is the analysis result — NOT the Stage 3 Contract. The Contract Generator reads this file and compiles it into stage3_contract.json.",
+  "type": "object",
+  "required": [
+    "_meta",
+    "anchor_card",
+    "competitor_grading",
+    "parameter_matrix",
+    "selling_point_ranking",
+    "differentiation_statement",
+    "buyer_decision_path",
+    "keyword_layering",
+    "info_router",
+    "compliance_rules"
+  ],
+  "properties": {
+    "_meta": {
+      "type": "object",
+      "required": ["version", "generated_at", "keyword", "marketplace", "brand"],
+      "properties": {
+        "version": { "type": "string", "const": "1.0.0" },
+        "generated_at": { "type": "string", "format": "date-time" },
+        "keyword": { "type": "string", "minLength": 1 },
+        "marketplace": { "type": "string", "default": "amazon.com" },
+        "brand": { "type": "string", "minLength": 1 },
+        "phase1_build_id": { "type": "string" },
+        "analysis_engine": { "type": "string", "default": "claude" },
+        "data_sources": {
+          "type": "object",
+          "properties": {
+            "scrape_file": { "type": "string" },
+            "review_csv": { "type": "string" },
+            "search_results_count": { "type": "integer" },
+            "detail_pages_count": { "type": "integer" },
+            "review_count": { "type": "integer" }
+          }
+        }
+      }
+    },
+    "anchor_card": {
+      "type": "object",
+      "required": ["product_identity", "confirmed_hard_specs", "differentiation", "target_user_scenario"],
+      "properties": {
+        "product_identity": {
+          "type": "object",
+          "required": ["product_name", "variant_form", "category_path", "cluster_id"],
+          "properties": {
+            "product_name": { "type": "string" },
+            "variant_form": { "type": "string" },
+            "category_path": { "type": "array", "items": { "type": "string" } },
+            "cluster_id": { "type": "string" },
+            "variation_structure": { "type": "object", "additionalProperties": { "type": "array", "items": { "type": "string" } } }
+          }
+        },
+        "confirmed_hard_specs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["param_name", "param_value", "source", "confidence", "participate_in_competitor_matching"],
+            "properties": {
+              "param_name": { "type": "string" },
+              "param_value": { "type": "string" },
+              "source": { "type": "array", "items": { "type": "string" } },
+              "confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+              "participate_in_competitor_matching": { "type": "boolean" }
+            }
+          }
+        },
+        "pending_verification": { "type": "array" },
+        "differentiation": {
+          "type": "object",
+          "required": ["core_selling_point", "supporting_points", "diff_axis_position"],
+          "properties": {
+            "core_selling_point": { "type": "string" },
+            "supporting_points": { "type": "array", "items": { "type": "string" } },
+            "diff_axis_position": { "type": "string" },
+            "vs_competitor_statement": { "type": "string" }
+          }
+        },
+        "target_user_scenario": {
+          "type": "object",
+          "required": ["user_profile", "primary_scenario", "excluded_scenarios"],
+          "properties": {
+            "user_profile": { "type": "string" },
+            "primary_scenario": { "type": "string" },
+            "secondary_scenarios": { "type": "array", "items": { "type": "string" } },
+            "purchase_motivation": { "type": "string" },
+            "excluded_scenarios": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "competition_boundary": { "type": "object" },
+        "brand_perspective": { "type": "object" }
+      }
+    },
+    "competitor_grading": {
+      "type": "object",
+      "required": ["p0_competitors", "p1_competitors", "excluded", "grading_rules_applied"],
+      "properties": {
+        "p0_competitors": { "type": "array" },
+        "p1_competitors": { "type": "array" },
+        "p2_competitors": { "type": "array" },
+        "excluded": { "type": "array" },
+        "grading_rules_applied": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "parameter_matrix": {
+      "type": "object",
+      "required": ["main_matrix"],
+      "properties": {
+        "main_matrix": { "type": "array" },
+        "reference_matrix": { "type": "array" },
+        "risk_matrix": { "type": "array" }
+      }
+    },
+    "selling_point_ranking": {
+      "type": "object",
+      "required": ["ranked_points", "category_must_answers"],
+      "properties": {
+        "ranked_points": { "type": "array" },
+        "category_must_answers": { "type": "array", "items": { "type": "string" } },
+        "strategic_weaknesses": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "differentiation_statement": {
+      "type": "object",
+      "required": ["strategy", "internal_statement", "external_safe_statement", "anti_positioning"],
+      "properties": {
+        "p0_positioning_map": { "type": "object" },
+        "battlefield_axes": { "type": "array", "items": { "type": "string" } },
+        "gap_axes": { "type": "array" },
+        "strategy": { "type": "string", "enum": ["frontal_surpass", "dimension_shift", "scene_exclusivity", "trust_clarity"] },
+        "internal_statement": { "type": "string" },
+        "external_safe_statement": { "type": "string" },
+        "anti_positioning": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["direction", "reason"],
+            "properties": {
+              "direction": { "type": "string" },
+              "reason": { "type": "string" }
+            }
+          }
+        },
+        "statement_evidence": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "buyer_decision_path": {
+      "type": "object",
+      "required": ["purchase_triggers", "purchase_blockers", "trust_signals", "misuse_risks"],
+      "properties": {
+        "decision_stages": { "type": "array" },
+        "purchase_triggers": { "type": "array" },
+        "purchase_blockers": { "type": "array" },
+        "trust_signals": { "type": "array" },
+        "misuse_risks": { "type": "array" },
+        "verification_contact_order": { "type": "array" },
+        "information_gaps": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "keyword_layering": {
+      "type": "object",
+      "required": ["title_keywords", "backend_keywords", "forbidden_pool_keywords"],
+      "properties": {
+        "title_keywords": { "type": "array" },
+        "highlights_keywords": { "type": "array" },
+        "bullet_keywords": { "type": "array" },
+        "backend_keywords": { "type": "array" },
+        "forbidden_pool_keywords": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "info_router": {
+      "type": "object",
+      "required": ["info_units", "title_structure", "highlights_dedup_rules"],
+      "properties": {
+        "info_units": { "type": "array" },
+        "title_structure": {
+          "type": "object",
+          "required": ["required", "optional", "priority_order"],
+          "properties": {
+            "required": { "type": "array", "items": { "type": "string" } },
+            "optional": { "type": "array", "items": { "type": "string" } },
+            "priority_order": { "type": "array", "items": { "type": "string" } },
+            "ad_slot_first_50_chars": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "highlights_dedup_rules": { "type": "array", "items": { "type": "string" } }
+      }
+    },
+    "compliance_rules": {
+      "type": "object",
+      "required": ["marketplace", "rule_baseline_date", "char_limits", "banned_content"],
+      "properties": {
+        "marketplace": { "type": "string" },
+        "rule_baseline_date": { "type": "string" },
+        "char_limits": {
+          "type": "object",
+          "required": ["title", "item_highlights", "bullet_min", "bullet_max", "search_terms_bytes"],
+          "properties": {
+            "title": { "type": "integer", "default": 75 },
+            "item_highlights": { "type": "integer", "default": 125 },
+            "bullet_min": { "type": "integer", "default": 10 },
+            "bullet_max": { "type": "integer", "default": 255 },
+            "search_terms_bytes": { "type": "integer", "default": 250 }
+          }
+        },
+        "banned_content": { "type": "array", "items": { "type": "string" } },
+        "category_specific_bans": { "type": "array", "items": { "type": "string" } },
+        "required_disclaimers": { "type": "array", "items": { "type": "string" } }
+      }
+    }
+  }
+}

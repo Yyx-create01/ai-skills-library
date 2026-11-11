@@ -1,0 +1,282 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://listing-generator/contract-generator/schemas/stage3Contract.schema.json",
+  "title": "Stage 3 Generation Contract",
+  "description": "The sole input to Phase 3's seven-module generation engine. Phase 3 must not introduce any claim, keyword, use case, competitor comparison, or product attribute not present in this Contract.",
+  "type": "object",
+  "required": [
+    "meta",
+    "environment",
+    "global_constraints",
+    "verified_pool",
+    "pending_pool",
+    "forbidden_pool",
+    "routing_table",
+    "module_contracts",
+    "validation_rules",
+    "compression_rules"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["version", "generated_at", "keyword", "marketplace"],
+      "properties": {
+        "version": { "type": "string", "const": "2.0.0" },
+        "generated_at": { "type": "string", "format": "date-time" },
+        "keyword": { "type": "string" },
+        "marketplace": { "type": "string" },
+        "brand": { "type": "string" },
+        "phase2_build_id": { "type": "string" },
+        "review_delta_applied": { "type": "boolean", "default": false },
+        "visual_delta_applied": { "type": "boolean", "default": false }
+      }
+    },
+    "environment": {
+      "type": "object",
+      "required": ["marketplace", "language", "category_type", "unit_system"],
+      "properties": {
+        "marketplace": { "type": "string", "enum": ["amazon.com", "amazon.ca", "amazon.co.uk", "amazon.de", "amazon.fr", "amazon.it", "amazon.es", "amazon.co.jp"] },
+        "language": { "type": "string", "default": "en_US" },
+        "category_type": { "type": "string", "description": "e.g. 'automotive', 'industrial_scientific', 'electronics'" },
+        "unit_system": { "type": "string", "enum": ["imperial", "metric", "dual"] },
+        "variation_scope": {
+          "type": "object",
+          "properties": {
+            "theme": { "type": "string", "description": "e.g. 'piece_count', 'color', 'size'" },
+            "values": { "type": "array", "items": { "type": "string" } }
+          }
+        }
+      }
+    },
+    "global_constraints": {
+      "type": "object",
+      "required": ["brand", "char_limits", "evidence_gates", "anti_positioning"],
+      "properties": {
+        "brand": { "type": "string" },
+        "brand_tone": { "type": "string" },
+        "banned_words": { "type": "array", "items": { "type": "string" } },
+        "compliance_red_lines": { "type": "array", "items": { "type": "string" } },
+        "anti_positioning": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["direction", "reason"],
+            "properties": {
+              "direction": { "type": "string" },
+              "reason": { "type": "string" }
+            }
+          }
+        },
+        "char_limits": {
+          "type": "object",
+          "properties": {
+            "title_max": { "type": "integer", "default": 75 },
+            "highlights_max": { "type": "integer", "default": 125 },
+            "bullet_min": { "type": "integer", "default": 10 },
+            "bullet_max": { "type": "integer", "default": 255 },
+            "search_terms_max_bytes": { "type": "integer", "default": 250 }
+          }
+        },
+        "evidence_gates": {
+          "type": "object",
+          "properties": {
+            "title_core_differentiator": { "type": "integer", "default": 8 },
+            "highlights": { "type": "integer", "default": 6 },
+            "bullet_main": { "type": "integer", "default": 6 },
+            "image_aplus_strong": { "type": "integer", "default": 6 },
+            "spec_area_neutral": { "type": "integer", "default": 4 }
+          }
+        },
+        "safe_connective_language": {
+          "type": "object",
+          "properties": {
+            "allowed": { "type": "array", "items": { "type": "string" } },
+            "forbidden": { "type": "array", "items": { "type": "string" } }
+          }
+        },
+        "differentiation_strategy": { "type": "string" },
+        "differentiation_internal": { "type": "string" },
+        "differentiation_external_safe": { "type": "string" }
+      }
+    },
+    "verified_pool": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["info_unit_id", "content", "type", "evidence_score", "source"],
+        "properties": {
+          "info_unit_id": { "type": "string", "pattern": "^[a-z_]+\\d*$" },
+          "content": { "type": "string" },
+          "type": { "type": "string", "enum": ["hard_spec", "performance_metric", "certification", "brand", "category", "material", "package_contents", "scenario", "benefit_claim", "compatibility", "audience", "variant_spec", "search_synonym"] },
+          "type_tags": { "type": "array", "items": { "type": "string" } },
+          "evidence_score": { "type": "integer", "minimum": 0, "maximum": 10 },
+          "source": { "type": "array", "items": { "type": "string" } },
+          "buyer_importance": { "type": "string", "enum": ["high", "medium", "low", "unknown"] },
+          "can_enter_frontend": { "type": "boolean", "default": true }
+        }
+      }
+    },
+    "pending_pool": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["info_unit_id", "content", "status", "evidence_gap"],
+        "properties": {
+          "info_unit_id": { "type": "string" },
+          "content": { "type": "string" },
+          "type": { "type": "string" },
+          "status": { "type": "string", "enum": ["pending", "buyer_validated", "still_pending", "risk_detected"] },
+          "evidence_gap": { "type": "string" },
+          "verification_suggestion": { "type": "string" },
+          "affected_modules": { "type": "array", "items": { "type": "string" } },
+          "can_enter_frontend": { "type": "boolean", "default": false }
+        }
+      }
+    },
+    "forbidden_pool": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["term_or_claim", "reason", "scope"],
+        "properties": {
+          "term_or_claim": { "type": "string" },
+          "reason": { "type": "string" },
+          "scope": { "type": "string", "enum": ["all_modules", "frontend_only", "search_terms_only"] },
+          "module_override": { "type": "array", "items": { "type": "string" } }
+        }
+      }
+    },
+    "routing_table": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["info_unit_id", "allowed_modules", "priority", "compression_rank"],
+        "properties": {
+          "info_unit_id": { "type": "string" },
+          "content": { "type": "string" },
+          "type": { "type": "string" },
+          "type_tags": { "type": "array", "items": { "type": "string" } },
+          "title_role": { "type": "string", "enum": ["brand", "category", "compound_category", "core_differentiator", "critical_spec", "variant_spec", null] },
+          "allowed_modules": { "type": "array", "items": { "type": "string", "enum": ["title", "item_highlights", "bullet_1", "bullet_2", "bullet_3", "bullet_4", "bullet_5", "image_1", "image_2", "image_3", "image_4", "image_5", "image_6", "image_7", "aplus", "aplus_1", "aplus_2", "aplus_3", "product_description", "backend_search_terms"] } },
+          "required_module": { "type": ["string", "null"] },
+          "forbidden_modules": { "type": "array", "items": { "type": "string" } },
+          "priority": { "type": "integer", "minimum": 0, "maximum": 10 },
+          "compression_rank": { "type": "string", "enum": ["cannot_delete", "delete_last", "delete_early", "conditional"] },
+          "compression_condition": { "type": "string" },
+          "evidence_score": { "type": "integer", "minimum": 0, "maximum": 10 },
+          "buyer_decision_binding": { "type": ["string", "null"], "enum": ["purchase_trigger", "purchase_blocker", "trust_signal", "misuse_risk", null] },
+          "decision_evidence_tier": { "type": "string", "enum": ["review_sufficient", "review_limited", "q_and_a", "competitor_consensus", "listing_only", "product_fact", "unknown"] },
+          "decision_evidence_confidence": { "type": "string", "enum": ["high", "medium", "low"] },
+          "review_support_count": { "type": "integer", "minimum": 0 },
+          "review_weighted_count": { "type": "number", "minimum": 0 },
+          "review_recent_12m_count": { "type": "integer", "minimum": 0 }
+        }
+      }
+    },
+    "module_contracts": {
+      "type": "object",
+      "required": ["title", "item_highlights", "bullets", "image_scripts", "aplus", "product_description", "backend_search_terms"],
+      "properties": {
+        "title": { "$ref": "#/$defs/moduleContract" },
+        "item_highlights": { "$ref": "#/$defs/moduleContract" },
+        "bullets": {
+          "type": "array",
+          "minItems": 5,
+          "maxItems": 5,
+          "items": { "$ref": "#/$defs/moduleContract" }
+        },
+        "image_scripts": {
+          "type": "array",
+          "minItems": 7,
+          "maxItems": 7,
+          "items": { "$ref": "#/$defs/moduleContract" }
+        },
+        "aplus": {
+          "type": "object",
+          "properties": {
+            "strategy": { "type": "string" },
+            "recommended_modules": { "type": "array", "items": { "type": "string" } },
+            "modules": {
+              "type": "array",
+              "items": { "$ref": "#/$defs/moduleContract" }
+            }
+          }
+        },
+        "product_description": { "$ref": "#/$defs/moduleContract" },
+        "backend_search_terms": { "$ref": "#/$defs/moduleContract" }
+      }
+    },
+    "validation_rules": {
+      "type": "object",
+      "required": ["cross_module_checks"],
+      "properties": {
+        "cross_module_checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["check_id", "name", "rule"],
+            "properties": {
+              "check_id": { "type": "string" },
+              "name": { "type": "string" },
+              "rule": { "type": "string" },
+              "severity": { "type": "string", "enum": ["blocking", "warning", "info"] },
+              "modules_involved": { "type": "array", "items": { "type": "string" } },
+              "auto_fix": { "type": "string" }
+            }
+          }
+        },
+        "claim_evidence_rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "claim_type": { "type": "string" },
+              "title_min_evidence": { "type": "integer" },
+              "highlights_min_evidence": { "type": "integer" }
+            }
+          }
+        }
+      }
+    },
+    "compression_rules": {
+      "type": "object",
+      "required": ["title_compression_order", "highlights_compression_order", "cannot_delete"],
+      "properties": {
+        "title_compression_order": { "type": "array", "items": { "type": "string" } },
+        "highlights_compression_order": { "type": "string", "description": "Priority order for removing items" },
+        "bullet_compression_order": { "type": "string" },
+        "search_terms_optimization": { "type": "string" },
+        "cannot_delete": { "type": "array", "items": { "type": "string" }, "description": "info_unit_ids that must survive compression" },
+        "delete_first": { "type": "array", "items": { "type": "string" }, "description": "info_unit_ids to remove first when over char limit" },
+        "title_exception": { "type": "string", "description": "When core_differentiator == critical_spec, treat as critical_spec" }
+      }
+    }
+  },
+  "$defs": {
+    "moduleContract": {
+      "type": "object",
+      "required": ["module", "purpose"],
+      "properties": {
+        "module": { "type": "string" },
+        "purpose": { "type": "string", "description": "e.g. 'purchase_trigger + category_must_answer'" },
+        "required_info_units": { "type": "array", "items": { "type": "string" } },
+        "forbidden_info_units": { "type": "array", "items": { "type": "string" } },
+        "evidence_min": { "type": "integer", "minimum": 0, "maximum": 10 },
+        "max_chars": { "type": "integer" },
+        "min_chars": { "type": "integer" },
+        "max_bytes": { "type": "integer" },
+        "tone": { "type": "string" },
+        "format": { "type": "string", "description": "e.g. 'Decision Label: verified fact + buyer-relevant explanation'" },
+        "fallback_if_missing": { "type": "string" },
+        "decision_label_hint": { "type": "string" },
+        "buyer_signal_binding": {
+          "type": "object",
+          "properties": {
+            "signal_type": { "type": "string", "enum": ["purchase_trigger", "purchase_blocker", "trust_signal", "misuse_risk"] },
+            "signal_description": { "type": "string" }
+          }
+        }
+      }
+    }
+  }
+}

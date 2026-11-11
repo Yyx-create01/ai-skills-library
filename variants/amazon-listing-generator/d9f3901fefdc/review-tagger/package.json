@@ -1,0 +1,19 @@
+{
+  "name": "review-tagger",
+  "version": "1.0.0",
+  "description": "Computes deterministic statistics from AI-tagged reviews for Phase 2.5 Review Delta Contract generation",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx ts-node index.ts"
+  },
+  "keywords": ["amazon", "review", "tagging", "listing", "stats"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "typescript": "^6.0.3"
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "p0_competitors": [
+    {
+      "asin": "B08BZ972B5",
+      "brand": "TICONN",
+      "title": "TICONN 100 Pcs Nylon Spade Quick Disconnect Connectors Kit",
+      "product_fit_score": 85,
+      "strategic_value_score": 92,
+      "tier": "P0",
+      "key_differences": [
+        "Uses Brass contacts (vs our Tinned Copper)",
+        "No UL certification",
+        "Plastic bag packaging (vs our compartmented case)",
+        "11,175 reviews — market leader with massive social proof"
+      ],
+      "learning_value": "Market leader to beat. Study title structure, review weaknesses (51% crimp failure complaints), and visual patterns."
+    },
+    {
+      "asin": "B08BZ8BLJN",
+      "brand": "TICONN",
+      "title": "TICONN 200 Pcs Nylon Spade Quick Disconnect Connectors Kit",
+      "product_fit_score": 85,
+      "strategic_value_score": 85,
+      "tier": "P0",
+      "key_differences": [
+        "Same Brass contacts, no certification — same brand weaknesses as B08BZ972B5",
+        "200pcs variant — directly competes with our 220pcs"
+      ],
+      "learning_value": "Same ASIN family as 100pcs variant. Price ladder reference: 100pcs=$9.95, 200pcs=$16.95, 400pcs=$24.99."
+    },
+    {
+      "asin": "B09QWZ2V2G",
+      "brand": "Twidec",
+      "title": "Twidec 100PCS Nylon Spade Connectors Kit 22-10 Gauge Male and Female",
+      "product_fit_score": 80,
+      "strategic_value_score": 78,
+      "tier": "P0",
+      "key_differences": [
+        "Copper contacts (not tinned — unclear if bare copper or plated)",
+        "No certification",
+        "BSR #6 in Spade Terminals"
+      ],
+      "learning_value": "Second-strongest competitor. Good title structure. Uses infographic-heavy main image (TOS risk)."
+    }
+  ],
+  "p1_competitors": [
+    {
+      "asin": "B0CZ3G29TG",
+      "brand": "Generic",
+      "title": "50PCS Nylon Spade Quick Disconnect Connectors Kit 22-10 AWG",
+      "product_fit_score": 70,
+      "strategic_value_score": 62,
+      "tier": "P1",
+      "key_differences": [
+        "Copper contacts, CE + RoHS (not UL)",
+        "Smallest kit size — budget segment"
+      ],
+      "learning_value": "Low-price entry point reference. Title pattern to study for concise spec expression."
+    },
+    {
+      "asin": "B0FNWLXJ1C",
+      "brand": "Rindion",
+      "title": "Rindion 112PCS Nylon Spade Connector Kit 22-10AWG",
+      "product_fit_score": 68,
+      "strategic_value_score": 58,
+      "tier": "P1",
+      "key_differences": [
+        "Brass contacts",
+        "CE certification only",
+        "112pcs — unusual quantity creates differentiation"
+      ],
+      "learning_value": "Differentiated piece count (112). ABS insulation material claim — verify accuracy."
+    }
+  ],
+  "p2_competitors": [
+    {
+      "asin": "B0DZX6CNF3",
+      "brand": "Generic",
+      "title": "50PCS Nylon Spade Quick Disconnect Connectors Kit 22-10 AWG",
+      "product_fit_score": 55,
+      "strategic_value_score": 35,
+      "tier": "P2",
+      "key_differences": ["4.4★ rating, only 4 reviews — very low social proof"],
+      "learning_value": "Failure sample: low rating + low review count = no conversion. Avoid this positioning."
+    }
+  ],
+  "excluded": [
+    {
+      "asin": "B07WDB3H8D",
+      "title": "Nilight Nylon Flag Spade Female Insulated Quick Disconnects",
+      "exclusion_reason": "Flag spade (90° right angle) — different form factor, not straight spade connector"
+    },
+    {
+      "asin": "B0D1JYN6TL",
+      "title": "haisstronica Heat Shrink Spade Connectors",
+      "exclusion_reason": "Heat shrink insulation — different product category, not nylon spade"
+    }
+  ],
+  "grading_rules_applied": [
+    "Product Fit ≥ 80 AND Strategic Value ≥ 70 → P0",
+    "Product Fit ≥ 65 → P1",
+    "Product Fit 40-64 → P2",
+    "Product type mismatch → Excluded",
+    "Hard exclusion: flag spade, heat shrink, fork, ring terminals, crimping tools"
+  ]
+}

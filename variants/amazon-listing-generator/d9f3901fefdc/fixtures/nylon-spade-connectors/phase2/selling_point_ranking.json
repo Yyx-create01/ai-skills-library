@@ -1,0 +1,62 @@
+{
+  "ranked_points": [
+    {
+      "name": "UL Listed Certification",
+      "buyer_decision_weight": 8,
+      "lead_magnitude": 10,
+      "replication_difficulty": 6,
+      "short_char_clarity": 10,
+      "buyer_understanding": 8,
+      "search_expression_value": 6,
+      "evidence_strength": 9,
+      "total_score": 7.9,
+      "assigned_modules": ["title", "item_highlights", "bullet_1", "image_2", "aplus"]
+    },
+    {
+      "name": "Tinned Copper Contacts",
+      "buyer_decision_weight": 9,
+      "lead_magnitude": 7,
+      "replication_difficulty": 4,
+      "short_char_clarity": 9,
+      "buyer_understanding": 7,
+      "search_expression_value": 5,
+      "evidence_strength": 8,
+      "total_score": 7.1,
+      "assigned_modules": ["item_highlights", "bullet_2", "image_5", "aplus"]
+    },
+    {
+      "name": "Organized Compartmented Storage Case",
+      "buyer_decision_weight": 5,
+      "lead_magnitude": 6,
+      "replication_difficulty": 2,
+      "short_char_clarity": 8,
+      "buyer_understanding": 9,
+      "search_expression_value": 2,
+      "evidence_strength": 10,
+      "total_score": 5.4,
+      "assigned_modules": ["bullet_4", "image_7", "aplus"]
+    },
+    {
+      "name": "5 Kit Sizes (120-1000 pcs)",
+      "buyer_decision_weight": 6,
+      "lead_magnitude": 3,
+      "replication_difficulty": 2,
+      "short_char_clarity": 7,
+      "buyer_understanding": 8,
+      "search_expression_value": 3,
+      "evidence_strength": 8,
+      "total_score": 4.9,
+      "assigned_modules": ["bullet_4", "image_7"]
+    }
+  ],
+  "category_must_answers": [
+    "AWG 22-10 compatibility",
+    "Nylon insulation",
+    "Male and Female connectors included"
+  ],
+  "strategic_weaknesses": [
+    "Price at 100pcs level higher than TICONN ($14 vs $9.95)",
+    "Review count drastically lower than TICONN (50 vs 11,175)",
+    "Maximum voltage 300V vs TICONN 400V"
+  ]
+}

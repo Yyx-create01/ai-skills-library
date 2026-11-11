@@ -1,0 +1,20 @@
+{
+  "name": "review-normalizer",
+  "version": "1.0.0",
+  "description": "Standardizes raw Amazon review data (xlsx/csv) into normalized reviews with validation, classification, time-weighting, and PII stripping for Phase 2.5 Review Deep",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "typescript": "^6.0.3"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}

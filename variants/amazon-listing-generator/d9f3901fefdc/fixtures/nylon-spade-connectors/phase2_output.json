@@ -1,0 +1,1536 @@
+{
+  "_meta": {
+    "version": "1.0.0",
+    "generated_at": "2026-06-18T06:17:34.969Z",
+    "keyword": "Nylon Spade Connectors Kit",
+    "marketplace": "amazon.com",
+    "brand": "haisstronica",
+    "phase1_build_id": "merged_1781763454969",
+    "analysis_engine": "claude",
+    "data_sources": {}
+  },
+  "anchor_card": {
+    "product_identity": {
+      "product_name": "haisstronica Nylon Spade Connectors Kit",
+      "variant_form": "Compartmented plastic storage case with labeled dividers",
+      "category_path": [
+        "Industrial & Scientific",
+        "Electrical Equipment",
+        "Spade Terminals"
+      ],
+      "cluster_id": "A+E",
+      "variation_structure": {
+        "piece_count": [
+          "120",
+          "220",
+          "420",
+          "650",
+          "1000"
+        ]
+      }
+    },
+    "confirmed_hard_specs": [
+      {
+        "param_name": "Contact Material",
+        "param_value": "Tinned Copper",
+        "source": [
+          "user"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "AWG Range",
+        "param_value": "22-10 AWG",
+        "source": [
+          "user",
+          "competitor_product_details"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "UL Listed",
+        "param_value": "UL Listed",
+        "source": [
+          "user",
+          "UL_certificate"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Insulation Material",
+        "param_value": "Nylon Insulated",
+        "source": [
+          "user"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Heat Resistance",
+        "param_value": "Heat Resistant",
+        "source": [
+          "user"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Wear Resistance",
+        "param_value": "Wear Resistant",
+        "source": [
+          "user"
+        ],
+        "confidence": "medium",
+        "participate_in_competitor_matching": false
+      },
+      {
+        "param_name": "Dielectric Strength",
+        "param_value": "High Dielectric Insulation",
+        "source": [
+          "user"
+        ],
+        "confidence": "medium",
+        "participate_in_competitor_matching": false
+      },
+      {
+        "param_name": "Connector Gender",
+        "param_value": "Male and Female",
+        "source": [
+          "user",
+          "competitor_product_details"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Connector Type",
+        "param_value": "Quick Disconnect Crimp",
+        "source": [
+          "user",
+          "competitor_product_details"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": false
+      },
+      {
+        "param_name": "Color Coding",
+        "param_value": "Red, Blue, Yellow",
+        "source": [
+          "competitor_product_details"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Stud Size Range",
+        "param_value": "2.8mm, 4.8mm, 6.3mm",
+        "source": [
+          "competitor_product_details"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": false
+      },
+      {
+        "param_name": "Packaging",
+        "param_value": "Compartmented Storage Case",
+        "source": [
+          "user"
+        ],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      },
+      {
+        "param_name": "Maximum Voltage",
+        "param_value": "300V",
+        "source": [
+          "competitor_product_details"
+        ],
+        "confidence": "medium",
+        "participate_in_competitor_matching": false
+      }
+    ],
+    "pending_verification": [
+      {
+        "param_name": "Maximum Voltage Exact",
+        "param_value": "300V",
+        "ai_inferred_value": "300V (TICONN has 400V — verify ours)",
+        "inference_basis": "Competitor product details show 300-400V range for nylon spade connectors",
+        "requires_user_confirmation": true
+      },
+      {
+        "param_name": "Temperature Rating",
+        "param_value": "Unknown",
+        "ai_inferred_value": "-40°C to 105°C (category baseline)",
+        "inference_basis": "Competitor listings all show similar temperature ranges",
+        "requires_user_confirmation": true
+      }
+    ],
+    "differentiation": {
+      "core_selling_point": "UL Listed + Tinned Copper (vs competitor Brass)",
+      "supporting_points": [
+        "Heat-resistant nylon insulation",
+        "Organized compartmented storage case",
+        "Full AWG 22-10 coverage",
+        "5 kit sizes from 120 to 1000 pcs"
+      ],
+      "diff_axis_position": "material_quality + certification",
+      "vs_competitor_statement": "TICONN uses Brass with no UL certification. haisstronica uses Tinned Copper with UL Listed — better conductivity, corrosion resistance, and independently tested safety."
+    },
+    "target_user_scenario": {
+      "user_profile": "DIY electrical repair enthusiasts, car audio installers, marine electricians, professional workshop technicians",
+      "primary_scenario": "Automotive wiring harness repair and modification",
+      "secondary_scenarios": [
+        "Marine electronics installation",
+        "Car audio and speaker wiring",
+        "Trailer light and brake controller wiring",
+        "General workshop electrical projects"
+      ],
+      "purchase_motivation": "One-stop kit with all needed spade connector sizes in an organized case — reliable crimp connections without soldering",
+      "excluded_scenarios": [
+        "Outdoor direct-burial or exposed installations",
+        "Permanent underwater/submersion applications",
+        "Heat shrink sealed connector applications",
+        "Flag/right-angle space-constrained installations"
+      ]
+    },
+    "competition_boundary": {
+      "direct_competitor_rules": "Nylon spade connector kit, male+female, AWG 22-10 coverage, piece count 50-1000, price $5-$50",
+      "weak_competitor_rules": "Single-AWG female-only spade connectors, non-nylon insulation, heat shrink variants",
+      "excluded_product_types": [
+        "Flag spade connectors (90° right angle)",
+        "Heat shrink spade connectors",
+        "Fork terminals",
+        "Ring terminals",
+        "Butt connectors",
+        "Crimping tools (without connectors)"
+      ],
+      "price_band": "$9.99 - $46.99",
+      "brand_tone": "Professional, trustworthy, quality-first. Not budget/cheap. Technical but approachable."
+    },
+    "brand_perspective": {
+      "brand_story_angle": "Engineering-driven connector manufacturer focused on material quality and safety certification",
+      "tone_constraints": [
+        "clear",
+        "factual",
+        "non-promotional",
+        "technical but accessible"
+      ],
+      "banned_words": [
+        "cheap",
+        "budget",
+        "bargain",
+        "lowest price",
+        "discount"
+      ],
+      "visual_content_style": "haisstronica green primary color, clean product photography, technical diagrams"
+    }
+  },
+  "competitor_grading": {
+    "p0_competitors": [
+      {
+        "asin": "B08BZ972B5",
+        "brand": "TICONN",
+        "title": "TICONN 100 Pcs Nylon Spade Quick Disconnect Connectors Kit",
+        "product_fit_score": 85,
+        "strategic_value_score": 92,
+        "tier": "P0",
+        "key_differences": [
+          "Uses Brass contacts (vs our Tinned Copper)",
+          "No UL certification",
+          "Plastic bag packaging (vs our compartmented case)",
+          "11,175 reviews — market leader with massive social proof"
+        ],
+        "learning_value": "Market leader to beat. Study title structure, review weaknesses (51% crimp failure complaints), and visual patterns."
+      },
+      {
+        "asin": "B08BZ8BLJN",
+        "brand": "TICONN",
+        "title": "TICONN 200 Pcs Nylon Spade Quick Disconnect Connectors Kit",
+        "product_fit_score": 85,
+        "strategic_value_score": 85,
+        "tier": "P0",
+        "key_differences": [
+          "Same Brass contacts, no certification — same brand weaknesses as B08BZ972B5",
+          "200pcs variant — directly competes with our 220pcs"
+        ],
+        "learning_value": "Same ASIN family as 100pcs variant. Price ladder reference: 100pcs=$9.95, 200pcs=$16.95, 400pcs=$24.99."
+      },
+      {
+        "asin": "B09QWZ2V2G",
+        "brand": "Twidec",
+        "title": "Twidec 100PCS Nylon Spade Connectors Kit 22-10 Gauge Male and Female",
+        "product_fit_score": 80,
+        "strategic_value_score": 78,
+        "tier": "P0",
+        "key_differences": [
+          "Copper contacts (not tinned — unclear if bare copper or plated)",
+          "No certification",
+          "BSR #6 in Spade Terminals"
+        ],
+        "learning_value": "Second-strongest competitor. Good title structure. Uses infographic-heavy main image (TOS risk)."
+      }
+    ],
+    "p1_competitors": [
+      {
+        "asin": "B0CZ3G29TG",
+        "brand": "Generic",
+        "title": "50PCS Nylon Spade Quick Disconnect Connectors Kit 22-10 AWG",
+        "product_fit_score": 70,
+        "strategic_value_score": 62,
+        "tier": "P1",
+        "key_differences": [
+          "Copper contacts, CE + RoHS (not UL)",
+          "Smallest kit size — budget segment"
+        ],
+        "learning_value": "Low-price entry point reference. Title pattern to study for concise spec expression."
+      },
+      {
+        "asin": "B0FNWLXJ1C",
+        "brand": "Rindion",
+        "title": "Rindion 112PCS Nylon Spade Connector Kit 22-10AWG",
+        "product_fit_score": 68,
+        "strategic_value_score": 58,
+        "tier": "P1",
+        "key_differences": [
+          "Brass contacts",
+          "CE certification only",
+          "112pcs — unusual quantity creates differentiation"
+        ],
+        "learning_value": "Differentiated piece count (112). ABS insulation material claim — verify accuracy."
+      }
+    ],
+    "p2_competitors": [
+      {
+        "asin": "B0DZX6CNF3",
+        "brand": "Generic",
+        "title": "50PCS Nylon Spade Quick Disconnect Connectors Kit 22-10 AWG",
+        "product_fit_score": 55,
+        "strategic_value_score": 35,
+        "tier": "P2",
+        "key_differences": [
+          "4.4★ rating, only 4 reviews — very low social proof"
+        ],
+        "learning_value": "Failure sample: low rating + low review count = no conversion. Avoid this positioning."
+      }
+    ],
+    "excluded": [
+      {
+        "asin": "B07WDB3H8D",
+        "title": "Nilight Nylon Flag Spade Female Insulated Quick Disconnects",
+        "exclusion_reason": "Flag spade (90° right angle) — different form factor, not straight spade connector"
+      },
+      {
+        "asin": "B0D1JYN6TL",
+        "title": "haisstronica Heat Shrink Spade Connectors",
+        "exclusion_reason": "Heat shrink insulation — different product category, not nylon spade"
+      }
+    ],
+    "grading_rules_applied": [
+      "Product Fit ≥ 80 AND Strategic Value ≥ 70 → P0",
+      "Product Fit ≥ 65 → P1",
+      "Product Fit 40-64 → P2",
+      "Product type mismatch → Excluded",
+      "Hard exclusion: flag spade, heat shrink, fork, ring terminals, crimping tools"
+    ]
+  },
+  "parameter_matrix": {
+    "main_matrix": [
+      {
+        "param_name": "Contact Material",
+        "our_value": "Tinned Copper",
+        "p0_values": {
+          "B08BZ972B5": "Brass",
+          "B09QWZ2V2G": "Copper (untinned)"
+        },
+        "direction_rule": "higher_better",
+        "result": "advantage",
+        "buyer_importance": "high",
+        "comprehensive_rating": "core_selling_point"
+      },
+      {
+        "param_name": "UL Certification",
+        "our_value": "UL Listed",
+        "p0_values": {
+          "B08BZ972B5": "None",
+          "B09QWZ2V2G": "None"
+        },
+        "direction_rule": "match_better",
+        "result": "advantage",
+        "buyer_importance": "high",
+        "comprehensive_rating": "core_selling_point"
+      },
+      {
+        "param_name": "AWG Range",
+        "our_value": "22-10 AWG",
+        "p0_values": {
+          "B08BZ972B5": "22-10 AWG",
+          "B09QWZ2V2G": "22-10 AWG"
+        },
+        "direction_rule": "range_better",
+        "result": "parity",
+        "buyer_importance": "high",
+        "comprehensive_rating": "category_must_answer"
+      },
+      {
+        "param_name": "Insulation Type",
+        "our_value": "Nylon — heat resistant, wear resistant, high dielectric",
+        "p0_values": {
+          "B08BZ972B5": "Nylon",
+          "B09QWZ2V2G": "Nylon"
+        },
+        "direction_rule": "match_better",
+        "result": "parity",
+        "buyer_importance": "high",
+        "comprehensive_rating": "category_must_answer"
+      },
+      {
+        "param_name": "Packaging",
+        "our_value": "Compartmented plastic storage case",
+        "p0_values": {
+          "B08BZ972B5": "Plastic bag / pill-style case (fragile)",
+          "B09QWZ2V2G": "Plastic box"
+        },
+        "direction_rule": "positional",
+        "result": "advantage",
+        "buyer_importance": "medium",
+        "comprehensive_rating": "supporting_point"
+      },
+      {
+        "param_name": "Kit Size Range",
+        "our_value": "120 / 220 / 420 / 650 / 1000 pcs",
+        "p0_values": {
+          "B08BZ972B5": "100 / 200 / 400 pcs",
+          "B09QWZ2V2G": "100 pcs only"
+        },
+        "direction_rule": "more_options_better",
+        "result": "advantage",
+        "buyer_importance": "medium",
+        "comprehensive_rating": "supporting_point"
+      },
+      {
+        "param_name": "Price (per unit at mid-range)",
+        "our_value": "$0.062/pc (420pcs @ $25.99)",
+        "p0_values": {
+          "B08BZ972B5": "$0.062/pc (400pcs @ $24.99)",
+          "B09QWZ2V2G": "$0.08/pc (100pcs @ $7.99)"
+        },
+        "direction_rule": "lower_better",
+        "result": "parity",
+        "buyer_importance": "high",
+        "comprehensive_rating": "strategic_weakness"
+      },
+      {
+        "param_name": "Review Count",
+        "our_value": "50 (420pcs variant)",
+        "p0_values": {
+          "B08BZ972B5": "11,175",
+          "B09QWZ2V2G": "1,000"
+        },
+        "direction_rule": "higher_better",
+        "result": "disadvantage",
+        "buyer_importance": "medium",
+        "comprehensive_rating": "strategic_weakness"
+      },
+      {
+        "param_name": "Maximum Voltage",
+        "our_value": "300V",
+        "p0_values": {
+          "B08BZ972B5": "400V",
+          "B09QWZ2V2G": "Unknown"
+        },
+        "direction_rule": "higher_better",
+        "result": "disadvantage",
+        "buyer_importance": "low",
+        "comprehensive_rating": "ignorable"
+      }
+    ],
+    "reference_matrix": [
+      {
+        "param_name": "Connector Gender",
+        "our_value": "Male and Female",
+        "p0_values": {
+          "B08BZ972B5": "Male+Female",
+          "B09QWZ2V2G": "Male+Female"
+        },
+        "direction_rule": "match_better",
+        "result": "parity",
+        "buyer_importance": "high",
+        "comprehensive_rating": "category_must_answer"
+      },
+      {
+        "param_name": "Stud Size Compatibility",
+        "our_value": "2.8mm / 4.8mm / 6.3mm",
+        "p0_values": {
+          "B08BZ972B5": "2.8/4.8/6.3mm",
+          "B09QWZ2V2G": "2.8/4.8/6.3mm"
+        },
+        "direction_rule": "range_better",
+        "result": "parity",
+        "buyer_importance": "medium",
+        "comprehensive_rating": "supporting_point"
+      }
+    ],
+    "risk_matrix": [
+      {
+        "param_name": "Case Durability",
+        "our_value": "Unknown — not tested",
+        "p0_values": {
+          "B08BZ972B5": "Case cracks during shipping (5 reviews mention)"
+        },
+        "direction_rule": "higher_better",
+        "result": "unconfirmed",
+        "buyer_importance": "medium",
+        "comprehensive_rating": "pending_verification"
+      }
+    ]
+  },
+  "selling_point_ranking": {
+    "ranked_points": [
+      {
+        "name": "UL Listed Certification",
+        "buyer_decision_weight": 8,
+        "lead_magnitude": 10,
+        "replication_difficulty": 6,
+        "short_char_clarity": 10,
+        "buyer_understanding": 8,
+        "search_expression_value": 6,
+        "evidence_strength": 9,
+        "total_score": 7.9,
+        "assigned_modules": [
+          "title",
+          "item_highlights",
+          "bullet_1",
+          "image_2",
+          "aplus"
+        ]
+      },
+      {
+        "name": "Tinned Copper Contacts",
+        "buyer_decision_weight": 9,
+        "lead_magnitude": 7,
+        "replication_difficulty": 4,
+        "short_char_clarity": 9,
+        "buyer_understanding": 7,
+        "search_expression_value": 5,
+        "evidence_strength": 8,
+        "total_score": 7.1,
+        "assigned_modules": [
+          "item_highlights",
+          "bullet_2",
+          "image_5",
+          "aplus"
+        ]
+      },
+      {
+        "name": "Organized Compartmented Storage Case",
+        "buyer_decision_weight": 5,
+        "lead_magnitude": 6,
+        "replication_difficulty": 2,
+        "short_char_clarity": 8,
+        "buyer_understanding": 9,
+        "search_expression_value": 2,
+        "evidence_strength": 10,
+        "total_score": 5.4,
+        "assigned_modules": [
+          "bullet_4",
+          "image_7",
+          "aplus"
+        ]
+      },
+      {
+        "name": "5 Kit Sizes (120-1000 pcs)",
+        "buyer_decision_weight": 6,
+        "lead_magnitude": 3,
+        "replication_difficulty": 2,
+        "short_char_clarity": 7,
+        "buyer_understanding": 8,
+        "search_expression_value": 3,
+        "evidence_strength": 8,
+        "total_score": 4.9,
+        "assigned_modules": [
+          "bullet_4",
+          "image_7"
+        ]
+      }
+    ],
+    "category_must_answers": [
+      "AWG 22-10 compatibility",
+      "Nylon insulation",
+      "Male and Female connectors included"
+    ],
+    "strategic_weaknesses": [
+      "Price at 100pcs level higher than TICONN ($14 vs $9.95)",
+      "Review count drastically lower than TICONN (50 vs 11,175)",
+      "Maximum voltage 300V vs TICONN 400V"
+    ]
+  },
+  "differentiation_statement": {
+    "p0_positioning_map": {
+      "B08BZ972B5 (TICONN)": "Brass contacts, no certification, plastic bag, #1 BSR with 11k reviews — 'cheap but popular'",
+      "B09QWZ2V2G (Twidec)": "Untinned copper, no certification, infographic-heavy images — 'copper but unverified'"
+    },
+    "battlefield_axes": [
+      "Contact material (Brass vs Copper vs Tinned Copper)",
+      "Safety certification (None vs CE/RoHS vs UL Listed)",
+      "Packaging quality (plastic bag vs box vs compartmented case)"
+    ],
+    "gap_axes": [
+      {
+        "axis": "UL Certification visualization — no competitor shows certification mark",
+        "buyer_care": 8,
+        "our_advantage": 10,
+        "competitor_absence": 10,
+        "passed_threshold": true
+      },
+      {
+        "axis": "Copper cross-section material diagram — no competitor visualizes internal structure",
+        "buyer_care": 7,
+        "our_advantage": 8,
+        "competitor_absence": 10,
+        "passed_threshold": true
+      }
+    ],
+    "strategy": "trust_clarity",
+    "internal_statement": "Target buyers who need reliable automotive/marine connections. Use UL Listed certification + Tinned Copper material as dual trust anchors against TICONN's 'Brass with no certification' and Twidec's 'untinned copper with no certification'. Do not compete on price or review count.",
+    "external_safe_statement": "Designed for automotive, marine, and electronics wiring, this UL Listed spade connector kit combines tinned copper contacts with full nylon insulation for reliable crimp connections across 22-10 AWG applications.",
+    "anti_positioning": [
+      {
+        "direction": "Not the cheapest option — quality materials and certification cost more",
+        "reason": "Tinned Copper costs more than Brass. UL testing costs money. This is a feature, not a bug."
+      },
+      {
+        "direction": "Not for heat shrink applications",
+        "reason": "Nylon insulation only. Heat shrink connectors are a different product category."
+      },
+      {
+        "direction": "Not for outdoor direct-burial or permanent submersion",
+        "reason": "Nylon provides excellent protection for enclosed applications but is not waterproof-rated."
+      },
+      {
+        "direction": "Not flag/right-angle spade connectors",
+        "reason": "Straight spade form factor. Flag connectors are for space-constrained installations."
+      },
+      {
+        "direction": "Not industrial-grade or military-grade",
+        "reason": "No MIL-SPEC or industrial certification. Claims must stay within verified specs."
+      }
+    ],
+    "statement_evidence": [
+      "TICONN Tinned Copper is actually Brass per product details",
+      "UL Listed certificate on file",
+      "TICONN 371 reviews analyzed: 51% 1-2★ complaints about crimp failure from thin metal",
+      "Twidec product details show 'Copper' not 'Tinned Copper'"
+    ]
+  },
+  "buyer_decision_path": {
+    "decision_stages": [
+      {
+        "stage": "click",
+        "factors": [
+          "Main image shows organized kit box",
+          "Title has AWG range + UL Listed + brand",
+          "Price in search results",
+          "Star rating and review count"
+        ]
+      },
+      {
+        "stage": "purchase",
+        "factors": [
+          "Does this fit my wire gauge?",
+          "Is the metal quality good or will it fail?",
+          "Is it safety certified?",
+          "Male and female both included?",
+          "How many pieces do I need?",
+          "Is the case sturdy or will it arrive broken?"
+        ]
+      },
+      {
+        "stage": "hesitation",
+        "factors": [
+          "Is this worth the extra cost vs TICONN?",
+          "Will the crimp hold or will wires pull out?",
+          "What if I buy the wrong size kit?",
+          "Is it actually heat shrink? (misconception risk)"
+        ]
+      }
+    ],
+    "purchase_triggers": [
+      {
+        "signal": "AWG 22-10 full compatibility with color coding",
+        "importance": "high",
+        "downstream_action": "Title + Bullet 1 must state AWG range clearly",
+        "bound_modules": [
+          "title",
+          "bullet_1",
+          "image_4"
+        ],
+        "evidence_source": "Competitor listings + buyer reviews",
+        "evidence_confidence": "high"
+      },
+      {
+        "signal": "UL Listed — independently tested safety",
+        "importance": "high",
+        "downstream_action": "Title must include 'UL Listed'. Image 2 shows actual UL mark.",
+        "bound_modules": [
+          "title",
+          "bullet_1",
+          "image_2",
+          "aplus"
+        ],
+        "evidence_source": "User provided UL certificate",
+        "evidence_confidence": "high"
+      },
+      {
+        "signal": "Tinned Copper — not brass — better conductivity and corrosion resistance",
+        "importance": "high",
+        "downstream_action": "Bullet 2 explains Tinned Copper advantage. Image 5 shows cross-section.",
+        "bound_modules": [
+          "item_highlights",
+          "bullet_2",
+          "image_5",
+          "aplus"
+        ],
+        "evidence_source": "Competitor product details show Brass; TICONN reviews confirm buyer dissatisfaction with thin metal",
+        "evidence_confidence": "high"
+      }
+    ],
+    "purchase_blockers": [
+      {
+        "signal": "Will the crimp hold or will the wire pull out?",
+        "importance": "high",
+        "downstream_action": "Bullet 3 + Image 3 show crimping confidence. Tinned Copper core is thicker than Brass.",
+        "bound_modules": [
+          "bullet_2",
+          "bullet_3",
+          "image_3"
+        ],
+        "evidence_source": "TICONN 371 reviews: 51% 1-2★ complaints about crimp failure",
+        "evidence_confidence": "high"
+      },
+      {
+        "signal": "Is this heat shrink? Will applying heat damage it?",
+        "importance": "medium",
+        "downstream_action": "Bullet 5 explicitly states 'not heat shrink'. Description has usage boundary section.",
+        "bound_modules": [
+          "bullet_5",
+          "product_description"
+        ],
+        "evidence_source": "TICONN reviews: 11 buyers thought they were heat shrink and left bad reviews",
+        "evidence_confidence": "high"
+      },
+      {
+        "signal": "Which kit size should I buy? 120 vs 220 vs 420?",
+        "importance": "medium",
+        "downstream_action": "Bullet 4 + Image 7 provide size selection guide with project-scale labels.",
+        "bound_modules": [
+          "bullet_4",
+          "image_7"
+        ],
+        "evidence_source": "Buyer decision analysis: kit size confusion is common in multi-variant listings",
+        "evidence_confidence": "medium"
+      }
+    ],
+    "trust_signals": [
+      {
+        "signal": "UL Listed mark visible on product and packaging",
+        "importance": "high",
+        "downstream_action": "Image 2 shows actual UL mark. A+ Module 1 hero features UL badge.",
+        "bound_modules": [
+          "title",
+          "image_2",
+          "aplus"
+        ],
+        "evidence_source": "User confirmed UL Listed",
+        "evidence_confidence": "high"
+      },
+      {
+        "signal": "Tinned Copper cross-section showing material quality",
+        "importance": "medium",
+        "downstream_action": "Image 5 technical diagram shows copper core + tin plating layer.",
+        "bound_modules": [
+          "image_5",
+          "aplus"
+        ],
+        "evidence_source": "Visual gap analysis: no competitor shows material structure",
+        "evidence_confidence": "medium"
+      }
+    ],
+    "misuse_risks": [
+      {
+        "signal": "Buyer uses heat gun on nylon connector — expects heat shrink behavior",
+        "importance": "medium",
+        "downstream_action": "Bullet 5: 'Nylon insulation only — not heat shrink compatible, do not apply heat.'",
+        "bound_modules": [
+          "bullet_5",
+          "product_description"
+        ],
+        "evidence_source": "TICONN reviews mentioning heat shrink confusion",
+        "evidence_confidence": "high"
+      },
+      {
+        "signal": "Buyer installs in outdoor exposed location — expects waterproof performance",
+        "importance": "medium",
+        "downstream_action": "Description 'Before You Buy' section: 'Not for direct-burial or permanent submersion.'",
+        "bound_modules": [
+          "bullet_3",
+          "product_description"
+        ],
+        "evidence_source": "Product design spec: nylon insulation only, no IP rating",
+        "evidence_confidence": "high"
+      }
+    ],
+    "verification_contact_order": [
+      {
+        "order": 1,
+        "touchpoint": "Search results thumbnail",
+        "buyer_checks": "Does this look like a quality kit? Is it organized?",
+        "evidence_source": "Main image analysis — P0 competitors use scattered flat lay",
+        "confidence": "high"
+      },
+      {
+        "order": 2,
+        "touchpoint": "Title scan (first 50 chars)",
+        "buyer_checks": "Brand + what is it + what size + is it certified?",
+        "evidence_source": "Title structure analysis",
+        "confidence": "high"
+      },
+      {
+        "order": 3,
+        "touchpoint": "Item Highlights + Bullet 1",
+        "buyer_checks": "Key specs + differentiation in quick scan",
+        "evidence_source": "Highlights/Bullet structure rules",
+        "confidence": "high"
+      }
+    ],
+    "information_gaps": [
+      "Exact temperature rating not confirmed — currently inferred from competitors",
+      "Maximum voltage not confirmed (300V estimate vs TICONN 400V)",
+      "Case drop-test durability unknown"
+    ]
+  },
+  "keyword_layering": {
+    "title_keywords": [
+      {
+        "keyword": "Nylon Spade Connectors",
+        "intent_level": "highest",
+        "search_volume": "high",
+        "assigned_module": "title"
+      },
+      {
+        "keyword": "UL Listed",
+        "intent_level": "highest",
+        "search_volume": "medium",
+        "assigned_module": "title"
+      },
+      {
+        "keyword": "Tinned Copper",
+        "intent_level": "highest",
+        "search_volume": "low",
+        "assigned_module": "title"
+      }
+    ],
+    "highlights_keywords": [
+      {
+        "keyword": "22-10 AWG",
+        "intent_level": "attribute_long_tail",
+        "search_volume": "high",
+        "assigned_module": "item_highlights"
+      },
+      {
+        "keyword": "Male and Female",
+        "intent_level": "attribute_long_tail",
+        "search_volume": "high",
+        "assigned_module": "item_highlights"
+      },
+      {
+        "keyword": "Quick Disconnect",
+        "intent_level": "attribute_long_tail",
+        "search_volume": "high",
+        "assigned_module": "item_highlights"
+      }
+    ],
+    "bullet_keywords": [
+      {
+        "keyword": "automotive wiring connectors",
+        "intent_level": "scene_detail",
+        "search_volume": "medium",
+        "assigned_module": "bullet_3"
+      },
+      {
+        "keyword": "marine electrical terminals",
+        "intent_level": "scene_detail",
+        "search_volume": "low",
+        "assigned_module": "bullet_3"
+      },
+      {
+        "keyword": "car audio spade connectors",
+        "intent_level": "scene_detail",
+        "search_volume": "low",
+        "assigned_module": "bullet_3"
+      }
+    ],
+    "backend_keywords": [
+      {
+        "keyword": "spade terminal",
+        "intent_level": "synonym_backfill",
+        "search_volume": "high",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "wire connector",
+        "intent_level": "synonym_backfill",
+        "search_volume": "high",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "quick disconnect",
+        "intent_level": "synonym_backfill",
+        "search_volume": "high",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "insulated crimp",
+        "intent_level": "synonym_backfill",
+        "search_volume": "medium",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "fork terminal",
+        "intent_level": "synonym_backfill",
+        "search_volume": "medium",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "electrical automotive",
+        "intent_level": "synonym_backfill",
+        "search_volume": "medium",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "speaker wiring",
+        "intent_level": "synonym_backfill",
+        "search_volume": "low",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "tinned copper kit",
+        "intent_level": "synonym_backfill",
+        "search_volume": "low",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "wire terminals",
+        "intent_level": "synonym_backfill",
+        "search_volume": "medium",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "crimp connectors",
+        "intent_level": "synonym_backfill",
+        "search_volume": "high",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "quick connect",
+        "intent_level": "synonym_backfill",
+        "search_volume": "medium",
+        "assigned_module": "backend_search_terms"
+      },
+      {
+        "keyword": "terminales electricos",
+        "intent_level": "synonym_backfill",
+        "search_volume": "low",
+        "assigned_module": "backend_search_terms"
+      }
+    ],
+    "forbidden_pool_keywords": [
+      "TICONN",
+      "Twidec",
+      "AIRIC",
+      "3M",
+      "Sta-Kon",
+      "Klein",
+      "heat shrink",
+      "waterproof",
+      "flag terminal",
+      "cheapest",
+      "best spade",
+      "guaranteed"
+    ]
+  },
+  "info_router": {
+    "info_units": [
+      {
+        "info_unit_id": "brand_name",
+        "content": "haisstronica",
+        "type_tags": [
+          "brand"
+        ],
+        "title_role": "brand",
+        "default_allowed_modules": [
+          "title"
+        ],
+        "default_forbidden_modules": [
+          "item_highlights",
+          "backend_search_terms"
+        ],
+        "default_priority": 10,
+        "evidence_score": 10,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "compound_category",
+        "content": "Nylon Spade Connectors Kit",
+        "type_tags": [
+          "compound_category"
+        ],
+        "title_role": "compound_category",
+        "default_allowed_modules": [
+          "title"
+        ],
+        "default_forbidden_modules": [],
+        "default_priority": 9,
+        "evidence_score": 10,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "critical_spec_awg",
+        "content": "22-10 AWG",
+        "type_tags": [
+          "critical_spec",
+          "compatibility"
+        ],
+        "title_role": "critical_spec",
+        "default_allowed_modules": [
+          "title",
+          "item_highlights",
+          "bullet_1",
+          "bullet_2",
+          "bullet_3",
+          "bullet_generic",
+          "image_4"
+        ],
+        "default_forbidden_modules": [],
+        "default_priority": 9,
+        "evidence_score": 10,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "cert_ul_listed",
+        "content": "UL Listed",
+        "type_tags": [
+          "certification",
+          "core_differentiator"
+        ],
+        "title_role": "core_differentiator",
+        "default_allowed_modules": [
+          "title",
+          "item_highlights",
+          "bullet_1",
+          "bullet_2",
+          "bullet_generic",
+          "image_2",
+          "aplus"
+        ],
+        "default_forbidden_modules": [
+          "backend_search_terms"
+        ],
+        "default_priority": 8,
+        "evidence_score": 9,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "mat_tinned_copper",
+        "content": "Tinned Copper",
+        "type_tags": [
+          "material"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "item_highlights",
+          "bullet_2",
+          "bullet_1",
+          "bullet_generic",
+          "image_5",
+          "aplus"
+        ],
+        "default_forbidden_modules": [
+          "backend_search_terms"
+        ],
+        "default_priority": 8,
+        "evidence_score": 9,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "variant_piece_count",
+        "content": "120, 220, 420, 650, 1000 Pcs",
+        "type_tags": [
+          "variant_spec",
+          "package_contents"
+        ],
+        "title_role": "variant_spec",
+        "default_allowed_modules": [
+          "title",
+          "bullet_4",
+          "bullet_3",
+          "bullet_generic",
+          "image_7",
+          "aplus"
+        ],
+        "default_forbidden_modules": [],
+        "default_priority": 7,
+        "evidence_score": 10,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "insulation_nylon",
+        "content": "Nylon Insulated",
+        "type_tags": [
+          "material"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "item_highlights",
+          "bullet_2",
+          "bullet_1",
+          "bullet_generic",
+          "aplus",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title"
+        ],
+        "default_priority": 7,
+        "evidence_score": 8,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "insulation_heat_resistant",
+        "content": "Heat Resistant",
+        "type_tags": [
+          "performance_metric"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_2",
+          "bullet_5",
+          "bullet_generic",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 6,
+        "evidence_score": 6,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "insulation_high_dielectric",
+        "content": "High Dielectric Insulation",
+        "type_tags": [
+          "performance_metric"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_2",
+          "bullet_generic",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 5,
+        "evidence_score": 6,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "gender_male_female",
+        "content": "Male and Female Connectors Included",
+        "type_tags": [
+          "package_contents",
+          "compatibility"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_1",
+          "bullet_4",
+          "bullet_generic",
+          "image_7"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 7,
+        "evidence_score": 10,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "packaging_case",
+        "content": "Compartmented Storage Case",
+        "type_tags": [
+          "package_contents"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "item_highlights",
+          "bullet_4",
+          "bullet_generic",
+          "image_7",
+          "aplus"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "bullet_1",
+          "bullet_2"
+        ],
+        "default_priority": 6,
+        "evidence_score": 8,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "color_coding",
+        "content": "Red, Blue, Yellow Color Coding",
+        "type_tags": [
+          "variant_spec",
+          "compatibility"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_1",
+          "bullet_4",
+          "bullet_generic",
+          "image_4"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 6,
+        "evidence_score": 9,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "crimp_connection",
+        "content": "Crimp Connection",
+        "type_tags": [
+          "hard_spec",
+          "performance_metric"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_1",
+          "bullet_3",
+          "bullet_5",
+          "bullet_generic",
+          "image_3"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 6,
+        "evidence_score": 9,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "no_soldering",
+        "content": "No Soldering Required",
+        "type_tags": [
+          "performance_metric"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_3",
+          "bullet_5",
+          "bullet_generic",
+          "image_3"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 5,
+        "evidence_score": 8,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "quick_disconnect",
+        "content": "Quick Disconnect",
+        "type_tags": [
+          "hard_spec",
+          "performance_metric"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "item_highlights",
+          "bullet_1",
+          "bullet_3",
+          "bullet_generic"
+        ],
+        "default_forbidden_modules": [
+          "title"
+        ],
+        "default_priority": 6,
+        "evidence_score": 9,
+        "buyer_importance": "high"
+      },
+      {
+        "info_unit_id": "stud_sizes",
+        "content": "Fits 2.8mm, 4.8mm, 6.3mm Studs",
+        "type_tags": [
+          "compatibility",
+          "hard_spec"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_1",
+          "image_4"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 5,
+        "evidence_score": 8,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "scenario_automotive",
+        "content": "Automotive wiring",
+        "type_tags": [
+          "scenario"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_3",
+          "bullet_generic",
+          "image_6",
+          "aplus",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 6,
+        "evidence_score": 7,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "scenario_marine",
+        "content": "Marine electronics",
+        "type_tags": [
+          "scenario"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_3",
+          "bullet_generic",
+          "image_6",
+          "aplus",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 6,
+        "evidence_score": 6,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "scenario_car_audio",
+        "content": "Car audio installation",
+        "type_tags": [
+          "scenario"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_3",
+          "bullet_generic",
+          "image_6",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 5,
+        "evidence_score": 6,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "scenario_trailer",
+        "content": "Trailer wiring",
+        "type_tags": [
+          "scenario"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_3",
+          "bullet_generic",
+          "image_6",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights"
+        ],
+        "default_priority": 5,
+        "evidence_score": 6,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "wire_range_check",
+        "content": "Check wire gauge before crimping",
+        "type_tags": [
+          "usage_boundary"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_1",
+          "bullet_5",
+          "bullet_generic",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights",
+          "bullet_2",
+          "bullet_3",
+          "bullet_4"
+        ],
+        "default_priority": 6,
+        "evidence_score": 8,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "not_heat_shrink",
+        "content": "Nylon insulation only — not heat shrink compatible",
+        "type_tags": [
+          "usage_boundary"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_5",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights",
+          "bullet_1",
+          "bullet_2",
+          "bullet_3",
+          "bullet_4",
+          "image_1",
+          "image_2"
+        ],
+        "default_priority": 5,
+        "evidence_score": 8,
+        "buyer_importance": "medium"
+      },
+      {
+        "info_unit_id": "not_outdoor",
+        "content": "Not for outdoor direct-burial or submersion",
+        "type_tags": [
+          "usage_boundary"
+        ],
+        "title_role": null,
+        "default_allowed_modules": [
+          "bullet_5",
+          "product_description"
+        ],
+        "default_forbidden_modules": [
+          "title",
+          "item_highlights",
+          "bullet_1",
+          "bullet_2",
+          "bullet_3",
+          "bullet_4",
+          "image_1"
+        ],
+        "default_priority": 4,
+        "evidence_score": 8,
+        "buyer_importance": "medium"
+      }
+    ],
+    "title_structure": {
+      "required": [
+        "brand",
+        "compound_category",
+        "critical_spec"
+      ],
+      "optional": [
+        "variant_spec",
+        "core_differentiator"
+      ],
+      "priority_order": [
+        "brand",
+        "compound_category",
+        "critical_spec",
+        "variant_spec",
+        "core_differentiator"
+      ],
+      "ad_slot_first_50_chars": [
+        "brand",
+        "compound_category"
+      ]
+    },
+    "highlights_dedup_rules": [
+      "Remove brand name",
+      "Remove category words already in Title",
+      "Allow AWG identity repetition",
+      "Block audience persona, price, benefit_claim, full sentences"
+    ]
+  },
+  "compliance_rules": {
+    "marketplace": "amazon.com",
+    "rule_baseline_date": "2026-07-27",
+    "char_limits": {
+      "title": 75,
+      "item_highlights": 125,
+      "bullet_min": 10,
+      "bullet_max": 255,
+      "search_terms_bytes": 250
+    },
+    "banned_content": [
+      "best",
+      "guaranteed",
+      "100%",
+      "professional grade",
+      "medical grade",
+      "military grade",
+      "industrial grade",
+      "eco-friendly",
+      "sustainable",
+      "antimicrobial",
+      "bamboo",
+      "odor-free",
+      "chemical-free",
+      "waterproof",
+      "lifetime",
+      "forever",
+      "never",
+      "perfect",
+      "ultimate",
+      "superior",
+      "amazing",
+      "incredible"
+    ],
+    "category_specific_bans": [
+      "fireproof",
+      "explosion-proof",
+      "intrinsically safe"
+    ],
+    "required_disclaimers": [
+      "Electrical connections should be inspected periodically for signs of wear or corrosion",
+      "Always disconnect power before working on electrical connections"
+    ]
+  }
+}

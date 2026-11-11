@@ -1,0 +1,116 @@
+{
+  "meta": {
+    "version": "visual_v1",
+    "base_listing_pack": "stage3_output_v2",
+    "scope": "image_aplus_visual_enhancement_only",
+    "source": "P0 visual pixel analysis (TICONN + Twidec)"
+  },
+  "visual_competitor_map": [
+    {
+      "asin": "B08BZ972B5",
+      "main_image_pattern": "flat_lay_box_scattered",
+      "secondary_image_patterns": ["awg_chart_infographic", "clean_white_macro", "crimp_demo"],
+      "aplus_patterns": ["blue_tinted_full_width_hero", "text_banner"],
+      "visual_strengths": ["Clean AWG chart", "Consistent brand color"],
+      "visual_weaknesses": ["Messy main image", "No certification visual", "No material visualization"],
+      "confidence": "high"
+    },
+    {
+      "asin": "B09QWZ2V2G",
+      "main_image_pattern": "infographic_on_main",
+      "secondary_image_patterns": ["lifestyle_scenes_heavy", "product_with_labels"],
+      "aplus_patterns": ["split_hero", "dark_square_cards"],
+      "visual_strengths": ["Lifestyle authenticity", "Color variety"],
+      "visual_weaknesses": ["Main image TOS violation", "No certification visual", "Over-reliance on scenes"],
+      "confidence": "high"
+    }
+  ],
+  "visual_homogeneity_axes": [
+    {
+      "axis": "AWG color-code reference chart",
+      "p0_coverage": "2/2 (100%)",
+      "risk": "high sameness — unavoidable category must-have",
+      "recommendation": "Use haisstronica green header + icon layout instead of TICONN table"
+    },
+    {
+      "axis": "Scattered connectors flat lay main image",
+      "p0_coverage": "2/2 (100%)",
+      "risk": "high sameness — looks cheap",
+      "recommendation": "Organized box-open composition. Connectors stay IN compartments."
+    }
+  ],
+  "visual_gap_axes": [
+    {
+      "gap": "UL certification mark visual",
+      "buyer_value": "high",
+      "related_info_units": ["spec_ul_listed"],
+      "recommendation": "Dedicated Image 2: UL mark on packaging + connector close-up",
+      "evidence_status": "verified"
+    },
+    {
+      "gap": "Copper core structural diagram",
+      "buyer_value": "medium/high",
+      "related_info_units": ["spec_contact_material"],
+      "recommendation": "Image 5: Cross-section showing copper core + tin plating layer",
+      "evidence_status": "verified"
+    }
+  ],
+  "visual_delta_patches": [
+    {
+      "op": "modify",
+      "path": "image_1.visual_composition",
+      "value": "Pure white background (255/255/255). Box centered, lid open at 45°, ALL connectors remain in labeled compartments — zero loose pieces. haisstronica logo and UL Listed badge visible on box label. Slightly elevated front view.",
+      "old_value": "White background, front-facing box with lid open showing organized compartments",
+      "reason": "Both P0 competitors use scattered-connector flat lay. Clean organized-box stands out and signals quality."
+    },
+    {
+      "op": "modify",
+      "path": "image_1.avoid_pattern",
+      "value": "Scattered loose connectors on surface. Flat lay composition. Infographic/text on main image.",
+      "reason": "TICONN uses scattered flat lay; Twidec violates TOS. Avoid both."
+    },
+    {
+      "op": "modify",
+      "path": "image_3.visual_composition",
+      "value": "Three-step sequence with profile/cross-section view for step 2 showing wire fully inserted into copper barrel. Step 3 shows finished crimp with force arrow indicating pull-test strength.",
+      "old_value": "Three-step sequence: Strip → Insert → Crimp",
+      "reason": "Both competitors show top-down crimp steps. Profile view differentiates and addresses TICONN 'wire pulls out' complaints."
+    },
+    {
+      "op": "modify",
+      "path": "image_4.visual_composition",
+      "value": "haisstronica green header. Three horizontal bands (Red/Blue/Yellow) with AWG + stud size + dimensions. Icon-based layout — not a table. 1:1 scale reference for each connector size.",
+      "old_value": "Clean infographic: three color swatches",
+      "reason": "TICONN uses table format. Icon-based layout + haisstronica green + 1:1 scale differentiates."
+    },
+    {
+      "op": "modify",
+      "path": "aplus_1.visual_layout",
+      "value": "Full-width hero (1464×600). Left 55% = product shot with haisstronica green accent. Right 45% = dark overlay panel with UL Listed badge + headline.",
+      "reason": "TICONN uses soft blue hero; Twidec uses split-band. haisstronica green + UL badge creates distinct identity."
+    }
+  ],
+  "anchor_card_opportunity_updates": [
+    {
+      "opportunity_type": "visual_gap",
+      "content": "No P0 competitor visualizes material quality (copper vs brass)",
+      "suggested_action": "Image 5 cross-section — verified. Add to scripts.",
+      "affected_modules": ["image_5", "aplus_2"]
+    },
+    {
+      "opportunity_type": "visual_gap",
+      "content": "No P0 competitor shows certification mark",
+      "suggested_action": "Image 2 UL mark — verified. Add to scripts.",
+      "affected_modules": ["image_2", "aplus_1"]
+    }
+  ],
+  "content_feedback_to_contract": [
+    {
+      "issue": "TICONN main image looks cheap but still sells (11k reviews). Visual quality alone insufficient — must pair with UL + Copper message.",
+      "affected_module": "image_1",
+      "recommendation": "UL Listed badge MUST be visible in main image thumbnail. This is the split-second differentiator.",
+      "severity": "high",
+      "requires_stage2_review": false
+    }
+  ]
+}

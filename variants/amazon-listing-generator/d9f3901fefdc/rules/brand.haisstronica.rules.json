@@ -1,0 +1,6 @@
+{
+  "brand_name": "haisstronica",
+  "brand_case_sensitive": true,
+  "banned_terms": ["cheap", "budget", "bargain", "lowest price", "discount", "knockoff", "imitation"],
+  "tone": "professional, factual, technical but accessible — not budget, not luxury"
+}

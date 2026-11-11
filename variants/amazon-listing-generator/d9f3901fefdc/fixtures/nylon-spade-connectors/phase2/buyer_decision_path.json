@@ -1,0 +1,132 @@
+{
+  "decision_stages": [
+    {
+      "stage": "click",
+      "factors": ["Main image shows organized kit box", "Title has AWG range + UL Listed + brand", "Price in search results", "Star rating and review count"]
+    },
+    {
+      "stage": "purchase",
+      "factors": ["Does this fit my wire gauge?", "Is the metal quality good or will it fail?", "Is it safety certified?", "Male and female both included?", "How many pieces do I need?", "Is the case sturdy or will it arrive broken?"]
+    },
+    {
+      "stage": "hesitation",
+      "factors": ["Is this worth the extra cost vs TICONN?", "Will the crimp hold or will wires pull out?", "What if I buy the wrong size kit?", "Is it actually heat shrink? (misconception risk)"]
+    }
+  ],
+  "purchase_triggers": [
+    {
+      "signal": "AWG 22-10 full compatibility with color coding",
+      "importance": "high",
+      "downstream_action": "Title + Bullet 1 must state AWG range clearly",
+      "bound_modules": ["title", "bullet_1", "image_4"],
+      "evidence_source": "Competitor listings + buyer reviews",
+      "evidence_confidence": "high"
+    },
+    {
+      "signal": "UL Listed — independently tested safety",
+      "importance": "high",
+      "downstream_action": "Title must include 'UL Listed'. Image 2 shows actual UL mark.",
+      "bound_modules": ["title", "bullet_1", "image_2", "aplus"],
+      "evidence_source": "User provided UL certificate",
+      "evidence_confidence": "high"
+    },
+    {
+      "signal": "Tinned Copper — not brass — better conductivity and corrosion resistance",
+      "importance": "high",
+      "downstream_action": "Bullet 2 explains Tinned Copper advantage. Image 5 shows cross-section.",
+      "bound_modules": ["item_highlights", "bullet_2", "image_5", "aplus"],
+      "evidence_source": "Competitor product details show Brass; TICONN reviews confirm buyer dissatisfaction with thin metal",
+      "evidence_confidence": "high"
+    }
+  ],
+  "purchase_blockers": [
+    {
+      "signal": "Will the crimp hold or will the wire pull out?",
+      "importance": "high",
+      "downstream_action": "Bullet 3 + Image 3 show crimping confidence. Tinned Copper core is thicker than Brass.",
+      "bound_modules": ["bullet_2", "bullet_3", "image_3"],
+      "evidence_source": "TICONN 371 reviews: 51% 1-2★ complaints about crimp failure",
+      "evidence_confidence": "high"
+    },
+    {
+      "signal": "Is this heat shrink? Will applying heat damage it?",
+      "importance": "medium",
+      "downstream_action": "Bullet 5 explicitly states 'not heat shrink'. Description has usage boundary section.",
+      "bound_modules": ["bullet_5", "product_description"],
+      "evidence_source": "TICONN reviews: 11 buyers thought they were heat shrink and left bad reviews",
+      "evidence_confidence": "high"
+    },
+    {
+      "signal": "Which kit size should I buy? 120 vs 220 vs 420?",
+      "importance": "medium",
+      "downstream_action": "Bullet 4 + Image 7 provide size selection guide with project-scale labels.",
+      "bound_modules": ["bullet_4", "image_7"],
+      "evidence_source": "Buyer decision analysis: kit size confusion is common in multi-variant listings",
+      "evidence_confidence": "medium"
+    }
+  ],
+  "trust_signals": [
+    {
+      "signal": "UL Listed mark visible on product and packaging",
+      "importance": "high",
+      "downstream_action": "Image 2 shows actual UL mark. A+ Module 1 hero features UL badge.",
+      "bound_modules": ["title", "image_2", "aplus"],
+      "evidence_source": "User confirmed UL Listed",
+      "evidence_confidence": "high"
+    },
+    {
+      "signal": "Tinned Copper cross-section showing material quality",
+      "importance": "medium",
+      "downstream_action": "Image 5 technical diagram shows copper core + tin plating layer.",
+      "bound_modules": ["image_5", "aplus"],
+      "evidence_source": "Visual gap analysis: no competitor shows material structure",
+      "evidence_confidence": "medium"
+    }
+  ],
+  "misuse_risks": [
+    {
+      "signal": "Buyer uses heat gun on nylon connector — expects heat shrink behavior",
+      "importance": "medium",
+      "downstream_action": "Bullet 5: 'Nylon insulation only — not heat shrink compatible, do not apply heat.'",
+      "bound_modules": ["bullet_5", "product_description"],
+      "evidence_source": "TICONN reviews mentioning heat shrink confusion",
+      "evidence_confidence": "high"
+    },
+    {
+      "signal": "Buyer installs in outdoor exposed location — expects waterproof performance",
+      "importance": "medium",
+      "downstream_action": "Description 'Before You Buy' section: 'Not for direct-burial or permanent submersion.'",
+      "bound_modules": ["bullet_3", "product_description"],
+      "evidence_source": "Product design spec: nylon insulation only, no IP rating",
+      "evidence_confidence": "high"
+    }
+  ],
+  "verification_contact_order": [
+    {
+      "order": 1,
+      "touchpoint": "Search results thumbnail",
+      "buyer_checks": "Does this look like a quality kit? Is it organized?",
+      "evidence_source": "Main image analysis — P0 competitors use scattered flat lay",
+      "confidence": "high"
+    },
+    {
+      "order": 2,
+      "touchpoint": "Title scan (first 50 chars)",
+      "buyer_checks": "Brand + what is it + what size + is it certified?",
+      "evidence_source": "Title structure analysis",
+      "confidence": "high"
+    },
+    {
+      "order": 3,
+      "touchpoint": "Item Highlights + Bullet 1",
+      "buyer_checks": "Key specs + differentiation in quick scan",
+      "evidence_source": "Highlights/Bullet structure rules",
+      "confidence": "high"
+    }
+  ],
+  "information_gaps": [
+    "Exact temperature rating not confirmed — currently inferred from competitors",
+    "Maximum voltage not confirmed (300V estimate vs TICONN 400V)",
+    "Case drop-test durability unknown"
+  ]
+}

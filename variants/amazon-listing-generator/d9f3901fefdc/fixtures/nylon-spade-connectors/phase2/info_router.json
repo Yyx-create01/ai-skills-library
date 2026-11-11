@@ -1,0 +1,269 @@
+{
+  "info_units": [
+    {
+      "info_unit_id": "brand_name",
+      "content": "haisstronica",
+      "type_tags": ["brand"],
+      "title_role": "brand",
+      "default_allowed_modules": ["title"],
+      "default_forbidden_modules": ["item_highlights", "backend_search_terms"],
+      "default_priority": 10,
+      "evidence_score": 10,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "compound_category",
+      "content": "Nylon Spade Connectors Kit",
+      "type_tags": ["compound_category"],
+      "title_role": "compound_category",
+      "default_allowed_modules": ["title"],
+      "default_forbidden_modules": [],
+      "default_priority": 9,
+      "evidence_score": 10,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "critical_spec_awg",
+      "content": "22-10 AWG",
+      "type_tags": ["critical_spec", "compatibility"],
+      "title_role": "critical_spec",
+      "default_allowed_modules": ["title", "item_highlights", "bullet_1", "bullet_2", "bullet_3", "bullet_generic", "image_4"],
+      "default_forbidden_modules": [],
+      "default_priority": 9,
+      "evidence_score": 10,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "cert_ul_listed",
+      "content": "UL Listed",
+      "type_tags": ["certification", "core_differentiator"],
+      "title_role": "core_differentiator",
+      "default_allowed_modules": ["title", "item_highlights", "bullet_1", "bullet_2", "bullet_generic", "image_2", "aplus"],
+      "default_forbidden_modules": ["backend_search_terms"],
+      "default_priority": 8,
+      "evidence_score": 9,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "mat_tinned_copper",
+      "content": "Tinned Copper",
+      "type_tags": ["material"],
+      "title_role": null,
+      "default_allowed_modules": ["item_highlights", "bullet_2", "bullet_1", "bullet_generic", "image_5", "aplus"],
+      "default_forbidden_modules": ["backend_search_terms"],
+      "default_priority": 8,
+      "evidence_score": 9,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "variant_piece_count",
+      "content": "120, 220, 420, 650, 1000 Pcs",
+      "type_tags": ["variant_spec", "package_contents"],
+      "title_role": "variant_spec",
+      "default_allowed_modules": ["title", "bullet_4", "bullet_3", "bullet_generic", "image_7", "aplus"],
+      "default_forbidden_modules": [],
+      "default_priority": 7,
+      "evidence_score": 10,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "insulation_nylon",
+      "content": "Nylon Insulated",
+      "type_tags": ["material"],
+      "title_role": null,
+      "default_allowed_modules": ["item_highlights", "bullet_2", "bullet_1", "bullet_generic", "aplus", "product_description"],
+      "default_forbidden_modules": ["title"],
+      "default_priority": 7,
+      "evidence_score": 8,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "insulation_heat_resistant",
+      "content": "Heat Resistant",
+      "type_tags": ["performance_metric"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_2", "bullet_5", "bullet_generic", "product_description"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 6,
+      "evidence_score": 6,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "insulation_high_dielectric",
+      "content": "High Dielectric Insulation",
+      "type_tags": ["performance_metric"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_2", "bullet_generic", "product_description"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 5,
+      "evidence_score": 6,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "gender_male_female",
+      "content": "Male and Female Connectors Included",
+      "type_tags": ["package_contents", "compatibility"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_1", "bullet_4", "bullet_generic", "image_7"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 7,
+      "evidence_score": 10,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "packaging_case",
+      "content": "Compartmented Storage Case",
+      "type_tags": ["package_contents"],
+      "title_role": null,
+      "default_allowed_modules": ["item_highlights", "bullet_4", "bullet_generic", "image_7", "aplus"],
+      "default_forbidden_modules": ["title", "bullet_1", "bullet_2"],
+      "default_priority": 6,
+      "evidence_score": 8,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "color_coding",
+      "content": "Red, Blue, Yellow Color Coding",
+      "type_tags": ["variant_spec", "compatibility"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_1", "bullet_4", "bullet_generic", "image_4"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 6,
+      "evidence_score": 9,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "crimp_connection",
+      "content": "Crimp Connection",
+      "type_tags": ["hard_spec", "performance_metric"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_1", "bullet_3", "bullet_5", "bullet_generic", "image_3"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 6,
+      "evidence_score": 9,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "no_soldering",
+      "content": "No Soldering Required",
+      "type_tags": ["performance_metric"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_3", "bullet_5", "bullet_generic", "image_3"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 5,
+      "evidence_score": 8,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "quick_disconnect",
+      "content": "Quick Disconnect",
+      "type_tags": ["hard_spec", "performance_metric"],
+      "title_role": null,
+      "default_allowed_modules": ["item_highlights", "bullet_1", "bullet_3", "bullet_generic"],
+      "default_forbidden_modules": ["title"],
+      "default_priority": 6,
+      "evidence_score": 9,
+      "buyer_importance": "high"
+    },
+    {
+      "info_unit_id": "stud_sizes",
+      "content": "Fits 2.8mm, 4.8mm, 6.3mm Studs",
+      "type_tags": ["compatibility", "hard_spec"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_1", "image_4"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 5,
+      "evidence_score": 8,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "scenario_automotive",
+      "content": "Automotive wiring",
+      "type_tags": ["scenario"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_3", "bullet_generic", "image_6", "aplus", "product_description"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 6,
+      "evidence_score": 7,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "scenario_marine",
+      "content": "Marine electronics",
+      "type_tags": ["scenario"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_3", "bullet_generic", "image_6", "aplus", "product_description"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 6,
+      "evidence_score": 6,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "scenario_car_audio",
+      "content": "Car audio installation",
+      "type_tags": ["scenario"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_3", "bullet_generic", "image_6", "product_description"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 5,
+      "evidence_score": 6,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "scenario_trailer",
+      "content": "Trailer wiring",
+      "type_tags": ["scenario"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_3", "bullet_generic", "image_6", "product_description"],
+      "default_forbidden_modules": ["title", "item_highlights"],
+      "default_priority": 5,
+      "evidence_score": 6,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "wire_range_check",
+      "content": "Check wire gauge before crimping",
+      "type_tags": ["usage_boundary"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_1", "bullet_5", "bullet_generic", "product_description"],
+      "default_forbidden_modules": ["title", "item_highlights", "bullet_2", "bullet_3", "bullet_4"],
+      "default_priority": 6,
+      "evidence_score": 8,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "not_heat_shrink",
+      "content": "Nylon insulation only — not heat shrink compatible",
+      "type_tags": ["usage_boundary"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_5", "product_description"],
+      "default_forbidden_modules": ["title", "item_highlights", "bullet_1", "bullet_2", "bullet_3", "bullet_4", "image_1", "image_2"],
+      "default_priority": 5,
+      "evidence_score": 8,
+      "buyer_importance": "medium"
+    },
+    {
+      "info_unit_id": "not_outdoor",
+      "content": "Not for outdoor direct-burial or submersion",
+      "type_tags": ["usage_boundary"],
+      "title_role": null,
+      "default_allowed_modules": ["bullet_5", "product_description"],
+      "default_forbidden_modules": ["title", "item_highlights", "bullet_1", "bullet_2", "bullet_3", "bullet_4", "image_1"],
+      "default_priority": 4,
+      "evidence_score": 8,
+      "buyer_importance": "medium"
+    }
+  ],
+  "title_structure": {
+    "required": ["brand", "compound_category", "critical_spec"],
+    "optional": ["variant_spec", "core_differentiator"],
+    "priority_order": ["brand", "compound_category", "critical_spec", "variant_spec", "core_differentiator"],
+    "ad_slot_first_50_chars": ["brand", "compound_category"]
+  },
+  "highlights_dedup_rules": [
+    "Remove brand name",
+    "Remove category words already in Title",
+    "Allow AWG identity repetition",
+    "Block audience persona, price, benefit_claim, full sentences"
+  ]
+}

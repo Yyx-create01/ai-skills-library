@@ -1,0 +1,211 @@
+{
+  "_description": "Machine-readable rules for Listing Generator. Used by titleGenerator, highlightsGenerator, bulletGenerator at runtime.",
+
+  "title": {
+    "max_chars": 75,
+    "ad_slot_first_50_required": ["brand", "category"],
+    "required_roles": ["brand", "category", "compound_category"],
+    "selection_roles": ["critical_spec", "variant_spec", "core_differentiator"],
+    "selection_order": "dynamic_by_buyer_importance_evidence_short_character_clarity_and_click_value",
+    "forbidden_types": [
+      "audience", "audience_context", "scenario", "scenario_context",
+      "benefit_claim", "buyer_language", "search_synonym",
+      "promo_or_subjective", "price", "unit_price"
+    ],
+    "forbidden_patterns": {
+      "full_sentence": "[.!?]$",
+      "long_content": 60,
+      "barren_material_words": ["nylon", "pvc", "brass", "copper", "steel", "plastic", "rubber", "metal", "wood", "glass"]
+    },
+    "compression_order": [
+      "preserve_brand_and_category_identity",
+      "remove_lowest_value_selection_role",
+      "category_shorten_without_identity_loss",
+      "punctuation",
+      "return_removed_content_to_candidate_pool_only"
+    ]
+  },
+
+  "item_highlights": {
+    "max_chars": 125,
+    "format": "comma_separated_short_phrases",
+    "purpose": "non_title_searchable_feature_and_comparison_phrases",
+    "fact_classes": ["feature", "benefit_led_feature", "comparison_relevant_detail"],
+    "decision_roles": ["category_decision_critical", "selection_relevant", "comparison_relevant", "differentiating"],
+    "eligible_types": [
+      "certification",
+      "critical_spec",
+      "compatibility",
+      "variant_spec",
+      "package_contents",
+      "material",
+      "structure",
+      "benefit_led_feature",
+      "comparison_relevant_detail",
+      "performance_metric",
+      "usage_boundary",
+      "short_scenario"
+    ],
+    "eligibility_conditions": [
+      "absent_from_final_title",
+      "selection_comparison_or_differentiation_value",
+      "evidence_score_at_least_6",
+      "short_objective_phrase",
+      "not_category_default_without_decision_value"
+    ],
+    "forbidden_types": [
+      "brand", "category", "compound_category",
+      "audience", "audience_context", "user_profile",
+      "benefit_claim", "buyer_language", "search_synonym",
+      "promo_or_subjective", "risk_claim",
+      "price", "unit_price", "competitor_price"
+    ],
+    "title_information_unit_repeat_forbidden": true,
+    "old_title_overflow_requires_requalification": true,
+    "fill_to_limit_required": false,
+    "forbidden_patterns": {
+      "price": "^\\$?\\d+(\\.\\d+)?\\/?pc",
+      "audience_persona": "(enthusiast|installer|technician|professional|electrician|repair|mechanic|DIY|diy)",
+      "superlative": "(best|perfect|ultimate|superior|guaranteed|amazing)",
+      "full_sentence": "[.!?]",
+      "max_phrase_length": 60
+    },
+    "compression_order": [
+      "scenario",
+      "material_detail",
+      "package_detail",
+      "merge_similar",
+      "shorten",
+      "preserve_highest_value_verified_feature"
+    ]
+  },
+
+  "label_dictionary": {
+    "compatibility": "Fit & Compatibility",
+    "material_structure": "Material & Quality",
+    "trust_signal": "Verified Details",
+    "package_contents": "What's Included",
+    "usage_boundary": "Before You Buy",
+    "blocker_response": "Fit Reminder",
+    "scenario_use": "Where to Use",
+    "core_differentiator": "Key Feature",
+    "spec_explanation": "Spec Details",
+    "_fallback_source": "buyer_decision_path signal text → label_dictionary → dynamic label"
+  },
+
+  "bullet_points": {
+    "count": 5,
+    "min_count": 5,
+    "min_chars": 10,
+    "max_chars": 255,
+    "format": "label_colon_natural_sentence",
+    "forbidden_format": "phrase_stack",
+
+    "bullet_order": [
+      { "number": 1, "purpose": "core_differentiator_or_purchase_trigger", "label_source": "buyer_decision_path.purchase_triggers[0]" },
+      { "number": 2, "purpose": "material_or_trust_signal", "label_source": "buyer_decision_path.trust_signals[0]" },
+      { "number": 3, "purpose": "compatibility_or_scenario", "label_source": "buyer_decision_path.purchase_blockers[0]" },
+      { "number": 4, "purpose": "package_or_variant", "label_source": "buyer_decision_path.purchase_triggers[1]" },
+      { "number": 5, "purpose": "usage_boundary_or_notes", "label_source": "buyer_decision_path.misuse_risks[0]" }
+    ],
+
+    "enrichment": {
+      "enabled": true,
+      "min_units_before_enrich": 3,
+      "max_enriched_units": 4,
+      "source_pools": ["verified_pool", "buyer_language_pool"],
+      "shared_module": "bullet_generic",
+      "forbidden_patterns": {
+        "audience_persona": "(enthusiast|installer|technician|professional|electrician|repair|mechanic|DIY|diy)",
+        "price": "^\\$?\\d+(\\.\\d+)?\\/?pc",
+        "max_content_length": 100,
+        "min_evidence": 4
+      }
+    },
+
+    "bullet_roles": {
+      "primary": "main claim or fact (required)",
+      "secondary": "supporting spec, material, structure, or compatibility detail",
+      "boundary": "usage boundary, fit limitation, or before-you-buy note",
+      "context": "safe scenario or buyer-relevant explanation"
+    },
+
+    "purpose_types": [
+      "core_differentiator",
+      "category_decision_critical",
+      "compatibility",
+      "material_structure",
+      "trust_signal",
+      "package_contents",
+      "scenario_use",
+      "usage_boundary",
+      "blocker_response",
+      "spec_explanation"
+    ],
+
+    "purpose_enrichment_tags": {
+      "compatibility": ["critical_spec", "compatibility", "usage_boundary", "package_contents"],
+      "material_structure": ["material", "structure", "insulation_type"],
+      "trust_signal": ["certification", "performance_metric", "usage_boundary"],
+      "package_contents": ["variant_spec", "package_contents"],
+      "scenario_use": ["scenario", "usage_boundary", "compatibility"],
+      "blocker_response": ["usage_boundary", "compatibility", "hard_spec"],
+      "core_differentiator": ["certification", "material", "performance_metric"],
+      "spec_explanation": ["hard_spec", "critical_spec", "compatibility"]
+    },
+
+    "forbidden_types": [
+      "unverified_performance_claim",
+      "unsupported_safety_claim",
+      "unsupported_waterproof_claim",
+      "promo_or_subjective",
+      "competitor_comparison",
+      "warranty_refund",
+      "price",
+      "raw_buyer_review",
+      "unsupported_environmental"
+    ],
+
+    "dedup": {
+      "title_takes_priority": true,
+      "highlights_take_priority": true,
+      "verbatim_replacement_enabled": true
+    },
+
+    "compression_order": [
+      "keep_label",
+      "keep_primary",
+      "keep_critical_number",
+      "shorten_secondary",
+      "remove_low_context",
+      "preserve_boundary"
+    ]
+  },
+
+  "cross_module": {
+    "evidence_gates": {
+      "title_core_differentiator": 8,
+      "title_critical_spec": 8,
+      "highlights": 6,
+      "bullet_primary": 6,
+      "bullet_secondary": 4
+    },
+    "price_ban": ["title", "item_highlights", "bullet_points", "product_description", "backend_search_terms"],
+    "duplication_priority": ["title", "item_highlights", "bullet_points"],
+    "safe_connective_language": {
+      "allowed": [
+        "designed for", "built for", "made for", "helps", "helps organize",
+        "makes it easy to", "intended for", "ideal for", "suitable for",
+        "includes", "comes with", "features", "fits", "works with",
+        "measures", "weighs", "dimensions", "designed to", "engineered to",
+        "crafted with", "supports", "covers", "available in"
+      ],
+      "forbidden": [
+        "guaranteed", "100%", "absolutely", "best", "perfect", "ultimate",
+        "superior", "professional grade", "medical grade", "military grade",
+        "odor-free", "chemical-free", "waterproof", "eco-friendly",
+        "sustainable", "lifetime", "forever", "never"
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "marketplace": "amazon.com",
+  "rule_baseline_date": "2026-07-27",
+  "char_limits": {
+    "title": 75,
+    "item_highlights": 125,
+    "bullet_min": 10,
+    "bullet_max": 255,
+    "search_terms_bytes": 250
+  },
+  "banned_content": [
+    "best",
+    "guaranteed",
+    "100%",
+    "professional grade",
+    "medical grade",
+    "military grade",
+    "industrial grade",
+    "eco-friendly",
+    "sustainable",
+    "antimicrobial",
+    "bamboo",
+    "odor-free",
+    "chemical-free",
+    "waterproof",
+    "lifetime",
+    "forever",
+    "never",
+    "perfect",
+    "ultimate",
+    "superior",
+    "amazing",
+    "incredible"
+  ],
+  "category_specific_bans": [
+    "fireproof",
+    "explosion-proof",
+    "intrinsically safe"
+  ],
+  "required_disclaimers": [
+    "Electrical connections should be inspected periodically for signs of wear or corrosion",
+    "Always disconnect power before working on electrical connections"
+  ]
+}
