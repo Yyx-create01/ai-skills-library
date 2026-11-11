@@ -1,0 +1,1794 @@
+[
+  {
+    "asin": "B0G41ZRVTQ",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41ZRVTQ",
+        "total": 0,
+        "items": null,
+        "stats": null
+      }
+    }
+  },
+  {
+    "asin": "B0G41QWH5K",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41QWH5K",
+        "total": 0,
+        "items": null,
+        "stats": null
+      }
+    }
+  },
+  {
+    "asin": "B0G41XPBY9",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41XPBY9",
+        "total": 0,
+        "items": null,
+        "stats": null
+      }
+    }
+  },
+  {
+    "asin": "B0G41VYL8N",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41VYL8N",
+        "total": 15,
+        "items": [
+          {
+            "keyword": "cage nuts",
+            "keywordCn": "锁紧螺母",
+            "searches": 3158,
+            "products": 2623,
+            "purchases": 299,
+            "purchaseRate": 0.0948,
+            "bid": 2.8,
+            "bidMax": 3.5,
+            "bidMin": 2.1,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 2,
+              "pageSize": 31,
+              "index": 24,
+              "position": 45,
+              "updatedTime": 1783569719000
+            },
+            "adPosition": null,
+            "updatedTime": 1783569719000,
+            "searchesRank": 371267,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 9,
+            "latest7daysAds": 14,
+            "latest30daysAds": 14,
+            "supplyDemandRatio": 1.2,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 25,
+            "spr": 7,
+            "monopolyClickRate": 0.4759,
+            "top3ClickingRate": 0.4759,
+            "top3ConversionRate": 0.5143,
+            "clicks": 1376,
+            "impressions": 76985,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "rack studs",
+            "keywordCn": "机架螺柱",
+            "searches": 3346,
+            "products": 2370,
+            "purchases": 288,
+            "purchaseRate": 0.0863,
+            "bid": 2.25,
+            "bidMax": 3.27,
+            "bidMin": 2.01,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 3,
+              "pageSize": 23,
+              "index": 15,
+              "position": 44,
+              "updatedTime": 1783488551000
+            },
+            "adPosition": null,
+            "updatedTime": 1783488551000,
+            "searchesRank": 372390,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 7,
+            "latest7daysAds": 13,
+            "latest30daysAds": 13,
+            "supplyDemandRatio": 1.41,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 0,
+            "spr": 7,
+            "monopolyClickRate": 0.7059,
+            "top3ClickingRate": 0.7059,
+            "top3ConversionRate": 0.5262,
+            "clicks": 1653,
+            "impressions": 85608,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "rack nuts",
+            "keywordCn": "机架螺母",
+            "searches": 911,
+            "products": 10589,
+            "purchases": 95,
+            "purchaseRate": 0.1049,
+            "bid": 1.99,
+            "bidMax": 2.49,
+            "bidMin": 1.49,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 56,
+              "index": 36,
+              "position": 36,
+              "updatedTime": 1782889290000
+            },
+            "adPosition": null,
+            "updatedTime": 1782889290000,
+            "searchesRank": 1178225,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 6,
+            "latest30daysAds": 6,
+            "supplyDemandRatio": 0.09,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 0,
+            "spr": 3,
+            "monopolyClickRate": 0.55,
+            "top3ClickingRate": 0.55,
+            "top3ConversionRate": 0.4166,
+            "clicks": 388,
+            "impressions": 24700,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "rack screws and cage nuts",
+            "keywordCn": "机架螺钉和锁紧螺母",
+            "searches": 1059,
+            "products": 451,
+            "purchases": 104,
+            "purchaseRate": 0.0988,
+            "bid": 1.35,
+            "bidMax": 1.75,
+            "bidMin": 1.17,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 21,
+              "index": 18,
+              "position": 18,
+              "updatedTime": 1783569645000
+            },
+            "adPosition": null,
+            "updatedTime": 1783569645000,
+            "searchesRank": 1219372,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 3,
+            "latest30daysAds": 3,
+            "supplyDemandRatio": 2.35,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 0,
+            "spr": 3,
+            "monopolyClickRate": 0.6551,
+            "top3ClickingRate": 0.6551,
+            "top3ConversionRate": 0.5626,
+            "clicks": 431,
+            "impressions": 26298,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "m6 cage nuts",
+            "keywordCn": "m6 锁紧螺母",
+            "searches": 415,
+            "products": 466,
+            "purchases": 28,
+            "purchaseRate": 0.0688,
+            "bid": 2.57,
+            "bidMax": 3.21,
+            "bidMin": 1.93,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 18,
+              "index": 14,
+              "position": 14,
+              "updatedTime": 1783232051000
+            },
+            "adPosition": null,
+            "updatedTime": 1783232051000,
+            "searchesRank": 1440443,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 2,
+            "latest30daysAds": 2,
+            "supplyDemandRatio": 0.89,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 3,
+            "spr": 1,
+            "monopolyClickRate": 0.4285,
+            "top3ClickingRate": 0.4285,
+            "top3ConversionRate": 0.294,
+            "clicks": 204,
+            "impressions": 11737,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "cage nuts and screws",
+            "keywordCn": "锁紧螺母和螺钉",
+            "searches": 1255,
+            "products": 1188,
+            "purchases": 176,
+            "purchaseRate": 0.1404,
+            "bid": 2.8,
+            "bidMax": 3.5,
+            "bidMin": 2.1,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 24,
+              "index": 22,
+              "position": 22,
+              "updatedTime": 1783961231000
+            },
+            "adPosition": null,
+            "updatedTime": 1783961231000,
+            "searchesRank": 1489556,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 4,
+            "latest30daysAds": 4,
+            "supplyDemandRatio": 1.06,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 1,
+            "spr": 4,
+            "monopolyClickRate": 0.5744,
+            "top3ClickingRate": 0.5744,
+            "top3ConversionRate": 0.6428,
+            "clicks": 571,
+            "impressions": 30822,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "network rack screws",
+            "keywordCn": "网络机架螺丝",
+            "searches": 140,
+            "products": 609,
+            "purchases": 24,
+            "purchaseRate": 0.1747,
+            "bid": 2.58,
+            "bidMax": 3.23,
+            "bidMin": 1.94,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 21,
+              "index": 16,
+              "position": 16,
+              "updatedTime": 1784874202000
+            },
+            "adPosition": null,
+            "updatedTime": 1784874202000,
+            "searchesRank": 1851861,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 5,
+            "latest30daysAds": 5,
+            "supplyDemandRatio": 0.23,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 0,
+            "spr": 1,
+            "monopolyClickRate": 0.3422,
+            "top3ClickingRate": 0.3422,
+            "top3ConversionRate": 0.3845,
+            "clicks": 65,
+            "impressions": 4093,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "m6 cage nuts and screws",
+            "keywordCn": "m6 锁紧螺母和螺钉",
+            "searches": null,
+            "products": 432,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": 1,
+            "bidMax": 1.12,
+            "bidMin": 0.68,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 17,
+              "index": 11,
+              "position": 11,
+              "updatedTime": 1784871902000
+            },
+            "adPosition": null,
+            "updatedTime": 1784871902000,
+            "searchesRank": 2553033,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 1,
+            "latest30daysAds": 1,
+            "supplyDemandRatio": 0,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 0,
+            "spr": 1,
+            "monopolyClickRate": 0.6666,
+            "top3ClickingRate": 0.6666,
+            "top3ConversionRate": 0.6429,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "server rack screws and cage nuts",
+            "keywordCn": "服务器机架螺丝和笼式螺母",
+            "searches": 345,
+            "products": 582,
+            "purchases": 57,
+            "purchaseRate": 0.1659,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 21,
+              "index": 7,
+              "position": 7,
+              "updatedTime": 1783346211000
+            },
+            "adPosition": null,
+            "updatedTime": 1783346211000,
+            "searchesRank": 2573588,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 11,
+            "latest30daysAds": 11,
+            "supplyDemandRatio": 0.59,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 0,
+            "spr": 2,
+            "monopolyClickRate": 0.5186,
+            "top3ClickingRate": 0.5186,
+            "top3ConversionRate": 0.3636,
+            "clicks": 168,
+            "impressions": 9629,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "computer rack hardware and accessories",
+            "keywordCn": null,
+            "searches": null,
+            "products": 0,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 43,
+              "index": 31,
+              "position": 31,
+              "updatedTime": 1785132771000
+            },
+            "adPosition": null,
+            "updatedTime": 1785132771000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 43,
+            "latest7daysAds": 56,
+            "latest30daysAds": 56,
+            "supplyDemandRatio": null,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": null,
+            "spr": null,
+            "monopolyClickRate": null,
+            "top3ClickingRate": null,
+            "top3ConversionRate": null,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "rack nuts tool",
+            "keywordCn": null,
+            "searches": null,
+            "products": 0,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 58,
+              "index": 43,
+              "position": 43,
+              "updatedTime": 1785233501000
+            },
+            "adPosition": null,
+            "updatedTime": 1785233501000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 9,
+            "latest7daysAds": 9,
+            "latest30daysAds": 9,
+            "supplyDemandRatio": null,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": null,
+            "spr": null,
+            "monopolyClickRate": null,
+            "top3ClickingRate": null,
+            "top3ConversionRate": null,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "rack screw kit",
+            "keywordCn": null,
+            "searches": null,
+            "products": 0,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 36,
+              "index": 23,
+              "position": 23,
+              "updatedTime": 1784667529000
+            },
+            "adPosition": null,
+            "updatedTime": 1784667529000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 12,
+            "latest30daysAds": 12,
+            "supplyDemandRatio": null,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": null,
+            "spr": null,
+            "monopolyClickRate": null,
+            "top3ClickingRate": null,
+            "top3ConversionRate": null,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "server screws and cage nuts",
+            "keywordCn": null,
+            "searches": null,
+            "products": 0,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 24,
+              "index": 21,
+              "position": 21,
+              "updatedTime": 1783495399000
+            },
+            "adPosition": null,
+            "updatedTime": 1783495399000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 6,
+            "latest30daysAds": 6,
+            "supplyDemandRatio": null,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": null,
+            "spr": null,
+            "monopolyClickRate": null,
+            "top3ClickingRate": null,
+            "top3ConversionRate": null,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "rack shelf 19 inch cage nuts",
+            "keywordCn": null,
+            "searches": null,
+            "products": 0,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 3,
+              "pageSize": 37,
+              "index": 7,
+              "position": 73,
+              "updatedTime": 1785131529000
+            },
+            "adPosition": null,
+            "updatedTime": 1785131529000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 37,
+            "latest30daysAds": 37,
+            "supplyDemandRatio": null,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": null,
+            "spr": null,
+            "monopolyClickRate": null,
+            "top3ClickingRate": null,
+            "top3ConversionRate": null,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "50 pack m6 x 16mm cage nuts, screws and washers",
+            "keywordCn": null,
+            "searches": null,
+            "products": 0,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 21,
+              "index": 16,
+              "position": 16,
+              "updatedTime": 1784530230000
+            },
+            "adPosition": null,
+            "updatedTime": 1784530230000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 2,
+            "latest30daysAds": 2,
+            "supplyDemandRatio": null,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": null,
+            "spr": null,
+            "monopolyClickRate": null,
+            "top3ClickingRate": null,
+            "top3ConversionRate": null,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          }
+        ],
+        "stats": [
+          {
+            "keywords": "nuts",
+            "total": 10
+          },
+          {
+            "keywords": "rack",
+            "total": 9
+          },
+          {
+            "keywords": "cage",
+            "total": 9
+          },
+          {
+            "keywords": "and",
+            "total": 7
+          },
+          {
+            "keywords": "screws",
+            "total": 7
+          },
+          {
+            "keywords": "m6",
+            "total": 3
+          },
+          {
+            "keywords": "server",
+            "total": 2
+          },
+          {
+            "keywords": "nuts,",
+            "total": 1
+          },
+          {
+            "keywords": "accessories",
+            "total": 1
+          },
+          {
+            "keywords": "studs",
+            "total": 1
+          },
+          {
+            "keywords": "19",
+            "total": 1
+          },
+          {
+            "keywords": "pack",
+            "total": 1
+          },
+          {
+            "keywords": "tool",
+            "total": 1
+          },
+          {
+            "keywords": "network",
+            "total": 1
+          },
+          {
+            "keywords": "shelf",
+            "total": 1
+          },
+          {
+            "keywords": "computer",
+            "total": 1
+          },
+          {
+            "keywords": "16mm",
+            "total": 1
+          },
+          {
+            "keywords": "screw",
+            "total": 1
+          },
+          {
+            "keywords": "kit",
+            "total": 1
+          },
+          {
+            "keywords": "washers",
+            "total": 1
+          },
+          {
+            "keywords": "x",
+            "total": 1
+          },
+          {
+            "keywords": "inch",
+            "total": 1
+          },
+          {
+            "keywords": "50",
+            "total": 1
+          },
+          {
+            "keywords": "hardware",
+            "total": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "asin": "B0G41XB17J",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41XB17J",
+        "total": 0,
+        "items": null,
+        "stats": null
+      }
+    }
+  },
+  {
+    "asin": "B0G41Y7ZHQ",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41Y7ZHQ",
+        "total": 1,
+        "items": [
+          {
+            "keyword": "m6 server rack screws",
+            "keywordCn": null,
+            "searches": null,
+            "products": 0,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 18,
+              "index": 10,
+              "position": 10,
+              "updatedTime": 1783961096000
+            },
+            "adPosition": null,
+            "updatedTime": 1783961096000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 8,
+            "latest30daysAds": 8,
+            "supplyDemandRatio": null,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": null,
+            "spr": null,
+            "monopolyClickRate": null,
+            "top3ClickingRate": null,
+            "top3ConversionRate": null,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          }
+        ],
+        "stats": [
+          {
+            "keywords": "server",
+            "total": 1
+          },
+          {
+            "keywords": "rack",
+            "total": 1
+          },
+          {
+            "keywords": "m6",
+            "total": 1
+          },
+          {
+            "keywords": "screws",
+            "total": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "asin": "B0G41YSMS2",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41YSMS2",
+        "total": 0,
+        "items": null,
+        "stats": null
+      }
+    }
+  },
+  {
+    "asin": "B0G41YVRCD",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41YVRCD",
+        "total": 0,
+        "items": null,
+        "stats": null
+      }
+    }
+  },
+  {
+    "asin": "B0G41TPBQQ",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41TPBQQ",
+        "total": 0,
+        "items": null,
+        "stats": null
+      }
+    }
+  },
+  {
+    "asin": "B0G41YRG33",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41YRG33",
+        "total": 7,
+        "items": [
+          {
+            "keyword": "rack screws",
+            "keywordCn": "机架螺丝",
+            "searches": 5529,
+            "products": 34582,
+            "purchases": 887,
+            "purchaseRate": 0.1606,
+            "bid": 1.71,
+            "bidMax": 2.08,
+            "bidMin": 1.17,
+            "badges": [
+              "naturalSearching",
+              "amazonChoice",
+              "ads"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 21,
+              "index": 15,
+              "position": 15,
+              "updatedTime": 1784443352000
+            },
+            "adPosition": {
+              "page": 1,
+              "pageSize": 37,
+              "index": 10,
+              "position": 10,
+              "updatedTime": 1784214740000
+            },
+            "updatedTime": 1784443352000,
+            "searchesRank": 227886,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 4,
+            "latest7daysAds": 27,
+            "latest30daysAds": 27,
+            "supplyDemandRatio": 0.16,
+            "trafficPercentage": 1,
+            "trafficKeywordType": "primary",
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 963.00854,
+            "titleDensity": 10,
+            "spr": 21,
+            "monopolyClickRate": 0.421,
+            "top3ClickingRate": 0.421,
+            "top3ConversionRate": 0.4053,
+            "clicks": 2736,
+            "impressions": 131246,
+            "naturalRatio": 0.55475,
+            "adRatio": 0.44525,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "10-32 rack screws",
+            "keywordCn": "10-32 机架螺丝",
+            "searches": 1519,
+            "products": 260,
+            "purchases": 256,
+            "purchaseRate": 0.1691,
+            "bid": 1.68,
+            "bidMax": 2.26,
+            "bidMin": 1.3,
+            "badges": [
+              "naturalSearching",
+              "ads"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 18,
+              "index": 9,
+              "position": 9,
+              "updatedTime": 1784408043000
+            },
+            "adPosition": {
+              "page": 1,
+              "pageSize": 35,
+              "index": 5,
+              "position": 5,
+              "updatedTime": 1783582773000
+            },
+            "updatedTime": 1784408043000,
+            "searchesRank": 1061614,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 1,
+            "latest7daysAds": 1,
+            "latest30daysAds": 1,
+            "supplyDemandRatio": 5.84,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 10,
+            "spr": 6,
+            "monopolyClickRate": 0.5455,
+            "top3ClickingRate": 0.5455,
+            "top3ConversionRate": 0.5556,
+            "clicks": 706,
+            "impressions": 45327,
+            "naturalRatio": 0.37698,
+            "adRatio": 0.62302,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "rack mount screws",
+            "keywordCn": "机架安装螺丝",
+            "searches": 1423,
+            "products": 14865,
+            "purchases": 192,
+            "purchaseRate": 0.1351,
+            "bid": 1.45,
+            "bidMax": 1.63,
+            "bidMin": 1.1,
+            "badges": [
+              "naturalSearching",
+              "ads"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 38,
+              "index": 27,
+              "position": 27,
+              "updatedTime": 1784518222000
+            },
+            "adPosition": {
+              "page": 1,
+              "pageSize": 38,
+              "index": 14,
+              "position": 14,
+              "updatedTime": 1784518222000
+            },
+            "updatedTime": 1784518222000,
+            "searchesRank": 1163021,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 16,
+            "latest7daysAds": 24,
+            "latest30daysAds": 24,
+            "supplyDemandRatio": 0.1,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 7,
+            "spr": 5,
+            "monopolyClickRate": 0.4261,
+            "top3ClickingRate": 0.4261,
+            "top3ConversionRate": 0.3846,
+            "clicks": 653,
+            "impressions": 38039,
+            "naturalRatio": 0.50017,
+            "adRatio": 0.49983,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "10/32 rack screws",
+            "keywordCn": "10/32 机架螺丝",
+            "searches": 140,
+            "products": 237,
+            "purchases": 21,
+            "purchaseRate": 0.1553,
+            "bid": 1.72,
+            "bidMax": 2.29,
+            "bidMin": 1.32,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 18,
+              "index": 9,
+              "position": 9,
+              "updatedTime": 1784407576000
+            },
+            "adPosition": null,
+            "updatedTime": 1784407576000,
+            "searchesRank": 1588211,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 1,
+            "latest7daysAds": 1,
+            "latest30daysAds": 1,
+            "supplyDemandRatio": 0.59,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 2,
+            "spr": 1,
+            "monopolyClickRate": 0.4545,
+            "top3ClickingRate": 0.4545,
+            "top3ConversionRate": 0.3449,
+            "clicks": 54,
+            "impressions": 3624,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "rack screws 10-32",
+            "keywordCn": "机架螺丝 10-32",
+            "searches": null,
+            "products": 369,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": 1.46,
+            "bidMax": 1.78,
+            "bidMin": 1.22,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 16,
+              "index": 10,
+              "position": 10,
+              "updatedTime": 1784443581000
+            },
+            "adPosition": null,
+            "updatedTime": 1784443581000,
+            "searchesRank": 2678901,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 18,
+            "latest30daysAds": 18,
+            "supplyDemandRatio": 0,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 0,
+            "spr": 1,
+            "monopolyClickRate": 0.4614,
+            "top3ClickingRate": 0.4614,
+            "top3ConversionRate": 0.4167,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "audio rack screws",
+            "keywordCn": "音响架螺丝",
+            "searches": 140,
+            "products": 243,
+            "purchases": 1,
+            "purchaseRate": 0.0109,
+            "bid": 1.06,
+            "bidMax": 1.33,
+            "bidMin": 0.8,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 50,
+              "index": 18,
+              "position": 18,
+              "updatedTime": 1783546456000
+            },
+            "adPosition": null,
+            "updatedTime": 1783546456000,
+            "searchesRank": 2713798,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 2,
+            "latest7daysAds": 3,
+            "latest30daysAds": 3,
+            "supplyDemandRatio": 0.58,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 0,
+            "spr": 1,
+            "monopolyClickRate": 0.68,
+            "top3ClickingRate": 0.68,
+            "top3ConversionRate": 0.5833,
+            "clicks": 69,
+            "impressions": 3599,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "server rack screw assortment 10-32 12-24 m6",
+            "keywordCn": null,
+            "searches": null,
+            "products": 0,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 25,
+              "index": 21,
+              "position": 21,
+              "updatedTime": 1783345273000
+            },
+            "adPosition": null,
+            "updatedTime": 1783345273000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 9,
+            "latest30daysAds": 9,
+            "supplyDemandRatio": null,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": null,
+            "spr": null,
+            "monopolyClickRate": null,
+            "top3ClickingRate": null,
+            "top3ConversionRate": null,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          }
+        ],
+        "stats": [
+          {
+            "keywords": "rack",
+            "total": 7
+          },
+          {
+            "keywords": "screws",
+            "total": 6
+          },
+          {
+            "keywords": "10-32",
+            "total": 3
+          },
+          {
+            "keywords": "server",
+            "total": 1
+          },
+          {
+            "keywords": "assortment",
+            "total": 1
+          },
+          {
+            "keywords": "10/32",
+            "total": 1
+          },
+          {
+            "keywords": "screw",
+            "total": 1
+          },
+          {
+            "keywords": "12-24",
+            "total": 1
+          },
+          {
+            "keywords": "m6",
+            "total": 1
+          },
+          {
+            "keywords": "audio",
+            "total": 1
+          },
+          {
+            "keywords": "mount",
+            "total": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "asin": "B0G41XLVTY",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41XLVTY",
+        "total": 3,
+        "items": [
+          {
+            "keyword": "rack screws",
+            "keywordCn": "机架螺丝",
+            "searches": 5529,
+            "products": 34582,
+            "purchases": 887,
+            "purchaseRate": 0.1606,
+            "bid": 1.71,
+            "bidMax": 2.08,
+            "bidMin": 1.17,
+            "badges": [
+              "ads"
+            ],
+            "rankPosition": null,
+            "adPosition": {
+              "page": 2,
+              "pageSize": 42,
+              "index": 18,
+              "position": 18,
+              "updatedTime": 1784596348000
+            },
+            "updatedTime": 1784596348000,
+            "searchesRank": 227886,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 38,
+            "latest7daysAds": 44,
+            "latest30daysAds": 44,
+            "supplyDemandRatio": 0.16,
+            "trafficPercentage": 1,
+            "trafficKeywordType": "primary",
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 23.82,
+            "titleDensity": 10,
+            "spr": 21,
+            "monopolyClickRate": 0.421,
+            "top3ClickingRate": 0.421,
+            "top3ConversionRate": 0.4053,
+            "clicks": 2736,
+            "impressions": 131246,
+            "naturalRatio": 0,
+            "adRatio": 1,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "10-32 rack screws",
+            "keywordCn": "10-32 机架螺丝",
+            "searches": 1519,
+            "products": 260,
+            "purchases": 256,
+            "purchaseRate": 0.1691,
+            "bid": 1.68,
+            "bidMax": 2.26,
+            "bidMin": 1.3,
+            "badges": [
+              "ads"
+            ],
+            "rankPosition": null,
+            "adPosition": {
+              "page": 1,
+              "pageSize": 35,
+              "index": 16,
+              "position": 16,
+              "updatedTime": 1783582773000
+            },
+            "updatedTime": 1783582773000,
+            "searchesRank": 1061614,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 1,
+            "latest30daysAds": 1,
+            "supplyDemandRatio": 5.84,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 10,
+            "spr": 6,
+            "monopolyClickRate": 0.5455,
+            "top3ClickingRate": 0.5455,
+            "top3ConversionRate": 0.5556,
+            "clicks": 706,
+            "impressions": 45327,
+            "naturalRatio": 0,
+            "adRatio": 1,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "rackmount screws",
+            "keywordCn": "机架安装螺丝",
+            "searches": null,
+            "products": 357,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": 1.48,
+            "bidMax": 1.85,
+            "bidMin": 1.11,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 56,
+              "index": 17,
+              "position": 17,
+              "updatedTime": 1783927918000
+            },
+            "adPosition": null,
+            "updatedTime": 1783927918000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1783180800000,
+            "searchesRankTimeTo": 1783699200000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 7,
+            "latest30daysAds": 7,
+            "supplyDemandRatio": 0,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 0,
+            "spr": 1,
+            "monopolyClickRate": 0.6129,
+            "top3ClickingRate": 0.6129,
+            "top3ConversionRate": 0.5,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          }
+        ],
+        "stats": [
+          {
+            "keywords": "screws",
+            "total": 3
+          },
+          {
+            "keywords": "rack",
+            "total": 2
+          },
+          {
+            "keywords": "10-32",
+            "total": 1
+          },
+          {
+            "keywords": "rackmount",
+            "total": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "asin": "B0G41TMXYB",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41TMXYB",
+        "total": 2,
+        "items": [
+          {
+            "keyword": "12-24 rack screws",
+            "keywordCn": "12-24个机架螺丝",
+            "searches": 669,
+            "products": 161,
+            "purchases": 207,
+            "purchaseRate": 0.3097,
+            "bid": 2.05,
+            "bidMax": 2.71,
+            "bidMin": 1.6,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 59,
+              "index": 13,
+              "position": 13,
+              "updatedTime": 1783198189000
+            },
+            "adPosition": null,
+            "updatedTime": 1783198189000,
+            "searchesRank": 1220948,
+            "searchesRankTimeFrom": 1781971200000,
+            "searchesRankTimeTo": 1782489600000,
+            "latest1daysAds": 0,
+            "latest7daysAds": 11,
+            "latest30daysAds": 11,
+            "supplyDemandRatio": 4.16,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 7,
+            "spr": 5,
+            "monopolyClickRate": 0.685,
+            "top3ClickingRate": 0.685,
+            "top3ConversionRate": 0.6842,
+            "clicks": 290,
+            "impressions": 20001,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          },
+          {
+            "keyword": "server rack screw assortment 10-32 12-24 m6",
+            "keywordCn": null,
+            "searches": null,
+            "products": 0,
+            "purchases": null,
+            "purchaseRate": null,
+            "bid": null,
+            "bidMax": null,
+            "bidMin": null,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 25,
+              "index": 23,
+              "position": 23,
+              "updatedTime": 1783345273000
+            },
+            "adPosition": null,
+            "updatedTime": 1783345273000,
+            "searchesRank": null,
+            "searchesRankTimeFrom": 1781971200000,
+            "searchesRankTimeTo": 1782489600000,
+            "latest1daysAds": 9,
+            "latest7daysAds": 9,
+            "latest30daysAds": 9,
+            "supplyDemandRatio": null,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": null,
+            "spr": null,
+            "monopolyClickRate": null,
+            "top3ClickingRate": null,
+            "top3ConversionRate": null,
+            "clicks": null,
+            "impressions": null,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          }
+        ],
+        "stats": [
+          {
+            "keywords": "rack",
+            "total": 2
+          },
+          {
+            "keywords": "12-24",
+            "total": 2
+          },
+          {
+            "keywords": "server",
+            "total": 1
+          },
+          {
+            "keywords": "assortment",
+            "total": 1
+          },
+          {
+            "keywords": "10-32",
+            "total": 1
+          },
+          {
+            "keywords": "screw",
+            "total": 1
+          },
+          {
+            "keywords": "m6",
+            "total": 1
+          },
+          {
+            "keywords": "screws",
+            "total": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "asin": "B0G41YMC7K",
+    "httpStatus": 200,
+    "outerError": null,
+    "result": {
+      "code": "OK",
+      "message": "成功",
+      "data": {
+        "marketplace": "US",
+        "asin": "B0G41YMC7K",
+        "total": 1,
+        "items": [
+          {
+            "keyword": "12-24 rack screws",
+            "keywordCn": "12-24个机架螺丝",
+            "searches": 731,
+            "products": 166,
+            "purchases": 228,
+            "purchaseRate": 0.312,
+            "bid": 2.86,
+            "bidMax": 3.3,
+            "bidMin": 1.75,
+            "badges": [
+              "naturalSearching"
+            ],
+            "rankPosition": {
+              "page": 1,
+              "pageSize": 55,
+              "index": 9,
+              "position": 9,
+              "updatedTime": 1785272894000
+            },
+            "adPosition": null,
+            "updatedTime": 1785272894000,
+            "searchesRank": 1090479,
+            "searchesRankTimeFrom": 1783785600000,
+            "searchesRankTimeTo": 1784304000000,
+            "latest1daysAds": 6,
+            "latest7daysAds": 6,
+            "latest30daysAds": 6,
+            "supplyDemandRatio": 4.4,
+            "trafficPercentage": 0,
+            "trafficKeywordType": null,
+            "conversionKeywordType": null,
+            "calculatedWeeklySearches": 0,
+            "titleDensity": 7,
+            "spr": 6,
+            "monopolyClickRate": 0.6719,
+            "top3ClickingRate": 0.6719,
+            "top3ConversionRate": 0.5588,
+            "clicks": 316,
+            "impressions": 16969,
+            "naturalRatio": 1,
+            "adRatio": 0,
+            "topAsins": null,
+            "searchesTrend": null,
+            "gkDatas": null
+          }
+        ],
+        "stats": [
+          {
+            "keywords": "rack",
+            "total": 1
+          },
+          {
+            "keywords": "12-24",
+            "total": 1
+          },
+          {
+            "keywords": "screws",
+            "total": 1
+          }
+        ]
+      }
+    }
+  }
+]
