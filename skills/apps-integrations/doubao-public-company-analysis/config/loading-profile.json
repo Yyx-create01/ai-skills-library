@@ -1,0 +1,33 @@
+{
+  "version": 13,
+  "initial_files": [
+    "SKILL.md"
+  ],
+  "mode_references": {
+    "快速判断": [
+      "source-policy.md",
+      "output-structure.md"
+    ],
+    "完整研究": [
+      "source-policy.md",
+      "analysis-framework.md",
+      "output-structure.md"
+    ],
+    "聚焦分析": [
+      "source-policy.md",
+      "output-structure.md"
+    ]
+  },
+  "reference_policy": "read_only_what_the_current_question_requires",
+  "delivery_tiers": {
+    "direct": {
+      "format": "direct_answer"
+    },
+    "brief": {
+      "format": "focused_analysis"
+    },
+    "full": {
+      "format": "one_main_markdown_report"
+    }
+  }
+}
