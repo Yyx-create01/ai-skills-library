@@ -1,0 +1,7 @@
+interface:
+  display_name: "Amazon Performance Plan｜月度业绩计划"
+  short_description: "按父体和子体反推销量、点击、广告费、订单利润与B/C端活动计划"
+  icon_large: "./assets/preview.png"
+  default_prompt: "用 $artifact-template-amazon-performance-plan，根据我的目标和历史报表制作月度业绩计划，拆分子体目标、B/C端SP/SB预算、订单利润和分阶段日均。"
+policy:
+  allow_implicit_invocation: true

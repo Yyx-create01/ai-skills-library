@@ -1,0 +1,7 @@
+interface:
+  display_name: "Amazon Bundle 自动生成"
+  short_description: "从飞书读取 2–5 个 ASIN，生成 Bundle 主图和文案"
+  default_prompt: "Use $amazon-bundle-automation to process pending bundle ASIN rows from Feishu and write back the image, title, and five bullet points."
+
+policy:
+  allow_implicit_invocation: true

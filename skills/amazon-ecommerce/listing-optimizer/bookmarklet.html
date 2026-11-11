@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>Amazon Listing 提取 — 安装 Bookmarklet</title>
+<style>
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
+  h1 { font-size: 24px; margin-bottom: 4px; }
+  .subtitle { color: #666; margin-bottom: 32px; font-size: 14px; }
+  .step { background: #f8f9fa; border-radius: 8px; padding: 20px; margin-bottom: 16px; }
+  .step h3 { margin: 0 0 6px 0; font-size: 16px; }
+  .step p { margin: 4px 0; color: #555; font-size: 14px; }
+  code { background: #e8e8e8; padding: 2px 6px; border-radius: 3px; font-size: 13px; }
+  textarea { width: 100%; height: 80px; font-size: 12px; font-family: monospace; border: 1px solid #ccc; border-radius: 4px; padding: 8px; margin-top: 8px; resize: vertical; word-break: break-all; }
+  .copy-btn { display: inline-block; margin-top: 6px; padding: 6px 16px; background: #232F3E; color: #fff; border: none; border-radius: 4px; font-size: 13px; cursor: pointer; }
+  .copy-btn:hover { background: #1a2330; }
+  .copy-btn.copied { background: #067D62; }
+  hr { border: none; border-top: 1px solid #e0e0e0; margin: 32px 0; }
+  .faq { font-size: 14px; color: #666; }
+  .faq dt { font-weight: 600; margin-top: 16px; color: #444; }
+  .faq dd { margin: 4px 0 0 0; }
+  .output-sample { background: #fff; border: 1px solid #ddd; border-radius: 4px; padding: 12px; font-family: monospace; font-size: 12px; white-space: pre-wrap; color: #555; margin-top: 8px; }
+</style>
+</head>
+<body>
+
+<h1>Amazon Listing 提取</h1>
+<p class="subtitle">配套 Claude Code「Listing优化」Skill 使用 &middot; 在 Amazon 商品页一键复制 listing 内容</p>
+
+<div class="step">
+  <h3>步骤 1：显示书签栏</h3>
+  <p>Chrome / Edge：<code>Ctrl+Shift+B</code> &nbsp;|&nbsp; Safari：菜单栏 → 显示 → 显示书签栏</p>
+</div>
+
+<div class="step">
+  <h3>步骤 2：复制下方代码</h3>
+  <textarea id="code" readonly></textarea>
+  <button class="copy-btn" id="copyBtn" onclick="copyCode()">复制代码</button>
+</div>
+
+<div class="step">
+  <h3>步骤 3：创建书签</h3>
+  <p><strong>Chrome / Edge：</strong>右键书签栏 → 添加页面 → 名称填 <code>提取Listing</code> → 地址栏粘贴刚才复制的代码 → 保存</p>
+  <p><strong>Safari：</strong>书签 → 添加书签 → 名称填 <code>提取Listing</code> → 地址栏粘贴代码 → 添加</p>
+</div>
+
+<div class="step">
+  <h3>步骤 4：使用</h3>
+  <p>打开任意 Amazon 商品详情页（含 <code>/dp/</code> 的页面），点击书签栏的「提取Listing」→ 内容自动复制到剪贴板 → 回到 Claude Code 粘贴。</p>
+  <p style="font-size:13px;color:#888;">支持站点：amazon.com / .de / .co.jp / .co.uk / .fr / .es / .it / .ca / .in / .com.au / .nl / .se / .pl / .sg / .ae / .sa / .br</p>
+</div>
+
+<hr>
+
+<h3 style="margin-bottom:8px;">复制出来的内容长这样</h3>
+<div class="output-sample">=== ASIN ===
+B0B1PJJ7TV
+
+=== 标题 ===
+haisstronica 220PCS Battery Cable Ends Kit...
+
+=== 五点描述 ===
+1. Heavy-Duty Copper Lug Kit: The marine battery...
+2. Thick and Hard Enough: Tested to UL Listed...
+3. ...
+4. ...
+5. ...
+
+=== 长描述 ===
+(Product Description 原文)
+
+=== 产品参数 ===
+Material: Copper
+AWG Range: 8 - 1
+...</div>
+
+<hr>
+
+<h2>常见问题</h2>
+<dl class="faq">
+  <dt>后台搜索词能提取吗？</dt>
+  <dd>不能。Search Terms 是卖家后台字段，不在前台页面显示，需手动提供。</dd>
+  <dt>竞品页面也能用吗？</dt>
+  <dd>能。在竞品 Amazon 页面点击同样一键提取，帮助 skill 做竞品对比分析。</dd>
+  <dt>会影响 Amazon 页面功能吗？</dt>
+  <dd>不会。仅在点击时读取页面文本内容，不修改数据，不发送请求。</dd>
+  <dt>别人安装需要什么？</dt>
+  <dd>打开这个页面，复制代码，创建书签。不需要安装任何软件或扩展。</dd>
+</dl>
+
+<script>
+var bookmarkletCode = 'javascript:(()=>{var e,t,o,a,n,i=document,r=i.location.hostname;function l(e){return e?e.textContent.trim():""}function c(e){var t=i.createElement("div");t.textContent=e,t.style.cssText="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#232F3E;color:#fff;padding:10px 20px;border-radius:6px;font-size:14px;z-index:99999;",i.body.appendChild(t),setTimeout(function(){t.remove()},2e3)}/amazon\.(com|de|co\.jp|co\.uk|fr|es|it|ca|in|com\.mx|com\.au|nl|se|pl|sg|ae|sa|br|com\.be|com\.tr)$/.test(r)?(r=(r=i.location.pathname.match(/\/(?:dp|gp\/product)\/([A-Z0-9]{10})/))||i.location.href.match(/\/dp\/([A-Z0-9]{10})/))?(e=r[1],r=l(i.querySelector("#productTitle")),t=[],(n=(n=(n=i.querySelectorAll("#feature-bullets .a-unordered-list > li span.a-list-item")).length?n:i.querySelectorAll("#featurebullets_feature_div .a-list-item")).length?n:i.querySelectorAll('[data-feature-name="featureBullets"] .a-list-item')).forEach(function(e){e=l(e);e&&3<e.length&&-1===t.indexOf(e)&&t.push(e)}),t=t.slice(0,5),(o=[]).push("ASIN: "+e),o.push(""),o.push("标题: "+(r||"(未提取到，请手动复制)")),o.push(""),o.push("五点:"),t.length?t.forEach(function(e,t){o.push(t+1+". "+e)}):o.push("(未提取到，请手动复制)"),a=o.join("\n"),navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(a).then(function(){c("已复制 "+e+" 的listing")}).catch(function(){prompt("复制失败，请手动复制:",a)}):((n=i.createElement("textarea")).value=a,n.style.cssText="position:fixed;top:0;opacity:0;",i.body.appendChild(n),n.select(),i.execCommand("copy"),i.body.removeChild(n),c("已复制"))):alert("无法识别ASIN"):alert("请在Amazon商品详情页使用")})();'[data-automation-id="title"]')),r=[],a=o.querySelectorAll("#feature-bullets .a-unordered-list > li:not(.aok-hidden) span.a-list-item, #feature-bullets .a-unordered-list > li span.a-list-item"),i=((a=0===(a=0===a.length?o.querySelectorAll("#featurebullets_feature_div .a-list-item, #pp-Twister_feature_div .a-list-item"):a).length?o.querySelectorAll('[data-feature-name="featureBullets"] .a-list-item'):a).forEach(function(e){e=h(e);e&&5<e.length&&"\n"!==e&&-1===r.indexOf(e)&&r.push(e)}),[]),n=0;n<r.length&&i.length<10;n++){for(var l=!1,c=0;c<i.length;c++)if(-1<i[c].indexOf(r[n])||-1<r[n].indexOf(i[c])){l=!0;break}l||i.push(r[n])}var r=i.slice(0,7),s=h(o.querySelector("#productDescription p")),u=((!s||s.length<10)&&o.querySelectorAll("#productDescription p, #productDescription .a-section").forEach(function(e){e=h(e);e&&10<e.length&&(s=(s?s+"\n":"")+e)}),(!s||s.length<10)&&(s=h(o.querySelector("#aplus, #aplus_feature_div, .aplus-v2"))),""),p=(o.querySelectorAll("#productDetails_techSpec_section_1 tr, #productDetails_detailBullets_sections1 tr, .prodDetTable tr").forEach(function(e){var t=e.querySelector("th"),e=e.querySelector("td");t&&e&&(u+=h(t)+": "+h(e)+"\n")}),[]),d=(p.push("=== ASIN ==="),p.push(t),p.push(""),p.push("=== 标题 ==="),p.push(e||"(未提取到，请手动复制)"),p.push(""),p.push("=== 五点描述 ==="),0<r.length?r.forEach(function(e,t){p.push(t+1+". "+e)}):p.push("(未提取到，请手动复制五点)"),p.push(""),p.push("=== 长描述 ==="),p.push(s||"(未提取到，请手动复制 Product Description)"),u&&(p.push(""),p.push("=== 产品参数 ==="),p.push(u)),p.join("\n"));navigator.clipboard&&navigator.clipboard.writeText?navigator.clipboard.writeText(d).then(function(){m("已复制 "+t+" 的 listing 内容到剪贴板，回到 Claude Code 粘贴即可")}).catch(function(){f(d)}):f(d)}else alert("无法识别 ASIN，请确认在商品详情页")}else alert("请在 Amazon 商品详情页上使用（包含 /dp/ 或 /gp/product/ 的页面）");function h(e){return e?e.textContent.trim():""}function f(e){var t=o.createElement("textarea");t.value=e,t.style.cssText="position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none;",o.body.appendChild(t),t.focus(),t.select();try{o.execCommand("copy"),m("已复制！回到 Claude Code 粘贴即可")}catch(e){alert(d)}o.body.removeChild(t)}function m(e){var t=o.createElement("div");t.textContent=e,t.style.cssText="position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#232F3E;color:#fff;padding:12px 24px;border-radius:8px;font-size:14px;z-index:99999;box-shadow:0 4px 20px rgba(0,0,0,0.3);font-family:-apple-system,BlinkMacSystemFont,sans-serif;",o.body.appendChild(t),setTimeout(function(){t.style.opacity="0",t.style.transition="opacity 0.3s"},2500),setTimeout(function(){o.body.contains(t)&&o.body.removeChild(t)},3e3)}})();';
+
+document.getElementById('code').value = bookmarkletCode;
+
+function copyCode() {
+  var ta = document.getElementById('code');
+  ta.select();
+  ta.setSelectionRange(0, 99999);
+  navigator.clipboard.writeText(ta.value).then(function() {
+    var btn = document.getElementById('copyBtn');
+    btn.textContent = '已复制!';
+    btn.classList.add('copied');
+    setTimeout(function() {
+      btn.textContent = '复制代码';
+      btn.classList.remove('copied');
+    }, 2000);
+  }).catch(function() {
+    alert('复制失败，请手动选中代码 Ctrl+C');
+  });
+}
+</script>
+</body>
+</html>

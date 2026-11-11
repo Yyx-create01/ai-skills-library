@@ -1,0 +1,4 @@
+interface:
+  display_name: "VOC Product Strategist"
+  short_description: "Turn review evidence into positioning, SKU, and bundle strategy"
+  default_prompt: "Use $voc-product-strategist to analyze these reviews and produce evidence-backed product positioning and bundle recommendations."

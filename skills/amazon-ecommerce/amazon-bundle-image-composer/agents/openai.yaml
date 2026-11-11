@@ -1,0 +1,7 @@
+interface:
+  display_name: "Amazon Bundle 图片合成"
+  short_description: "将白底产品图批量合成为 Amazon Bundle 主图"
+  default_prompt: "Use $amazon-bundle-image-composer to generate Bundle images from the grouped product photos in img_input."
+
+policy:
+  allow_implicit_invocation: true

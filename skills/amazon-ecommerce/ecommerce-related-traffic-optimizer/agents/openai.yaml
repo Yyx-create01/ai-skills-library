@@ -1,0 +1,5 @@
+interface:
+  display_name: "Amazon Related Traffic Optimizer"
+  short_description: "Build Amazon keyword matrices, listing edits, PPC structures, and execution checklists from product links or ASINs."
+  icon: "🛒"
+  primary_color: "#FF9900"

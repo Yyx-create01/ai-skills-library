@@ -1,0 +1,7 @@
+interface:
+  display_name: "VOC Insight Beta"
+  short_description: "Run VOC from buyer task failure and PM intuition, with evidence guardrails, report tiering, and operator-ready visual expression"
+  default_prompt: "Use $voc-insight to produce a beta VOC evidence report from review CSVs, Q&A, image evidence, listing evidence, and upstream PM inputs. Treat the user's product-manager method as the main brain: buyer task -> pre-purchase uncertainty or use failure -> consequence -> VOC intuition. Use professional structures only as guardrails: CSV cleaning, evidence coverage, semantic coding QA, tag pollution audit, claim audit, status downgrade, and visible image/listing proof. Confirm product identity/object scope before coding; do semantic open coding before fixed labels; do not invent demographic ratios without explicit evidence; show selected image proof in the HTML when images support claims; name the report tier on the first screen; show quadrants in the main HTML when they are used; do not treat review percentages as user or market proportions; do not leak local absolute paths in share-facing HTML; translate operations visual expression into task scene/background/close-up/proof/boundary/evidence/source/asset priority; downgrade page-specific claims when target ASIN or complete listing assets are missing; keep product definition evidence-derived and do not write SKU, packaging, pricing, supplier, or full image plans."
+
+policy:
+  allow_implicit_invocation: true

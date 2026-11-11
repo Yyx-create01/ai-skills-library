@@ -1,0 +1,2835 @@
+{
+  "meta": {
+    "version": "v2",
+    "category": "Grommet Tool Kit",
+    "segment": "grommet-lever-press",
+    "source_table": "Feishu Base <base-token> / <table-id>",
+    "data_pulled": "2026-06-17",
+    "status": "PASS",
+    "readiness": {
+      "total_rows": 1680,
+      "negatives": 368,
+      "verdict": "PASS",
+      "blockers": []
+    },
+    "tag_source": "AI预标 2026-06-17 (高推理模型)，抽查12条 问题大类准确率100%、关键主题约75%；关键主题作次要信号，主用 kwcount 补强",
+    "tag_backfill": {
+      "field": "问题大类/关键主题",
+      "coverage_before": "已由用户预备全量 DB 聚合",
+      "coverage_after": "1680/1680 可用于问题大类聚合",
+      "remaining_empty": 0,
+      "plan_files": [
+        "work/grommet-stats.json",
+        "work/grommet-classified.jsonl"
+      ],
+      "safety": "本轮不写回；只消费已备 DB 聚合和已打标文件"
+    },
+    "next_action": "open report；PO 回填 L2 材质/盐雾/厚度/配件清单/尺寸兼容后再写 listing 与图片脚本",
+    "method": "防幻觉: 频次=work/grommet-stats.json 与 kwcount/recency 聚合；原话=work/grommet-full.json 有界采样带review_id；AI不生产频次数字",
+    "amazon_playbook_alignment": "Rufus/COSMO, Customers-say aspect, 退货费, claim合规, recency",
+    "subtheme_enrichment": {
+      "date": "2026-06-18",
+      "pains": [
+        "P1",
+        "P2",
+        "P3"
+      ],
+      "method": "Phase 7 additive enrichment from work/grommet-p1-full.json, work/grommet-p2-full.json, work/grommet-p3-full.json; classified JSON is the sole numeric source; each row has exactly one primary and optional secondary."
+    }
+  },
+  "structure_note": "L1=现在定稿(喂组套)；L2=下单后回填(喂listing/做图)",
+  "degradation_note": "缺 Q&A、目标 ASIN 完整 Listing 图、A+、视频、竞品页面图；页面表达类结论降级为方向，产品/任务失败结论仍按 PASS 使用。",
+  "core_thesis": "用户买的不是钳子，是一个不可逆的安装结果：打干净孔，grommet 压平夹牢，之后不割布、不生锈、不松脱。机会是把买前不可判断的结果证据化。",
+  "task_chain": [
+    {
+      "stage": "1 买前判断",
+      "judges": "尺寸/英制公制/材料边界/耐候/是否含 washer、孔刀、说明书",
+      "invisible": "压合结果、材料边界、户外耐候",
+      "fail": "误买、过度期待、退货"
+    },
+    {
+      "stage": "2 收到核对",
+      "judges": "套装能否完成开孔、放 grommet、压合闭环",
+      "invisible": "缺件、错件和说明书质量",
+      "fail": "缺 washer/孔刀/胶垫/说明导致首用阻断"
+    },
+    {
+      "stage": "3 开孔准备",
+      "judges": "是否能在目标材料打干净孔",
+      "invisible": "切透边界和是否需要预开孔",
+      "fail": "材料撕裂、孔位返工"
+    },
+    {
+      "stage": "4 压合安装",
+      "judges": "上下模对齐、一次压平且不割布",
+      "invisible": "同心度、磁吸强弱、卷边圆滑",
+      "fail": "偏位、割布、工具断裂、grommet 不牢"
+    },
+    {
+      "stage": "5 户外耐久",
+      "judges": "装完长期固定",
+      "invisible": "雨淋后锈蚀和松脱",
+      "fail": "锈后污染材料、拆除重做"
+    },
+    {
+      "stage": "6 复购替换",
+      "judges": "补 grommet、换尺寸、换材质是否兼容",
+      "invisible": "耗材补充链和售后响应",
+      "fail": "补货不兼容、价值感崩塌"
+    }
+  ],
+  "quadrant_2x2": {
+    "axis": "买前能否判断 × 结果是否成功；比例=风险热度非市场占比",
+    "judgeable_success": {
+      "name": "成功基线",
+      "desc": "尺寸、清单、轻中材料边界清楚，用户按步骤可完成",
+      "pm": "页面表格和开箱图必须清楚"
+    },
+    "judgeable_fail": {
+      "name": "边界错配",
+      "desc": "heavy duty、one-step、rust-resistant 等承诺超过真实边界",
+      "pm": "撤绝对词，绑定材料/厚度/测试条件"
+    },
+    "unjudgeable_success": {
+      "name": "表达机会",
+      "desc": "磁吸对位、练习步骤、预开孔条件在评论里被证明有效",
+      "pm": "把成功条件拍出来"
+    },
+    "unjudgeable_fail": {
+      "name": "核心风险(主战场)",
+      "desc": "压合偏位、割布、断裂、生锈、缺件，失败后材料已毁",
+      "pm": "产品验证 + 证据型表达"
+    }
+  },
+  "cleaning_audit": {
+    "total_rows": 1680,
+    "star_reconcile": "★5 810 + ★4 337 + ★3 165 + ★2 129 + ★1 239 = 1680 ✓",
+    "image_rows": 160,
+    "distinct_asins": "17 ASIN；n>=25 的 by_asin 见 work/grommet-stats.json",
+    "dedup_note": "本轮按用户已备 DB 全量聚合，不重新数评论；图片评论 160，负面图评 58。",
+    "denominator_note": "痛点%给占全量与占负面两口径；标签命中率=风险浓度非购买人群占比"
+  },
+  "coverage_ledger": {
+    "by_star": {
+      "★5": 810,
+      "★4": 337,
+      "★3": 165,
+      "★2": 129,
+      "★1": 239
+    },
+    "by_problem_category": {
+      "产品质量缺陷": 266,
+      "使用体验问题": 255,
+      "材质问题": 83,
+      "尺寸/规格偏差": 50,
+      "Listing描述不符": 48,
+      "配件/数量问题": 39,
+      "价格/性价比": 19,
+      "包装/物流问题": 11,
+      "安全性问题": 10,
+      "客服/售后问题": 2
+    },
+    "by_brand": {
+      "HAPDEN": 555,
+      "Preciva": 309,
+      "zonglan": 260,
+      "BIZOEPRO": 254,
+      "SBGGRL": 134,
+      "ZAPSIFOU": 69,
+      "ppkbbeb": 64,
+      "VOLNEXLAB": 35
+    },
+    "sentiment_split": {
+      "正面(★4-5)": 1147,
+      "中(★3)": 165,
+      "负面(★1-2)": 368
+    },
+    "gaps": [
+      "关键主题抽查约75%，作为次要信号；主报告不依赖关键主题做频次结论",
+      "Q&A/A+/视频/目标 Listing 图未读，页面表达结论降级为方向"
+    ],
+    "qualitative_sample": {
+      "selection": "Helpful 降序与任务相关关键词抽样，全部回 work/grommet-full.json 按 review_id 验证",
+      "image_negatives_read": "使用用户指定负面图评样本 RHB1L0NB0W1FZ / R2IRIKLMTJ2S2L 等"
+    }
+  },
+  "pain_themes": [
+    {
+      "id": "P1",
+      "severity": "高 deal-killer",
+      "universal": true,
+      "aspect": "Quality / Durability / Functionality",
+      "scope": "[DB全量·AI预标] 问题大类；补强 kw: broke 43, bent 14, align 38",
+      "recency": "broke 总43；近12月30(70%)；近6月17；HAPDEN21 / zonglan10 / Preciva5；[仍活跃]；align 总38；近12月24(63%)；近6月14；zonglan8 / BIZOEPRO8 / HAPDEN7；[仍活跃]",
+      "task": "压平夹牢且工具不在任务中失效",
+      "stage": "4 压合安装 / 5 户外耐久",
+      "irreversible": "压偏、断裂或崩刃后，孔位和材料常已损坏",
+      "buy_time_invisible": true,
+      "brands_most": [
+        "HAPDEN(104)",
+        "BIZOEPRO(59)",
+        "zonglan(45)"
+      ],
+      "quotes": [
+        {
+          "id": "R1K6VVYOPRW2JZ",
+          "star": "★1",
+          "brand": "BIZOEPRO",
+          "asin": "B088TFV44F",
+          "img": false,
+          "text": "it doesn't hold the two sides of the grommet in alignment",
+          "boundary": "只证明该评论的压合对齐失败，不证明所有 BIZOEPRO 批次。"
+        },
+        {
+          "id": "RKPHWMS12YRRB",
+          "star": "★1",
+          "brand": "zonglan",
+          "asin": "B0F9WFVB1M",
+          "img": true,
+          "text": "The bottom piece snapped right off on its 4th grommet",
+          "boundary": "只证明该评论的短期断裂，不证明材料牌号。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "力臂/铰链/冲头硬度与同心度测试列为样品验收项",
+        "listing": "避免空喊 heavy duty，改用条件化测试证据",
+        "image": "拍压合前后同心、循环压合和失败边界"
+      },
+      "lens": "工具自身或压合结果失效。",
+      "theme": "产品质量缺陷",
+      "title": "产品质量缺陷",
+      "count": 266,
+      "share_total": "15.8%",
+      "low_star_count": 184,
+      "share_low_star": "50.0%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "subthemes": [
+        {
+          "code": "Q1",
+          "name": "力臂/手柄/铰链断裂或弯折",
+          "count": 20,
+          "share_of_pain": "7.5%",
+          "low_star_count": 16,
+          "attribution": "产品结构/材料/耐久",
+          "downstream": "产品要修+做图正面回应+文案不绝对承诺",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              5
+            ],
+            [
+              "B088TFV44F",
+              5
+            ],
+            [
+              "B0F9WFVB1M",
+              5
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              8
+            ],
+            [
+              "BIZOEPRO",
+              6
+            ],
+            [
+              "zonglan",
+              5
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "RHB1L0NB0W1FZ",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Poor Quality – Broke After Only Two Uses.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R1WJ1CF5Q4JKN7",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Failed after less than 75 grommets..",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R2KXA6KPCQ7OGC",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "DO NOT BUY THIS CRAP pliers broke after 3 grommets Total waste!!!",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "Q2",
+          "name": "上下模/冲头/砧碎裂或磨损",
+          "count": 6,
+          "share_of_pain": "2.3%",
+          "low_star_count": 4,
+          "attribution": "产品结构/材料/制造",
+          "downstream": "产品要修",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              3
+            ],
+            [
+              "B0C3HBSXCQ",
+              1
+            ],
+            [
+              "B088TFV44F",
+              1
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              5
+            ],
+            [
+              "BIZOEPRO",
+              1
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "RH6NE182S8KIA",
+              "star": "★2",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Hole punch is not very well built..",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R2QO1ZJXSDQQM1",
+              "star": "★5",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "It was good for the money but the hole punch dulled I have no idea how to sharpen it",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R1JVDUNKKFTKU4",
+              "star": "★3",
+              "brand": "HAPDEN",
+              "asin": "B0FL76DTFR",
+              "text": "Tool works well, fabric punch was completely dull.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "Q3",
+          "name": "压合对齐失效导致装不牢/松/两片不合",
+          "count": 105,
+          "share_of_pain": "39.5%",
+          "low_star_count": 73,
+          "attribution": "压合机理/产品结构",
+          "downstream": "产品验证+做图正面回应",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              26
+            ],
+            [
+              "B088TFV44F",
+              20
+            ],
+            [
+              "B0CTK984MG",
+              9
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              38
+            ],
+            [
+              "BIZOEPRO",
+              23
+            ],
+            [
+              "zonglan",
+              17
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "RUU7UJ0LDYPSE",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Can punch hardly anything does not crimp ilets well have to do it over 3 to 4 times before u get it right and crimped would not recommend for vertical ilets even though both dies are magnetized.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R1BGB2V5TI5MBC",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Imprecise manufacturing; tool-ends not aligned so it's impossible to make solid seals.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R2Z7SV1XNPTKC8",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Grommets are loose.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "Q4",
+          "name": "切割超界割破/撕裂工件材料",
+          "count": 22,
+          "share_of_pain": "8.3%",
+          "low_star_count": 9,
+          "attribution": "产品结构(模具同心/锐边)",
+          "downstream": "产品要修+做图",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              4
+            ],
+            [
+              "B088TFV44F",
+              3
+            ],
+            [
+              "B0FL76DTFR",
+              3
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              9
+            ],
+            [
+              "BIZOEPRO",
+              5
+            ],
+            [
+              "zonglan",
+              3
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R16UMTA4TU77BP",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Grommets/pliers cut through material.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "REI54X9JF0WZ2",
+              "star": "★2",
+              "brand": "BIZOEPRO",
+              "asin": "B088TFV44F",
+              "text": "The smashed side then fails to puncture the fabric, yet the outer rim being pinched makes it sharp enough to cut the fabric on the outside of the grommet (bad, pic 2).",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R68QCW71FKC0I",
+              "star": "★3",
+              "brand": "HAPDEN",
+              "asin": "B0FL76DTFR",
+              "text": "The first time I tried it, something happened and the back of the grommet was sharp and warped.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "Q5",
+          "name": "切/冲不透目标材料",
+          "count": 23,
+          "share_of_pain": "8.6%",
+          "low_star_count": 11,
+          "attribution": "材料边界/产品结构",
+          "downstream": "产品验证+切透claim绑材料厚度条件",
+          "top_asins": [
+            [
+              "B0G4HMGHJF",
+              6
+            ],
+            [
+              "B088TFV44F",
+              5
+            ],
+            [
+              "B0972GJRSC",
+              4
+            ]
+          ],
+          "top_brands": [
+            [
+              "BIZOEPRO",
+              11
+            ],
+            [
+              "HAPDEN",
+              7
+            ],
+            [
+              "zonglan",
+              3
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R3V9ZGMPHRC5UR",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "not able to penetrate 2 layer of thin cloth",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R1UOXPDQXBD1ZB",
+              "star": "★2",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Punch won’t punch through..",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R33C66COQ9BXBJ",
+              "star": "★3",
+              "brand": "BIZOEPRO",
+              "asin": "B0G4HMGHJF",
+              "text": "Won't Penetrate A Tarps Hemmed Edge.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "Q6",
+          "name": "开箱即坏/整机失效/批次QC",
+          "count": 90,
+          "share_of_pain": "33.8%",
+          "low_star_count": 71,
+          "attribution": "制造一致性/QC",
+          "downstream": "QC边界化(quality-tested,不承诺零缺陷)",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              23
+            ],
+            [
+              "B0F9WFVB1M",
+              13
+            ],
+            [
+              "B088TFV44F",
+              11
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              37
+            ],
+            [
+              "zonglan",
+              17
+            ],
+            [
+              "Preciva",
+              13
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R2OO00N62WH7M7",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Needed for a very simple, lightweight project. Did not work.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R150MMN5AVWN1C",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "This was terrible",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "RKSEDZK8027S6",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "When I opened the box, what I found inside was nothing more than a regular set of vice grips....not cool.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        }
+      ],
+      "scene_restore": "症状=压歪、断裂、夹不紧或切不透；场景=皮具匠人单个精压、帆布/重料用户处理厚料、横幅者连续多孔时都可能遇到；真需求=在我的料和节奏下一次成功，不毁料、不返工。"
+    },
+    {
+      "id": "P2",
+      "severity": "中高",
+      "universal": true,
+      "aspect": "Ease of use / Functionality",
+      "scope": "[DB全量·AI预标] 问题大类；补强 kw: magnet 106, punch through 23, cut through 21, instruction 66",
+      "recency": "magnet 总106；近12月75(71%)；近6月37；HAPDEN24 / Preciva19 / zonglan17；[仍活跃]；cut through 总21；近12月15(71%)；近6月5；HAPDEN7 / BIZOEPRO5；[仍活跃]；instruction 总66；近12月46(70%)；近6月19；HAPDEN21 / SBGGRL14 / zonglan10；[仍活跃]",
+      "task": "开孔、放件、对齐、压合一次完成",
+      "stage": "3 开孔准备 / 4 压合安装",
+      "irreversible": "操作失败会导致材料撕裂、孔位变形或现场返工",
+      "buy_time_invisible": true,
+      "brands_most": [
+        "HAPDEN(77)",
+        "zonglan(48)",
+        "Preciva(40)"
+      ],
+      "quotes": [
+        {
+          "id": "RTPF4HSMITMCY",
+          "star": "★1",
+          "brand": "BIZOEPRO",
+          "asin": "B088TFV44F",
+          "img": false,
+          "text": "It works very well on lighter weight materials but will not punch my material",
+          "boundary": "只证明该材料边界下无法完成，不证明轻薄材料无效。"
+        },
+        {
+          "id": "R14AZ152TFVYYA",
+          "star": "★4",
+          "brand": "zonglan",
+          "asin": "B0CTK984MG",
+          "img": false,
+          "text": "being magnetic makes it really easy to hold the grommets in place",
+          "boundary": "这是正向驱动证据，不证明所有磁吸结构足够强。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "把磁吸/定位/预开孔工具纳入任务链，而非只做配件堆叠",
+        "listing": "写清先开孔还是一压完成、材料厚度边界",
+        "image": "拍对位、开孔、压合三连图"
+      },
+      "lens": "magnet 106 说明对位辅助是核心任务诉求。",
+      "theme": "使用体验问题",
+      "title": "使用体验问题",
+      "count": 255,
+      "share_total": "15.2%",
+      "low_star_count": 49,
+      "share_low_star": "13.3%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "subthemes": [
+        {
+          "code": "U1",
+          "name": "磁吸弱/对位辅助失效",
+          "count": 42,
+          "share_of_pain": "16.5%",
+          "low_star_count": 3,
+          "attribution": "安装体验+产品结构(磁吸)",
+          "downstream": "产品验证磁吸+步骤图+做图正面回应",
+          "top_asins": [
+            [
+              "B0CTK984MG",
+              11
+            ],
+            [
+              "B0972GJRSC",
+              5
+            ],
+            [
+              "B0FCRPRFQT",
+              5
+            ]
+          ],
+          "top_brands": [
+            [
+              "zonglan",
+              12
+            ],
+            [
+              "HAPDEN",
+              7
+            ],
+            [
+              "SBGGRL",
+              5
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R1WIVF0EKZG0D8",
+              "star": "★4",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Works with (steel) magnetic grommets.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R1MUV4ZMPFKJEM",
+              "star": "★4",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "This device is designed with magnets in the punch and anvil parts which makes it very useful in holding the grommet parts in position for use.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R14AZ152TFVYYA",
+              "star": "★4",
+              "brand": "zonglan",
+              "asin": "B0CTK984MG",
+              "text": "It's easy to squeeze, works really well, the dies are easy to change, and it being magnetic makes it really easy to hold the grommets in place without fighting.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "U2",
+          "name": "费力/需大力/伤手/不省力",
+          "count": 47,
+          "share_of_pain": "18.4%",
+          "low_star_count": 11,
+          "attribution": "安装预期/使用体验",
+          "downstream": "步骤图+视频+Rufus QA",
+          "top_asins": [
+            [
+              "B0CTK984MG",
+              10
+            ],
+            [
+              "B0972GJRSC",
+              9
+            ],
+            [
+              "B088TFV44F",
+              7
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              16
+            ],
+            [
+              "zonglan",
+              11
+            ],
+            [
+              "BIZOEPRO",
+              10
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "ROQQU90HG2MP4",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Although this product appears heavy duty and and is supposedly “upgraded”, it didn’t live up to the promises. I was making shade panels for our pergola using outdoor fabric and purchased this to punch grommets along the borders. Epic fail. Tool could not handle punching through 2 layers of fabric and the grommets themselves are of poor quality and often bent",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R3GI1MG9QDC5LD",
+              "star": "★2",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Vous dites que c’est facile à une main, peut être un homme très fort mais moi même à deux mains je ne suis pas capable j’en ai acheté un pas cher et je lui ai soudé des rallonges de un pied et là je peux m’en servir",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R9MZ9HEGL8W7L",
+              "star": "★4",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Good but hard on the hands.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "U3",
+          "name": "对孔/定位/多次重试操作繁琐",
+          "count": 63,
+          "share_of_pain": "24.7%",
+          "low_star_count": 11,
+          "attribution": "安装预期/使用体验",
+          "downstream": "步骤图+视频+Rufus QA",
+          "top_asins": [
+            [
+              "B0CTK984MG",
+              10
+            ],
+            [
+              "B0G12NWS95",
+              9
+            ],
+            [
+              "B0972GJRSC",
+              8
+            ]
+          ],
+          "top_brands": [
+            [
+              "Preciva",
+              17
+            ],
+            [
+              "HAPDEN",
+              14
+            ],
+            [
+              "BIZOEPRO",
+              12
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "RG34HIDOGIDOF",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Grommets just smashed together when fabric was added, wasted multiple trying to get it right.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "RIU94MPTY7MFA",
+              "star": "★2",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Le doy dos estrellas y soy generoso. No se ajusta bien y por tanto los remaches quedan con una parte hacia el interior del agujero. No lo recomiendo.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R3SYS7E4BQSXMN",
+              "star": "★2",
+              "brand": "zonglan",
+              "asin": "B0CTK984MG",
+              "text": "They made it impossible for me to actually change the size. The Allen screw is screwed in EXTREMELY tight. No matter what I do I can’t change the size. This is really annoying because I need the smallest size and I can’t even use it. I had to get my dad and brother to help me unscrew this. Whoever assembles these please don’t screw them so tight",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "U4",
+          "name": "需额外工具/预开孔/锤/台钳才能用",
+          "count": 29,
+          "share_of_pain": "11.4%",
+          "low_star_count": 7,
+          "attribution": "规格表达/Listing(套装闭环)+安装预期",
+          "downstream": "文案+主图写清是否需额外工具+套装闭环",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              9
+            ],
+            [
+              "B0FK5GXZ9Y",
+              4
+            ],
+            [
+              "B0C3HBSXCQ",
+              3
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              14
+            ],
+            [
+              "Preciva",
+              6
+            ],
+            [
+              "BIZOEPRO",
+              3
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R2WT1RRVIN0EX8",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "will barely go thru a thin mesh pergola cover, had to use an X-acto knife to make initial cut.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R33YA6OHIDX7U5",
+              "star": "★2",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Works but must precut holes.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "RURQBOYNCAIUY",
+              "star": "★4",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Could not get it to do the task, just use a knife or scissors.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "U5",
+          "name": "说明书不清/学习曲线陡",
+          "count": 52,
+          "share_of_pain": "20.4%",
+          "low_star_count": 14,
+          "attribution": "安装预期/使用体验",
+          "downstream": "步骤图+视频+Rufus QA",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              10
+            ],
+            [
+              "B0CTK984MG",
+              9
+            ],
+            [
+              "B0C3HBSXCQ",
+              8
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              18
+            ],
+            [
+              "zonglan",
+              10
+            ],
+            [
+              "SBGGRL",
+              7
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R3INN6QJHA2E3V",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "No instructions on how to use it and the top and bottom pieces don’t hold together.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R2H1SGOJVGH0FH",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "No instructions.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R2IMM9N9M44DQH",
+              "star": "★2",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Missing instructions and bottom portion of grommets.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "U6",
+          "name": "装载/换模/换尺寸/收纳不便",
+          "count": 22,
+          "share_of_pain": "8.6%",
+          "low_star_count": 3,
+          "attribution": "安装预期/使用体验",
+          "downstream": "步骤图+视频+Rufus QA",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              5
+            ],
+            [
+              "B0FK5GXZ9Y",
+              5
+            ],
+            [
+              "B0C3HBSXCQ",
+              3
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              8
+            ],
+            [
+              "Preciva",
+              7
+            ],
+            [
+              "zonglan",
+              3
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R2ZQOOGWY6IV2V",
+              "star": "★4",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "My only complaint is that you need to screw the top off to place the grommet on there, I think if there was enough space between the top and bottom of the tool, this wouldn’t be a problem.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R3FLKYB44H5YBR",
+              "star": "★4",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "It just needs to open wider.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "RFGNWWTQYSN92",
+              "star": "★4",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Excellent tool kit with most everything you need. The only weakness is not having the ability to put a grommet in several inches or more into the fabric. This tool is geared on putting grommets along the edge of the fabric.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        }
+      ],
+      "scene_restore": "症状=费手、难对孔、磁吸弱、说明不清；场景=新手在现场或工作台上边看说明边试压，横幅/篷布用户还要连续操作；真需求=步骤和对位足够可控，让第一次也能稳定完成。"
+    },
+    {
+      "id": "P3",
+      "severity": "高 deal-killer",
+      "universal": true,
+      "aspect": "Durability / Quality",
+      "scope": "[DB全量·AI预标] 问题大类；补强 kw: rust 74, cheap 50, flimsy 16",
+      "recency": "rust 总74；近12月35(47%)；近6月15；HAPDEN33 / zonglan18 / BIZOEPRO12；[仍活跃]",
+      "task": "户外长期固定后仍不锈、不毁材料",
+      "stage": "5 户外耐久",
+      "irreversible": "锈蚀发生在安装后，会污染或破坏 tarp/sail/canvas",
+      "buy_time_invisible": true,
+      "brands_most": [
+        "HAPDEN(34)",
+        "BIZOEPRO(15)",
+        "Preciva(14)"
+      ],
+      "quotes": [
+        {
+          "id": "R28HG9YR14NK2N",
+          "star": "★1",
+          "brand": "HAPDEN",
+          "asin": "B0972GJRSC",
+          "img": false,
+          "text": "the grommet will rust. For us after 1 rainy day",
+          "boundary": "只证明该评论户外雨后锈蚀，不证明全部材质批次。"
+        },
+        {
+          "id": "R3EN80TZJRKQKP",
+          "star": "★2",
+          "brand": "HAPDEN",
+          "asin": "B0972GJRSC",
+          "img": true,
+          "text": "not even close to rust resistant, photos are from a month outside",
+          "boundary": "图片证据只证明该用户样本，不证明材质牌号。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "耐候 grommet 材质与表面处理进入 L2 实证",
+        "listing": "禁用未证 rustproof/stainless 绝对词",
+        "image": "喷淋/户外后状态对比，绑定测试条件"
+      },
+      "lens": "买前看不见材质真实耐候，失败后材料被锈迹牵连。",
+      "theme": "材质问题",
+      "title": "材质问题",
+      "count": 83,
+      "share_total": "4.9%",
+      "low_star_count": 39,
+      "share_low_star": "10.6%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "subthemes": [
+        {
+          "code": "M1",
+          "name": "grommet户外生锈/氧化/变色",
+          "count": 27,
+          "share_of_pain": "32.5%",
+          "low_star_count": 14,
+          "attribution": "材料/耐久",
+          "downstream": "产品要修(材质)+防锈claim绑盐雾测试(pending_substantiation)+做图正面回应",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              10
+            ],
+            [
+              "B0FL76DTFR",
+              4
+            ],
+            [
+              "B0CTK984MG",
+              2
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              16
+            ],
+            [
+              "zonglan",
+              4
+            ],
+            [
+              "BIZOEPRO",
+              2
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "RG1DBODMWIQ5X",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Très déçu par la qualité des œillets qui sont tous rouillés après 9 mois en extérieur .",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "RBZLKSO4L43NO",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "grommets rusted.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R2X5L3NTHILB2D",
+              "star": "★2",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Grommets rusted in 1 week..",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "M2",
+          "name": "grommet件偏薄/软/线径不足易变形",
+          "count": 24,
+          "share_of_pain": "28.9%",
+          "low_star_count": 9,
+          "attribution": "材料/产品结构",
+          "downstream": "产品验证+做图",
+          "top_asins": [
+            [
+              "B0C3HBSXCQ",
+              5
+            ],
+            [
+              "B0FK5GXZ9Y",
+              3
+            ],
+            [
+              "B0G4HMGHJF",
+              3
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              8
+            ],
+            [
+              "Preciva",
+              6
+            ],
+            [
+              "BIZOEPRO",
+              5
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R2DOEWKITOIP0M",
+              "star": "★2",
+              "brand": "HAPDEN",
+              "asin": "B0C3HBSXCQ",
+              "text": "Grommets are very thin, cheaply made.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "RNM6TPDT1ZJ63",
+              "star": "★1",
+              "brand": "Preciva",
+              "asin": "B0FK5GXZ9Y",
+              "text": "I tried multiple times and kept getting malformed results.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R11APSWJNWLV20",
+              "star": "★1",
+              "brand": "Preciva",
+              "asin": "B0FK5GXZ9Y",
+              "text": "Cheap Junk I tried 2 grommets which are paper thin.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "M3",
+          "name": "工具金属件廉价/强度不足/毛刺",
+          "count": 6,
+          "share_of_pain": "7.2%",
+          "low_star_count": 2,
+          "attribution": "材料/产品结构",
+          "downstream": "产品验证+做图",
+          "top_asins": [
+            [
+              "B0FK5GXZ9Y",
+              3
+            ],
+            [
+              "B0972GJRSC",
+              2
+            ],
+            [
+              "B0G4HMGHJF",
+              1
+            ]
+          ],
+          "top_brands": [
+            [
+              "Preciva",
+              3
+            ],
+            [
+              "HAPDEN",
+              2
+            ],
+            [
+              "BIZOEPRO",
+              1
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R4K4FHDAVKHHB",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Poor casting Poor fitment The dies are soft and not at all aligned The eyelet , ring edge is so sharp they will cut whatever you are Installing them on .",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R3KIG1MPCBO89H",
+              "star": "★3",
+              "brand": "Preciva",
+              "asin": "B0FK5GXZ9Y",
+              "text": "Die Zange und die Ösen entsprechen den Erwartungen, also o.k.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "RG1J2XIWKUYBB",
+              "star": "★3",
+              "brand": "Preciva",
+              "asin": "B0FK5GXZ9Y",
+              "text": "However, the cutting edge of the crimping dies does not cut even relatively thin fabric.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "M4",
+          "name": "涂层/电镀脱落/掉漆",
+          "count": 2,
+          "share_of_pain": "2.4%",
+          "low_star_count": 2,
+          "attribution": "材料/制造",
+          "downstream": "产品要修",
+          "top_asins": [
+            [
+              "B088TFV44F",
+              2
+            ]
+          ],
+          "top_brands": [
+            [
+              "BIZOEPRO",
+              2
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R3OVTY12DHB07J",
+              "star": "★2",
+              "brand": "BIZOEPRO",
+              "asin": "B088TFV44F",
+              "text": "The tool worked will however the grommets rusted within a month even though stated to be nickel plated.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R2TU8SLBZSBWNK",
+              "star": "★2",
+              "brand": "BIZOEPRO",
+              "asin": "B088TFV44F",
+              "text": "Although the ease of use and quality of tool, the nickel plated grommets are junk. In Salt air near the coast, the grommets rusted within a week. 1 month later, they are almost completely rotted through. Do not buy if installing outdoors for coastal living. Very poor quality metal grommets.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "M5",
+          "name": "材质与描述不符",
+          "count": 8,
+          "share_of_pain": "9.6%",
+          "low_star_count": 3,
+          "attribution": "规格表达/Listing/夸大",
+          "downstream": "写清真实材质+撤过度claim防差评",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              2
+            ],
+            [
+              "B0CTK984MG",
+              2
+            ],
+            [
+              "B0G4HMGHJF",
+              1
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              2
+            ],
+            [
+              "zonglan",
+              2
+            ],
+            [
+              "BIZOEPRO",
+              1
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "R1YTZEUPPEZTFE",
+              "star": "★2",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Although the tool may be aluminum, the grommets are steel and rust quickly.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R3FBD3D27AR2U6",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Tous les oeillets rouillent. Ce n'est pas de l'aluminium. Je dois tout enlever maintenant, merci ...",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R20JE54NT1IG7E",
+              "star": "★2",
+              "brand": "zonglan",
+              "asin": "B0CTK984MG",
+              "text": "I understand the grommets are made of steel.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        },
+        {
+          "code": "M6",
+          "name": "塑料/手柄件廉价感",
+          "count": 16,
+          "share_of_pain": "19.3%",
+          "low_star_count": 9,
+          "attribution": "材料/产品结构",
+          "downstream": "产品验证+做图",
+          "top_asins": [
+            [
+              "B0972GJRSC",
+              4
+            ],
+            [
+              "B088TFV44F",
+              4
+            ],
+            [
+              "B0G12NWS95",
+              2
+            ]
+          ],
+          "top_brands": [
+            [
+              "HAPDEN",
+              6
+            ],
+            [
+              "BIZOEPRO",
+              4
+            ],
+            [
+              "Preciva",
+              2
+            ]
+          ],
+          "quotes": [
+            {
+              "id": "RUQTHHL34F0JV",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Poor quality",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R1LAFVET4BYB7E",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "junk",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            },
+            {
+              "id": "R2G7CYZV06QVH6",
+              "star": "★1",
+              "brand": "HAPDEN",
+              "asin": "B0972GJRSC",
+              "text": "Does flimsy work.",
+              "boundary": "只证明该 review 的具体失败/体验，不证明全部批次、全部材料或全部安装任务。"
+            }
+          ]
+        }
+      ],
+      "scene_restore": "症状=生锈、金属薄软、材质与预期不符；场景=户外篷布/遮阳布/横幅装好后经历雨水和时间；真需求=材料边界被说清，户外使用不因隐藏材质风险毁掉成品。"
+    },
+    {
+      "id": "P4",
+      "severity": "中高",
+      "universal": false,
+      "aspect": "Functionality / Fit",
+      "scope": "[DB全量·AI预标] 问题大类；补强 kw: washer 37",
+      "recency": "washer 总37；近12月16(43%)；近6月6；BIZOEPRO10 / HAPDEN8 / zonglan7；[仍活跃]",
+      "task": "买对 grommet、die、washer 与耗材补充链",
+      "stage": "1 买前判断 / 6 复购替换",
+      "irreversible": "尺寸错配会让工具卡住、误买退货或补货断链",
+      "buy_time_invisible": false,
+      "brands_most": [
+        "HAPDEN(22)",
+        "zonglan(12)",
+        "BIZOEPRO(8)"
+      ],
+      "quotes": [
+        {
+          "id": "R3HWHSZ8L7OJK7",
+          "star": "★1",
+          "brand": "zonglan",
+          "asin": "B0F9WFVB1M",
+          "img": true,
+          "text": "The 1/2\" grommets don't fit between the dies",
+          "boundary": "只证明该 ASIN/尺寸组合的适配失败，不证明所有 1/2 in 工具。"
+        },
+        {
+          "id": "R2PLHFBQYZDEN1",
+          "star": "★1",
+          "brand": "HAPDEN",
+          "asin": "B0972GJRSC",
+          "img": false,
+          "text": "Giant bag of eyelets, but no washers were included",
+          "boundary": "只证明该评论收到的 washer 缺失，不证明所有包装。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "尺寸体系、die clearance、washer 是否包含需要产品化",
+        "listing": "主图给尺寸对照、内径/外径/适配 die 说明",
+        "image": "拍 die 与 grommet 放入间隙和尺寸标识"
+      },
+      "lens": "买前相对可表达，规格表能直接降低退货。",
+      "theme": "尺寸/规格偏差",
+      "title": "尺寸/规格偏差",
+      "count": 50,
+      "share_total": "3.0%",
+      "low_star_count": 22,
+      "share_low_star": "6.0%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "scene_restore": "症状=尺寸不合、washer/die/grommet 不匹配；场景=用户买前按英寸/毫米和补充耗材判断，收到后才发现装不上；真需求=一张规格链能提前确认买对、后续补得上。"
+    },
+    {
+      "id": "P5",
+      "severity": "中高 合规风险",
+      "universal": true,
+      "aspect": "Functionality / Value",
+      "scope": "[DB全量·AI预标] 问题大类；补强 kw: punch through 23, cut through 21, rust 74",
+      "recency": "punch through 总23；近12月13(57%)；近6月6；HAPDEN7 / BIZOEPRO6 / Preciva5；[仍活跃]；cut through 总21；近12月15(71%)；近6月5；HAPDEN7 / BIZOEPRO5；[仍活跃]；rust 总74；近12月35(47%)；近6月15；HAPDEN33 / zonglan18 / BIZOEPRO12；[仍活跃]",
+      "task": "让页面承诺与材料边界一致",
+      "stage": "1 买前判断",
+      "irreversible": "页面夸大后用户拿去高风险材料，失败即毁项目",
+      "buy_time_invisible": false,
+      "brands_most": [
+        "HAPDEN(25)",
+        "BIZOEPRO(10)",
+        "zonglan(7)"
+      ],
+      "quotes": [
+        {
+          "id": "R2LKLBIY64JODH",
+          "star": "★1",
+          "brand": "BIZOEPRO",
+          "asin": "B088TFV44F",
+          "img": true,
+          "text": "It couldn't even go through velvet let alone 3 layers of leather",
+          "boundary": "只证明该宣称场景未达成，不证明所有皮革/velvet 都失败。"
+        },
+        {
+          "id": "RVC0PYVFKQ88D",
+          "star": "★1",
+          "brand": "BIZOEPRO",
+          "asin": "B088TFV44F",
+          "img": false,
+          "text": "The next day all the grommets were rusted",
+          "boundary": "只证明该用户由银色联想到不锈并发生锈蚀。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "强 claim 进 pending_substantiation，不先当卖点",
+        "listing": "撤绝对词，改成材料/厚度/测试条件",
+        "image": "拍可达成边界和禁用边界"
+      },
+      "lens": "最容易由文案制造差评，尤其 one-step/heavy-duty/rust-resistant。",
+      "theme": "Listing描述不符",
+      "title": "Listing描述不符",
+      "count": 48,
+      "share_total": "2.9%",
+      "low_star_count": 24,
+      "share_low_star": "6.5%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "scene_restore": "症状=one-step、heavy duty、rust-resistant 等页面承诺落空；场景=用户按页面把工具拿去 leather/canvas/tarp/outdoor 等高风险材料；真需求=页面承诺绑定材料、厚度和步骤条件，不把试错成本转嫁给作品。"
+    },
+    {
+      "id": "P6",
+      "severity": "中",
+      "universal": true,
+      "aspect": "Value / Ease of use",
+      "scope": "[DB全量·AI预标] 问题大类；补强 kw: missing 33, instruction 66, washer 37",
+      "recency": "missing 总33；近12月20(61%)；近6月10；HAPDEN10 / zonglan7 / SBGGRL7；[仍活跃]；instruction 总66；近12月46(70%)；近6月19；HAPDEN21 / SBGGRL14 / zonglan10；[仍活跃]；washer 总37；近12月16(43%)；近6月6；BIZOEPRO10 / HAPDEN8 / zonglan7；[仍活跃]",
+      "task": "收到后不用二次购买即可完成闭环",
+      "stage": "2 收到核对",
+      "irreversible": "首用被阻断，或被迫补买 washer/孔刀/说明",
+      "buy_time_invisible": false,
+      "brands_most": [
+        "HAPDEN(11)",
+        "SBGGRL(9)",
+        "zonglan(8)"
+      ],
+      "quotes": [
+        {
+          "id": "R2IMM9N9M44DQH",
+          "star": "★2",
+          "brand": "HAPDEN",
+          "asin": "B0972GJRSC",
+          "img": false,
+          "text": "Missing bottom piece of grommets, and no instructions",
+          "boundary": "只证明该评论缺件和无说明，不证明全部 SKU。"
+        },
+        {
+          "id": "R3BHGIQVT6PC5J",
+          "star": "★1",
+          "brand": "SBGGRL",
+          "asin": "B0FCRPRFQT",
+          "img": false,
+          "text": "not including the hole punches in the box which are kinda important",
+          "boundary": "只证明缺 hole punches 的闭环风险。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "washer/孔刀/胶垫/说明书必须进 PO 清单",
+        "listing": "开箱清单、件数口径和用途逐项写清",
+        "image": "做一张闭环开箱图，标每件用途"
+      },
+      "lens": "不是小包装问题，而是套装能否独立完成任务。",
+      "theme": "配件/数量问题",
+      "title": "配件/数量问题",
+      "count": 39,
+      "share_total": "2.3%",
+      "low_star_count": 19,
+      "share_low_star": "5.2%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "scene_restore": "症状=缺 washer、孔刀、胶垫、说明书或数量不对；场景=用户打开套装准备马上修篷布/横幅/皮具，却发现闭环缺一环；真需求=收到即能完成任务，配件名称、用途和数量一眼可核。"
+    },
+    {
+      "id": "P7",
+      "severity": "中",
+      "universal": false,
+      "aspect": "Value for money",
+      "scope": "[DB全量·AI预标] 问题大类；补强 kw: cheap 50",
+      "recency": "cheap 总50；近12月未单独分桶；结合 P1/P3/P5 仍视为活跃价值风险",
+      "task": "价格与工具寿命、grommet 质量匹配",
+      "stage": "6 复购替换",
+      "irreversible": "工具坏或结果毁材料后，低价也会被评价为 waste of money",
+      "buy_time_invisible": true,
+      "brands_most": [
+        "zonglan(8)",
+        "HAPDEN(7)",
+        "BIZOEPRO(2)"
+      ],
+      "quotes": [
+        {
+          "id": "R3PVCTJF2LJC4P",
+          "star": "★1",
+          "brand": "zonglan",
+          "asin": "B0F9WFVB1M",
+          "img": false,
+          "text": "This broke the first-time I used it and is now unusable",
+          "boundary": "只证明该评论首用断裂后的价值感崩塌。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "别只靠件数显价值，要用耐久和闭环证明价值",
+        "listing": "价值表达绑定可完成任务和耗材补充",
+        "image": "对比完整工具链而非只拍数量"
+      },
+      "lens": "性价比不是便宜，是失败风险足够低。",
+      "theme": "价格/性价比",
+      "title": "价格/性价比",
+      "count": 19,
+      "share_total": "1.1%",
+      "low_star_count": 16,
+      "share_low_star": "4.3%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "scene_restore": "症状=觉得 cheap、不值、买便宜反而损失更大；场景=工具毁料、坏得快或耗材不能用后，用户把材料和时间损失一起算进价格；真需求=性价比不是低价，而是低失败风险和可复用。"
+    },
+    {
+      "id": "P8",
+      "severity": "中低",
+      "universal": false,
+      "aspect": "Quality",
+      "scope": "[DB全量·AI预标] 问题大类",
+      "recency": "样本少，按 L2 包装/QC 边界处理",
+      "task": "收到的是新且完整的套装",
+      "stage": "2 收到核对",
+      "irreversible": "包装破损会引发缺件、污染和二次信任损失",
+      "buy_time_invisible": false,
+      "brands_most": [
+        "HAPDEN(8)",
+        "Preciva(2)",
+        "BIZOEPRO(1)"
+      ],
+      "quotes": [
+        {
+          "id": "R3BCEF999243FY",
+          "star": "★2",
+          "brand": "HAPDEN",
+          "asin": "B0972GJRSC",
+          "img": true,
+          "text": "half the grommet pieces were in a ziplock bag that had leaves and twigs on it",
+          "boundary": "只证明该评论包装异常，不证明物流普遍问题。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "内部分袋与防散落包装需要确认",
+        "listing": "不把包装当主卖点，除非 PO 有证据",
+        "image": "必要时拍透明收纳和分格防混"
+      },
+      "lens": "数量多的套件如果散包，用户会先怀疑二手/缺件。",
+      "theme": "包装/物流问题",
+      "title": "包装/物流问题",
+      "count": 11,
+      "share_total": "0.7%",
+      "low_star_count": 8,
+      "share_low_star": "2.2%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "scene_restore": "症状=散包、疑似二手、配件混乱或运输损坏；场景=多件套到手后用户先要清点并判断是否完整；真需求=包装让套装可信、可收纳、可复核，不在开箱阶段制造不确定。"
+    },
+    {
+      "id": "P9",
+      "severity": "中高",
+      "universal": false,
+      "aspect": "Safety / Quality",
+      "scope": "[DB全量·AI预标] 问题大类；补强 kw: tore 20, cut the 33",
+      "recency": "tore 总20；近12月8(40%)；近6月3；HAPDEN5 / zonglan4；[仍活跃]",
+      "task": "压合后孔边不割布、不形成锐边",
+      "stage": "4 压合安装",
+      "irreversible": "项目布料/包袋/椅布被割坏，修复成本高",
+      "buy_time_invisible": true,
+      "brands_most": [
+        "HAPDEN(5)",
+        "BIZOEPRO(3)",
+        "zonglan(1)"
+      ],
+      "quotes": [
+        {
+          "id": "R2RRBBFCY8E955",
+          "star": "★3",
+          "brand": "BIZOEPRO",
+          "asin": "B0G4HMGHJF",
+          "img": true,
+          "text": "The rivet outside edge cut fabric destroying project",
+          "boundary": "只证明该项目 fabric 被切坏，不证明所有材料都会被割。"
+        },
+        {
+          "id": "R2IRIKLMTJ2S2L",
+          "star": "★1",
+          "brand": "HAPDEN",
+          "asin": "B0972GJRSC",
+          "img": true,
+          "text": "It doesn't hold it in the center and as a result, it damages your product",
+          "boundary": "只证明磁吸偏位造成该用户项目损坏。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "卷边圆滑度和压合边缘需测试",
+        "listing": "不承诺不伤所有材料，写清练习片和适用材料",
+        "image": "拍孔边放大、失败边界和练习步骤"
+      },
+      "lens": "锐边/偏位对材料造成不可逆损坏。",
+      "theme": "安全性问题",
+      "title": "安全性问题",
+      "count": 10,
+      "share_total": "0.6%",
+      "low_star_count": 6,
+      "share_low_star": "1.6%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "scene_restore": "症状=锐边割布、孔边撕裂、压坏材料；场景=绳索穿过 grommet 或户外受力后，边缘缺陷放大成材料损坏；真需求=孔边圆滑、卷边稳定，保护材料而不是制造新的破坏点。"
+    },
+    {
+      "id": "P10",
+      "severity": "低 样本小",
+      "universal": false,
+      "aspect": "Support",
+      "scope": "[DB全量·AI预标] 问题大类；样本仅2条",
+      "recency": "样本小，仅作售后风险提示",
+      "task": "遇到缺件/卡死/换 die 时能得到解决",
+      "stage": "6 复购替换",
+      "irreversible": "问题本可售后补救，没人响应会变成差评",
+      "buy_time_invisible": false,
+      "brands_most": [
+        "zonglan(1)",
+        "Preciva(1)"
+      ],
+      "quotes": [
+        {
+          "id": "R2U07GEUG3ARLZ",
+          "star": "★3",
+          "brand": "zonglan",
+          "asin": "B0CTK984MG",
+          "img": true,
+          "text": "it's not humanly possible for me to losen the screw",
+          "boundary": "只证明该用户换件困难和售后场景，不证明总体售后水平。"
+        }
+      ],
+      "maps_to": {
+        "bundle": "更换 die 结构要考虑普通用户可操作",
+        "listing": "提供换 die/缺件处理指引",
+        "image": "用步骤图降低售后入口压力"
+      },
+      "lens": "样本很小，只作为说明书和售后闭环提醒。",
+      "theme": "客服/售后问题",
+      "title": "客服/售后问题",
+      "count": 2,
+      "share_total": "0.1%",
+      "low_star_count": 1,
+      "share_low_star": "0.3%",
+      "evidence_boundary": "痛点规模来自问题大类聚合；具体机理以 kwcount/recency 和有界引文补强，不能外推到未测材料或全部批次。",
+      "scene_restore": "症状=售后无响应或替换/退款困难；场景=工具坏、缺件或耗材不兼容时，用户需要快速恢复项目；真需求=出现问题时能找到补件、替换和明确支持路径。"
+    }
+  ],
+  "purchase_drivers": [
+    {
+      "id": "D1",
+      "driver": "现场原位安装，不用拆下大幅材料",
+      "aspect": "Functionality",
+      "success_condition": "材料在适用厚度内，手持连续压合不会明显偏位",
+      "quotes": [
+        {
+          "id": "R2PAEZ58DSUBR6",
+          "star": "★4",
+          "brand": "BIZOEPRO",
+          "asin": "B0G4HMGHJF",
+          "img": false,
+          "text": "This tool wore my hands out, but got the job done without extra labor",
+          "boundary": "只证明 banner 修复场景可完成，不证明长时间连续作业不疲劳。"
+        }
+      ]
+    },
+    {
+      "id": "D2",
+      "driver": "磁吸/定位辅助降低对位难度",
+      "aspect": "Ease of use",
+      "success_condition": "磁力足以固定上下件，且 brass/steel 材质差异写清",
+      "quotes": [
+        {
+          "id": "R14AZ152TFVYYA",
+          "star": "★4",
+          "brand": "zonglan",
+          "asin": "B0CTK984MG",
+          "img": false,
+          "text": "being magnetic makes it really easy to hold the grommets in place",
+          "boundary": "正向磁吸证据，不证明所有 grommet 材质都能被吸住。"
+        }
+      ]
+    },
+    {
+      "id": "D3",
+      "driver": "轻中材料上快速完成，替代锤子/台式工具",
+      "aspect": "Ease of use",
+      "success_condition": "页面明确轻中材料边界和练习步骤",
+      "quotes": [
+        {
+          "id": "R2B8JZLSZ8BO2D",
+          "star": "★4",
+          "brand": "HAPDEN",
+          "asin": "B0972GJRSC",
+          "img": true,
+          "text": "The grommets went through easily",
+          "boundary": "只证明 shade cloth 场景有效，不证明厚 leather/canvas。"
+        }
+      ]
+    },
+    {
+      "id": "D4",
+      "driver": "说明清楚、配件多，降低第一次上手成本",
+      "aspect": "Value for money",
+      "success_condition": "说明书和 washer/孔刀/尺寸清单真实齐全",
+      "quotes": [
+        {
+          "id": "R2CG3ZF0C5HT74",
+          "star": "★4",
+          "brand": "HAPDEN",
+          "asin": "B0972GJRSC",
+          "img": false,
+          "text": "Instructions are clear and easy to follow",
+          "boundary": "好评也包含厚 web belt 边界，不能只摘正面。"
+        }
+      ]
+    }
+  ],
+  "claim_gaps": [
+    {
+      "claim": "one step / no need to punch holes",
+      "reality": "厚料、shade sail、velvet/leather 场景存在切不透或需预开孔",
+      "evidence": [
+        "RTPF4HSMITMCY",
+        "R2LKLBIY64JODH"
+      ]
+    },
+    {
+      "claim": "magnetic seat / any angle",
+      "reality": "磁吸是高频驱动，但弱磁或材质不吸会导致偏位",
+      "evidence": [
+        "R14AZ152TFVYYA",
+        "R2WTWVQ7FX8IB7",
+        "R2IRIKLMTJ2S2L"
+      ]
+    },
+    {
+      "claim": "heavy duty / upgraded",
+      "reality": "存在短期断裂、弯曲、夹不紧和崩刃反馈",
+      "evidence": [
+        "RKPHWMS12YRRB",
+        "R3PVCTJF2LJC4P",
+        "R18Y3EJOQU56KZ"
+      ]
+    },
+    {
+      "claim": "stainless / rust resistant / silver impression",
+      "reality": "rust 74，近12月47%，户外锈蚀仍活跃",
+      "evidence": [
+        "R28HG9YR14NK2N",
+        "R3EN80TZJRKQKP",
+        "RVC0PYVFKQ88D"
+      ]
+    }
+  ],
+  "scenes": [
+    {
+      "scene": "tarp/shade/gazebo/outdoor repair",
+      "kw": "tarp / shade / outdoor",
+      "scope": "[采样+kw] rust 74；tore 20",
+      "weight": "极高"
+    },
+    {
+      "scene": "canvas/leather/Cordura/Sunbrella heavy material",
+      "kw": "leather / canvas / punch through",
+      "scope": "[DB全量] punch through 23；cut through 21",
+      "weight": "高"
+    },
+    {
+      "scene": "banner/festival/canopy 快速补孔",
+      "kw": "banner / festival / canopy",
+      "scope": "[采样] R2PAEZ58DSUBR6 / R1FP6SVOPQI13H",
+      "weight": "中高"
+    }
+  ],
+  "task_role_personas": {
+    "note": "拒编年龄性别；只给任务角色",
+    "roles": [
+      {
+        "role": "户外篷布/遮阳修复者",
+        "evidence_level": "image-supported",
+        "evidence": [
+          "R28HG9YR14NK2N",
+          "R2B8JZLSZ8BO2D",
+          "RVC0PYVFKQ88D"
+        ],
+        "task": "给 shade cover / gazebo / tarp 补孔加固",
+        "unjudge": "是否锈、能否切透、是否割布",
+        "loss": "装完生锈或孔边损坏，需要拆除重做"
+      },
+      {
+        "role": "船帆/重料使用者",
+        "evidence_level": "inferred",
+        "evidence": [
+          "R20O1J727EO7GF",
+          "R2LKLBIY64JODH"
+        ],
+        "task": "Sunbrella、Cordura、leather 等重料开孔",
+        "unjudge": "厚料边界和耐候材质",
+        "loss": "昂贵材料被锈蚀、撕裂或孔位失败"
+      },
+      {
+        "role": "横幅/活动搭建者",
+        "evidence_level": "inferred",
+        "evidence": [
+          "R2PAEZ58DSUBR6",
+          "R1FP6SVOPQI13H"
+        ],
+        "task": "banner、festival tapestries 快速加孔悬挂",
+        "unjudge": "连续多孔是否费手、是否稳定",
+        "loss": "现场耗时、手部疲劳、展示物撕裂"
+      },
+      {
+        "role": "皮革/服装/手工制作者",
+        "evidence_level": "inferred",
+        "evidence": [
+          "R2LKLBIY64JODH",
+          "R3539711XUPV56"
+        ],
+        "task": "corset/leather/craft 精确孔位",
+        "unjudge": "压合是否正、孔边是否干净",
+        "loss": "正式作品被毁或返工成本高"
+      }
+    ]
+  },
+  "brand_defect_map": {
+    "HAPDEN": {
+      "total": 555,
+      "pos_rate": "47%",
+      "neg_count": 155,
+      "top_pains": [
+        "产品质量缺陷(104)",
+        "使用体验问题(77)",
+        "材质问题(34)"
+      ],
+      "note": "低正面率，主攻候选"
+    },
+    "Preciva": {
+      "total": 309,
+      "pos_rate": "69%",
+      "neg_count": 39,
+      "top_pains": [
+        "使用体验问题(40)",
+        "产品质量缺陷(28)",
+        "材质问题(14)"
+      ],
+      "note": "相对正面，慎打"
+    },
+    "zonglan": {
+      "total": 260,
+      "pos_rate": "47%",
+      "neg_count": 67,
+      "top_pains": [
+        "使用体验问题(48)",
+        "产品质量缺陷(45)",
+        "尺寸/规格偏差(12)"
+      ],
+      "note": "低正面率，主攻候选"
+    },
+    "BIZOEPRO": {
+      "total": 254,
+      "pos_rate": "46%",
+      "neg_count": 75,
+      "top_pains": [
+        "产品质量缺陷(59)",
+        "使用体验问题(33)",
+        "材质问题(15)"
+      ],
+      "note": "低正面率，主攻候选"
+    },
+    "SBGGRL": {
+      "total": 134,
+      "pos_rate": "64%",
+      "neg_count": 14,
+      "top_pains": [
+        "使用体验问题(22)",
+        "产品质量缺陷(12)",
+        "配件/数量问题(9)"
+      ],
+      "note": "相对正面，慎打"
+    },
+    "ZAPSIFOU": {
+      "total": 69,
+      "pos_rate": "65%",
+      "neg_count": 10,
+      "top_pains": [
+        "使用体验问题(11)",
+        "产品质量缺陷(6)",
+        "材质问题(3)"
+      ],
+      "note": "n<70，小样本谨慎"
+    },
+    "ppkbbeb": {
+      "total": 64,
+      "pos_rate": "55%",
+      "neg_count": 6,
+      "top_pains": [
+        "使用体验问题(17)",
+        "产品质量缺陷(7)",
+        "材质问题(3)"
+      ],
+      "note": "n<70，小样本谨慎"
+    },
+    "VOLNEXLAB": {
+      "total": 35,
+      "pos_rate": "49%",
+      "neg_count": 2,
+      "top_pains": [
+        "使用体验问题(7)",
+        "产品质量缺陷(5)",
+        "材质问题(3)"
+      ],
+      "note": "n<70，小样本谨慎"
+    }
+  },
+  "per_asin": {
+    "weakest_targets": [
+      {
+        "asin": "B0972GJRSC",
+        "brand": "HAPDEN",
+        "reviews": 325,
+        "pos": "43%",
+        "neg": 125,
+        "verdict": "主攻：最大量低正面，产品质量/使用体验/材质三类集中"
+      },
+      {
+        "asin": "B088TFV44F",
+        "brand": "BIZOEPRO",
+        "reviews": 175,
+        "pos": "44%",
+        "neg": 75,
+        "verdict": "主攻：压合、切透、材质与 claim 落差明显"
+      },
+      {
+        "asin": "B0FL76DTFR",
+        "brand": "HAPDEN",
+        "reviews": 60,
+        "pos": "28%",
+        "neg": 0,
+        "verdict": "观察主攻：低正面率但 stats 负面字段为0，保留口径边界"
+      },
+      {
+        "asin": "B0F9WFVB1M",
+        "brand": "zonglan",
+        "reviews": 47,
+        "pos": "0%",
+        "neg": 47,
+        "verdict": "疑似翻车批次，小样本但全负面，单独点名不外推"
+      }
+    ],
+    "avoid_headon": [
+      {
+        "asin": "B0G12NWS95",
+        "brand": "Preciva",
+        "reviews": 154,
+        "pos": "71%",
+        "neg": 18,
+        "verdict": "避开：正面率最高，别正面硬打"
+      },
+      {
+        "asin": "B0DTB4Y165",
+        "brand": "ZAPSIFOU",
+        "reviews": 50,
+        "pos": "70%",
+        "neg": 6,
+        "verdict": "避开：样本不大但正面较刚"
+      },
+      {
+        "asin": "B0FCRPRFQT",
+        "brand": "SBGGRL",
+        "reviews": 129,
+        "pos": "67%",
+        "neg": 9,
+        "verdict": "避开：投诉少，适合作为基线"
+      }
+    ],
+    "mid": []
+  },
+  "asin_subclass_matrix": {
+    "P1": {
+      "B0972GJRSC": {
+        "Q1": 5,
+        "Q2": 3,
+        "Q3": 26,
+        "Q4": 4,
+        "Q5": 4,
+        "Q6": 23
+      },
+      "B088TFV44F": {
+        "Q1": 5,
+        "Q2": 1,
+        "Q3": 20,
+        "Q4": 3,
+        "Q5": 5,
+        "Q6": 11
+      },
+      "B0F9WFVB1M": {
+        "Q1": 5,
+        "Q2": 0,
+        "Q3": 8,
+        "Q4": 1,
+        "Q5": 1,
+        "Q6": 13
+      },
+      "B0FL76DTFR": {
+        "Q1": 2,
+        "Q2": 1,
+        "Q3": 8,
+        "Q4": 3,
+        "Q5": 1,
+        "Q6": 5
+      },
+      "B0C3HBSXCQ": {
+        "Q1": 1,
+        "Q2": 1,
+        "Q3": 4,
+        "Q4": 2,
+        "Q5": 2,
+        "Q6": 9
+      },
+      "B0CTK984MG": {
+        "Q1": 0,
+        "Q2": 0,
+        "Q3": 9,
+        "Q4": 2,
+        "Q5": 2,
+        "Q6": 4
+      },
+      "B0FK5GXZ9Y": {
+        "Q1": 0,
+        "Q2": 0,
+        "Q3": 7,
+        "Q4": 1,
+        "Q5": 0,
+        "Q6": 6
+      },
+      "B0G4HMGHJF": {
+        "Q1": 1,
+        "Q2": 0,
+        "Q3": 3,
+        "Q4": 2,
+        "Q5": 6,
+        "Q6": 2
+      },
+      "B0G12NWS95": {
+        "Q1": 0,
+        "Q2": 0,
+        "Q3": 5,
+        "Q4": 1,
+        "Q5": 1,
+        "Q6": 7
+      },
+      "B0FCRPRFQT": {
+        "Q1": 0,
+        "Q2": 0,
+        "Q3": 6,
+        "Q4": 0,
+        "Q5": 0,
+        "Q6": 3
+      },
+      "B0FCRGZB3V": {
+        "Q1": 1,
+        "Q2": 0,
+        "Q3": 3,
+        "Q4": 1,
+        "Q5": 0,
+        "Q6": 2
+      },
+      "B0DTB4Y165": {
+        "Q1": 0,
+        "Q2": 0,
+        "Q3": 1,
+        "Q4": 0,
+        "Q5": 1,
+        "Q6": 2
+      }
+    },
+    "P2": {
+      "B0972GJRSC": {
+        "U1": 5,
+        "U2": 9,
+        "U3": 8,
+        "U4": 9,
+        "U5": 10,
+        "U6": 5
+      },
+      "B0CTK984MG": {
+        "U1": 11,
+        "U2": 10,
+        "U3": 10,
+        "U4": 1,
+        "U5": 9,
+        "U6": 2
+      },
+      "B0C3HBSXCQ": {
+        "U1": 2,
+        "U2": 5,
+        "U3": 3,
+        "U4": 3,
+        "U5": 8,
+        "U6": 3
+      },
+      "B0FK5GXZ9Y": {
+        "U1": 2,
+        "U2": 3,
+        "U3": 8,
+        "U4": 4,
+        "U5": 1,
+        "U6": 5
+      },
+      "B088TFV44F": {
+        "U1": 1,
+        "U2": 7,
+        "U3": 7,
+        "U4": 3,
+        "U5": 4,
+        "U6": 0
+      },
+      "B0FCRPRFQT": {
+        "U1": 5,
+        "U2": 2,
+        "U3": 5,
+        "U4": 1,
+        "U5": 6,
+        "U6": 2
+      },
+      "B0G12NWS95": {
+        "U1": 2,
+        "U2": 1,
+        "U3": 9,
+        "U4": 2,
+        "U5": 1,
+        "U6": 2
+      },
+      "B0FCRGZB3V": {
+        "U1": 5,
+        "U2": 1,
+        "U3": 3,
+        "U4": 1,
+        "U5": 6,
+        "U6": 1
+      },
+      "B0G4HMGHJF": {
+        "U1": 2,
+        "U2": 3,
+        "U3": 5,
+        "U4": 0,
+        "U5": 0,
+        "U6": 1
+      },
+      "B0FL76DTFR": {
+        "U1": 0,
+        "U2": 2,
+        "U3": 3,
+        "U4": 2,
+        "U5": 0,
+        "U6": 0
+      },
+      "B0DTB4Y165": {
+        "U1": 3,
+        "U2": 2,
+        "U3": 0,
+        "U4": 0,
+        "U5": 2,
+        "U6": 0
+      },
+      "B0FKHNZ9KQ": {
+        "U1": 3,
+        "U2": 0,
+        "U3": 0,
+        "U4": 1,
+        "U5": 1,
+        "U6": 0
+      }
+    },
+    "P3": {
+      "B0972GJRSC": {
+        "M1": 10,
+        "M2": 2,
+        "M3": 2,
+        "M4": 0,
+        "M5": 2,
+        "M6": 4
+      },
+      "B088TFV44F": {
+        "M1": 2,
+        "M2": 2,
+        "M3": 0,
+        "M4": 2,
+        "M5": 0,
+        "M6": 4
+      },
+      "B0C3HBSXCQ": {
+        "M1": 2,
+        "M2": 5,
+        "M3": 0,
+        "M4": 0,
+        "M5": 0,
+        "M6": 1
+      },
+      "B0G12NWS95": {
+        "M1": 2,
+        "M2": 3,
+        "M3": 0,
+        "M4": 0,
+        "M5": 1,
+        "M6": 2
+      },
+      "B0CTK984MG": {
+        "M1": 2,
+        "M2": 1,
+        "M3": 0,
+        "M4": 0,
+        "M5": 2,
+        "M6": 1
+      },
+      "B0FK5GXZ9Y": {
+        "M1": 0,
+        "M2": 3,
+        "M3": 3,
+        "M4": 0,
+        "M5": 0,
+        "M6": 0
+      },
+      "B0FL76DTFR": {
+        "M1": 4,
+        "M2": 1,
+        "M3": 0,
+        "M4": 0,
+        "M5": 0,
+        "M6": 1
+      },
+      "B0G4HMGHJF": {
+        "M1": 0,
+        "M2": 3,
+        "M3": 1,
+        "M4": 0,
+        "M5": 1,
+        "M6": 0
+      },
+      "B0FCRPRFQT": {
+        "M1": 0,
+        "M2": 2,
+        "M3": 0,
+        "M4": 0,
+        "M5": 0,
+        "M6": 1
+      },
+      "B0FKHNZ9KQ": {
+        "M1": 0,
+        "M2": 1,
+        "M3": 0,
+        "M4": 0,
+        "M5": 1,
+        "M6": 1
+      },
+      "B0FCRGZB3V": {
+        "M1": 1,
+        "M2": 1,
+        "M3": 0,
+        "M4": 0,
+        "M5": 1,
+        "M6": 0
+      },
+      "B0F9WFVB1M": {
+        "M1": 2,
+        "M2": 0,
+        "M3": 0,
+        "M4": 0,
+        "M5": 0,
+        "M6": 0
+      }
+    }
+  },
+  "return_drivers": {
+    "note": "FBA退货费+frequently-returned 风险；本轮未从报告写新频次，只用聚合和引文",
+    "explicit_refund_mentions": "refund 关键词 8；return 关键词 53",
+    "deal_killer_return_pains": [
+      "P1 产品质量缺陷",
+      "P3 材质问题/生锈",
+      "P5 Listing描述不符",
+      "P9 安全性问题"
+    ],
+    "evidence": [
+      "R3PVCTJF2LJC4P",
+      "R18Y3EJOQU56KZ",
+      "R2LKLBIY64JODH"
+    ]
+  },
+  "buyer_questions": [
+    {
+      "q": "Will these grommets rust outdoors?",
+      "answer_with": "P3 材质问题：只在材质证书/盐雾/户外实测后做条件化表达",
+      "rufus_critical": true
+    },
+    {
+      "q": "Can it punch through tarp, canvas, leather, or shade sail?",
+      "answer_with": "P2/P5：按材料和厚度列边界，说明是否需要预开孔",
+      "rufus_critical": true
+    },
+    {
+      "q": "Does the magnetic holder actually keep both halves aligned?",
+      "answer_with": "P2：展示磁吸对位步骤，说明 brass/non-magnetic 材料边界",
+      "rufus_critical": true
+    },
+    {
+      "q": "Are washers, hole punches, rubber pad, and instructions included?",
+      "answer_with": "P6：开箱清单逐项确认",
+      "rufus_critical": true
+    },
+    {
+      "q": "Which size grommets and dies fit this tool?",
+      "answer_with": "P4：尺寸兼容表、内径/外径/耗材补充链",
+      "rufus_critical": true
+    }
+  ],
+  "aspect_map": {
+    "Quality": {
+      "neg": [
+        "P1",
+        "P3",
+        "P8",
+        "P9"
+      ],
+      "pos": [
+        "D4"
+      ]
+    },
+    "Durability": {
+      "neg": [
+        "P1",
+        "P3",
+        "P7"
+      ],
+      "pos": []
+    },
+    "Functionality": {
+      "neg": [
+        "P1",
+        "P2",
+        "P4",
+        "P5"
+      ],
+      "pos": [
+        "D1",
+        "D3"
+      ]
+    },
+    "Ease of use": {
+      "neg": [
+        "P2",
+        "P6",
+        "P10"
+      ],
+      "pos": [
+        "D2",
+        "D4"
+      ]
+    },
+    "Value for money": {
+      "neg": [
+        "P6",
+        "P7"
+      ],
+      "pos": [
+        "D4"
+      ]
+    }
+  },
+  "universal_vs_brand": {
+    "universal_safe_wedges": [
+      "P1",
+      "P2",
+      "P3",
+      "P5",
+      "P6"
+    ],
+    "note": "通用且仍活跃的痛点优先做头条；B0F9WFVB1M 属小样本翻车点名，不外推为全市场"
+  },
+  "operations_visual": {
+    "note": "逐场景: 拍什么/要证明什么/不要过度承诺什么",
+    "items": [
+      {
+        "scene": "户外雨水/遮阳布",
+        "show": "喷淋或户外放置后的 grommet 状态",
+        "close_up": "表面、孔边和材料周边",
+        "prove": "材质/表面处理在特定测试条件下的耐候表现",
+        "not_overpromise": "不要写永久防锈、完全 rustproof",
+        "asset": "secondary/A+"
+      },
+      {
+        "scene": "canvas/leather/tarp 厚料",
+        "show": "标注层数和厚度的一压/预开孔流程",
+        "close_up": "孔边、卷边、材料层数",
+        "prove": "适用材料边界和是否需要预开孔",
+        "not_overpromise": "不要承诺所有厚料都一压完成",
+        "asset": "main/secondary/video"
+      },
+      {
+        "scene": "磁吸对位",
+        "show": "上下件被固定、居中、压合后不偏",
+        "close_up": "die、磁吸座、grommet 半片",
+        "prove": "对位辅助是任务链功能，不是装饰",
+        "not_overpromise": "不要说所有金属/所有角度都能吸住",
+        "asset": "secondary/video"
+      },
+      {
+        "scene": "套装开箱闭环",
+        "show": "washer、孔刀、胶垫、说明书、各尺寸 grommet",
+        "close_up": "组件名称与用途",
+        "prove": "收到即可完成任务",
+        "not_overpromise": "不要只堆 pcs 数、不讲用途",
+        "asset": "main/A+"
+      },
+      {
+        "scene": "尺寸兼容链",
+        "show": "die 与 grommet 尺寸对照、替换耗材路径",
+        "close_up": "尺寸标识、内径/外径",
+        "prove": "不误买、后续可补",
+        "not_overpromise": "不要写兼容所有 grommet",
+        "asset": "secondary"
+      }
+    ]
+  },
+  "product_definition": {
+    "note": "失败→产品定义问题",
+    "items": [
+      {
+        "failure": "压合偏位/工具断裂/夹不紧",
+        "define": "同心度、公差、铰链强度、冲头硬度、循环压合寿命",
+        "evidence": [
+          "P1",
+          "P2"
+        ],
+        "boundary": "评论能定失败结果，不能替代结构图和材料牌号",
+        "next": "样品做同心度、偏压率、循环压合测试"
+      },
+      {
+        "failure": "户外生锈/廉价材质感",
+        "define": "grommet 材质、表面处理、盐雾/户外暴露测试",
+        "evidence": [
+          "P3",
+          "P5"
+        ],
+        "boundary": "评论能定耐候风险，不能定 stainless 或 coating 成分",
+        "next": "PO 材质证书 + 盐雾/雨淋对比"
+      },
+      {
+        "failure": "切不透/厚料边界不清",
+        "define": "适用材料清单、最大厚度、是否需要预开孔",
+        "evidence": [
+          "P2",
+          "P5"
+        ],
+        "boundary": "不能承诺所有 tarp/canvas/leather",
+        "next": "按 shade cloth、tarp、canvas、leather 分材料测试"
+      },
+      {
+        "failure": "缺 washer/孔刀/说明书/尺寸不兼容",
+        "define": "套装闭环清单、尺寸体系、耗材补充链",
+        "evidence": [
+          "P4",
+          "P6"
+        ],
+        "boundary": "评论能证明闭环风险，不能决定最终 SKU 数量",
+        "next": "PO 清单、包装实拍、尺寸兼容表"
+      },
+      {
+        "failure": "锐边割布/毁项目",
+        "define": "卷边圆滑度、边缘毛刺标准、练习片和说明流程",
+        "evidence": [
+          "P9"
+        ],
+        "boundary": "样本不大但后果不可逆",
+        "next": "孔边显微/特写 + 不同材料破坏性测试"
+      }
+    ]
+  },
+  "next_stage_questions": [
+    "PO 材质证书与盐雾/户外测试能否支持耐候表达？",
+    "shade cloth/tarp/canvas/leather 各自最大厚度和是否需预开孔？",
+    "washer、孔刀、胶垫、说明书、尺寸 die 是否在包装内闭环？",
+    "补充耗材如何避免 3/8 in vs 10 mm 等兼容混淆？",
+    "强 claim 是否有测试报告和视频证据？"
+  ],
+  "image_evidence": {
+    "note": "含图片=true负面真实缺陷实拍URL，供做图对比；HTML 使用 data URI 自包含预览",
+    "items": [
+      {
+        "id": "RHB1L0NB0W1FZ",
+        "brand": "HAPDEN",
+        "asin": "B0972GJRSC",
+        "pain": "P1",
+        "url": "https://m.media-amazon.com/images/I/61c1ZjG58wL.jpg",
+        "caption": "工具两次后部件脱落/断裂证据",
+        "boundary": "单张图只证明该用户样本，不证明全部 HAPDEN。"
+      },
+      {
+        "id": "R2IRIKLMTJ2S2L",
+        "brand": "HAPDEN",
+        "asin": "B0972GJRSC",
+        "pain": "P9",
+        "url": "https://m.media-amazon.com/images/I/81RSu2F9ZVL.jpg",
+        "caption": "磁吸偏位导致布料/项目损坏",
+        "boundary": "只证明偏位损坏结果，不证明全部磁吸方案不可行。"
+      },
+      {
+        "id": "R1BGB2V5TI5MBC",
+        "brand": "HAPDEN",
+        "asin": "B0972GJRSC",
+        "pain": "P1",
+        "url": "https://m.media-amazon.com/images/I/710JRVtGCZL.jpg",
+        "caption": "上下模不平行/不对齐后的压合失败",
+        "boundary": "只证明该工具样本的对齐问题。"
+      },
+      {
+        "id": "R2LKLBIY64JODH",
+        "brand": "BIZOEPRO",
+        "asin": "B088TFV44F",
+        "pain": "P5",
+        "url": "https://m.media-amazon.com/images/I/713VGwkOAcL.jpg",
+        "caption": "one-step claim 在 velvet/leather 边界下失败",
+        "boundary": "只证明该材料/层数场景，不证明轻薄材料。"
+      }
+    ]
+  },
+  "pending_substantiation": {
+    "note": "强宣称须实证+视频，禁绝对化未证词",
+    "claims": [
+      {
+        "claim": "rustproof / stainless / anti-rust",
+        "need": "材质证书 + 盐雾/雨淋/户外对比图",
+        "from": "PO材质参数和测试"
+      },
+      {
+        "claim": "heavy duty / upgraded",
+        "need": "力臂、铰链、冲头循环测试与材料厚度边界",
+        "from": "样品测试"
+      },
+      {
+        "claim": "one step cuts through leather/canvas/tarp",
+        "need": "分材料/层数/厚度实测视频；说明是否需预开孔",
+        "from": "样品测试"
+      },
+      {
+        "claim": "magnetic holder works at any angle",
+        "need": "不同 grommet 材质和角度的磁吸保持测试",
+        "from": "样品测试"
+      }
+    ]
+  },
+  "downstream_handoff": {
+    "to_bundle_skill1": "通用低风险硬楔子=耐候材质、压合对齐、开孔边界、套装闭环；主攻 B0972GJRSC / B088TFV44F / B0FL76DTFR，B0F9WFVB1M 单独点名小样本。",
+    "to_listing_skill2": "标题锚 outdoor repair/tarp/canvas；五点答 rust/cut/alignment/complete kit/size fit；所有强 claim 等 L2。",
+    "to_image_skill3": "证明型视觉优先：防锈、切透边界、磁吸对位、孔边不割、开箱闭环、尺寸兼容；竞品失败图只作边界参考。"
+  },
+  "persona_scene_cards": {
+    "note": "每卡=一个人群×场景; 差评三层读法(用户说的=症状 → 什么场景 → 真正要的需求)还原; 拒编年龄性别, 身份/动机标[推断]; 只产画像不出文案(headline/subhead/构图归 image skill)",
+    "cards": [
+      {
+        "persona": "帆布/重料缝制者",
+        "scale": "命中112/低星20 [关键词组·相对量]",
+        "evidence_level": "text-supported",
+        "scene_restore": "做户外装备、帆布袋、船布/遮阳布、围裙或重料缝纫的人，在厚帆布多层料(canvas/Sunbrella/Cordura/webbing)上先定位、打孔，再压 grommet；评论往往写在孔打不透、压不牢，或昂贵成品装完后出现二次损坏时。",
+        "identity_motivation": "[推断]半专业/重度DIY·处理工业级重料；材料贵、工时长，失败不是小瑕疵而是返工或报废。",
+        "job": "厚/多层重料打干净孔、夹牢，不撕裂变形",
+        "pain_now": [
+          {
+            "maps_to": "P1",
+            "desc": "冲不透或切不净厚/多层材料，导致孔位返工、grommet 夹不牢。",
+            "quotes": [
+              {
+                "id": "R2LKLBIY64JODH",
+                "star": "★1",
+                "brand": "BIZOEPRO",
+                "text": "It couldn't even go through velvet let alone 3 layers of leather like it claims to do."
+              },
+              {
+                "id": "R2HD80XR2YVCHZ",
+                "star": "★2",
+                "brand": "HAPDEN",
+                "text": "I also needed a good hole puncher and this could not even punch a hole through single layer regular waxed canvas let alone webbing or waterproof canvas."
+              }
+            ]
+          },
+          {
+            "maps_to": "P3",
+            "desc": "重料项目即使能压过，后续金属质量翻车也会毁掉昂贵成品。",
+            "quotes": [
+              {
+                "id": "R20O1J727EO7GF",
+                "star": "★1",
+                "brand": "zonglan",
+                "text": "Was able to crimp a grommet through 5 layers of marine grade Sunbrella."
+              }
+            ]
+          }
+        ],
+        "perfect_picture": [
+          "冲头穿透厚帆布剖面特写，能看到材料层数和孔边状态",
+          "孔口干净不毛边微距，旁边放未处理毛边样对比但不夸张",
+          "一摞重料成品，如帆布袋、船布小样、围裙或工具包，展示真实量级",
+          "条件化标注 up to [N] layers，并把材料类型、是否预开孔写成测试条件"
+        ],
+        "boundary": "层数是性能 claim，未实测用 [待PO确认] 占位；不得绝对化所有 canvas/leather/tarp 都能一次压穿。R20 只证明 5 layers Sunbrella 场景存在，不证明切透失败。"
+      },
+      {
+        "persona": "皮具/手工匠人",
+        "scale": "命中64/低星7 [关键词组·相对量]",
+        "evidence_level": "text-supported",
+        "scene_restore": "做皮带、包、钱包、束身衣或 cosplay/服装作品的手作者，在正式皮料或成衣上按孔位精确安装 grommet；他们写差评通常发生在工具断裂、皮料进不去、孔打不透或作品被毁之后。",
+        "identity_motivation": "[推断]从靠手艺的专业皮匠到认真手作者；做正式作品，失败=毁贵料+返工。",
+        "job": "皮料打位置精准、孔边干净的孔，不毁正在做的作品",
+        "pain_now": [
+          {
+            "maps_to": "P1",
+            "desc": "工具耐用性和皮料兼容边界不稳，正式作品场景下容错极低。",
+            "quotes": [
+              {
+                "id": "R2VWNE549VPG2V",
+                "star": "★1",
+                "brand": "zonglan",
+                "text": "I’ve been doing leather work for 15 years, this grommet setter is junk it broke after the 2nd use."
+              },
+              {
+                "id": "R2LKLBIY64JODH",
+                "star": "★1",
+                "brand": "BIZOEPRO",
+                "text": "It couldn't even go through velvet let alone 3 layers of leather like it claims to do."
+              },
+              {
+                "id": "R2ZGQDUAF0BY9R",
+                "star": "★1",
+                "brand": "zonglan",
+                "text": "Like it says - if the leather is even medium thick and/or it's a deep punch can't get it slid into the jaws."
+              }
+            ]
+          }
+        ],
+        "perfect_picture": [
+          "皮匠工坊桌面，旁边一排做好的皮带、包或皮革小件，用成品量级证明是正式作品场景",
+          "手在皮料上精准对孔，显示孔位标记、冲孔垫和 grommet 半片",
+          "孔边干净特写，能看见皮料边缘没有撕裂、毛边或压歪",
+          "工具结构结实感特写，如铰链、冲头、模具对齐面，不用“永不坏”文案"
+        ],
+        "boundary": "不绝对化 durable 或 professional-grade；用结构事实、材料边界和测试条件表达，避免暗示任何厚度皮料都适用。"
+      },
+      {
+        "persona": "横幅/活动/标牌搭建者",
+        "scale": "命中63/低星5 [关键词组·相对量]",
+        "evidence_level": "text-supported",
+        "scene_restore": "做定制横幅、活动布置、布标牌或工地围挡的人，需要在一大块材料上连续打一排孔，常常还要在现场悬挂；他们关注速度、孔距一致、成品不皱不毁。",
+        "identity_motivation": "[推断]活动布置者/小商家；商用、批量、要快、现场。",
+        "job": "横幅/标牌布快速打一排均匀孔，挂起整齐不撕裂",
+        "pain_now": [
+          {
+            "maps_to": "D1/P1",
+            "desc": "连续多孔会费手；薄布/标牌材料如果压坏，现场成品直接报废。",
+            "quotes": [
+              {
+                "id": "R2PAEZ58DSUBR6",
+                "star": "★4",
+                "brand": "BIZOEPRO",
+                "text": "This tool wore my hands out, but got the job done without extra labor of taking down / rehanging."
+              },
+              {
+                "id": "R3OQ18GZKI5HPD",
+                "star": "★5",
+                "brand": "HAPDEN",
+                "text": "I used them for fabric signs and it will pucker when the fabric is so thin but not bad enough to work so great."
+              },
+              {
+                "id": "R3VVNJY89UYO0I",
+                "star": "★1",
+                "brand": "Preciva",
+                "text": "Messed up my sign."
+              }
+            ]
+          }
+        ],
+        "perfect_picture": [
+          "横幅或布标牌边缘一排均匀孔，孔距用尺或淡标线说明 even spacing",
+          "挂起的成品，边缘平整、不撕裂、不皱成团",
+          "连续作业场景，手持工具沿横幅边缘移动，旁边有已完成孔列",
+          "条件化显示材料为 banner/fabric sign，避免把厚 tarp/heavy canvas 混作同一承诺"
+        ],
+        "boundary": "省力是相对体验，不夸张成“毫不费力”；R2PAEZ 是完成但费手的正向/边界证据，低星补充只证明个别 sign/backdrop 被毁风险。"
+      },
+      {
+        "persona": "户外篷布/遮阳修复者",
+        "scale": "命中229/低星26 [关键词组·相对量]",
+        "evidence_level": "image-supported",
+        "scene_restore": "房主或户外用户给 tarp、shade sail、gazebo、patio curtain、pool cover 等材料补孔加固，装好后长期暴露在日晒雨淋中；评论常在雨后锈蚀、锈迹污染或无法拆换时写下。",
+        "identity_motivation": "[推断]实用型房主/DIY维修，偶尔修；目标是省下换整块篷布/遮阳布的钱和时间。",
+        "job": "户外遮阳/篷布补孔加固，扛日晒雨淋",
+        "pain_now": [
+          {
+            "maps_to": "P3材质",
+            "desc": "户外场景下 grommet 生锈，污染或报废 tarp/shade/pool cover，且装上后很难无损替换。",
+            "quotes": [
+              {
+                "id": "R166OJ3IN2ZJVZ",
+                "star": "★2",
+                "brand": "zonglan",
+                "text": "Have been on an outside banner for a month and are already rusting"
+              },
+              {
+                "id": "RBZLKSO4L43NO",
+                "star": "★1",
+                "brand": "HAPDEN",
+                "text": "However, this was for a tarp going outside and after only a few days, all 30 grommets have rusted."
+              },
+              {
+                "id": "R1483Z03TSMG24",
+                "star": "★2",
+                "brand": "HAPDEN",
+                "text": "I wish they didn’t provide the rustable grommets at all so I wouldn’t have ruined my tarps."
+              }
+            ]
+          }
+        ],
+        "perfect_picture": [
+          "户外 shade cloth/tarp/gazebo cover 边缘补孔加固现场，能看到绑绳或挂点受力",
+          "孔边加固特写，展示 grommet 夹住材料、周边没有撕裂",
+          "雨后/户外使用语境只作为场景背景，不出现 rustproof 承诺",
+          "如果要拍耐候，必须用测试标签和 [待PO确认] 材质/盐雾/雨淋条件"
+        ],
+        "boundary": "关键边界：我方铁质 grommet 会锈，做图避开 rust 承诺；此人群仅作最大流量背景/长尾，不做户外防锈 hero。VOC 忠实保留它，因为它是最大真实人群，下游做图避开。"
+      }
+    ]
+  }
+}

@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amazon Listing Generator — AI语义理解范式 · 五金类目 · 美国站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Password Lock Overlay -->
+  <div class="password-lock-overlay" id="password-lock-overlay">
+    <div class="password-lock-card">
+      <h2>访问受限</h2>
+      <p class="password-lock-desc">此工具需要密码才能使用，请联系管理员获取</p>
+      <form id="password-form" autocomplete="off">
+        <input type="password" id="password-input" placeholder="请输入访问密码" autocomplete="off" autofocus>
+        <p class="password-error hidden" id="password-error">密码错误，请重试</p>
+        <button type="submit" class="btn btn-primary">解锁使用</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="app-shell">
+
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-left">
+        <h1 class="app-logo">Amazon Listing Generator</h1>
+        <span class="app-badge">AI语义理解范式 · 五金 · 美国站</span>
+      </div>
+      <div class="header-right">
+        <button class="header-btn" id="btn-history" title="历史记录">历史记录</button>
+        <button class="header-btn" id="btn-api-key" title="API Key 配置">API Key</button>
+      </div>
+    </header>
+
+    <!-- Step Indicator -->
+    <nav class="step-indicator" id="step-indicator">
+      <div class="step" data-step="1">
+        <span class="step-num">1</span>
+        <span class="step-label">信息收集</span>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step" data-step="2">
+        <span class="step-num">2</span>
+        <span class="step-label">需求挖掘</span>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step" data-step="3">
+        <span class="step-num">3</span>
+        <span class="step-label">模块生成</span>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step" data-step="4">
+        <span class="step-num">4</span>
+        <span class="step-label">AI安检</span>
+      </div>
+      <div class="step-connector"></div>
+      <div class="step" data-step="5">
+        <span class="step-num">5</span>
+        <span class="step-label">最终输出</span>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main class="wizard-content">
+
+      <!-- ============ Step 1: 信息收集 ============ -->
+      <section class="step-container" id="step1-container">
+        <div class="step-header">
+          <h2>第一步：信息收集</h2>
+          <p class="step-desc">新范式核心：先搞清楚买家在问什么，再动笔。AI 购物助手会根据买家问题的答案来做推荐。</p>
+        </div>
+
+        <!-- Mode Selection -->
+        <div class="card mode-select-card">
+          <h3>选择模式</h3>
+          <div class="mode-toggle">
+            <button class="mode-btn mode-btn--active" data-mode="new" id="mode-new">
+              <span class="mode-icon">🆕</span>
+              <span class="mode-label">写新链接</span>
+              <span class="mode-desc">竞品逆向分析 → 提取买家问题 → 生成</span>
+            </button>
+            <button class="mode-btn" data-mode="optimize" id="mode-optimize">
+              <span class="mode-icon">🔧</span>
+              <span class="mode-label">优化已有链接</span>
+              <span class="mode-desc">现有Review/Q&A分析 → 补全问题 → 改写</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Core Inputs -->
+        <div class="card">
+          <div class="form-group">
+            <label for="product-name">产品名称 <span class="required">*</span></label>
+            <input type="text" id="product-name" placeholder="例如：304 Stainless Steel Hex Bolt Assortment Kit" maxlength="150">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group flex-2">
+              <label for="category">产品类目 <span class="required">*</span></label>
+              <input type="text" id="category" value="Hardware & Tools" placeholder="例如：Hardware & Tools">
+            </div>
+            <div class="form-group flex-1">
+              <label for="brand-tone">品牌调性</label>
+              <select id="brand-tone">
+                <option value="Professional, trustworthy, direct. Focus on quantified performance.">专业可信赖</option>
+                <option value="Premium, refined, high-end. Focus on craftsmanship and materials.">高端精致</option>
+                <option value="Practical, affordable, value-driven. Focus on cost-effectiveness.">高性价比</option>
+                <option value="Innovative, modern, smart. Focus on unique design and technology.">创新差异</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>目标关键词 <span class="required">*</span>（1-3个最高意图词）</label>
+            <div class="tag-input" id="keywords-tag-input">
+              <div class="tag-list" id="keywords-tag-list"></div>
+              <input type="text" class="tag-input-field" id="keywords-input" placeholder="输入后按回车添加" maxlength="80">
+            </div>
+            <span class="form-hint">新范式：标题只放2-3个最高意图词，不堆砌</span>
+          </div>
+        </div>
+
+        <!-- Buyer Questions (THE central paradigm) -->
+        <div class="card card--highlight">
+          <h3>买家常问问题 <span class="required">*</span></h3>
+          <p class="step-desc" style="text-align:left;margin-bottom:12px;">
+            这是新范式的核心。每一句 listing 都是在回答一个买家问题。请列出买家最关心的 5-10 个问题。
+          </p>
+          <div class="form-group">
+            <label>新链接模式：你想让 listing 回答哪些买家问题？</label>
+            <textarea id="buyer-questions" rows="6" placeholder="每行一个问题，例如：&#10;这个螺栓能用在户外吗？会生锈吗？&#10;最大承重是多少？&#10;包含哪些尺寸？有没有收纳盒？&#10;和普通钢螺栓有什么区别？&#10;安装需要特殊工具吗？" maxlength="1500"></textarea>
+            <span class="form-hint">每行一个问题。新链接模式下，这些问题将在下一步通过竞品逆向分析验证和补充。</span>
+          </div>
+
+          <!-- Optimize mode: existing listing input -->
+          <div class="hidden" id="existing-listing-section">
+            <div class="form-group">
+              <label>现有 Listing 文案 <span class="required">*</span></label>
+              <textarea id="existing-listing-text" rows="10" placeholder="粘贴现有 listing 的标题、五点、描述...&#10;&#10;系统将分析：&#10;1. 哪些买家问题已被回答&#10;2. 哪些买家问题缺失&#10;3. 哪句话在堆关键词而非回答问题&#10;4. 各模块是否各司其职" maxlength="5000"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product Details Collapsible -->
+        <div class="collapsible" id="product-details-section">
+          <button class="collapsible-toggle" id="btn-toggle-details">
+            <span>产品规格参数（可选，建议填写以提高量化卖点准确度）</span>
+            <span class="toggle-icon">▶</span>
+          </button>
+          <div class="collapsible-body hidden" id="product-details-body">
+            <div class="form-group">
+              <label>规格参数</label>
+              <div class="kv-repeater" id="specs-repeater">
+                <div class="kv-row header-row">
+                  <span class="kv-key">参数名</span>
+                  <span class="kv-val">参数值</span>
+                  <span class="kv-unit">单位</span>
+                  <span class="kv-action"></span>
+                </div>
+              </div>
+              <button class="btn btn-ghost btn-sm" id="btn-add-spec">+ 添加参数</button>
+            </div>
+            <div class="form-group">
+              <label for="materials">材质描述</label>
+              <textarea id="materials" rows="2" placeholder="例如：304 Stainless Steel, Grade 8.8 carbon steel with zinc-plated finish" maxlength="500"></textarea>
+            </div>
+            <div class="form-group">
+              <label>尺寸/规格</label>
+              <div class="kv-repeater" id="sizes-repeater">
+                <div class="kv-row header-row">
+                  <span class="kv-key">规格名称</span>
+                  <span class="kv-val">尺寸</span>
+                  <span class="kv-action"></span>
+                </div>
+              </div>
+              <button class="btn btn-ghost btn-sm" id="btn-add-size">+ 添加尺寸</button>
+            </div>
+            <div class="form-group">
+              <label>卖点/优势（相比竞品）</label>
+              <textarea id="advantages" rows="4" placeholder="每行一个卖点，尽可能量化。&#10;例如：&#10;304不锈钢材质，通过ASTM认证&#10;配备8种最常用尺寸，含收纳盒&#10;精密螺纹确保紧固不松动" maxlength="1000"></textarea>
+            </div>
+            <div class="form-group">
+              <label>竞品 ASIN（可选，辅助逆向分析）</label>
+              <div class="tag-input" id="asin-tag-input">
+                <div class="tag-list" id="asin-tag-list"></div>
+                <input type="text" class="tag-input-field" id="asin-input" placeholder="输入 ASIN 按回车添加" maxlength="15">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button class="btn btn-primary btn-lg" id="btn-step1-next">开始需求挖掘 →</button>
+        </div>
+      </section>
+
+      <!-- ============ Step 2: 需求挖掘 ============ -->
+      <section class="step-container hidden" id="step2-container">
+        <div class="step-header">
+          <h2>第二步：需求挖掘</h2>
+          <p class="step-desc" id="step2-desc">竞品逆向分析：从竞品差评、Q&A缺口、回避话题中提取买家真正关心的问题</p>
+        </div>
+        <div id="step2-content">
+          <div class="loading-skeleton" id="step2-loading">
+            <div class="skeleton-card"><div class="skeleton-line w-60"></div><div class="skeleton-line w-80"></div><div class="skeleton-line w-40"></div></div>
+            <div class="skeleton-card"><div class="skeleton-line w-60"></div><div class="skeleton-line w-80"></div><div class="skeleton-line w-40"></div></div>
+          </div>
+          <div class="empty-state hidden" id="step2-empty">
+            <p>需求挖掘尚未执行</p>
+            <button class="btn btn-secondary" id="btn-step2-rerun">重新分析</button>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-secondary" id="btn-step2-back">← 返回修改信息</button>
+          <button class="btn btn-secondary" id="btn-step2-rerun-btn">重新分析</button>
+          <button class="btn btn-primary" id="btn-step2-next">确认买家问题，开始生成 →</button>
+        </div>
+      </section>
+
+      <!-- ============ Step 3: 模块分工生成 ============ -->
+      <section class="step-container hidden" id="step3-container">
+        <div class="step-header">
+          <h2>第三步：模块分工生成</h2>
+          <p class="step-desc">每个模块各司其职：标题说清"是什么给谁用"，五点回答买家问题，描述讲场景体验</p>
+        </div>
+        <div id="step3-content">
+          <div class="loading-skeleton" id="step3-loading">
+            <div class="skeleton-card"><div class="skeleton-line w-80"></div><div class="skeleton-line w-60"></div><div class="skeleton-line w-90"></div></div>
+          </div>
+          <div class="variant-tabs hidden" id="variant-tabs"></div>
+          <div class="variant-content hidden" id="variant-content"></div>
+          <div class="empty-state hidden" id="step3-empty">
+            <p>文案尚未生成</p>
+            <button class="btn btn-secondary" id="btn-step3-rerun">重新生成</button>
+          </div>
+        </div>
+        <!-- Conversation Edit -->
+        <div class="conversation-edit-bar" id="conversation-edit-bar">
+          <input type="text" class="conversation-input" id="conversation-input" placeholder="输入修改要求，例如：第三条卖点需要更量化 / 描述太像参数列表了，改成场景化叙述">
+          <button class="btn btn-primary btn-sm" id="btn-conversation-send">发送</button>
+        </div>
+        <div class="conversation-history" id="conversation-history"></div>
+        <div class="form-actions">
+          <button class="btn btn-secondary" id="btn-step3-back">← 返回需求挖掘</button>
+          <button class="btn btn-secondary" id="btn-step3-regenerate">重新生成</button>
+          <button class="btn btn-primary" id="btn-step3-next">AI 安检 →</button>
+        </div>
+      </section>
+
+      <!-- ============ Step 4: AI安检 ============ -->
+      <section class="step-container hidden" id="step4-container">
+        <div class="step-header">
+          <h2>第四步：AI 安检</h2>
+          <p class="step-desc">用 AI 购物助手的视角审视 listing：这 8 个问题能回答吗？</p>
+        </div>
+        <div id="step4-content">
+          <div class="loading-skeleton" id="step4-loading">
+            <div class="skeleton-card"><div class="skeleton-line w-60"></div><div class="skeleton-line w-80"></div><div class="skeleton-line w-40"></div></div>
+          </div>
+          <div class="empty-state hidden" id="step4-empty">
+            <p>尚未执行 AI 安检</p>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-secondary" id="btn-step4-back">← 返回编辑文案</button>
+          <button class="btn btn-secondary" id="btn-step4-recheck">重新安检</button>
+          <button class="btn btn-primary" id="btn-step4-next">查看最终输出 →</button>
+        </div>
+      </section>
+
+      <!-- ============ Step 5: 最终输出 ============ -->
+      <section class="step-container hidden" id="step5-container">
+        <div class="step-header">
+          <h2>第五步：最终输出 &amp; 质量报告</h2>
+          <p class="step-desc">完整 listing + AI 可读性评分 + 质量检测</p>
+        </div>
+        <div id="step5-content">
+          <div class="empty-state hidden" id="step5-empty">
+            <p>请先生成文案后再查看</p>
+          </div>
+          <!-- AI Readiness Score -->
+          <div class="quality-score hidden" id="quality-score"></div>
+          <!-- Cross-module repetition -->
+          <div class="card hidden" id="cross-module-card">
+            <h3>模块分工检查（不重复、不堆砌）</h3>
+            <div id="cross-module-results"></div>
+          </div>
+          <!-- AI extractability -->
+          <div class="card hidden" id="ai-extract-card">
+            <h3>AI 可提取性（四类信息）</h3>
+            <div id="ai-extract-results"></div>
+          </div>
+          <!-- Compliance -->
+          <div class="card hidden" id="compliance-card">
+            <h3>合规检测</h3>
+            <div id="compliance-results"></div>
+          </div>
+          <!-- Quality warnings -->
+          <div class="card hidden" id="quality-warnings-card">
+            <h3>质量预警</h3>
+            <div id="quality-warnings-list"></div>
+          </div>
+          <!-- Section coverage -->
+          <div class="card hidden" id="section-coverage-card">
+            <h3>五点维度覆盖</h3>
+            <div id="section-coverage-grid"></div>
+          </div>
+        </div>
+        <div class="form-actions">
+          <button class="btn btn-secondary" id="btn-step5-back">← 返回 AI 安检</button>
+          <button class="btn btn-secondary" id="btn-step5-recheck">重新检测</button>
+          <button class="btn btn-primary" id="btn-copy-all-en">复制全部（英文）</button>
+          <button class="btn btn-primary" id="btn-copy-all-zh">复制全部（中文）</button>
+          <button class="btn btn-secondary" id="btn-export-csv">导出 CSV</button>
+          <button class="btn btn-secondary" id="btn-save-history">保存到历史记录</button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Toast container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Global Loading Overlay -->
+    <div class="loading-overlay hidden" id="global-loading-overlay">
+      <div class="loading-spinner"></div>
+      <p id="global-loading-text">Loading...</p>
+    </div>
+
+    <!-- API Key Modal -->
+    <div class="modal-overlay hidden" id="modal-api-key">
+      <div class="modal">
+        <div class="modal-header">
+          <h3>API Key 设置</h3>
+          <button class="modal-close" id="btn-close-api-modal">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="form-group">
+            <label for="api-key-input">DeepSeek API Key</label>
+            <div class="input-with-btn">
+              <input type="password" id="api-key-input" placeholder="sk-..." autocomplete="off">
+              <button class="btn btn-ghost btn-sm" id="btn-toggle-key-vis">👁</button>
+            </div>
+            <span class="form-hint">密钥仅存储在浏览器本地，不会上传到任何第三方</span>
+          </div>
+          <div class="api-key-status" id="api-key-status"></div>
+
+          <hr style="margin: 20px 0; border: none; border-top: 1px solid var(--color-border);">
+
+          <div class="form-group">
+            <label for="password-set-input">访问密码（管理员设置）</label>
+            <input type="password" id="password-set-input" placeholder="设置访问密码，留空则无需密码" autocomplete="off">
+            <span class="form-hint" id="password-hash-display"></span>
+          </div>
+          <div class="modal-footer" style="padding:0;border:none;">
+            <button class="btn btn-secondary btn-sm" id="btn-set-password">设置密码</button>
+            <button class="btn btn-ghost btn-sm" id="btn-clear-password" style="color:var(--color-error)">移除密码</button>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-secondary" id="btn-test-api">测试连接</button>
+          <button class="btn btn-primary" id="btn-save-api">保存 API Key</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- History Modal -->
+    <div class="modal-overlay hidden" id="modal-history">
+      <div class="modal modal-lg">
+        <div class="modal-header">
+          <h3>历史记录</h3>
+          <button class="modal-close" id="btn-close-history-modal">&times;</button>
+        </div>
+        <div class="modal-body">
+          <div class="history-search">
+            <input type="text" id="history-search" placeholder="搜索产品名称...">
+          </div>
+          <div class="history-table-wrapper">
+            <table class="history-table">
+              <thead>
+                <tr>
+                  <th>日期</th>
+                  <th>产品名称</th>
+                  <th>模式</th>
+                  <th>版本数</th>
+                  <th>预览</th>
+                  <th>操作</th>
+                </tr>
+              </thead>
+              <tbody id="history-table-body"></tbody>
+            </table>
+          </div>
+          <div class="empty-state hidden" id="history-empty">
+            <p>暂无历史记录</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS Modules -->
+  <script src="js/rules.js"></script>
+  <script src="js/storage.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/prompts.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
