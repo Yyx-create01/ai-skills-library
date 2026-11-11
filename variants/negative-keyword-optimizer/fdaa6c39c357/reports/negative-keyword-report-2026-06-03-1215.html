@@ -1,0 +1,1759 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>haisstronica 否定关键词分析报告 - 2026-06-03</title>
+<style>
+/* ============================================================
+   CLEAN BUSINESS STYLE - Negative Keyword Report
+   ============================================================ */
+:root {
+    --danger: #dc3545;
+    --danger-bg: #fff5f5;
+    --warning: #e6a817;
+    --warning-bg: #fffdf5;
+    --info: #17a2b8;
+    --info-bg: #f5fcff;
+    --success: #28a745;
+    --success-bg: #f5fff7;
+    --dark: #1a2332;
+    --gray-100: #f8f9fa;
+    --gray-200: #e9ecef;
+    --gray-300: #dee2e6;
+    --gray-600: #6c757d;
+    --gray-800: #343a40;
+    --white: #ffffff;
+    --radius: 8px;
+    --shadow: 0 1px 3px rgba(0,0,0,0.08);
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "PingFang SC", "Microsoft YaHei", sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--gray-800);
+    background: #f5f6f8;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* Header */
+.header {
+    background: linear-gradient(135deg, var(--dark) 0%, #2c3e50 100%);
+    color: var(--white);
+    padding: 32px 40px;
+    border-radius: var(--radius);
+    margin-bottom: 24px;
+    box-shadow: var(--shadow);
+}
+
+.header h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.header .meta {
+    font-size: 13px;
+    color: rgba(255,255,255,0.75);
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.header .meta span {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+/* Nav Bar */
+.nav-bar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: var(--white);
+    border-bottom: 2px solid var(--dark);
+    margin-bottom: 24px;
+    display: flex;
+    gap: 0;
+    border-radius: 0 0 var(--radius) var(--radius);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+.nav-bar a {
+    display: block;
+    padding: 13px 24px;
+    text-decoration: none;
+    color: var(--gray-600);
+    font-size: 13px;
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+    transition: all 0.15s;
+}
+.nav-bar a:hover,
+.nav-bar a:target {
+    color: var(--dark);
+    border-bottom-color: var(--dark);
+    background: var(--gray-100);
+}
+
+/* Section */
+.section {
+    background: var(--white);
+    border-radius: var(--radius);
+    padding: 28px 32px;
+    margin-bottom: 20px;
+    box-shadow: var(--shadow);
+}
+
+.section h2 {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--dark);
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid var(--gray-200);
+}
+
+/* Mega Section —— 四大板块容器 */
+.mega-section {
+    margin-bottom: 32px;
+    box-shadow: var(--shadow);
+}
+.mega-section-header {
+    background: var(--dark);
+    color: #fff;
+    padding: 14px 24px;
+    font-size: 16px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    border-radius: var(--radius) var(--radius) 0 0;
+}
+.mega-section-header .mega-num {
+    background: rgba(255,255,255,0.18);
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+.mega-section-body {
+    border: 2px solid var(--gray-200);
+    border-top: none;
+    border-radius: 0 0 var(--radius) var(--radius);
+    padding: 16px;
+    background: #fafbfc;
+}
+.mega-section-body .section {
+    box-shadow: none;
+    border: 1px solid var(--gray-200);
+    margin-bottom: 12px;
+}
+.mega-section-body .section:last-child {
+    margin-bottom: 0;
+}
+.mega-section-body > #export-panel {
+    box-shadow: none;
+    border: 1px solid var(--gray-200);
+    margin-bottom: 0;
+}
+
+.section h3 {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--gray-800);
+    margin: 20px 0 12px;
+}
+
+.section-note {
+    font-size: 13px;
+    color: var(--gray-600);
+    margin-bottom: 16px;
+    padding: 8px 12px;
+    background: var(--gray-100);
+    border-radius: 4px;
+    border-left: 3px solid var(--info);
+}
+
+.empty-state {
+    text-align: center;
+    color: var(--gray-600);
+    padding: 40px;
+    font-size: 15px;
+}
+
+/* Info callout */
+.info-callout {
+    background: #e8f4fd;
+    border: 1px solid #b3d9ff;
+    border-radius: 6px;
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    font-size: 13px;
+    color: #1a5c8a;
+    line-height: 1.7;
+}
+
+.info-callout strong {
+    color: #0d3b5e;
+}
+
+/* KPI Cards */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.kpi-card {
+    background: var(--white);
+    border: 1px solid var(--gray-200);
+    border-radius: var(--radius);
+    padding: 20px 16px;
+    text-align: center;
+    transition: box-shadow 0.15s;
+}
+
+.kpi-card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.kpi-value {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--dark);
+    margin-bottom: 4px;
+}
+
+.kpi-label {
+    font-size: 12px;
+    color: var(--gray-600);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Summary Table */
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.summary-table th {
+    background: var(--gray-100);
+    padding: 10px 14px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 13px;
+    border-bottom: 2px solid var(--gray-300);
+}
+
+.summary-table td {
+    padding: 10px 14px;
+    text-align: center;
+    font-size: 14px;
+    border-bottom: 1px solid var(--gray-200);
+}
+
+.dot {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    margin-right: 4px;
+}
+
+.dot-danger { background: var(--danger); }
+.dot-warning { background: var(--warning); }
+.dot-info { background: var(--info); }
+.dot-success { background: var(--success); }
+
+/* Tables */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+}
+
+thead th {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    background: var(--gray-100);
+    padding: 10px 10px;
+    text-align: left;
+    font-weight: 600;
+    font-size: 12px;
+    color: var(--gray-800);
+    border-bottom: 2px solid var(--gray-300);
+    white-space: nowrap;
+}
+
+tbody td {
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--gray-200);
+    vertical-align: top;
+}
+
+tbody tr:hover {
+    background: #e8f0fe;
+}
+
+/* Long-text truncation — clamp to 2 lines */
+.cell-trunc {
+    max-width: 180px;
+    overflow: hidden;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    font-size: 11px;
+    line-height: 1.4;
+    word-break: break-all;
+}
+
+.num { text-align: right; font-variant-numeric: tabular-nums; }
+.term-cell { font-weight: 500; max-width: 280px; word-break: break-word; }
+
+/* Badges */
+.badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.badge-danger { background: var(--danger-bg); color: var(--danger); border: 1px solid var(--danger); }
+.badge-warning { background: var(--warning-bg); color: #b8860b; border: 1px solid var(--warning); }
+.badge-info { background: var(--info-bg); color: var(--info); border: 1px solid var(--info); }
+.badge-success { background: var(--success-bg); color: var(--success); border: 1px solid var(--success); }
+
+/* ASIN links */
+.asin-link {
+    color: #007bff;
+    text-decoration: none;
+    font-family: "SF Mono", "Fira Code", monospace;
+    font-size: 12px;
+}
+
+.asin-link:hover {
+    text-decoration: underline;
+}
+
+/* Strategy box */
+.strategy-box {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.strategy-item {
+    background: var(--gray-100);
+    border-radius: 6px;
+    padding: 14px 16px;
+}
+
+.strategy-item .label {
+    font-size: 11px;
+    color: var(--gray-600);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 4px;
+}
+
+.strategy-item .value {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--dark);
+}
+
+/* Print */
+@media print {
+    body { background: white; }
+    .section { box-shadow: none; border: 1px solid #ddd; break-inside: avoid; }
+    .header { background: var(--dark) !important; -webkit-print-color-adjust: exact; }
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: var(--gray-600);
+    font-size: 12px;
+    padding: 24px;
+}
+
+.footer p { margin-bottom: 4px; }
+
+    /* Export Panel */
+    .export-group {
+        margin-bottom: 16px;
+        border: 1px solid var(--gray-300);
+        border-radius: 6px;
+        overflow: hidden;
+    }
+    .export-header {
+        background: var(--gray-100);
+        padding: 8px 12px;
+        font-size: 13px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .export-count {
+        font-size: 11px;
+        color: var(--gray-600);
+        background: var(--white);
+        padding: 2px 8px;
+        border-radius: 10px;
+    }
+    .export-textarea {
+        width: 100%;
+        border: none;
+        padding: 10px 12px;
+        font-family: "SF Mono", "Fira Code", "Consolas", monospace;
+        font-size: 12px;
+        line-height: 1.6;
+        resize: vertical;
+        background: #fafafa;
+        color: var(--dark);
+        box-sizing: border-box;
+    }
+    .export-textarea:focus {
+        outline: 2px solid #adb5bd;
+        background: #fff;
+    }
+    .copy-btn {
+        display: block;
+        width: 100%;
+        padding: 8px;
+        background: #6c757d;
+        color: #fff;
+        border: none;
+        border-radius: 4px;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background 0.15s;
+    }
+    .copy-btn:hover {
+        background: #545b62;
+    }
+    .copy-btn.copied {
+        background: #6b8a7a;
+    }
+
+</style>
+</head>
+<body>
+<div class="container">
+
+<!-- HEADER -->
+<div class="header">
+    <h1>haisstronica 否定关键词分析报告</h1>
+    <div class="meta">
+        <span>生成时间: 2026-06-03 12:15</span>
+        <span>品牌: haisstronica</span>
+        <span>产品: 520件船用热缩端子混装套件</span>
+        <span>售价: $54.99</span>
+        <span>毛利率: 34%</span>
+        <span>止损线: $18.76</span>
+    </div>
+</div>
+
+<!-- NAV BAR -->
+<div class="nav-bar">
+    <a href="#sec-overview">一 · 分析总览</a>
+    <a href="#sec-export">二 · 导出面板</a>
+    <a href="#sec-keywords">三 · 关键词分析</a>
+    <a href="#sec-asin">四 · ASIN 分析</a>
+</div>
+
+<!-- ============================================================
+     板块一：分析总览
+     ============================================================ -->
+<div class="mega-section" id="sec-overview">
+    <div class="mega-section-header">
+        <span class="mega-num">一</span> 分析总览
+    </div>
+    <div class="mega-section-body">
+
+        <!-- 分析策略 -->
+        <div class="section">
+            <h2>分析策略</h2>
+            <div class="strategy-box">
+                <div class="strategy-item">
+                    <div class="label">产品阶段</div>
+                    <div class="value">老品 (保利润)</div>
+                </div>
+                <div class="strategy-item">
+                    <div class="label">否定策略</div>
+                    <div class="value">后置否定 (保利润)</div>
+                </div>
+                <div class="strategy-item">
+                    <div class="label">广告目标</div>
+                    <div class="value">保利润</div>
+                </div>
+                <div class="strategy-item">
+                    <div class="label">止损线 / ACoS 红线 / ACoS 黄线</div>
+                    <div class="value">$18.76 / 34.12% / 51.18%</div>
+                </div>
+                <div class="strategy-item">
+                    <div class="label">数据周期</div>
+                    <div class="value">2026-03-03 至 2026-05-31 (89天)</div>
+                </div>
+                <div class="strategy-item">
+                    <div class="label">报告类型</div>
+                    <div class="value">搜索词 + ASIN 商品投放</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- KPI Overview -->
+        <div class="section">
+            <h2>分析概览</h2>
+            
+    <div class="kpi-grid">
+        <div class="kpi-card">
+            <div class="kpi-value">$105,457.34</div>
+            <div class="kpi-label">总花费</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-value">$330,640.68</div>
+            <div class="kpi-label">总销售额</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-value">31.9%</div>
+            <div class="kpi-label">整体 ACoS</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-value">8444</div>
+            <div class="kpi-label">总订单</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-value">43,126</div>
+            <div class="kpi-label">总点击</div>
+        </div>
+        <div class="kpi-card">
+            <div class="kpi-value">4</div>
+            <div class="kpi-label">建议否定词</div>
+        </div>
+    </div>
+    
+            
+    <table class="summary-table">
+        <thead>
+            <tr><th>报告类型</th><th>🔴 紧急否定</th><th>🟡 建议否定</th><th>👀 观察</th><th>✅ 保留</th><th>总计</th></tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>按搜索词</td>
+                <td><span class="dot dot-danger"></span> 2</td>
+                <td><span class="dot dot-warning"></span> 37</td>
+                <td><span class="dot dot-info"></span> 1367</td>
+                <td><span class="dot dot-success"></span> 2837</td>
+                <td>4243</td>
+            </tr>
+            <tr>
+                <td>按 ASIN</td>
+                <td><span class="dot dot-danger"></span> 2</td>
+                <td><span class="dot dot-warning"></span> 0</td>
+                <td><span class="dot dot-info"></span> 396</td>
+                <td><span class="dot dot-success"></span> 118</td>
+                <td>516</td>
+            </tr>
+        </tbody>
+    </table>
+    
+            <p style="color:var(--gray-600);font-size:13px;margin-top:12px;">📊 1367 个搜索词、327 个 ASIN 数据不足，继续积累中，暂不展示。</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- ============================================================
+     板块二：导出面板
+     ============================================================ -->
+<div class="mega-section" id="sec-export"><div class="mega-section-header"><span class="mega-num">二</span> 导出面板</div><div class="mega-section-body"><div class="section" id="export-panel"><h2>📋 导出面板（一键复制否定项）</h2><p class="section-note">以下为所有否定候选的纯文本列表，点击<strong>"复制"</strong>按钮即可批量复制，直接粘贴到 Amazon Advertising 后台的否定关键词/否定商品批量上传。</p><hr style="margin:20px 0 12px;border:none;border-top:1px solid var(--gray-300);"><h3 style="margin-bottom:12px;color:var(--dark);font-size:14px;">📦 ASIN 商品投放</h3><div class="export-group"><div class="export-header"><strong>🔴 精准否定 ASIN</strong> <span class="export-count">2 个</span></div><textarea readonly class="export-textarea" id="negate-asins" rows="2">B0B4H54KPS
+B0CYM4HVTM</textarea><button class="copy-btn" onclick="copyExport(&quot;negate-asins&quot;)">📋 复制</button></div><div class="export-group"><div class="export-header"><strong>📦 全部否定候选 ASIN（合并）</strong> <span class="export-count">2 个</span></div><textarea readonly class="export-textarea" id="all-asins" rows="2">B0B4H54KPS
+B0CYM4HVTM</textarea><button class="copy-btn" onclick="copyExport(&quot;all-asins&quot;)">📋 复制</button></div><div class="export-group"><div class="export-header"><strong>🎯 高价值转化 ASIN</strong> <span class="export-count">18 个</span></div><textarea readonly class="export-textarea" id="convert-asins" rows="12">B07Q3JJRY8
+B08HK1Q4F6
+B08JGFGQXL
+B09BF5P3P4
+B0D1JYN6TL
+B09JWH1ZQR
+B07ZPF1TTX
+B0B2J8Q555
+B0D6YKL7FJ
+B0B779THMB
+B08BZ972B5
+B0D96LCRZZ
+B0B4W749G2
+B08BZ972B5
+B09BF5P3P4
+B0FT1ZPH3Q
+B0C3GRTT2G
+B0B4W749G2</textarea><button class="copy-btn" onclick="copyExport(&quot;convert-asins&quot;)">📋 复制</button></div><hr style="margin:20px 0 12px;border:none;border-top:1px solid var(--gray-300);"><h3 style="margin-bottom:12px;color:var(--dark);font-size:14px;">🔤 关键词投放</h3><div style="display:flex;gap:16px;"><div style="flex:1;min-width:0;"><div class="export-group"><div class="export-header"><strong>🎯 否定精准 (Exact)</strong> <span class="export-count">4 个</span></div><textarea readonly class="export-textarea" id="prec-negate-kw" rows="4">weather pack connectors kit
+automotive spade connectors
+deutsch connector kit
+marine cable connectors</textarea><button class="copy-btn" onclick="copyExport(&quot;prec-negate-kw&quot;)">📋 复制</button></div></div><div style="flex:1;min-width:0;"><div class="export-group"><div class="export-header"><strong>💠 否定词组 (Phrase)</strong> <span class="export-count">7 个</span></div><p style="font-size:11px;color:#28a745;margin:0 0 4px 0;">7 个来自不出单分析</p><textarea readonly class="export-textarea" id="phr-negate-kw" rows="7">connector heat
+kits
+automotive electrical
+ancor
+car
+cable connector
+￼heat shrink</textarea><button class="copy-btn" onclick="copyExport(&quot;phr-negate-kw&quot;)">📋 复制</button></div></div></div><div class="export-group"><div class="export-header"><strong>✅ 高价值转化关键词</strong> <span class="export-count">30 个</span></div><textarea readonly class="export-textarea" id="convert-kw" rows="12">heat shrink wire connectors
+haisstronica heat shrink connectors
+heat shrink butt connectors
+electrical connectors
+butt connectors
+heat shrink connectors
+terminals
+heat shrink butt connectors kit
+electrical connectors kit
+haisstronica heat shrink wire connectors
+heat shrink ring terminals
+heat shrink ring connectors
+butt connectors heat shrink
+haisstronica heat shrink butt connectors
+haisstronica
+heat shrink connectors kit
+waterproof wire connectors
+wire connectors
+electrical connector kit
+spade connectors heat shrink
+wire connectors kit
+heat shrink terminals
+heat shrink eyelet connectors
+heat shrink terminal connectors
+heat shrink connector kit
+electrical butt connectors kit
+butt connector kit
+wire terminal kit
+water proof wire connectors
+haisstronica connectors</textarea><button class="copy-btn" onclick="copyExport(&quot;convert-kw&quot;)">📋 复制</button></div><div class="export-group"><div class="export-header"><strong>🔍 新词投放机会</strong> <span class="export-count">20 个</span></div><textarea readonly class="export-textarea" id="new-opps" rows="10">haisstronica 520pcs marine grade heat shrink wire connectors-electrical connectors kit of tinned red copper,16-14 22-16 12-10 gauge crimp insulated ring fork spade butt splices(3colors/24size)
+crimp connector kit
+ring terminal kit
+marine crimp connectors 8awg
+marine heat shrink tubing
+water proof wire connectors kit
+marine heat shrink wire connectors
+12 awg crimp connectors
+heat shrink terminal connectors kit
+ground crimp connectors
+heavy duty electrical wire terminals
+heat shrink terminal lug
+marine 12v dc crimp on connectors
+heat shrink terminal ends
+cable ring connector crimp 12awg
+16 gauge ring terminal
+12 volt heat shrink connectors
+1/2 ring connectors heat shrink
+haisstronica marine grade wire connectors
+10ga wire connector</textarea><button class="copy-btn" onclick="copyExport(&quot;new-opps&quot;)">📋 复制</button></div></div></div></div>
+
+<!-- ============================================================
+     板块三：关键词分析
+     ============================================================ -->
+<div class="mega-section" id="sec-keywords">
+    <div class="mega-section-header">
+        <span class="mega-num">三</span> 关键词分析
+    </div>
+    <div class="mega-section-body">
+
+        <!-- 不出单词根分析 (conditional) -->
+        <div class="section"><h2>不出单词根分析 <span style="font-size:14px;color:#888;">v3 — 词组否定</span></h2><p class="section-note">2599 个零出单搜索词，累计浪费 <strong style="color:#c00;">$5,327.75</strong>，2914 次点击无转化。出单池 544 词。发现 <strong>13 个可词组否定的词根</strong> (7 安全, 6 谨慎)，预计节省 <strong style="color:#28a745;">$1,571.63</strong>。</p><h3 style="margin-top:20px;">💠 词组否定</h3><table class="root-table"><thead><tr><th>词根</th><th>频次</th><th>不出单花费</th><th>出单花费</th><th>出单量</th><th>出单销售额</th><th>排他性</th><th>根级ACoS</th><th>根级CPA</th><th>建议</th></tr></thead><tbody><tr style="background:#e6ffe6"><td class="term-cell"><strong>connector heat</strong></td><td class="num">64</td><td class="num" style="color:#c00;">$52.61</td><td class="num">$1.60</td><td class="num">1</td><td class="num">$26.99</td><td class="num">98%</td><td class="num">201%</td><td class="num">$54.21</td><td style="font-size:13px">词组否定</td></tr>
+<tr style="background:#e6ffe6"><td class="term-cell"><strong>kits</strong></td><td class="num">36</td><td class="num" style="color:#c00;">$93.60</td><td class="num">$62.63</td><td class="num">8</td><td class="num">$254.41</td><td class="num">90%</td><td class="num">61%</td><td class="num">$19.53</td><td style="font-size:13px">词组否定</td></tr>
+<tr style="background:#e6ffe6"><td class="term-cell"><strong>automotive electrical</strong></td><td class="num">27</td><td class="num" style="color:#c00;">$91.12</td><td class="num">$100.11</td><td class="num">3</td><td class="num">$120.35</td><td class="num">93%</td><td class="num">159%</td><td class="num">$63.74</td><td style="font-size:13px">词组否定</td></tr>
+<tr style="background:#e6ffe6"><td class="term-cell"><strong>ancor</strong></td><td class="num">21</td><td class="num" style="color:#c00;">$39.61</td><td class="num">$1.96</td><td class="num">1</td><td class="num">$16.99</td><td class="num">96%</td><td class="num">245%</td><td class="num">$41.57</td><td style="font-size:13px">词组否定</td></tr>
+<tr style="background:#e6ffe6"><td class="term-cell"><strong>car</strong></td><td class="num">19</td><td class="num" style="color:#c00;">$38.23</td><td class="num">$160.32</td><td class="num">5</td><td class="num">$373.93</td><td class="num">95%</td><td class="num">53%</td><td class="num">$39.71</td><td style="font-size:13px">词组否定</td></tr>
+<tr style="background:#e6ffe6"><td class="term-cell"><strong>cable connector</strong></td><td class="num">14</td><td class="num" style="color:#c00;">$50.32</td><td class="num">$1.00</td><td class="num">1</td><td class="num">$14.44</td><td class="num">93%</td><td class="num">355%</td><td class="num">$51.32</td><td style="font-size:13px">词组否定</td></tr>
+<tr style="background:#e6ffe6"><td class="term-cell"><strong>￼heat shrink</strong></td><td class="num">11</td><td class="num" style="color:#c00;">$46.32</td><td class="num">$9.93</td><td class="num">1</td><td class="num">$8.49</td><td class="num">92%</td><td class="num">663%</td><td class="num">$56.25</td><td style="font-size:13px">词组否定</td></tr>
+<tr style="background:#fff5e6"><td class="term-cell"><strong>electrical connector</strong></td><td class="num">167</td><td class="num" style="color:#c00;">$441.42</td><td class="num">$626.53</td><td class="num">52</td><td class="num">$2,452.00</td><td class="num">81%</td><td class="num">44%</td><td class="num">$20.54</td><td style="font-size:13px">词组否定 ⚠️ 不可逆</td></tr>
+<tr style="background:#fff5e6"><td class="term-cell"><strong>automotive</strong></td><td class="num">87</td><td class="num" style="color:#c00;">$273.21</td><td class="num">$190.87</td><td class="num">15</td><td class="num">$600.98</td><td class="num">87%</td><td class="num">77%</td><td class="num">$30.94</td><td style="font-size:13px">词组否定 ⚠️ 不可逆</td></tr>
+<tr style="background:#fff5e6"><td class="term-cell"><strong>shrink butt</strong></td><td class="num">63</td><td class="num" style="color:#c00;">$202.30</td><td class="num">$59.44</td><td class="num">11</td><td class="num">$539.52</td><td class="num">88%</td><td class="num">49%</td><td class="num">$23.79</td><td style="font-size:13px">词组否定 ⚠️ 不可逆</td></tr>
+<tr style="background:#fff5e6"><td class="term-cell"><strong>seal</strong></td><td class="num">35</td><td class="num" style="color:#c00;">$98.07</td><td class="num">$57.00</td><td class="num">7</td><td class="num">$511.80</td><td class="num">88%</td><td class="num">30%</td><td class="num">$22.15</td><td style="font-size:13px">词组否定 ⚠️ 不可逆</td></tr>
+<tr style="background:#fff5e6"><td class="term-cell"><strong>wiring connector</strong></td><td class="num">28</td><td class="num" style="color:#c00;">$79.06</td><td class="num">$43.83</td><td class="num">6</td><td class="num">$223.84</td><td class="num">82%</td><td class="num">55%</td><td class="num">$20.48</td><td style="font-size:13px">词组否定 ⚠️ 不可逆</td></tr>
+<tr style="background:#fff5e6"><td class="term-cell"><strong>electrical terminal</strong></td><td class="num">11</td><td class="num" style="color:#c00;">$65.76</td><td class="num">$5.11</td><td class="num">3</td><td class="num">$114.37</td><td class="num">79%</td><td class="num">62%</td><td class="num">$23.62</td><td style="font-size:13px">词组否定 ⚠️ 不可逆</td></tr>
+</tbody></table></div>
+
+        <!-- 出单词根聚合分析 (conditional) -->
+        <div class="section"><h2>出单词根聚合分析 <span style="font-size:14px;color:#888;">v3 — 转化盈利能力</span></h2><p class="section-note">分析所有<strong>有出单但亏损</strong>的搜索词（CPA > 单笔毛利 $18.76），寻找可整理否定的词根。亏损词 29 个 | 健康出单词 515 个 | 累计浪费 <strong style="color:#c00;">$1,844.10</strong> | 70 单 | $3,076.44 销售额<br><strong>词组否定</strong> 0 个 | <strong>精准否定</strong> 1 个 | <strong>关注</strong> 11 个。</p><h3 style="margin-top:20px;">🎯 精准否定</h3><table class="root-table"><thead><tr><th>词根</th><th>频次</th><th>不出单花费</th><th>出单量</th><th>出单销售额</th><th>根级ACoS</th><th>根级CPA</th><th>排他性</th><th>建议</th></tr></thead><tbody><tr><td class="term-cell"><strong>automotive</strong></td><td class="num">3</td><td class="num" style="color:#c00;font-weight:600">$146.84</td><td class="num">4</td><td class="num">$180.34</td><td class="num">32%</td><td class="num">$12.72</td><td class="num">23%</td><td style="font-size:13px">精准否定浪费词 ($147浪费)</td></tr>
+</tbody></table><h3 style="margin-top:20px;">👀 关注词根</h3><p class="section-note">以下词根好词占比高，不应否定，但需关注其亏损趋势。如好词转化下降，可转为精准否定。</p><table class="root-table"><thead><tr><th>词根</th><th>频次</th><th>不出单花费</th><th>出单量</th><th>出单销售额</th><th>根级ACoS</th><th>根级CPA</th><th>排他性</th><th>建议</th></tr></thead><tbody><tr><td class="term-cell"><strong>butt</strong></td><td class="num">7</td><td class="num" style="color:#c00;font-weight:600">$601.09</td><td class="num">24</td><td class="num">$932.03</td><td class="num">26%</td><td class="num">$10.98</td><td class="num">12%</td><td style="font-size:13px">保留 ⚠️ net=$-22 (浪费$601/好词利润$623)</td></tr>
+<tr><td class="term-cell"><strong>electrical connector</strong></td><td class="num">6</td><td class="num" style="color:#c00;font-weight:600">$463.10</td><td class="num">15</td><td class="num">$838.65</td><td class="num">26%</td><td class="num">$12.05</td><td class="num">15%</td><td style="font-size:13px">保留 ⚠️ net=$76 (浪费$463/好词利润$387)</td></tr>
+<tr><td class="term-cell"><strong>butt connector</strong></td><td class="num">5</td><td class="num" style="color:#c00;font-weight:600">$446.32</td><td class="num">20</td><td class="num">$803.92</td><td class="num">25%</td><td class="num">$10.59</td><td class="num">10%</td><td style="font-size:13px">保留 ⚠️ net=$-76 (浪费$446/好词利润$522)</td></tr>
+<tr><td class="term-cell"><strong>ring</strong></td><td class="num">3</td><td class="num" style="color:#c00;font-weight:600">$212.24</td><td class="num">9</td><td class="num">$369.61</td><td class="num">16%</td><td class="num">$5.45</td><td class="num">4%</td><td style="font-size:13px">保留 ⚠️ net=$-471 (浪费$212/好词利润$683)</td></tr>
+<tr><td class="term-cell"><strong>wire connector</strong></td><td class="num">3</td><td class="num" style="color:#c00;font-weight:600">$85.48</td><td class="num">4</td><td class="num">$212.21</td><td class="num">12%</td><td class="num">$4.56</td><td class="num">3%</td><td style="font-size:13px">保留 ⚠️ net=$-1358 (浪费$85/好词利润$1443)</td></tr>
+<tr><td class="term-cell"><strong>ring connector</strong></td><td class="num">2</td><td class="num" style="color:#c00;font-weight:600">$170.45</td><td class="num">7</td><td class="num">$291.73</td><td class="num">28%</td><td class="num">$10.41</td><td class="num">13%</td><td style="font-size:13px">保留 ⚠️ net=$44 (浪费$170/好词利润$126)</td></tr>
+<tr><td class="term-cell"><strong>wrap</strong></td><td class="num">2</td><td class="num" style="color:#c00;font-weight:600">$142.56</td><td class="num">6</td><td class="num">$308.00</td><td class="num">24%</td><td class="num">$11.50</td><td class="num">17%</td><td style="font-size:13px">保留 ⚠️ net=$-29 (浪费$143/好词利润$172)</td></tr>
+<tr><td class="term-cell"><strong>shrink wrap</strong></td><td class="num">2</td><td class="num" style="color:#c00;font-weight:600">$142.56</td><td class="num">6</td><td class="num">$308.00</td><td class="num">24%</td><td class="num">$11.50</td><td class="num">17%</td><td style="font-size:13px">保留 ⚠️ net=$-29 (浪费$143/好词利润$172)</td></tr>
+<tr><td class="term-cell"><strong>waterproof</strong></td><td class="num">2</td><td class="num" style="color:#c00;font-weight:600">$106.15</td><td class="num">4</td><td class="num">$158.96</td><td class="num">18%</td><td class="num">$6.77</td><td class="num">9%</td><td style="font-size:13px">保留 ⚠️ net=$-114 (浪费$106/好词利润$220)</td></tr>
+<tr><td class="term-cell"><strong>marine</strong></td><td class="num">2</td><td class="num" style="color:#c00;font-weight:600">$333.77</td><td class="num">17</td><td class="num">$659.68</td><td class="num">18%</td><td class="num">$7.05</td><td class="num">2%</td><td style="font-size:13px">保留 ⚠️ net=$-846 (浪费$334/好词利润$1180)</td></tr>
+<tr><td class="term-cell"><strong>splice</strong></td><td class="num">2</td><td class="num" style="color:#c00;font-weight:600">$182.79</td><td class="num">5</td><td class="num">$174.79</td><td class="num">37%</td><td class="num">$11.89</td><td class="num">14%</td><td style="font-size:13px">保留 ⚠️ net=$89 (浪费$183/好词利润$94)</td></tr>
+</tbody></table></div>
+
+        <!-- 否定建议（按搜索词） -->
+        <div class="section">
+            <h2>否定建议（按搜索词）</h2>
+            <p class="section-note">规则初筛 + AI 语义过滤双重判断。紧急和普通按严重度排序，默认使用<strong>精准否定 + 广告组级</strong>。否定前请人工确认。</p>
+            
+    <table class="negate-table">
+        <thead>
+            <tr>
+                <th>搜索词</th><th>广告活动</th><th>匹配方式</th><th>点击</th><th>花费</th><th>订单</th><th>销售额</th><th>ACoS</th><th>AI 判断理由</th><th>严重程度</th><th>否定层级</th>
+            </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td class="term-cell">automotive spade connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td>exact</td>
+            <td class="num">9</td>
+            <td class="num">$35.47</td>
+            <td class="num">0</td>
+            <td class="num">$0.00</td>
+            <td class="num">-</td>
+            <td style="font-size:12px;max-width:200px">[规则初筛强制] 零转化且花费≥止损线($35.47 ≥ $18.76) (AI原判: 🔴 需否定)</td>
+            <td><span class="badge badge-danger">🔴 紧急</span></td>
+            <td>广告组级</td>
+        </tr>
+        <tr>
+            <td class="term-cell">marine cable connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td>exact</td>
+            <td class="num">8</td>
+            <td class="num">$23.38</td>
+            <td class="num">0</td>
+            <td class="num">$0.00</td>
+            <td class="num">-</td>
+            <td style="font-size:12px;max-width:200px">[规则初筛强制] 零转化且花费≥止损线($23.38 ≥ $18.76) (AI原判: 🔴 需否定)</td>
+            <td><span class="badge badge-danger">🔴 紧急</span></td>
+            <td>广告组级</td>
+        </tr>
+        <tr>
+            <td class="term-cell">weather pack connectors kit</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td>exact</td>
+            <td class="num">54</td>
+            <td class="num">$150.94</td>
+            <td class="num">5</td>
+            <td class="num">$218.20</td>
+            <td class="num">69.2%</td>
+            <td style="font-size:12px;max-width:200px">产品类型不匹配: weather pack connector</td>
+            <td><span class="badge badge-warning">🟡 建议</span></td>
+            <td>广告组级</td>
+        </tr>
+        <tr>
+            <td class="term-cell">deutsch connector kit</td>
+            <td style="max-width:200px;word-break:break-all;">Apollo-Hanna-Exact-Amazon.Found.B08JGFGQXL-20251124-0d9f5dc6-1</td>
+            <td>exact</td>
+            <td class="num">23</td>
+            <td class="num">$57.64</td>
+            <td class="num">2</td>
+            <td class="num">$68.67</td>
+            <td class="num">83.9%</td>
+            <td style="font-size:12px;max-width:200px">产品类型不匹配: deutsch connector</td>
+            <td><span class="badge badge-warning">🟡 建议</span></td>
+            <td>广告组级</td>
+        </tr></tbody>
+    </table>
+    
+        </div>
+
+        <!-- 保留 / 出单词 -->
+        <div class="section">
+            <h2>✅ 保留 / 出单词</h2>
+            
+    <p class="section-note">以下为有转化的搜索词（Top 30，按订单数排序）。表现优秀的词建议加入手动精准投放。</p>
+    <table class="convert-table">
+        <thead>
+            <tr><th>搜索词</th><th>广告活动</th><th>点击</th><th>花费</th><th>订单</th><th>销售额</th><th>ACoS</th><th>建议</th></tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td class="term-cell">heat shrink wire connectors</td>
+            <td style="max-width:200px;word-break:break-all;">SKAG - SP - 520热缩 - HX1060 - heat shrink wire connectors</td>
+            <td class="num">1510</td>
+            <td class="num">$4,248.17</td>
+            <td class="num">300</td>
+            <td class="num">$12,028.84</td>
+            <td class="num">35.3%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink wire connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">922</td>
+            <td class="num">$3,666.45</td>
+            <td class="num">260</td>
+            <td class="num">$11,150.87</td>
+            <td class="num">32.9%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">haisstronica heat shrink connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">442</td>
+            <td class="num">$1,060.95</td>
+            <td class="num">171</td>
+            <td class="num">$6,927.35</td>
+            <td class="num">15.3%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink wire connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">872</td>
+            <td class="num">$1,905.22</td>
+            <td class="num">145</td>
+            <td class="num">$5,670.28</td>
+            <td class="num">33.6%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">butt connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">527</td>
+            <td class="num">$1,694.87</td>
+            <td class="num">130</td>
+            <td class="num">$4,960.76</td>
+            <td class="num">34.2%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink butt connectors</td>
+            <td style="max-width:200px;word-break:break-all;">SKAG - SP - 520热缩 - HX1060  - heat shrink butt connectors</td>
+            <td class="num">535</td>
+            <td class="num">$1,658.79</td>
+            <td class="num">99</td>
+            <td class="num">$3,794.87</td>
+            <td class="num">43.7%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">electrical connectors</td>
+            <td style="max-width:200px;word-break:break-all;">SKAG - SP - 520热缩 - HX1060 - electrical connectors</td>
+            <td class="num">552</td>
+            <td class="num">$1,677.11</td>
+            <td class="num">96</td>
+            <td class="num">$4,044.23</td>
+            <td class="num">41.5%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink butt connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">302</td>
+            <td class="num">$1,157.58</td>
+            <td class="num">75</td>
+            <td class="num">$2,906.50</td>
+            <td class="num">39.8%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">296</td>
+            <td class="num">$1,086.32</td>
+            <td class="num">70</td>
+            <td class="num">$3,127.35</td>
+            <td class="num">34.7%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">terminals</td>
+            <td style="max-width:200px;word-break:break-all;">SKAG - SP - 520热缩 - HX1060 - terminals</td>
+            <td class="num">301</td>
+            <td class="num">$967.88</td>
+            <td class="num">67</td>
+            <td class="num">$2,606.36</td>
+            <td class="num">37.1%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">electrical connectors kit</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">349</td>
+            <td class="num">$977.36</td>
+            <td class="num">56</td>
+            <td class="num">$2,168.75</td>
+            <td class="num">45.1%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">haisstronica heat shrink wire connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">188</td>
+            <td class="num">$476.26</td>
+            <td class="num">54</td>
+            <td class="num">$2,128.79</td>
+            <td class="num">22.4%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">wire connectors</td>
+            <td style="max-width:200px;word-break:break-all;">SKAG - SP - 520热缩 - HX1060  - wire connectors</td>
+            <td class="num">435</td>
+            <td class="num">$1,075.05</td>
+            <td class="num">47</td>
+            <td class="num">$1,933.23</td>
+            <td class="num">55.6%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">electrical connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">259</td>
+            <td class="num">$549.89</td>
+            <td class="num">44</td>
+            <td class="num">$1,995.04</td>
+            <td class="num">27.6%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink butt connectors kit</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">192</td>
+            <td class="num">$478.53</td>
+            <td class="num">43</td>
+            <td class="num">$1,626.66</td>
+            <td class="num">29.4%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink ring connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">67</td>
+            <td class="num">$205.84</td>
+            <td class="num">42</td>
+            <td class="num">$1,102.91</td>
+            <td class="num">18.7%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink ring terminals</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">168</td>
+            <td class="num">$490.66</td>
+            <td class="num">40</td>
+            <td class="num">$1,552.96</td>
+            <td class="num">31.6%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">haisstronica heat shrink butt connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">133</td>
+            <td class="num">$353.93</td>
+            <td class="num">39</td>
+            <td class="num">$1,500.72</td>
+            <td class="num">23.6%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">butt connectors heat shrink</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">178</td>
+            <td class="num">$575.87</td>
+            <td class="num">37</td>
+            <td class="num">$2,127.12</td>
+            <td class="num">27.1%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">149</td>
+            <td class="num">$316.53</td>
+            <td class="num">35</td>
+            <td class="num">$1,194.76</td>
+            <td class="num">26.5%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">haisstronica</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">147</td>
+            <td class="num">$184.72</td>
+            <td class="num">34</td>
+            <td class="num">$1,343.40</td>
+            <td class="num">13.8%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink connectors kit</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">155</td>
+            <td class="num">$499.99</td>
+            <td class="num">30</td>
+            <td class="num">$1,175.32</td>
+            <td class="num">42.5%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink butt connectors kit</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">132</td>
+            <td class="num">$440.23</td>
+            <td class="num">30</td>
+            <td class="num">$1,191.55</td>
+            <td class="num">36.9%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">waterproof wire connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">137</td>
+            <td class="num">$386.46</td>
+            <td class="num">24</td>
+            <td class="num">$826.12</td>
+            <td class="num">46.8%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">spade connectors heat shrink</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">90</td>
+            <td class="num">$254.62</td>
+            <td class="num">23</td>
+            <td class="num">$764.49</td>
+            <td class="num">33.3%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">automotive electrical connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">183</td>
+            <td class="num">$512.05</td>
+            <td class="num">19</td>
+            <td class="num">$759.16</td>
+            <td class="num">67.4%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">electrical connector kit</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">86</td>
+            <td class="num">$266.08</td>
+            <td class="num">19</td>
+            <td class="num">$906.49</td>
+            <td class="num">29.4%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink eyelet connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">44</td>
+            <td class="num">$160.22</td>
+            <td class="num">16</td>
+            <td class="num">$506.28</td>
+            <td class="num">31.6%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink terminal connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词核心 -zhou</td>
+            <td class="num">65</td>
+            <td class="num">$241.15</td>
+            <td class="num">15</td>
+            <td class="num">$477.04</td>
+            <td class="num">50.6%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">marine butt connectors</td>
+            <td style="max-width:200px;word-break:break-all;">PER - SP -520热缩 - HX1060 - 长尾词-zhou</td>
+            <td class="num">86</td>
+            <td class="num">$289.94</td>
+            <td class="num">15</td>
+            <td class="num">$552.45</td>
+            <td class="num">52.5%</td>
+            <td><span class="badge badge-success">出单词</span></td>
+        </tr></tbody>
+    </table>
+    
+        </div>
+
+        <!-- 新词投放机会 (conditional) -->
+        <div class="section">
+    <h2>🔍 新词投放机会（非精准匹配溢出词）</h2>
+    <p class="section-note">以下搜索词通过广泛/词组匹配溢出产生订单，<strong>已被投放但非精准匹配</strong>。ACoS 健康（<51%），建议添加为精准匹配关键词以更好地控制出价和预算。</p>
+    <table class="convert-table">
+        <thead>
+            <tr><th>搜索词</th><th>来源投放词</th><th>匹配方式</th><th>点击</th><th>花费</th><th>订单</th><th>销售额</th><th>ACoS</th><th>建议</th></tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td class="term-cell">haisstronica 520pcs marine grade heat shrink wire connectors-electrical connectors kit of tinned red copper,16-14 22-16 12-10 gauge crimp insulated ring fork spade butt splices(3colors/24size)</td>
+            <td style="font-size:12px;">520pcs marine grade heat shrink, haisstronica</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">7</td>
+            <td class="num">$7.12</td>
+            <td class="num">8</td>
+            <td class="num">$380.45</td>
+            <td class="num">1.9%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">crimp connector kit</td>
+            <td style="font-size:12px;">&quot;crimp connectors	&quot;, but connector kit, crimp</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">17</td>
+            <td class="num">$38.53</td>
+            <td class="num">5</td>
+            <td class="num">$156.73</td>
+            <td class="num">24.6%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">ring terminal kit</td>
+            <td style="font-size:12px;">ring terminals</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">12</td>
+            <td class="num">$21.77</td>
+            <td class="num">5</td>
+            <td class="num">$313.44</td>
+            <td class="num">6.9%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">marine crimp connectors 8awg</td>
+            <td style="font-size:12px;">&quot;crimp connectors	&quot;</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">1</td>
+            <td class="num">$2.24</td>
+            <td class="num">4</td>
+            <td class="num">$146.98</td>
+            <td class="num">1.5%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">marine heat shrink tubing</td>
+            <td style="font-size:12px;">marine heat shrink</td>
+            <td style="font-size:11px;">broad, phrase</td>
+            <td class="num">13</td>
+            <td class="num">$13.86</td>
+            <td class="num">4</td>
+            <td class="num">$63.46</td>
+            <td class="num">21.8%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">water proof wire connectors kit</td>
+            <td style="font-size:12px;">water proof wire connectors</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">2</td>
+            <td class="num">$5.33</td>
+            <td class="num">4</td>
+            <td class="num">$117.47</td>
+            <td class="num">4.5%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">marine heat shrink wire connectors</td>
+            <td style="font-size:12px;">heating shrink wire connectors</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">14</td>
+            <td class="num">$33.58</td>
+            <td class="num">4</td>
+            <td class="num">$189.96</td>
+            <td class="num">17.7%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">12 awg crimp connectors</td>
+            <td style="font-size:12px;">&quot;crimp connectors	&quot;</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">1</td>
+            <td class="num">$2.17</td>
+            <td class="num">3</td>
+            <td class="num">$116.97</td>
+            <td class="num">1.9%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink terminal connectors kit</td>
+            <td style="font-size:12px;">heat-shrink terminals, shrink terminals</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">4</td>
+            <td class="num">$11.09</td>
+            <td class="num">3</td>
+            <td class="num">$168.41</td>
+            <td class="num">6.6%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">ground crimp connectors</td>
+            <td style="font-size:12px;">crimping connectors</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">1</td>
+            <td class="num">$1.55</td>
+            <td class="num">3</td>
+            <td class="num">$56.42</td>
+            <td class="num">2.7%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heavy duty electrical wire terminals</td>
+            <td style="font-size:12px;">terminal</td>
+            <td style="font-size:11px;">broad</td>
+            <td class="num">1</td>
+            <td class="num">$1.20</td>
+            <td class="num">3</td>
+            <td class="num">$55.51</td>
+            <td class="num">2.2%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink terminal lug</td>
+            <td style="font-size:12px;">shrink terminals</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">1</td>
+            <td class="num">$4.18</td>
+            <td class="num">2</td>
+            <td class="num">$72.38</td>
+            <td class="num">5.8%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">marine 12v dc crimp on connectors</td>
+            <td style="font-size:12px;">&quot;crimp connectors	&quot;</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">1</td>
+            <td class="num">$2.24</td>
+            <td class="num">2</td>
+            <td class="num">$79.98</td>
+            <td class="num">2.8%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">heat shrink terminal ends</td>
+            <td style="font-size:12px;">shrink terminals</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">5</td>
+            <td class="num">$14.67</td>
+            <td class="num">2</td>
+            <td class="num">$107.23</td>
+            <td class="num">13.7%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">cable ring connector crimp 12awg</td>
+            <td style="font-size:12px;">crimping connectors</td>
+            <td style="font-size:11px;">broad</td>
+            <td class="num">1</td>
+            <td class="num">$1.23</td>
+            <td class="num">2</td>
+            <td class="num">$46.99</td>
+            <td class="num">2.6%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">16 gauge ring terminal</td>
+            <td style="font-size:12px;">terminals</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">1</td>
+            <td class="num">$1.00</td>
+            <td class="num">2</td>
+            <td class="num">$37.38</td>
+            <td class="num">2.7%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">12 volt heat shrink connectors</td>
+            <td style="font-size:12px;">heat shrink but connectors</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">4</td>
+            <td class="num">$10.32</td>
+            <td class="num">2</td>
+            <td class="num">$109.98</td>
+            <td class="num">9.4%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">1/2 ring connectors heat shrink</td>
+            <td style="font-size:12px;">ring connector heat shrink</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">1</td>
+            <td class="num">$2.91</td>
+            <td class="num">2</td>
+            <td class="num">$50.98</td>
+            <td class="num">5.7%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">haisstronica marine grade wire connectors</td>
+            <td style="font-size:12px;">&quot;marine grade wire connectors	&quot;</td>
+            <td style="font-size:11px;">phrase</td>
+            <td class="num">1</td>
+            <td class="num">$1.70</td>
+            <td class="num">2</td>
+            <td class="num">$109.98</td>
+            <td class="num">1.5%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr>
+        <tr>
+            <td class="term-cell">10ga wire connector</td>
+            <td style="font-size:12px;">wire connectors</td>
+            <td style="font-size:11px;">broad</td>
+            <td class="num">2</td>
+            <td class="num">$2.10</td>
+            <td class="num">2</td>
+            <td class="num">$78.06</td>
+            <td class="num">2.7%</td>
+            <td><span class="badge badge-success">📌 建议添加精准匹配</span></td>
+        </tr></tbody>
+    </table>
+    </div>
+
+    </div>
+</div>
+
+<!-- ============================================================
+     板块四：商品投放 ASIN 分析
+     ============================================================ -->
+<div class="mega-section" id="sec-asin">
+    <div class="mega-section-header">
+        <span class="mega-num">四</span> 商品投放 ASIN 分析
+    </div>
+    <div class="mega-section-body">
+
+        <div class="section">
+            <h2>商品投放 ASIN 分析</h2>
+    <div class="info-callout">
+        <strong>分析方法：</strong>全自主分析 v2 — 利用Amazon分类+广告活动上下文+种子ASIN表现+多组验证。
+        利用 <strong>四维竞品评分（功能替代性+价格区间+使用场景+类目节点）+ CPA/ACoS/花费 三指标判定</strong> 实现全自主判定。
+    </div>
+    <h3>A. 系统判定 — 建议精准否定</h3><p class="section-note">以下 ASIN 花费超止损线且零转化，系统判定为应否定。<strong>建议在对应广告活动中添加精准否定。</strong></p><table class="asin-table"><thead><tr><th>ASIN</th><th>花费</th><th>点击</th><th>订单</th><th>广告组数</th><th>判定依据</th><th>建议操作</th></tr></thead><tbody>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0CYM4HVTM" target="_blank" class="asin-link">B0CYM4HVTM</a></td>
+                <td class="num">$20.87</td>
+                <td class="num">13</td>
+                <td class="num">0</td>
+                <td class="num">1</td>
+                <td><span class="badge badge-danger">疑似竞品 零转化 (评分3.5/6)<br>260Pcs Heat Shrink Wire Connectors Kit - Marine Automotive Electrical...</span></td>
+                <td><strong>精准否定（广告组级）</strong></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0B4H54KPS" target="_blank" class="asin-link">B0B4H54KPS</a></td>
+                <td class="num">$20.00</td>
+                <td class="num">19</td>
+                <td class="num">1</td>
+                <td class="num">5</td>
+                <td><span class="badge badge-danger">非竞品 CPA+ACoS双超标 (评分1.5/6)<br>Feggizuli 280PCS Crimp Connectors, 2.8mm 4.8mm 6.3mm Male and Female...</span></td>
+                <td><strong>精准否定（广告组级）</strong></td>
+            </tr></tbody></table><h3>D5. 健康竞品/交叉销售（无需操作）</h3><p class="section-note">以下 ASIN ACoS+CPA 均在健康范围内，<strong>保留投放无需操作</strong>。显示花费 Top 20。</p><table class="asin-table"><thead><tr><th>ASIN</th><th>花费</th><th>点击</th><th>订单</th><th>ACoS</th><th>CPA</th><th>广告组</th><th>验证结果</th><th>建议</th></tr></thead><tbody>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B09BF5P3P4" target="_blank" class="asin-link">B09BF5P3P4</a></td>
+                <td class="num">$422.74</td>
+                <td class="num">323</td>
+                <td class="num">52</td>
+                <td class="num">21.9%</td>
+                <td class="num">$8.13</td>
+                <td class="num">7</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) Kuject 320PCS Heat Shrink Wire Connectors Kit, Electrical Waterproof Crimp...">疑似竞品 CPA健康 (评分3.5/6)<br>Kuject 320PCS Heat Shrink Wire Connectors Kit, Electrical Waterproof Crimp...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B09JWH1ZQR" target="_blank" class="asin-link">B09JWH1ZQR</a></td>
+                <td class="num">$111.91</td>
+                <td class="num">65</td>
+                <td class="num">18</td>
+                <td class="num">15.3%</td>
+                <td class="num">$6.22</td>
+                <td class="num">5</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) 540PCS Marine Grade Heat Shrink Wire Connectors - Sopoby Electrical...">疑似竞品 CPA健康 (评分3.5/6)<br>540PCS Marine Grade Heat Shrink Wire Connectors - Sopoby Electrical...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B08BZ972B5" target="_blank" class="asin-link">B08BZ972B5</a></td>
+                <td class="num">$103.23</td>
+                <td class="num">97</td>
+                <td class="num">9</td>
+                <td class="num">46.6%</td>
+                <td class="num">$11.47</td>
+                <td class="num">5</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) TICONN 100 Pcs Nylon Spade Quick Disconnect Connectors Kit, Electrical...">疑似竞品 CPA健康 (评分3.5/6)<br>TICONN 100 Pcs Nylon Spade Quick Disconnect Connectors Kit, Electrical...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B07ZPF1TTX" target="_blank" class="asin-link">B07ZPF1TTX</a></td>
+                <td class="num">$80.96</td>
+                <td class="num">46</td>
+                <td class="num">12</td>
+                <td class="num">14.5%</td>
+                <td class="num">$6.75</td>
+                <td class="num">3</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) TICONN 250Pcs Heat Shrink Wire Connectors, Waterproof Automotive Marine Electrical...">疑似竞品 CPA健康 (评分3.5/6)<br>TICONN 250Pcs Heat Shrink Wire Connectors, Waterproof Automotive Marine Electrical...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0D6YKL7FJ" target="_blank" class="asin-link">B0D6YKL7FJ</a></td>
+                <td class="num">$56.93</td>
+                <td class="num">33</td>
+                <td class="num">7</td>
+                <td class="num">26.2%</td>
+                <td class="num">$8.13</td>
+                <td class="num">1</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) AIRIC Heat Shrink Butt Connectors 16-14 AWG, 100 Pcs Waterproof...">疑似竞品 CPA健康 (评分3.5/6)<br>AIRIC Heat Shrink Butt Connectors 16-14 AWG, 100 Pcs Waterproof...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0B779THMB" target="_blank" class="asin-link">B0B779THMB</a></td>
+                <td class="num">$50.85</td>
+                <td class="num">34</td>
+                <td class="num">4</td>
+                <td class="num">29.3%</td>
+                <td class="num">$12.71</td>
+                <td class="num">3</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) Kuject Ultimate Heat Shrink Wire Connectors, 1500PCS Waterproof Electrical Spade...">疑似竞品 CPA健康 (评分3.5/6)<br>Kuject Ultimate Heat Shrink Wire Connectors, 1500PCS Waterproof Electrical Spade...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0D96LCRZZ" target="_blank" class="asin-link">B0D96LCRZZ</a></td>
+                <td class="num">$45.78</td>
+                <td class="num">27</td>
+                <td class="num">8</td>
+                <td class="num">13.6%</td>
+                <td class="num">$5.72</td>
+                <td class="num">2</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) Heat Shrink Butt Connectors Kit - Waterproof Electrical Splice Crimp...">疑似竞品 CPA健康 (评分3.5/6)<br>Heat Shrink Butt Connectors Kit - Waterproof Electrical Splice Crimp...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0CYM4Q816" target="_blank" class="asin-link">B0CYM4Q816</a></td>
+                <td class="num">$24.87</td>
+                <td class="num">19</td>
+                <td class="num">3</td>
+                <td class="num">25.5%</td>
+                <td class="num">$8.29</td>
+                <td class="num">4</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) 600Pcs Heat Shrink Wire Connectors Electrical Kit - Oiojuct Marine...">疑似竞品 CPA健康 (评分3.5/6)<br>600Pcs Heat Shrink Wire Connectors Electrical Kit - Oiojuct Marine...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0CYZQNLJG" target="_blank" class="asin-link">B0CYZQNLJG</a></td>
+                <td class="num">$12.22</td>
+                <td class="num">7</td>
+                <td class="num">1</td>
+                <td class="num">59.9%</td>
+                <td class="num">$12.22</td>
+                <td class="num">2</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) 50 Pcs Heat Shrink Butt Connectors Kit,Heat Shrink Wire Connectors,Waterproof...">疑似竞品 CPA健康 (评分3.5/6)<br>50 Pcs Heat Shrink Butt Connectors Kit,Heat Shrink Wire Connectors,Waterproof...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0DM8DTNL2" target="_blank" class="asin-link">B0DM8DTNL2</a></td>
+                <td class="num">$10.55</td>
+                <td class="num">10</td>
+                <td class="num">2</td>
+                <td class="num">37.7%</td>
+                <td class="num">$5.28</td>
+                <td class="num">4</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) AIRIC 12-10 AWG Heat Shrink Ring Terminals Kit #10, 1/4&quot;,...">疑似竞品 CPA健康 (评分3.5/6)<br>AIRIC 12-10 AWG Heat Shrink Ring Terminals Kit #10, 1/4&quot;,...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0BZC9JLFT" target="_blank" class="asin-link">B0BZC9JLFT</a></td>
+                <td class="num">$9.98</td>
+                <td class="num">9</td>
+                <td class="num">2</td>
+                <td class="num">24.4%</td>
+                <td class="num">$4.99</td>
+                <td class="num">2</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) Sopoby Crimping Tool For Heat Shrink Connectors with 300PCS Marine...">疑似竞品 CPA健康 (评分3.5/6)<br>Sopoby Crimping Tool For Heat Shrink Connectors with 300PCS Marine...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0BVVMCY86" target="_blank" class="asin-link">B0BVVMCY86</a></td>
+                <td class="num">$9.37</td>
+                <td class="num">9</td>
+                <td class="num">4</td>
+                <td class="num">8.0%</td>
+                <td class="num">$2.34</td>
+                <td class="num">3</td>
+                <td class="cell-trunc" title="非竞品 交叉销售 CPA健康 (评分2.5/6) 400 Pcs Heat Shrink Tubing Kit-3:1 Ratio Adhesive Lined,Marine Grade...">非竞品 交叉销售 CPA健康 (评分2.5/6)<br>400 Pcs Heat Shrink Tubing Kit-3:1 Ratio Adhesive Lined,Marine Grade...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B073RMRCC3" target="_blank" class="asin-link">B073RMRCC3</a></td>
+                <td class="num">$9.31</td>
+                <td class="num">9</td>
+                <td class="num">1</td>
+                <td class="num">27.4%</td>
+                <td class="num">$9.31</td>
+                <td class="num">4</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) Kuject Heat Shrink Solder Seal Wire Connectors Kit 120PCS, Waterproof...">疑似竞品 CPA健康 (评分3.5/6)<br>Kuject Heat Shrink Solder Seal Wire Connectors Kit 120PCS, Waterproof...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0BGXDD5Z8" target="_blank" class="asin-link">B0BGXDD5Z8</a></td>
+                <td class="num">$9.05</td>
+                <td class="num">8</td>
+                <td class="num">2</td>
+                <td class="num">20.8%</td>
+                <td class="num">$4.53</td>
+                <td class="num">4</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3/6) Plustool Crimping Tool for Heat Shrink Connectors AWG22-10, Ratcheting Wire...">疑似竞品 CPA健康 (评分3/6)<br>Plustool Crimping Tool for Heat Shrink Connectors AWG22-10, Ratcheting Wire...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0FBR5CKYN" target="_blank" class="asin-link">B0FBR5CKYN</a></td>
+                <td class="num">$8.64</td>
+                <td class="num">5</td>
+                <td class="num">1</td>
+                <td class="num">86.5%</td>
+                <td class="num">$8.64</td>
+                <td class="num">1</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) Heat Shrink Butt Connectors - 500Pcs 22-16 AWG Red Waterproof...">疑似竞品 CPA健康 (评分3.5/6)<br>Heat Shrink Butt Connectors - 500Pcs 22-16 AWG Red Waterproof...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0DGMJD4NM" target="_blank" class="asin-link">B0DGMJD4NM</a></td>
+                <td class="num">$8.51</td>
+                <td class="num">8</td>
+                <td class="num">1</td>
+                <td class="num">35.5%</td>
+                <td class="num">$8.51</td>
+                <td class="num">3</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分4.5/6) Klein Tools 3000CRKIT Ratchet Crimping Tool Set, (4) Interchangeable Dies...">疑似竞品 CPA健康 (评分4.5/6)<br>Klein Tools 3000CRKIT Ratchet Crimping Tool Set, (4) Interchangeable Dies...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0BMGBBPTT" target="_blank" class="asin-link">B0BMGBBPTT</a></td>
+                <td class="num">$7.51</td>
+                <td class="num">7</td>
+                <td class="num">1</td>
+                <td class="num">31.3%</td>
+                <td class="num">$7.51</td>
+                <td class="num">4</td>
+                <td class="cell-trunc" title="非竞品 交叉销售 CPA健康 (评分1.5/6) JOREST 300Pcs Car Fuse Assortment Kit, 160 Mini Blade Fuses...">非竞品 交叉销售 CPA健康 (评分1.5/6)<br>JOREST 300Pcs Car Fuse Assortment Kit, 160 Mini Blade Fuses...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0BKSJQC9Q" target="_blank" class="asin-link">B0BKSJQC9Q</a></td>
+                <td class="num">$6.40</td>
+                <td class="num">4</td>
+                <td class="num">1</td>
+                <td class="num">13.7%</td>
+                <td class="num">$6.40</td>
+                <td class="num">1</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) 400PCS Solder Seal Wire Connectors, Sopoby Self Soldering Heat Shrink...">疑似竞品 CPA健康 (评分3.5/6)<br>400PCS Solder Seal Wire Connectors, Sopoby Self Soldering Heat Shrink...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0DC122L9C" target="_blank" class="asin-link">B0DC122L9C</a></td>
+                <td class="num">$5.32</td>
+                <td class="num">3</td>
+                <td class="num">1</td>
+                <td class="num">11.4%</td>
+                <td class="num">$5.32</td>
+                <td class="num">2</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) QX&amp;XD 540PCS Heat Shrink Wire Connectors Kit, Waterproof Marine Grade...">疑似竞品 CPA健康 (评分3.5/6)<br>QX&amp;XD 540PCS Heat Shrink Wire Connectors Kit, Waterproof Marine Grade...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B01N1WWR7E" target="_blank" class="asin-link">B01N1WWR7E</a></td>
+                <td class="num">$4.94</td>
+                <td class="num">4</td>
+                <td class="num">1</td>
+                <td class="num">49.4%</td>
+                <td class="num">$4.94</td>
+                <td class="num">3</td>
+                <td class="cell-trunc" title="疑似竞品 CPA健康 (评分3.5/6) Wirefy Heat Shrink Wire Connectors - Electrical Connectors Kit -...">疑似竞品 CPA健康 (评分3.5/6)<br>Wirefy Heat Shrink Wire Connectors - Electrical Connectors Kit -...</td>
+                <td><span class="badge badge-success">保留</span></td>
+            </tr></tbody></table><h3>E2. 自有品牌 — 保留观察</h3><p class="section-note" style="background:#f0fdf4;border-left:4px solid #16a34a;">114 个自有品牌 ACoS 正常或数据不足，无需操作。合计花费 $4875.77，560 单转化。以下仅列出花费 Top 5。</p><table class="asin-table"><thead><tr><th>ASIN</th><th>花费</th><th>点击</th><th>订单</th><th>ACoS</th><th>广告组</th><th>判定</th></tr></thead><tbody>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B07Q3JJRY8" target="_blank" class="asin-link">B07Q3JJRY8</a></td>
+                <td class="num">$2,262.92</td>
+                <td class="num">1070</td>
+                <td class="num">229</td>
+                <td class="num">23.8%</td>
+                <td class="num">9</td>
+                <td><span class="badge" style="background:#16a34a;color:#fff;">ACoS正常</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B08HK1Q4F6" target="_blank" class="asin-link">B08HK1Q4F6</a></td>
+                <td class="num">$1,168.81</td>
+                <td class="num">478</td>
+                <td class="num">128</td>
+                <td class="num">22.1%</td>
+                <td class="num">7</td>
+                <td><span class="badge" style="background:#16a34a;color:#fff;">ACoS正常</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B08JGFGQXL" target="_blank" class="asin-link">B08JGFGQXL</a></td>
+                <td class="num">$539.14</td>
+                <td class="num">262</td>
+                <td class="num">52</td>
+                <td class="num">20.4%</td>
+                <td class="num">3</td>
+                <td><span class="badge" style="background:#16a34a;color:#fff;">ACoS正常</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0D1JYN6TL" target="_blank" class="asin-link">B0D1JYN6TL</a></td>
+                <td class="num">$245.97</td>
+                <td class="num">117</td>
+                <td class="num">26</td>
+                <td class="num">27.4%</td>
+                <td class="num">4</td>
+                <td><span class="badge" style="background:#16a34a;color:#fff;">ACoS正常</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0B2J8Q555" target="_blank" class="asin-link">B0B2J8Q555</a></td>
+                <td class="num">$62.48</td>
+                <td class="num">20</td>
+                <td class="num">7</td>
+                <td class="num">24.6%</td>
+                <td class="num">1</td>
+                <td><span class="badge" style="background:#16a34a;color:#fff;">ACoS正常</span></td>
+            </tr></tbody></table><h3>G. 高价值转化 ASIN（Top 10）</h3><p class="section-note">以下 ASIN 有出单且 ACoS 合理，是<strong>高价值的商品投放目标</strong>。建议保留并考虑加大投放。</p><table class="asin-table"><thead><tr><th>ASIN</th><th>花费</th><th>订单</th><th>销售额</th><th>ACoS</th><th>评估</th></tr></thead><tbody>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B07Q3JJRY8" target="_blank" class="asin-link">B07Q3JJRY8</a></td>
+                <td class="num">$2,224.30</td>
+                <td class="num">222</td>
+                <td class="num">$9,260.31</td>
+                <td class="num">24.02%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B08HK1Q4F6" target="_blank" class="asin-link">B08HK1Q4F6</a></td>
+                <td class="num">$1,146.82</td>
+                <td class="num">124</td>
+                <td class="num">$5,144.58</td>
+                <td class="num">22.29%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B08JGFGQXL" target="_blank" class="asin-link">B08JGFGQXL</a></td>
+                <td class="num">$492.01</td>
+                <td class="num">51</td>
+                <td class="num">$2,586.40</td>
+                <td class="num">19.02%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B09BF5P3P4" target="_blank" class="asin-link">B09BF5P3P4</a></td>
+                <td class="num">$375.39</td>
+                <td class="num">47</td>
+                <td class="num">$1,821.35</td>
+                <td class="num">20.61%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0D1JYN6TL" target="_blank" class="asin-link">B0D1JYN6TL</a></td>
+                <td class="num">$239.78</td>
+                <td class="num">26</td>
+                <td class="num">$896.68</td>
+                <td class="num">26.74%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B09JWH1ZQR" target="_blank" class="asin-link">B09JWH1ZQR</a></td>
+                <td class="num">$97.68</td>
+                <td class="num">14</td>
+                <td class="num">$601.06</td>
+                <td class="num">16.25%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B07ZPF1TTX" target="_blank" class="asin-link">B07ZPF1TTX</a></td>
+                <td class="num">$76.96</td>
+                <td class="num">12</td>
+                <td class="num">$558.31</td>
+                <td class="num">13.78%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0B2J8Q555" target="_blank" class="asin-link">B0B2J8Q555</a></td>
+                <td class="num">$62.48</td>
+                <td class="num">7</td>
+                <td class="num">$253.62</td>
+                <td class="num">24.64%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0D6YKL7FJ" target="_blank" class="asin-link">B0D6YKL7FJ</a></td>
+                <td class="num">$56.93</td>
+                <td class="num">7</td>
+                <td class="num">$216.88</td>
+                <td class="num">26.25%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr>
+            <tr>
+                <td><a href="https://www.amazon.com/dp/B0B779THMB" target="_blank" class="asin-link">B0B779THMB</a></td>
+                <td class="num">$48.85</td>
+                <td class="num">4</td>
+                <td class="num">$173.71</td>
+                <td class="num">28.12%</td>
+                <td><span class="badge badge-success">高价值竞品</span></td>
+            </tr></tbody></table><h3>ASIN 分析汇总</h3><table class="summary-table"><thead><tr><th>分类</th><th>数量</th><th>总花费</th><th>处理建议</th></tr></thead><tbody><tr><td>🔴 建议精准否定</td><td class="num">2</td><td class="num">$40.87</td><td>精准否定</td></tr><tr><td>👀 观察</td><td class="num">327</td><td class="num">$593.18</td><td>数据不足，继续积累</td></tr><tr><td>✅ 保留</td><td class="num">73</td><td class="num">$1,096.45</td><td>保留/加大投放</td></tr><tr><td>🏷️ 自有品牌（各类）</td><td class="num">114</td><td class="num">$4,875.77</td><td>ACoS/CPA决定：保留/降价/否定</td></tr></tbody></table>
+    <div class="info-callout" style="margin-top:16px;">
+        <strong>关键结论：</strong>本轮分析 516 个 ASIN，
+        <strong>114 个为本品牌产品</strong>（其中 0 个因 ACoS+CPA双超标或零转化建议采取行动）。
+        判定依据：四维竞品评分（功能替代性+价格区间+使用场景+类目节点）+ CPA/ACoS/花费三指标综合判定。
+    </div>
+    
+        </div>
+
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>此报告由 haisstronica 否定关键词优化工具自动生成</p>
+    <p>生成时间: 2026-06-03 12:15 | 基于过去89天广告数据</p>
+    <p style="margin-top:8px; color:#999;">否定建议仅供参考，最终决策请结合业务判断。核心品类词永不否定。</p>
+</div>
+
+</div>
+
+
+
+
+
+</body>
+<script>
+function copyExport(id) {
+    var el = document.getElementById(id);
+    if (!el) return;
+    el.select();
+    el.setSelectionRange(0, 99999);
+    try {
+        navigator.clipboard.writeText(el.value).then(function() {
+            var btn = el.nextElementSibling;
+            var orig = btn.textContent;
+            btn.textContent = "✅ 已复制!";
+            btn.classList.add("copied");
+            setTimeout(function() {
+                btn.textContent = orig;
+                btn.classList.remove("copied");
+            }, 1500);
+        });
+    } catch(e) {
+        document.execCommand("copy");
+        var btn = el.nextElementSibling;
+        var orig = btn.textContent;
+        btn.textContent = "✅ 已复制!";
+        btn.classList.add("copied");
+        setTimeout(function() {
+            btn.textContent = orig;
+            btn.classList.remove("copied");
+        }, 1500);
+    }
+}
+</script>
+</html>
