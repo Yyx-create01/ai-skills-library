@@ -1,20 +1,20 @@
 # 整理后的技能目录
 
-覆盖全部领域，共 **1,047 个候选正式入口**。排除测试夹具、安装中间产物；开发示例另列参考。原始快照保留。
+覆盖全部领域，共 **1,049 个候选正式入口**。按具体来源文件排除测试夹具；正式同名版本保留。
 
-**这里是静态整理目录，不是已逐项运行验证的白名单。** 有些技能依赖原插件、账号或运行环境；按需安装，避免一次性启用全部入口。
+**静态检查不等同于逐项业务验证。** 部分技能依赖原插件、账号或环境；建议按需安装。
 
-机器可读目录：[manifest.json](curated/manifest.json)；表格：[skills.csv](curated/skills.csv)；处理依据：[整理报告](CURATION.md)；原始总表：[ALL-SKILLS.md](ALL-SKILLS.md)。
+详见 [整理报告](CURATION.md)、[manifest.json](curated/manifest.json)、[原始总表](ALL-SKILLS.md)。
 
-| 名称 | 分类 | 入口及说明 |
+| 名称 | 分类 | 说明 |
 | --- | --- | --- |
 | [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | amazon-ecommerce | audit amazon product listings from amazon urls, screenshots, or provided listing text for ai shopping readiness, alexa for shopping question |
 | [amazon-bundle-automation](<skills/amazon-ecommerce/amazon-bundle-automation/SKILL.md>) | amazon-ecommerce | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main ima |
 | [amazon-bundle-image-composer](<skills/amazon-ecommerce/amazon-bundle-image-composer/SKILL.md>) | amazon-ecommerce | Batch-compose Amazon Bundle main images from grouped white-background product photos. Trigger for requests such as 生成bundle图片、Bundle主图、组合产品图 |
 | [amazon-clearance-jp-us](<skills/amazon-ecommerce/amazon-clearance-jp-us/SKILL.md>) | amazon-ecommerce | 为亚马逊日本站和美国站制定或复核逐SKU清货计划，计算采购头程、广告、月度仓储、仓储利用率、超龄附加及弃置费用，比较提前弃置、原速清货和增投清完的预计亏损。适用于库存清货报告、预算和费用公式，不替代正常补货或全店业绩计划。 |
 | [amazon-listing-generator](<skills/amazon-ecommerce/amazon-listing-generator/SKILL.md>) | amazon-ecommerce | 需核对相对链接。TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when t |
-| [amazon-listing-intent-auditor](<curated/overrides/amazon-listing-intent-auditor/SKILL.md>) | amazon-ecommerce | 已修复 YAML。audit and improve amazon marketplace listing pages through intent-aware search path analysis. use when reviewing amazon listings, product de |
-| [amazon-listing-monitor](<curated/overrides/amazon-listing-monitor/SKILL.md>) | amazon-ecommerce | 已修复 YAML。Use when building an Amazon product page monitoring system with daily checks, Feishu notifications, and GitHub Actions deployment. Triggers: |
+| [amazon-listing-intent-auditor](<curated/overrides/amazon-listing-intent-auditor/SKILL.md>) | amazon-ecommerce | audit and improve amazon marketplace listing pages through intent-aware search path analysis. use when reviewing amazon listings, product de |
+| [amazon-listing-monitor](<curated/overrides/amazon-listing-monitor/SKILL.md>) | amazon-ecommerce | Use when building an Amazon product page monitoring system with daily checks, Feishu notifications, and GitHub Actions deployment. Triggers: |
 | [amazon-listing-writer](<skills/amazon-ecommerce/amazon-listing-writer/SKILL.md>) | amazon-ecommerce | Write or optimize Amazon product listings using the AI Semantic Understanding paradigm. Use when creating new listings, optimizing existing  |
 | [amazon-voc-analysis](<skills/amazon-ecommerce/amazon-voc-analysis/SKILL.md>) | amazon-ecommerce | Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, b |
 | [amz-title-optimize](<skills/amazon-ecommerce/amz-title-optimize/SKILL.md>) | amazon-ecommerce | 基于Amazon新规（标题≤75字符、Item Highlights≤125字符）和卖家精灵(SellerSprite)MCP关键词数据， 对Amazon US站Listing标题进行数据驱动的优化重构。生成2个标题版本（CTR/SEO）， 并输出Item Highlights、 |
@@ -139,6 +139,7 @@
 | [lark-wiki](<skills/apps-integrations/lark-wiki/SKILL.md>) | apps-integrations | 需核对相对链接。飞书知识库：管理知识空间、空间成员和文档节点。创建和查询知识空间、查看和管理空间成员、管理节点层级结构、在知识库中组织文档和快捷方式。当用户需要在知识库中查找或创建文档、浏览知识空间结构、查看或管理空间成员、移动或复制节点时使用。当用户给出 doubao.com 的 /wiki/ |
 | [lark-workflow-standup-report](<skills/apps-integrations/lark-workflow-standup-report/SKILL.md>) | apps-integrations | 日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的安排。 |
 | [linear](<skills/apps-integrations/linear/SKILL.md>) | apps-integrations | Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear. |
+| [meeting-prep](<variants/meeting-prep/773c2d5f9b5d/SKILL.md>) | apps-integrations | 保留正式同名版本。Use when creating Public Equity Investing meeting prep briefs. Do not use for private diligence, IB, FP&A, legal, or scheduling-only tasks. |
 | [notion-knowledge-capture](<skills/apps-integrations/notion-knowledge-capture/SKILL.md>) | apps-integrations | Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQ |
 | [notion-meeting-intelligence](<skills/apps-integrations/notion-meeting-intelligence/SKILL.md>) | apps-integrations | Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring mate |
 | [notion-spec-to-implementation](<skills/apps-integrations/notion-spec-to-implementation/SKILL.md>) | apps-integrations | Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plan |
@@ -285,7 +286,7 @@
 | [building-ai-agent-on-cloudflare](<skills/development-automation/building-ai-agent-on-cloudflare/SKILL.md>) | development-automation | Builds AI agents on Cloudflare using the Agents SDK with state management, real-time WebSockets, scheduled tasks, tool integration, and chat |
 | [building-mcp-server-on-cloudflare](<skills/development-automation/building-mcp-server-on-cloudflare/SKILL.md>) | development-automation | Builds remote MCP (Model Context Protocol) servers on Cloudflare Workers with tools, OAuth authentication, and production deployment. Genera |
 | [building-native-ui](<skills/development-automation/building-native-ui/SKILL.md>) | development-automation | Complete guide for building beautiful apps with Expo Router. Covers fundamentals, styling, components, navigation, animations, patterns, and |
-| [cangjie-skill](<curated/overrides/cangjie-skill/SKILL.md>) | development-automation | 最新本机副本。Distill a book, long-video transcript, podcast, course, or interview into a coherent set of executable skills. Use when the user asks to "拆书 |
+| [cangjie-skill](<curated/overrides/cangjie-skill/SKILL.md>) | development-automation | Distill a book, long-video transcript, podcast, course, or interview into a coherent set of executable skills. Use when the user asks to "拆书 |
 | [canvas-cli](<skills/development-automation/canvas-cli/SKILL.md>) | development-automation | Canvas 画布节点或卡片的关系查询与原子操作、AI成片资产整理组及其成员的确定性管理，或已有 AIGC媒体节点的直接重抽与改参重提交时使用。支持查询连线、引用、当前选择和素材历史，以及基于已确定内容或素材创建、替换、移动、重命名、分组和整理节点；不负责成片资产的创作设计、生成 |
 | [cbioportal-skill](<skills/development-automation/cbioportal-skill/SKILL.md>) | development-automation | Submit compact cBioPortal API requests for studies, molecular profiles, mutations, clinical data, and samples. Use when a user wants concise |
 | [cellxgene-skill](<skills/development-automation/cellxgene-skill/SKILL.md>) | development-automation | Submit compact CELLxGENE Discover API requests for public collection and dataset metadata. Use when a user wants concise single-cell collect |
@@ -419,6 +420,7 @@
 | [security-threat-model](<skills/development-automation/security-threat-model/SKILL.md>) | development-automation | Repository-grounded threat modeling that enumerates trust boundaries, assets, attacker capabilities, abuse paths, and mitigations, and write |
 | [setup-browser-cookies](<skills/development-automation/setup-browser-cookies/SKILL.md>) | development-automation | Import cookies from your real Chromium browser into the headless browse session. Opens an interactive picker UI where you select which cooki |
 | [setup-deploy](<skills/development-automation/setup-deploy/SKILL.md>) | development-automation | Configure deployment settings for /land-and-deploy. Detects your deploy platform (Fly.io, Render, Vercel, Netlify, Heroku, GitHub Actions, c |
+| [signal-detector](<variants/signal-detector/fb0f0347dd13/SKILL.md>) | development-automation | 保留正式同名版本；需核对相对链接。Opt-in ambient signal capture. After explicit enablement, applies on substantive inbound messages to detect original thinking and entity men |
 | [sites-building](<skills/development-automation/sites-building/SKILL.md>) | development-automation | Use Sites to build websites, including landing pages, portfolios, dashboards, portals, trackers, hubs, and internal tools. Always use Sites  |
 | [skill-autobench](<skills/development-automation/skill-autobench/SKILL.md>) | development-automation | 需核对相对链接。Author an eval for an existing skill from its REAL usage history, not its spec. Mine invocations from the brain's conversation archive (conv |
 | [skill-creator](<skills/development-automation/skill-creator/SKILL.md>) | development-automation | 需核对相对链接。Create or update a Codex skill with appropriately scoped instructions and any needed supporting resources. |

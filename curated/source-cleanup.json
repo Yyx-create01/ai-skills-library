@@ -1,0 +1,442 @@
+{
+  "cleanup": {
+    "date": "2026-11-11",
+    "results": [
+      {
+        "name": "__SKILL_NAME__",
+        "path": "C:\\Users\\Administrator\\Desktop\\复盘项目\\2026.1-10亏损子体复盘\\performance-plan-skill",
+        "status": "recycled",
+        "file_count": 7,
+        "bytes": 27354
+      },
+      {
+        "name": "adversary-tracking",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-mixed-merge\\skills\\adversary-tracking",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 175
+      },
+      {
+        "name": "adversary-tracking",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-mixed-merge\\skills\\adversary-tracking",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 175
+      },
+      {
+        "name": "alpha",
+        "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\multi-skill-plugin\\skills\\alpha",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 189
+      },
+      {
+        "name": "alpha",
+        "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\multi-skill-plugin\\skills\\alpha",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 189
+      },
+      {
+        "name": "beta",
+        "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\multi-skill-plugin\\skills\\beta",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 186
+      },
+      {
+        "name": "beta",
+        "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\multi-skill-plugin\\skills\\beta",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 186
+      },
+      {
+        "name": "brain-search",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\brain-search",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 201
+      },
+      {
+        "name": "brain-search",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\brain-search",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 201
+      },
+      {
+        "name": "broken",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\skill-catalog\\skills\\broken",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 150
+      },
+      {
+        "name": "broken",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\skill-catalog\\skills\\broken",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 150
+      },
+      {
+        "name": "calendar-prep",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\calendar-prep",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 182
+      },
+      {
+        "name": "calendar-prep",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\calendar-prep",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 182
+      },
+      {
+        "name": "civic-intelligence",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-mixed-merge\\skills\\civic-intelligence",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 168
+      },
+      {
+        "name": "civic-intelligence",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-mixed-merge\\skills\\civic-intelligence",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 168
+      },
+      {
+        "name": "compliant-callout",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\brain-first-skills\\compliant-callout",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 513
+      },
+      {
+        "name": "compliant-callout",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\brain-first-skills\\compliant-callout",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 513
+      },
+      {
+        "name": "compliant-phase",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\brain-first-skills\\compliant-phase",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 531
+      },
+      {
+        "name": "compliant-phase",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\brain-first-skills\\compliant-phase",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 531
+      },
+      {
+        "name": "compliant-position",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\brain-first-skills\\compliant-position",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 528
+      },
+      {
+        "name": "compliant-position",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\brain-first-skills\\compliant-position",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 528
+      },
+      {
+        "name": "content-creation",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\content-creation",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 191
+      },
+      {
+        "name": "content-creation",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\content-creation",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 191
+      },
+      {
+        "name": "context-now",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-reference-minimal\\skills\\context-now",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 261
+      },
+      {
+        "name": "context-now",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-reference-minimal\\skills\\context-now",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 261
+      },
+      {
+        "name": "daily-digest",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\daily-digest",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 171
+      },
+      {
+        "name": "daily-digest",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\daily-digest",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 171
+      },
+      {
+        "name": "email-triage",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\email-triage",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 185
+      },
+      {
+        "name": "email-triage",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\email-triage",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 185
+      },
+      {
+        "name": "example-command",
+        "path": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\claude-plugins-official\\plugins\\example-plugin\\skills\\example-command",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 1265
+      },
+      {
+        "name": "example-skill",
+        "path": "C:\\Users\\Administrator\\.claude\\plugins\\marketplaces\\claude-plugins-official\\plugins\\example-plugin\\skills\\example-skill",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 2809
+      },
+      {
+        "name": "executive-assistant",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\executive-assistant",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 199
+      },
+      {
+        "name": "executive-assistant",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\executive-assistant",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 199
+      },
+      {
+        "name": "exempt-frontmatter",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\brain-first-skills\\exempt-frontmatter",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 544
+      },
+      {
+        "name": "exempt-frontmatter",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\brain-first-skills\\exempt-frontmatter",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 544
+      },
+      {
+        "name": "flight-tracker",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\flight-tracker",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 203
+      },
+      {
+        "name": "flight-tracker",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\flight-tracker",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 203
+      },
+      {
+        "name": "gift-advisor",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\gift-advisor",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 207
+      },
+      {
+        "name": "gift-advisor",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\gift-advisor",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 207
+      },
+      {
+        "name": "investor-update-ingest",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\investor-update-ingest",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 213
+      },
+      {
+        "name": "investor-update-ingest",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\investor-update-ingest",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 213
+      },
+      {
+        "name": "meeting-prep",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\meeting-prep",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 205
+      },
+      {
+        "name": "meeting-prep",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\meeting-prep",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 205
+      },
+      {
+        "name": "minimal-plugin-skill",
+        "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\minimal-plugin\\skills\\minimal-plugin-skill",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 218
+      },
+      {
+        "name": "minimal-plugin-skill",
+        "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\minimal-plugin\\skills\\minimal-plugin-skill",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 218
+      },
+      {
+        "name": "minimal-skill",
+        "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\minimal-skill",
+        "status": "recycled",
+        "file_count": 2,
+        "bytes": 585
+      },
+      {
+        "name": "minimal-skill",
+        "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\plugin-eval\\fixtures\\minimal-skill",
+        "status": "recycled",
+        "file_count": 2,
+        "bytes": 585
+      },
+      {
+        "name": "missing-brain-first",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\brain-first-skills\\missing-brain-first",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 372
+      },
+      {
+        "name": "missing-brain-first",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\brain-first-skills\\missing-brain-first",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 372
+      },
+      {
+        "name": "multi-pattern",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\brain-first-skills\\multi-pattern",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 471
+      },
+      {
+        "name": "multi-pattern",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\brain-first-skills\\multi-pattern",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 471
+      },
+      {
+        "name": "negation-prose",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\brain-first-skills\\negation-prose",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 607
+      },
+      {
+        "name": "negation-prose",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\brain-first-skills\\negation-prose",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 607
+      },
+      {
+        "name": "no-external",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\brain-first-skills\\no-external",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 387
+      },
+      {
+        "name": "no-external",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\brain-first-skills\\no-external",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 387
+      },
+      {
+        "name": "query-helper",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\skill-catalog\\skills\\query-helper",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 248
+      },
+      {
+        "name": "query-helper",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\skill-catalog\\skills\\query-helper",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 248
+      },
+      {
+        "name": "signal-detector",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-reference-minimal\\skills\\signal-detector",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 232
+      },
+      {
+        "name": "signal-detector",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-reference-minimal\\skills\\signal-detector",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 232
+      },
+      {
+        "name": "typo-frontmatter",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\brain-first-skills\\typo-frontmatter",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 435
+      },
+      {
+        "name": "typo-frontmatter",
+        "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\brain-first-skills\\typo-frontmatter",
+        "status": "recycled",
+        "file_count": 1,
+        "bytes": 435
+      }
+    ]
+  },
+  "verification": {
+    "removed_source_directories": 61,
+    "remaining_target_directories": [],
+    "protected_formal_sources_checked": 8,
+    "protected_source_errors": [],
+    "backup_directories_present": true,
+    "verified": true
+  }
+}

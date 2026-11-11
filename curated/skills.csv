@@ -139,6 +139,7 @@ lark-whiteboard,apps-integrations,skills/apps-integrations/lark-whiteboard,origi
 lark-wiki,apps-integrations,skills/apps-integrations/lark-wiki,original-preferred,True,飞书知识库：管理知识空间、空间成员和文档节点。创建和查询知识空间、查看和管理空间成员、管理节点层级结构、在知识库中组织文档和快捷方式。当用户需要在知识库中查找或创建文档、浏览知识空间结构、查看或管理空间成员、移动或复制节点时使用。当用户给出 doubao.com 的 /wiki/ URL/token 时，也应直接使用本 skill，不要因为域名不是飞书而回退到 WebFetch；路由依据是 URL 路径模式和 token，而不是域名。不负责：上传文件到知识库节点下（走 lark-drive）、编辑文档/表格/Base 内容（走 lark-doc / sheet / lark-base）。
 lark-workflow-standup-report,apps-integrations,skills/apps-integrations/lark-workflow-standup-report,original-preferred,False,日程待办摘要：编排 calendar +agenda 和 task +get-my-tasks，生成指定日期的日程与未完成任务摘要。适用于了解今天/明天/本周的安排。
 linear,apps-integrations,skills/apps-integrations/linear,original-preferred,False,"Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear."
+meeting-prep,apps-integrations,variants/meeting-prep/773c2d5f9b5d,valid-formal-variant,False,"Use when creating Public Equity Investing meeting prep briefs. Do not use for private diligence, IB, FP&A, legal, or scheduling-only tasks."
 notion-knowledge-capture,apps-integrations,skills/apps-integrations/notion-knowledge-capture,original-preferred,False,"Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linking."
 notion-meeting-intelligence,apps-integrations,skills/apps-integrations/notion-meeting-intelligence,original-preferred,False,"Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees."
 notion-spec-to-implementation,apps-integrations,skills/apps-integrations/notion-spec-to-implementation,original-preferred,False,"Turn Notion specs into implementation plans, tasks, and progress tracking; use when implementing PRDs/feature specs and creating Notion plans + tasks from them."
@@ -572,6 +573,11 @@ production URL, health check endpoints, and deploy status commands. Writes
 the configuration to CLAUDE.md so all future deploys are automatic.
 Use when: ""setup deploy"", ""configure deployment"", ""set up land-and-deploy"",
 ""how do I deploy with gstack"", ""add deploy config"".
+"
+signal-detector,development-automation,variants/signal-detector/fb0f0347dd13,valid-formal-variant,True,"Opt-in ambient signal capture. After explicit enablement, applies on
+substantive inbound messages to detect original thinking and entity mentions.
+Use an authorized sub-agent where supported; otherwise detect inline.
+Aim to never block the main response.
 "
 sites-building,development-automation,skills/development-automation/sites-building,original-preferred,False,"Use Sites to build websites, including landing pages, portfolios, dashboards, portals, trackers, hubs, and internal tools. Always use Sites when the project contains `.openai/hosting.json`."
 skill-autobench,development-automation,skills/development-automation/skill-autobench,original-preferred,True,"Author an eval for an existing skill from its REAL usage history, not its

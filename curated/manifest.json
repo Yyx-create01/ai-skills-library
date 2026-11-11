@@ -4,23 +4,25 @@
     "scope": "全部领域，只去重及排除明确无效项；不依据使用频率或个人偏好裁剪",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 1047,
+    "curated_entries": 1049,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
     "yaml_repairs": 2,
     "historical_bundles_retained": 586,
-    "dependency_review_entries": 118,
+    "dependency_review_entries": 119,
     "categories": {
       "amazon-ecommerce": 33,
-      "apps-integrations": 216,
-      "development-automation": 197,
+      "apps-integrations": 217,
+      "development-automation": 198,
       "documents-data": 40,
       "general": 482,
       "learning-life": 21,
       "marketing-copywriting": 58
     },
-    "behavioral_validation": "未对全部技能逐项运行任务；静态通过不代表可独立运行或业务结果已验证"
+    "behavioral_validation": "未对全部技能逐项运行任务；静态通过不代表可独立运行或业务结果已验证",
+    "whole_names_excluded": 28,
+    "correction": "meeting-prep and signal-detector have both fixture and formal variants; exclude only fixture paths, retain formal variants."
   },
   "entries": [
     {
@@ -2494,6 +2496,21 @@
       "unresolved_explicit_links": [],
       "source_classes": [
         "vendor-import"
+      ]
+    },
+    {
+      "name": "meeting-prep",
+      "description": "Use when creating Public Equity Investing meeting prep briefs. Do not use for private diligence, IB, FP&A, legal, or scheduling-only tasks.",
+      "category": "apps-integrations",
+      "path": "variants/meeting-prep/773c2d5f9b5d",
+      "original_archive_path": "variants/meeting-prep/773c2d5f9b5d",
+      "selection": "valid-formal-variant",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "plugin-marketplace-cache"
       ]
     },
     {
@@ -7422,6 +7439,26 @@
       "unresolved_explicit_links": [],
       "source_classes": [
         "claude-installed"
+      ]
+    },
+    {
+      "name": "signal-detector",
+      "description": "Opt-in ambient signal capture. After explicit enablement, applies on\nsubstantive inbound messages to detect original thinking and entity mentions.\nUse an authorized sub-agent where supported; otherwise detect inline.\nAim to never block the main response.\n",
+      "category": "development-automation",
+      "path": "variants/signal-detector/fb0f0347dd13",
+      "original_archive_path": "variants/signal-detector/fb0f0347dd13",
+      "selection": "valid-formal-variant",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": true,
+      "unresolved_explicit_links": [
+        {
+          "target": "path",
+          "found_in_source": false
+        }
+      ],
+      "source_classes": [
+        "package-cache"
       ]
     },
     {
@@ -18595,7 +18632,8 @@
       "source_paths": [
         "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-compact-resolver\\skills\\meeting-prep\\SKILL.md",
         "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-compact-resolver\\skills\\meeting-prep\\SKILL.md"
-      ]
+      ],
+      "scope_note": "Only the specific test-fixture path is excluded. A formal same-name variant is retained at variants/meeting-prep/773c2d5f9b5d"
     },
     {
       "name": "minimal-plugin-skill",
@@ -18667,7 +18705,8 @@
       "source_paths": [
         "C:\\Users\\Administrator\\.bun\\install\\cache\\@GH@garrytan-gbrain-a6be012@@@1\\test\\fixtures\\openclaw-reference-minimal\\skills\\signal-detector\\SKILL.md",
         "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\test\\fixtures\\openclaw-reference-minimal\\skills\\signal-detector\\SKILL.md"
-      ]
+      ],
+      "scope_note": "Only the specific test-fixture path is excluded. A formal same-name variant is retained at variants/signal-detector/fb0f0347dd13"
     },
     {
       "name": "typo-frontmatter",
@@ -20575,5 +20614,15 @@
       }
     ],
     "redaction_findings": []
-  }
+  },
+  "same_name_variant_correction": [
+    {
+      "name": "meeting-prep",
+      "retained_path": "variants/meeting-prep/773c2d5f9b5d"
+    },
+    {
+      "name": "signal-detector",
+      "retained_path": "variants/signal-detector/fb0f0347dd13"
+    }
+  ]
 }
