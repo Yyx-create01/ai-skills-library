@@ -1,5 +1,7 @@
 # 当前工作技能目录
 
+[亚马逊技能中文分类导航：按10个场景查找40项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
+
 **当前保留 714 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
 
 [中文领域与工具说明](reports/domain-guide-zh.md) · [完整用途CSV](reports/domain-catalog.csv) · [本轮删除记录](reports/specialized-purge.md)
