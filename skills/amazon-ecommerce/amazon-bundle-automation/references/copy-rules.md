@@ -1,6 +1,6 @@
 # Bundle title and five-bullet rules
 
-Generate copy only from the Feishu row and the captured Amazon product-page evidence. The bundle image is not a source for specifications. These rules adapt the project's `amazon-listing-writer` semantic-question method and the `amazon-listing-generator` Title/Item Highlights/Bullet allocation rules to a multi-product Bundle. Five bullets use an evidence-constrained FABE-lite structure: verified Feature, supported Advantage or mechanism, buyer-relevant Benefit, and an explicit Evidence token drawn from the source facts.
+Generate copy only from the Feishu row and the captured Amazon product-page evidence. The bundle image is not a source for specifications. These rules adapt the consolidated `listing-optimizer` buyer-question method and the `amazon-listing-generator` Title/Item Highlights/Bullet allocation rules to a multi-product Bundle. Five bullets use an evidence-constrained FABE-lite structure: verified Feature, supported Advantage or mechanism, buyer-relevant Benefit, and an explicit Evidence token drawn from the source facts.
 
 ## Evidence preparation
 

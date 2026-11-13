@@ -1,12 +1,10 @@
 # 亚马逊与电商技能：中文分类导航
 
-新增Zach草稿另见[11个Skill功能说明](../../reports/zach-skill-functions-zh.md)，包含9个亚马逊Skill及2个通用Skill，单列于下述35项之外。
+这里共有 **30 个正式 Skill，按10个运营场景分类**。另有9个亚马逊Zach草稿，单列，不计入正式入口。
 
-这里共有 **35 个正式 Skill，按 10 个运营场景分类**。先按要完成的任务找中文名称，再打开技能。所有条目均有功能、输入资料、交付物和调用示例。
+[逐项功能、资料与调用示例](USE-CASES.md) · [结构化中文目录](catalog.zh-CN.json) · [本轮合并与资源恢复](../../reports/amazon-skill-consolidation-2026-11-13.md)
 
-[逐项使用说明：35个技能的输入、输出与示例](USE-CASES.md) · [结构化中文目录](catalog.zh-CN.json) · [全库正式索引](../../INDEX.md)
-
-分类用于导航；现有文件夹与技能ID保留，已有安装和引用路径不变。两项维护版位于 `curated/overrides/`，下表链接遵循正式索引。中文名称是阅读标签，实际调用仍用原Skill ID。
+中文名是用途标签，调用仍用Skill ID。两项维护版位于curated/overrides，下表按正式索引链接。
 
 ## 按任务查找
 
@@ -14,29 +12,26 @@
 |---|---:|---|
 | [选品、竞品与产品开发](#selection) | 3 | 筛选赛道、对比竞品，并把评论证据转成产品与组套开发候选。 |
 | [评论分析与用户洞察（VOC）](#voc) | 4 | 逐条评论打标、统计场景任务、深挖痛点与疑虑，或进一步形成运营物料方案。 |
-| [关键词资产与搜索表现](#search) | 3 | 沉淀产品线词库、分析SQP搜索表现，梳理流量路径与多ASIN分工。 |
-| [Listing文案与本地化](#listing) | 5 | 从零生成内容、优化已有页面、只改标题，或跨站点/跨平台本地化。 |
+| [关键词资产与搜索表现](#search) | 2 | 沉淀产品线词库、分析SQP搜索表现，梳理流量路径与多ASIN分工。 |
+| [Listing文案与本地化](#listing) | 3 | 从零生成内容、优化已有页面、只改标题，或跨站点/跨平台本地化。 |
 | [Alexa for Shopping与AI购物内容审计](#ai-shopping) | 2 | 检查页面能否支持AI购物问答，以及六类搜索意图和购买路径。 |
 | [亚马逊广告投放与优化](#ads) | 8 | 处理广告选词、新品测试、赢家迁移、ACoS诊断、老品扩量、异常与否词。 |
 | [Bundle组套内容与主图](#bundle) | 2 | 将已确定的组套方案落成白底组合图，或联动飞书完成主图与文案。 |
-| [业绩计划与库存清货](#planning) | 3 | 拆月度业绩与广告预算，比较清货渠道、库存持有和弃置的经济结果。 |
-| [页面监控与新品准备度](#monitoring) | 2 | 搭建ASIN页面变化监控，或评估新品展示机会的准备缺口。 |
+| [业绩计划与库存清货](#planning) | 2 | 拆月度业绩与广告预算，比较清货渠道、库存持有和弃置的经济结果。 |
+| [页面变化监控](#monitoring) | 1 | 搭建ASIN页面变化监控，记录页面、可售与变体变化。 |
 | [活动、站外内容与跨境配套](#support) | 3 | 制作活动方案、短视频/达人内容，并梳理跨境合规、税务与物流事项。 |
 
 ## 常见任务先选哪个
 
-| 你现在想做的事 | 建议入口 |
+| 任务 | 建议入口 |
 |---|---|
-| 从零生成完整上架内容 | `amazon-listing-generator`；先检查项目依赖。 |
-| 改已有页面 / 只改标题 / 跨站本地化 | 分别选 `listing-optimizer` / `amz-title-optimize` / `doubao-listing-localization`。 |
-| 评论做逐条Excel / 深挖买家疑虑 / 做图文A+方案 | 分别选 `voc-comment-analysis` / `voc-insight` / `review-analyzer-v3`。 |
-| 评论用来决定做什么产品或套装 | `voc-product-strategist`。 |
-| 不知道广告问题在哪 | `hanna-amazon-ads`，明确任务后选对应子技能。 |
-| 建长期词库 / 首轮广告选词 / 分析SQP变化 | 分别选 `keyword-asset-library` / `hanna-keyword-research` / `sqp-brand-analysis`。 |
-| 月度目标预算 / 截止日前清库存 | 分别选 `artifact-template-amazon-performance-plan` / `amazon-clearance-jp-us`。 |
-| 只拼Bundle图 / 飞书驱动图文并回写 | 分别选 `amazon-bundle-image-composer` / `amazon-bundle-automation`。 |
-
-这些建议按交付任务区分，不是效果排名。相似技能的具体差异见[选择说明](USE-CASES.md#choose)。
+| 从零做完整上架方案 | amazon-listing-generator；运行资源已补回，研究与文案仍需模型和本次资料。 |
+| 优化已有页面或只改标题 | listing-optimizer；包含买家问题方法、标题CTR/SEO双版本。 |
+| 评论逐条Excel / 深挖疑虑 / 图文A+方案 | voc-comment-analysis / voc-insight / review-analyzer-v3。 |
+| 多ASIN词群分工与覆盖缺口 | keyword-asset-library；可独立输出矩阵。 |
+| 库存截止清货与渠道对比 | amazon-clearance-jp-us。 |
+| 新品页面准备与AI购物审计 | amazon-ai-listing-auditor；不预测获标。 |
+| 广告综合排查 | hanna-amazon-ads；明确任务后直接用对应子技能。 |
 
 <a id="selection"></a>
 
@@ -57,28 +52,25 @@
 | [飞书竞品评论与痛点溯源](USE-CASES.md#amazon-voc-analysis) | [amazon-voc-analysis](<amazon-voc-analysis/SKILL.md>) | 从飞书评论库识别缺陷、购买驱动、场景和竞品弱点，支持单痛点继续深挖。 | 可追溯VOC结论、痛点与ASIN拆解；深挖时含双语评论CSV。 |
 | [评论逐条打标与Excel统计](USE-CASES.md#voc-comment-analysis) | [voc-comment-analysis](<voc-comment-analysis/SKILL.md>) | 逐条翻译和标注场景、载体、系统、任务与痛点，证据复核后分层统计，并对比Listing功能主张。 | VOC Excel，含场景层级统计、场景任务一览、用户场景任务需求及Listing功能对比。 |
 | [任务失败与买前疑虑洞察（Beta）](USE-CASES.md#voc-insight) | [voc-insight](<voc-insight/SKILL.md>) | 围绕买家要做的任务、买前无法判断之处、使用失败及后果形成产品经理判断。 | 分级HTML洞察报告与证据台账，覆盖痛点严重度、证据缺口、运营表达和有证据支持的产品定义。 |
-| [VOC到Listing、图片与A+完整方案](USE-CASES.md#review-analyzer-v3) | [review-analyzer-v3](<review-analyzer-v3/SKILL.md>) | 联动评论、Listing、问答和竞品视觉资料，完成诊断、竞品对比及运营产出。 | 18章交互HTML报告、P0/P1/P2动作、图片策略、A+计划及Listing文案。 |
+| [VOC到Listing、图片与A+完整方案](USE-CASES.md#review-analyzer-v3) | [review-analyzer-v3](<review-analyzer-v3/SKILL.md>) | 联动评论、Listing、问答和竞品视觉资料，完成诊断、竞品对比及运营产出。 | 按资料与任务生成VOC交互HTML、证据台账、动作建议、图片/A+策略及Listing方案；不强制固定章节数。 |
 
 <a id="search"></a>
 
-## 关键词资产与搜索表现（3）
+## 关键词资产与搜索表现（2）
 
 | 中文用途 | 技能ID与入口 | 做什么 | 主要交付 |
 |---|---|---|---|
-| [产品线关键词资产库](USE-CASES.md#keyword-asset-library) | [keyword-asset-library](<keyword-asset-library/SKILL.md>) | 合并产品、Listing、广告和搜索词报表及卖家精灵数据，做关键词分类、评分和产品线机会分析。 | 13个Sheet的关键词资产Excel，含分层、分级与四象限等分析。 |
+| [产品线关键词资产库](USE-CASES.md#keyword-asset-library) | [keyword-asset-library](<keyword-asset-library/SKILL.md>) | 合并产品、Listing、广告和搜索词报表及卖家精灵数据，做关键词分类、评分和产品线机会分析。 支持多ASIN词群分工、覆盖缺口与互补流量矩阵。 | 13个Sheet的关键词资产Excel，含分层、分级与四象限等分析。 |
 | [SQP品牌搜索表现周报](USE-CASES.md#sqp-brand-analysis) | [sqp-brand-analysis](<sqp-brand-analysis/SKILL.md>) | 比较品牌在搜索词上的曝光、点击、加购和购买表现，以及周变化与大盘差异。 | Markdown报告、分析CSV和趋势PNG。 |
-| [关联流量地图与多ASIN分工](USE-CASES.md#ecommerce-related-traffic-optimizer) | [ecommerce-related-traffic-optimizer](<ecommerce-related-traffic-optimizer/SKILL.md>) | 从搜索意图、替代与互补关系梳理流量路径，结合Listing、广告和同产品线ASIN分工找缺口。 | 关联流量地图、关键词矩阵、页面修改建议、广告结构和分ASIN行动卡。 |
 
 <a id="listing"></a>
 
-## Listing文案与本地化（5）
+## Listing文案与本地化（3）
 
 | 中文用途 | 技能ID与入口 | 做什么 | 主要交付 |
 |---|---|---|---|
 | [从关键词到完整上架内容包](USE-CASES.md#amazon-listing-generator) | [amazon-listing-generator](<amazon-listing-generator/SKILL.md>) | 从关键词、属性或ASIN开始，经过市场与产品簇、竞品、评论和模块分配，生成整套Listing内容。 | 标题、Item Highlights、五点、图片脚本、A+、长描述和后台搜索词等内容包。 |
-| [已有Listing诊断与重写](USE-CASES.md#listing-optimizer) | [listing-optimizer](<listing-optimizer/SKILL.md>) | 按提取、诊断、确认和重写四阶段优化现有页面，支持单品、父子体和批量产品。 | 英文优化文案、中文逐模块诊断和HTML汇总。 |
-| [围绕买家问题写Listing](USE-CASES.md#amazon-listing-writer) | [amazon-listing-writer](<amazon-listing-writer/SKILL.md>) | 把买家问题转成直接答案，再分配到标题、五点、描述和搜索词等模块。 | 以问答语义组织的Listing文案及模块布局建议。 |
-| [标题压缩与关键词重构](USE-CASES.md#amz-title-optimize) | [amz-title-optimize](<amz-title-optimize/SKILL.md>) | 结合卖家精灵关键词数据，选择核心词与属性，重构标题和商品亮点。 | CTR/SEO两个标题版本、Item Highlights、Search Terms建议与关键词分层。 |
+| [已有Listing诊断与重写](USE-CASES.md#listing-optimizer) | [listing-optimizer](<listing-optimizer/SKILL.md>) | 按提取、诊断、确认和重写四阶段优化现有页面，支持单品、父子体和批量产品。 也可只改标题，提供CTR/SEO两版，并将买家问题映射到真实证据和模块。 | 英文优化文案、中文逐模块诊断和HTML汇总。 |
 | [多平台Listing本地化与商品诊断](USE-CASES.md#doubao-listing-localization) | [doubao-listing-localization](<doubao-listing-localization/SKILL.md>) | 跨语言和平台改写商品信息，并结合属性、变体、价格、可售与页面设置诊断承接问题。 | 本地化标题、五点、描述等字段及页面/商品设置改进建议，具体按平台需求交付。 |
 
 <a id="ai-shopping"></a>
@@ -87,7 +79,7 @@
 
 | 中文用途 | 技能ID与入口 | 做什么 | 主要交付 |
 |---|---|---|---|
-| [Listing通用AI购物可读性体检](USE-CASES.md#amazon-ai-listing-auditor) | [amazon-ai-listing-auditor](<amazon-ai-listing-auditor/SKILL.md>) | 兼顾SEO、转化和AI问答，检查购物助手是否能准确理解、概括和比较产品。 | 页面评分卡、问题诊断、修改建议及FAQ/Q&A内容，按任务可重写文案。 |
+| [Listing通用AI购物可读性体检](USE-CASES.md#amazon-ai-listing-auditor) | [amazon-ai-listing-auditor](<amazon-ai-listing-auditor/SKILL.md>) | 兼顾SEO、转化和AI问答，检查购物助手是否能准确理解、概括和比较产品。 包含新品页面准备检查，不预测获标资格或概率。 | 页面评分卡、问题诊断、修改建议及FAQ/Q&A内容，按任务可重写文案。 |
 | [六类搜索意图与购买路径审计](USE-CASES.md#amazon-listing-intent-auditor) | [amazon-listing-intent-auditor](<../../curated/overrides/amazon-listing-intent-auditor/SKILL.md>) | 检查规格细化、泛化、等同、替代、互补和无关六类搜索转换，定位页面与流量错位。 | 搜索路径图、意图覆盖诊断、评分与优化路线。 |
 
 <a id="ads"></a>
@@ -116,22 +108,20 @@
 
 <a id="planning"></a>
 
-## 业绩计划与库存清货（3）
+## 业绩计划与库存清货（2）
 
 | 中文用途 | 技能ID与入口 | 做什么 | 主要交付 |
 |---|---|---|---|
 | [月度业绩与广告预算计划表](USE-CASES.md#artifact-template-amazon-performance-plan) | [artifact-template-amazon-performance-plan](<artifact-template-amazon-performance-plan/SKILL.md>) | 把销量、市占或排名目标拆到父子体，反推点击、预算、订单利润与分阶段日均计划。 | 可核算的月度Excel业绩计划，含B/C端SP/SB预算、利润及阶段安排。 |
-| [日本/美国逐SKU清货与弃置测算](USE-CASES.md#amazon-clearance-jp-us) | [amazon-clearance-jp-us](<amazon-clearance-jp-us/SKILL.md>) | 比较提前弃置、原速清货和增投清完的未来净回收，明确仓储、超龄与广告等费用。 | 逐SKU方案、总亏损、未来净回收、预算上限和截止剩货处理比较。 |
-| [清货渠道快速回款对比](USE-CASES.md#clearance-sales-boost) | [clearance-sales-boost](<clearance-sales-boost/SKILL.md>) | 比较Outlet、Coupon加广告、正常销售、FBA清货与移除等通道的回收和损失。 | 按产品的渠道对比表与项目HTML报告，原技能使用JPY口径。 |
+| [日本/美国逐SKU清货与弃置测算](USE-CASES.md#amazon-clearance-jp-us) | [amazon-clearance-jp-us](<amazon-clearance-jp-us/SKILL.md>) | 比较提前弃置、原速清货和增投清完的未来净回收，明确仓储、超龄与广告等费用。 可统一口径比较Outlet、Coupon等可用渠道。 | 逐SKU方案、总亏损、未来净回收、预算上限和截止剩货处理比较。 |
 
 <a id="monitoring"></a>
 
-## 页面监控与新品准备度（2）
+## 页面变化监控（1）
 
 | 中文用途 | 技能ID与入口 | 做什么 | 主要交付 |
 |---|---|---|---|
 | [ASIN页面变化监控系统](USE-CASES.md#amazon-listing-monitor) | [amazon-listing-monitor](<../../curated/overrides/amazon-listing-monitor/SKILL.md>) | 搭建定时采集与基线对比流程，监控标题、价格、五点、可售、卖家、类目、变体等变化。 | 监控脚本/部署配置、变化记录与飞书提醒机制。 |
-| [新品展示机会准备度检查](USE-CASES.md#notable-arrivals-checker) | [notable-arrivals-checker](<notable-arrivals-checker/SKILL.md>) | 从同类热门产品结构、点击吸引力、转化准备和冷启动动量，检查新品展示机会的准备程度。 | 准备度评分、缺口、页面/优惠建议及7天/30天行动计划。 |
 
 <a id="support"></a>
 
@@ -145,18 +135,11 @@
 
 ## 使用与维护口径
 
-- 本页按任务分类，每项只计一次；可通过浏览器查找中文名称或技能ID。后续新增/实质更新技能时，同步更新本页、使用说明与中文JSON目录。
-- 跨境、多平台、税务物流等是亚马逊业务的配套技能，适用范围不限于Amazon。
-- 当前导航按用户要求移除5项Rufus专用技能，保留35项正式入口；未改写保留技能逻辑，也未逐项执行35项技能。源技能中固定阈值、费用、政策、算法与专利推导须按本次业务核实。
-- `amazon-listing-generator`在正式索引中标记了依赖待核。其他条目未标记不代表运行资源已齐全；两项正式维护入口详见表格链接。
-- Hanna来源与测试范围见[说明](../../reports/hanna-amazon-ads-2026-11-13.md)。
-
-整理日期：2026-11-13。
-
+本轮合并5个重复入口、恢复两套项目资源；每项正式技能只计一次。历史费用、字符规则与算法推导使用前仍需按本次站点和证据核实。Hanna课程来源与验证见[说明](../../reports/hanna-amazon-ads-2026-11-13.md)。
 
 ## 新增来源范围草稿（2026-11-13）
 
-另收录9个Zach亚马逊相关Skill草稿，均在本目录，入口见[保留11项与配套资料交付](../../reports/zach-cangjie-20261113.md)。其余2个通用方法按既有分类放置。草稿未计入上方35项正式导航，未作为真实业务验收版本。
+另收录9个Zach亚马逊相关Skill草稿，均在本目录，入口见[保留11项与配套资料交付](../../reports/zach-cangjie-20261113.md)。其余2个通用方法按既有分类放置。草稿未计入上方30项正式导航，未作为真实业务验收版本。
 
 ## 已停用的Rufus专用流程
 

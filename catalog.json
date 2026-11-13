@@ -1,17 +1,17 @@
 {
   "summary": {
     "scan_date": "2026-11-11",
-    "current_bundles": 1293,
-    "bundles": 1293,
-    "current_formal_entries": 709,
-    "distinct_skill_names": 721,
-    "preferred": 710,
+    "current_bundles": 1288,
+    "bundles": 1288,
+    "current_formal_entries": 704,
+    "distinct_skill_names": 716,
+    "preferred": 705,
     "variants": 572,
-    "packaged_bytes": 260511439,
+    "packaged_bytes": 262093781,
     "archive_packages_deleted": 385,
     "scope_removed_entries": 342,
     "categories": {
-      "amazon-ecommerce": 35,
+      "amazon-ecommerce": 30,
       "general": 363,
       "development-automation": 122,
       "documents-data": 38,
@@ -23,11 +23,16 @@
     "last_updated": "2026-11-13",
     "draft_bundles": 11,
     "draft_catalog": "curated/zach-cangjie-drafts.json",
-    "draft_note": "按用户要求保留11个Zach来源范围草稿、25张能力卡；现有709项正式入口不变。",
+    "draft_note": "11个Zach来源范围草稿（其中亚马逊9个）另列，现有704项正式入口。",
     "rufus_retirement": {
       "removed_packages": 5,
       "report": "reports/rufus-skill-retirement-2026-11-13.md",
       "reason": "用户停用Rufus专用流程；保留Alexa/通用AI购物审计及其他技能。"
+    },
+    "amazon_consolidation": {
+      "removed_entrypoints": 5,
+      "restored_resource_packages": 2,
+      "report": "reports/amazon-skill-consolidation-2026-11-13.md"
     }
   },
   "skills": [
@@ -665,11 +670,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
       "preferred": true,
-      "description": "audit amazon product listings from amazon urls, screenshots, or provided listing text for ai shopping readiness, alexa for shopping question-answer clarity, seo, conversion, and content quality. use when an amazon operator asks to check or optimize a listing, generate a listing scorecard, identify issues, rewrite title bullets description, or create an faq/q&a knowledge base for rufus, alexa, or amazon ai shopping discovery.",
-      "bundle_sha256": "b25513dcb17c7367e77e3f5c9a2b72e850f2e1ecd0cf62771dc4b21cc96b03f8",
-      "entry_sha256": "5e8fef7dfc8bc518e2899b166779d581f0b57f3e85dce6488b6ed1001e145e13",
-      "file_count": 2,
-      "bytes": 6541,
+      "description": "审查亚马逊页面对Alexa for Shopping等AI购物问答的事实可读性、搜索表达与购买决策信息。适用于Listing体检、问答知识库和新品页面准备检查，输出证据缺口与改进建议；不预测Notable Arrivals获标概率，不代表已验证购物助手自动采集。",
+      "bundle_sha256": "ec4a7ce871dda042c7a9215bda72bee2f6d404cf04a33df116486964602b6f65",
+      "entry_sha256": "1f970c9d8f07dc8494954667e26d0de16836e7b8fd2782ff35a59e66a37f6c75",
+      "file_count": 3,
+      "bytes": 7503,
       "sources": [
         {
           "path": "D:\\DesktopStorage\\项目文件\\Listing质量评分\\Alexa\\SKILL.md",
@@ -677,7 +682,8 @@
           "origin": ""
         }
       ],
-      "frontmatter_warning": null
+      "frontmatter_warning": null,
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)"
     },
     {
       "name": "amazon-bundle-automation",
@@ -685,10 +691,10 @@
       "path": "skills/amazon-ecommerce/amazon-bundle-automation",
       "preferred": true,
       "description": "Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compliant bundle main image, generate an evidence-grounded Bundle title, Item Highlights, and five bullets, then write them to the project's Bundle fields. Use for this 飞书多维表格驱动的 Bundle 主图与文案生成；do not use for unrelated listing work or high-volume crawling.",
-      "bundle_sha256": "e51d4659cea47079a26cdcb081d5efbcc9781835b5896e591d359852f167d979",
+      "bundle_sha256": "24616d10fc3c024a3d0472d41a468c02d5d359fa4dd8cf6c35a76701eb0d871a",
       "entry_sha256": "4b977f26c4cb6b048d66b65a36e4c97456470333e6a88dbe6b3f808e3a1b8b10",
       "file_count": 11,
-      "bytes": 77293,
+      "bytes": 77289,
       "sources": [
         {
           "path": "C:\\Users\\Administrator\\Desktop\\项目文件\\生成bundle图片\\skills\\amazon-bundle-automation\\SKILL.md",
@@ -696,7 +702,8 @@
           "origin": ""
         }
       ],
-      "frontmatter_warning": null
+      "frontmatter_warning": null,
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)"
     },
     {
       "name": "amazon-bundle-automation",
@@ -760,11 +767,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-clearance-jp-us",
       "preferred": true,
-      "description": "为亚马逊日本站和美国站制定或复核逐SKU清货计划，计算采购头程、广告、月度仓储、仓储利用率、超龄附加及弃置费用，比较提前弃置、原速清货和增投清完的预计亏损。适用于库存清货报告、预算和费用公式，不替代正常补货或全店业绩计划。",
-      "bundle_sha256": "b45632cf003eecaa94c5ee5098931777cb63305370cec6f50989a49fbf5f1cf0",
-      "entry_sha256": "cd4a880bd5c1e3542389bb2537ba6920f8dbb41404ea1389509b3588e4f9e22b",
-      "file_count": 8,
-      "bytes": 48235,
+      "description": "为亚马逊日本/美国站制定逐SKU清货方案，比较提前弃置、原速销售、增投以及具备资格的Outlet/Coupon/FBA清货等渠道的未来净回收与总亏损。核算采购头程、广告、仓储、超龄及移除费用，输出预算上限、截止余货与决策条件。适用于清库存和渠道比较，不替代正常补货或全店业绩计划。",
+      "bundle_sha256": "172a5adfb43f2dd3171102215061937c3709120a3fb9586bf205cc06f657c0cb",
+      "entry_sha256": "dc198bfb79b9fa550ea1481e37347b04d0b8cec8d7df37b786794c2c4caab8e2",
+      "file_count": 9,
+      "bytes": 49498,
       "sources": [
         {
           "path": "C:\\Users\\Administrator\\Desktop\\项目文件\\清库存\\skills\\amazon-clearance-jp-us\\SKILL.md",
@@ -777,18 +784,19 @@
           "origin": ""
         }
       ],
-      "frontmatter_warning": null
+      "frontmatter_warning": null,
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)"
     },
     {
       "name": "amazon-listing-generator",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-listing-generator",
       "preferred": true,
-      "description": "TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about 一键生成Listing, 关键词出全案, 亚马逊全案生成, 产品锚点卡, 产品簇分析, 市场结构分析, 上架策略蓝图. Phase 1: Market analysis, product cluster identification, anchor card generation. Phase 2: Competitor tiering, parameter matrix, selling point ranking, differentiation strategy, buyer decision path, keyword layering, Listing information allocator with Title↔Item Highlights validation (≤75/≤125 new rules), Stage 3 Generation Contract. Phase 2.5: Review Deep — full Review text analysis with time-decay weighting, buyer language extraction (raw/safe dual-layer), 6-field signal quality scoring, pending pool state flow (pending→buyer_validated/still_pending/risk_detected), Review Delta Contract with JSON Patch operations (replace/append/remove) driving Stage 3 local re-generation with delta-aware validation. Phase 3: Seven-module generation engine — Title, Item Highlights, Bullet Points, Image Scripts, A+ Content, Product Description (HTML+Plain Text), Backend Search Terms. Reads Contract + routing_table, fills slots, runs 10-item cross-module validation, compresses over-char content, re-validates, outputs complete listing package. Phase 4: Image/A+ deep analysis, visual optimization, opportunity gap filling. Rule baseline date: July 27, 2026.\n",
-      "bundle_sha256": "07babf47d5a8a504713405cf1dc857542fc5b5561f5b5f3a4d4da2e00e9a2512",
-      "entry_sha256": "00647ed2950b3208c0660078ceffff8d63c9a0de637da305ac89908da8906b01",
-      "file_count": 2,
-      "bytes": 128317,
+      "description": "为亚马逊从关键词、商品属性或ASIN组织完整Listing方案：市场与竞品分析、产品锚点、买家决策路径、关键词分层、评论证据增强、生成契约、文案及图片/A+脚本。适用于从零规划上架全案；只改标题或已有页面时选listing-optimizer。模型负责研究与内容生成，随包工具负责评论清洗、契约构建、增量处理和结构校验。",
+      "bundle_sha256": "e53f92ade33194ee0d981a948ed716f8e68e627f45d32980b5af30706654b227",
+      "entry_sha256": "28f39a9f3427f98887d4cb236eb4c06ea7d42b9ec5862203b2edfa266762ef77",
+      "file_count": 242,
+      "bytes": 1753650,
       "sources": [
         {
           "path": "D:\\DesktopStorage\\项目文件\\.claude\\skills\\listing-generator\\SKILL.md",
@@ -796,7 +804,13 @@
           "origin": ""
         }
       ],
-      "frontmatter_warning": null
+      "frontmatter_warning": null,
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "resource_recovery": {
+        "date": "2026-11-13",
+        "source": "user-owned local project; reusable resources only",
+        "report": "reports/amazon-skill-consolidation-2026-11-13.md"
+      }
     },
     {
       "name": "amazon-listing-generator",
@@ -880,25 +894,6 @@
       "frontmatter_warning": "invalid-yaml-frontmatter"
     },
     {
-      "name": "amazon-listing-writer",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/amazon-listing-writer",
-      "preferred": true,
-      "description": "Write or optimize Amazon product listings using the AI Semantic Understanding paradigm. Use when creating new listings, optimizing existing ones, or auditing listing quality from an AI shopping assistant (Rufus/Alexa) perspective. This skill treats every listing sentence as an answer to a buyer question, following modular division (Title/Bullets/Description/Search Terms) with no cross-module keyword repetition.",
-      "bundle_sha256": "50cb06d8d55935edacec759b0592e16f07f7b02375bb58985bca6e7a6111eda0",
-      "entry_sha256": "801e55180885ecf77aee3724b0ffe02e85bfc89aa2623750976050b4b2f7d88a",
-      "file_count": 9,
-      "bytes": 188135,
-      "sources": [
-        {
-          "path": "D:\\DesktopStorage\\项目文件\\Listing质量评分\\listing-writer\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "amazon-voc-analysis",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-voc-analysis",
@@ -916,25 +911,6 @@
         },
         {
           "path": "D:\\DesktopStorage\\项目文件\\分享\\VOC\\amazon-voc-analysis\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "amz-title-optimize",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/amz-title-optimize",
-      "preferred": true,
-      "description": "基于Amazon新规（标题≤75字符、Item Highlights≤125字符）和卖家精灵(SellerSprite)MCP关键词数据， 对Amazon US站Listing标题进行数据驱动的优化重构。生成2个标题版本（CTR/SEO）， 并输出Item Highlights、Search Terms建议和关键词分层。\n使用此skill当用户提到：标题优化、title优化、75字符、新规标题、listing标题、标题压缩、 标题重写、title rewrite、AMZ新规、Item Highlights优化、标题字符超标、title too long、 或需要基于关键词数据重构Amazon标题。即使用户只说\"优化一下这个标题\"或\"标题太长了\"， 也应触发此skill。\n",
-      "bundle_sha256": "2ded41d627089bb6241f17bbb5907cfef011a4b9df48c9785276084d2bed23be",
-      "entry_sha256": "564a7774ad1be458b3a0d555d5d6ba61f4113cdd6c099a39378c3a3128a91785",
-      "file_count": 1,
-      "bytes": 10338,
-      "sources": [
-        {
-          "path": "D:\\DesktopStorage\\项目文件\\分享\\amz-title-optimize\\skill.md",
           "class": "project-or-source",
           "origin": ""
         }
@@ -4719,25 +4695,6 @@
         {
           "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\dropbox\\skills\\clean-up-dropbox-content\\SKILL.md",
           "class": "plugin-marketplace-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "clearance-sales-boost",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/clearance-sales-boost",
-      "preferred": true,
-      "description": "TRIGGER when the user talks about 清货, 清库存, 动销, 滞销, 滞销库存, liquidation, clearance, sales velocity, 亚马逊清货, 清货利润分析, 清货对比. Also trigger when user pastes Amazon inventory data or mentions Outlet/奥特莱斯, 促销清货, 降价清货. Analyzes profit/loss across multiple channels (Outlet, Coupon+Ads, normal sales, FBA liquidation, removal) and recommends the optimal clearance strategy per product. Output: clean comparison table in JPY.\n",
-      "bundle_sha256": "943b561866a9049f6cfc2ad2a3ffe2414689041f98fde25959078446f447167e",
-      "entry_sha256": "9339339bab96a7a9fcd7226dbfed7468bff9d58060ddb20c8c7c6c5aac57fb89",
-      "file_count": 35,
-      "bytes": 828691,
-      "sources": [
-        {
-          "path": "D:\\DesktopStorage\\项目文件\\清库存\\SKILL.md",
-          "class": "project-or-source",
           "origin": ""
         }
       ],
@@ -9674,25 +9631,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "ecommerce-related-traffic-optimizer",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/ecommerce-related-traffic-optimizer",
-      "preferred": true,
-      "description": "amazon marketplace listing and traffic optimization workflow for products identified by amazon product links or asins. supports single-ASIN deep-dive analysis and batch multi-ASIN category-level analysis. use when auditing an amazon listing, building a keyword matrix, improving title/bullets/a+ content, designing ppc/ad keyword structure, mapping associated traffic paths, cross-comparing multiple ASINs, identifying keyword coverage gaps across a product line, or creating an execution checklist to increase keyword relevance, search weight, and conversion through related traffic signals.",
-      "bundle_sha256": "62a74ab8b9943ec2e7711093aa6769716ad6b61a3a67d3d66c4709ae44b3cac0",
-      "entry_sha256": "764a55d5d14ded2db6d41a9dcb2cd5da41b1a1852b851f4a4f9d8229614d1ab3",
-      "file_count": 3,
-      "bytes": 23233,
-      "sources": [
-        {
-          "path": "D:\\DesktopStorage\\项目文件\\产品全链路分析\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "editing-review",
       "category": "development-automation",
       "path": "skills/development-automation/editing-review",
@@ -13972,11 +13910,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/keyword-asset-library",
       "preferred": true,
-      "description": "Build a complete 13-sheet keyword asset library for any Amazon product line. Use when the user asks to build a keyword library, keyword asset library, or keyword database for a product line; when they have advertising reports (promoted products report, search term report), listing data, and Seller Sprite MCP access; when they need structured keyword assets for SEO, advertising, new product expansion, and product matrix decisions. Integrates product info, listing data, ad reports, search term reports, and Seller Sprite MCP data into a single decision-grade Excel workbook.\n",
-      "bundle_sha256": "a9d7115c107203e1d612bd8601fdb9b3e41c5e1356031749f8909cd07988b604",
-      "entry_sha256": "d4c76f2f88b1e2f1587db25fa2e8be903f83fbc2767e292ae35a492277f55cb4",
-      "file_count": 8,
-      "bytes": 61436,
+      "description": "为亚马逊产品线构建关键词资产库，融合产品、Listing、广告、搜索词与卖家精灵数据，做分类分级和机会分析。也用于多ASIN词群领地、覆盖重叠、互补流量与主承接分工，可单独交付矩阵；完整词库模式输出13-Sheet工作簿。",
+      "bundle_sha256": "decccd8b8f2c12a43d98f9b2701c44c5be9ce61d2dc2c91a16b073aa0b7319e3",
+      "entry_sha256": "e785b0a78cf55828b91d1dc0f7f795311f907161a46c6dced7618a34d716e4ad",
+      "file_count": 9,
+      "bytes": 62665,
       "sources": [
         {
           "path": "D:\\DesktopStorage\\项目文件\\分享\\keyword-asset-library\\SKILL.md",
@@ -13984,7 +13922,8 @@
           "origin": ""
         }
       ],
-      "frontmatter_warning": null
+      "frontmatter_warning": null,
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)"
     },
     {
       "name": "knowledge-update",
@@ -15137,11 +15076,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/listing-optimizer",
       "preferred": true,
-      "description": "TRIGGER IMMEDIATELY when the user: - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bullets/bullet points/五点, description/描述, search terms/搜索词/关键词 - Shares an Amazon URL (amazon.com/.de/.co.jp/.co.uk/.fr/.es/.it 等任意站点，含 dp/, gp/, /ASIN/) or ASIN — assume they want the listing audited or optimized - Mentions \"listing优化\", \"改标题\", \"优化五点\", \"改描述\", \"搜索词优化\", \"Listing打分\", \"listing review\", \"Amazon SEO\" - Pastes listing content (title, bullets, description blocks) even without an explicit optimization request - Asks \"这个listing怎么样\", \"帮我看下这个产品\", \"怎么提升转化\", \"帮我改一下listing\" This skill does structured 4-phase analysis (extract → diagnose → confirm → rewrite) across title, item highlights, bullet points, product description, and backend search terms. Output: optimized English copy + Chinese analysis. Supports single product, parent ASIN with multiple children, or batch of unrelated products.\n",
-      "bundle_sha256": "46e5cc74821f630c5c082b9deced3bc0c9d1140149e6b037f8dff732c5b9d28e",
-      "entry_sha256": "4751a74934ffde60d5bcf54ceffc635e092e9fb2446f89d14fc011d20295c379",
-      "file_count": 20,
-      "bytes": 668322,
+      "description": "优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有URL就自动重写整页。",
+      "bundle_sha256": "a880b86cd529cff5a5d92f956215b84aadb11194ab1d37aee67046c0e08ec5ae",
+      "entry_sha256": "44e7e1dc7b291c0bc281d0444fc1379ad0e0893d3e41bfb9fe8e4e3f06e2d66c",
+      "file_count": 21,
+      "bytes": 669977,
       "sources": [
         {
           "path": "D:\\DesktopStorage\\项目文件\\Listing文案优化\\SKILL.md",
@@ -15149,7 +15088,8 @@
           "origin": ""
         }
       ],
-      "frontmatter_warning": null
+      "frontmatter_warning": null,
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)"
     },
     {
       "name": "listing-optimizer",
@@ -16401,25 +16341,6 @@
         {
           "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\build-web-data-visualization\\skills\\node-link-and-diagram-layout\\SKILL.md",
           "class": "plugin-marketplace-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "notable-arrivals-checker",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/notable-arrivals-checker",
-      "preferred": true,
-      "description": "audit amazon new products for new arrival or notable arrival badge readiness using amazon's official badge logic: time-bound new selection, forecasted customer popularity, objective product-quality analysis, comparison with similar popular items, and ongoing customer feedback or engagement signals. use when a seller asks whether a new asin or listing can qualify for notable arrivals, wants a 100-point score, cold-start plan, listing fixes, keyword plan, seller central export analysis, or article-ready case study about amazon new arrival badges.",
-      "bundle_sha256": "b3b846e093f4823d5e7a1cb0aef37916aef78863e48e36a9fd3a683372951104",
-      "entry_sha256": "102c2825fd849ad9eb74cd011fbd8b0636428acc5cc686739149f307048f4af4",
-      "file_count": 3,
-      "bytes": 11994,
-      "sources": [
-        {
-          "path": "D:\\DesktopStorage\\项目文件\\判断新品是否会成为爆款\\SKILL.md",
-          "class": "project-or-source",
           "origin": ""
         }
       ],
@@ -21595,11 +21516,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/review-analyzer-v3",
       "preferred": true,
-      "description": "Amazon VOC deep analysis skill. Produces an 18-chapter interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competitor benchmarking (Listing + reviews + Q&A + visual comparison), P0/P1/P2 action matrix, image strategy brief, A+ content plan, and CDQ-compliant listing copy. Integrates with Feishu for listing data, main images, A+ previews, and Alexa Q&A. TRIGGER: user wants to analyze Amazon product reviews, generate VOC reports, do competitor analysis, or produce listing/image/A+ deliverables for a product category.\n",
-      "bundle_sha256": "63aa3d8370f92a49ea1e9c4d4d644273430a1bba7ff479a0c2e62694bd5156b4",
-      "entry_sha256": "cbfb517b3d6d3f09c57c977e418da37f62135a6812affc82dab91e823ee69889",
-      "file_count": 1,
-      "bytes": 7748,
+      "description": "将亚马逊评论、Listing、问答与竞品视觉资料整理为可追溯VOC诊断，并按任务生成交互HTML、图片策略、A+计划与Listing文案；支持老链接优化、新品开发或分开交付两者。适用于评论到运营物料的完整方案；只要逐条Excel时用voc-comment-analysis，只做买前疑虑洞察时用voc-insight。",
+      "bundle_sha256": "dfa1d4b03fe8ccb92fffa459909784912b4aaa016e81f6a1c20ddb9219f1032d",
+      "entry_sha256": "193dea33b0f00ce69dcfd3964d6fcd10b5ef0ca7577e6af24d8f147a15d16dc2",
+      "file_count": 108,
+      "bytes": 1022043,
       "sources": [
         {
           "path": "D:\\DesktopStorage\\项目文件\\.claude\\skills\\review-analyzer-v3\\SKILL.md",
@@ -21607,7 +21528,13 @@
           "origin": ""
         }
       ],
-      "frontmatter_warning": null
+      "frontmatter_warning": null,
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "resource_recovery": {
+        "date": "2026-11-13",
+        "source": "user-owned local project; reusable resources only",
+        "report": "reports/amazon-skill-consolidation-2026-11-13.md"
+      }
     },
     {
       "name": "review-analyzer-v3",

@@ -1,0 +1,325 @@
+{
+  "_guide": {
+    "writer_guide": "docs/phase2-ai-writer-guide.md",
+    "field_dictionary": "docs/phase2-output-field-dictionary.md",
+    "examples": "docs/phase2-output-examples-good-bad.md",
+    "10_commandments": [
+      "1. Do NOT write final listing copy. info_units[].content must be atomic facts.",
+      "2. One fact per info_unit. No conjunctions, no explanations.",
+      "3. Never merge multiple claims into one info_unit.",
+      "4. No promotional/comparative/absolute language.",
+      "5. Every front-end claim needs evidence_score AND source.",
+      "6. If unsure, mark pending. Do not fake verified.",
+      "7. Buyer language is NOT product fact.",
+      "8. Keywords are NOT claims.",
+      "9. Backend keywords go to keyword_units, NOT verified spec units.",
+      "10. required_info_unit references must match existing info_unit_id."
+    ]
+  },
+  "_meta": {
+    "version": "1.0.0",
+    "generated_at": "ISO timestamp",
+    "keyword": "your keyword here",
+    "marketplace": "amazon.com",
+    "brand": "YourBrand",
+    "phase1_build_id": "optional",
+    "analysis_engine": "claude",
+    "data_sources": {
+      "scrape_file": "path/to/scrape.json",
+      "review_csv": "path/to/reviews.csv",
+      "search_results_count": 48,
+      "detail_pages_count": 15,
+      "review_count": 371
+    }
+  },
+  "anchor_card": {
+    "product_identity": {
+      "product_name": "Brand Product Name",
+      "variant_form": "boxed kit / plastic bag / etc",
+      "category_path": ["Category", "Subcategory", "Leaf"],
+      "cluster_id": "A",
+      "variation_structure": { "piece_count": ["100", "200", "400"] }
+    },
+    "confirmed_hard_specs": [
+      {
+        "param_name": "Material",
+        "param_value": "Tinned Copper",
+        "source": ["user"],
+        "confidence": "high",
+        "participate_in_competitor_matching": true
+      }
+    ],
+    "pending_verification": [
+      {
+        "param_name": "Temperature Rating",
+        "param_value": "-40°C to 105°C",
+        "ai_inferred_value": "category baseline",
+        "inference_basis": "competitor product details",
+        "requires_user_confirmation": true
+      }
+    ],
+    "differentiation": {
+      "core_selling_point": "One-line differentiator",
+      "supporting_points": ["point 1", "point 2", "point 3"],
+      "diff_axis_position": "material_quality",
+      "vs_competitor_statement": "How we differ from competitors (internal use)"
+    },
+    "target_user_scenario": {
+      "user_profile": "Who buys this",
+      "primary_scenario": "Main use case",
+      "secondary_scenarios": ["other use 1", "other use 2"],
+      "purchase_motivation": "Why they buy",
+      "excluded_scenarios": [
+        "Scenario we explicitly do NOT support"
+      ]
+    },
+    "competition_boundary": {
+      "direct_competitor_rules": "What defines a direct competitor",
+      "weak_competitor_rules": "What defines a weak/reference competitor",
+      "excluded_product_types": ["Type to exclude"],
+      "price_band": "$X - $Y",
+      "brand_tone": "professional / budget / premium"
+    },
+    "brand_perspective": {
+      "brand_story_angle": "Optional brand narrative",
+      "tone_constraints": ["clear", "factual"],
+      "banned_words": ["cheap", "budget"],
+      "visual_content_style": "brand colors, photo style"
+    }
+  },
+  "competitor_grading": {
+    "p0_competitors": [
+      {
+        "asin": "B0XXXXXXXX",
+        "brand": "CompetitorBrand",
+        "title": "Product title",
+        "product_fit_score": 85,
+        "strategic_value_score": 92,
+        "tier": "P0",
+        "key_differences": ["diff 1", "diff 2"],
+        "learning_value": "What we learn from this competitor"
+      }
+    ],
+    "p1_competitors": [],
+    "p2_competitors": [],
+    "excluded": [
+      {
+        "asin": "B0XXXXXXXX",
+        "title": "Excluded product",
+        "exclusion_reason": "Why excluded"
+      }
+    ],
+    "grading_rules_applied": [
+      "Product Fit ≥ 80 AND Strategic Value ≥ 70 → P0"
+    ]
+  },
+  "parameter_matrix": {
+    "main_matrix": [
+      {
+        "param_name": "Parameter name",
+        "our_value": "Our value",
+        "p0_values": { "B0XXXXXXXX": "Their value" },
+        "direction_rule": "higher_better",
+        "result": "advantage",
+        "buyer_importance": "high",
+        "comprehensive_rating": "core_selling_point"
+      }
+    ],
+    "reference_matrix": [],
+    "risk_matrix": []
+  },
+  "selling_point_ranking": {
+    "ranked_points": [
+      {
+        "name": "Selling point name",
+        "buyer_decision_weight": 8,
+        "lead_magnitude": 7,
+        "replication_difficulty": 4,
+        "short_char_clarity": 9,
+        "buyer_understanding": 7,
+        "search_expression_value": 5,
+        "evidence_strength": 8,
+        "total_score": 7.1,
+        "assigned_modules": ["item_highlights", "bullet_2"]
+      }
+    ],
+    "category_must_answers": [
+      "Category-level must-have spec (listing-ready text)"
+    ],
+    "strategic_weaknesses": [
+      "Area where competitors lead"
+    ]
+  },
+  "differentiation_statement": {
+    "p0_positioning_map": {
+      "B0XXXXXXXX (Brand)": "How they position themselves"
+    },
+    "battlefield_axes": ["Axis 1", "Axis 2"],
+    "gap_axes": [
+      {
+        "axis": "Underserved buyer need",
+        "buyer_care": 8,
+        "our_advantage": 10,
+        "competitor_absence": 10,
+        "passed_threshold": true
+      }
+    ],
+    "strategy": "trust_clarity",
+    "internal_statement": "Internal strategy description (not for listing)",
+    "external_safe_statement": "Customer-facing safe expression of our differentiation",
+    "anti_positioning": [
+      {
+        "direction": "Not the cheapest option",
+        "reason": "Quality materials cost more. This is a feature, not a bug."
+      }
+    ],
+    "statement_evidence": ["Evidence supporting our differentiation claims"]
+  },
+  "buyer_decision_path": {
+    "decision_stages": [
+      { "stage": "click", "factors": ["factor 1", "factor 2"] },
+      { "stage": "purchase", "factors": ["factor 1", "factor 2"] },
+      { "stage": "hesitation", "factors": ["factor 1", "factor 2"] }
+    ],
+    "purchase_triggers": [
+      {
+        "signal": "What makes them buy",
+        "importance": "high",
+        "downstream_action": "What listing module should say",
+        "bound_modules": ["title", "bullet_1"],
+        "evidence_source": "Where this insight came from",
+        "evidence_confidence": "high",
+        "related_info_unit_ids": ["exact_info_unit_id"],
+        "review_evidence": {
+          "independent_review_count": 12,
+          "weighted_count": 9.4,
+          "recent_12m_count": 5,
+          "asin_coverage": "3/5"
+        }
+      }
+    ],
+    "purchase_blockers": [
+      {
+        "signal": "What makes them hesitate",
+        "importance": "medium",
+        "downstream_action": "How to address in listing",
+        "bound_modules": ["bullet_3", "image_3"],
+        "evidence_source": "competitor negative reviews",
+        "evidence_confidence": "high"
+      }
+    ],
+    "trust_signals": [
+      {
+        "signal": "What builds trust",
+        "importance": "high",
+        "downstream_action": "How to show trust in listing",
+        "bound_modules": ["image_2", "aplus"],
+        "evidence_source": "certification documents",
+        "evidence_confidence": "high"
+      }
+    ],
+    "misuse_risks": [
+      {
+        "signal": "How buyers might misuse product",
+        "importance": "medium",
+        "downstream_action": "Where to state boundaries",
+        "bound_modules": ["bullet_5", "product_description"],
+        "evidence_source": "competitor review complaints",
+        "evidence_confidence": "high"
+      }
+    ],
+    "verification_contact_order": [
+      {
+        "order": 1,
+        "touchpoint": "Search results",
+        "buyer_checks": "What buyer evaluates",
+        "evidence_source": "Search behavior analysis",
+        "confidence": "high"
+      }
+    ],
+    "information_gaps": [
+      "What we don't know yet"
+    ]
+  },
+  "keyword_layering": {
+    "title_keywords": [
+      {
+        "keyword": "primary keyword",
+        "intent_level": "highest",
+        "search_volume": "high",
+        "assigned_module": "title"
+      }
+    ],
+    "highlights_keywords": [
+      {
+        "keyword": "attribute keyword",
+        "intent_level": "attribute_long_tail",
+        "search_volume": "medium",
+        "assigned_module": "item_highlights"
+      }
+    ],
+    "bullet_keywords": [
+      {
+        "keyword": "scene keyword",
+        "intent_level": "scene_detail",
+        "search_volume": "medium",
+        "assigned_module": "bullet_3"
+      }
+    ],
+    "backend_keywords": [
+      {
+        "keyword": "synonym",
+        "intent_level": "synonym_backfill",
+        "search_volume": "high",
+        "assigned_module": "backend_search_terms"
+      }
+    ],
+    "forbidden_pool_keywords": [
+      "CompetitorBrandName",
+      "irrelevant category term"
+    ]
+  },
+  "info_router": {
+    "info_units": [
+      {
+        "info_unit_id": "unique_id",
+        "content": "Listing-ready text for this info unit",
+        "type_tags": ["brand", "material", "certification"],
+        "title_role": null,
+        "default_allowed_modules": ["item_highlights", "bullet_2"],
+        "default_forbidden_modules": ["title"],
+        "default_priority": 8,
+        "evidence_score": 9,
+        "buyer_importance": "high"
+      }
+    ],
+    "title_structure": {
+      "required": ["brand", "category", "critical_spec"],
+      "optional": ["variant_spec", "core_differentiator"],
+      "priority_order": ["brand", "category", "compound_category", "critical_spec", "variant_spec", "core_differentiator"],
+      "ad_slot_first_50_chars": ["brand", "category", "core_differentiator"]
+    },
+    "highlights_dedup_rules": [
+      "Remove brand name",
+      "Allow necessary identity repetition (AWG in Title → AWG range in Highlights)"
+    ]
+  },
+  "compliance_rules": {
+    "marketplace": "amazon.com",
+    "rule_baseline_date": "2026-07-27",
+    "char_limits": {
+      "title": 75,
+      "item_highlights": 125,
+      "bullet_min": 10,
+      "bullet_max": 255,
+      "search_terms_bytes": 250
+    },
+    "banned_content": [
+      "best", "guaranteed", "100%", "perfect", "ultimate", "superior",
+      "professional grade", "medical grade", "military grade",
+      "eco-friendly", "sustainable", "waterproof", "lifetime"
+    ],
+    "category_specific_bans": [],
+    "required_disclaimers": []
+  }
+}

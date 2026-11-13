@@ -1,0 +1,20 @@
+{
+  "asin": "B000TEST01",
+  "marketplace": "amazon.com",
+  "captured_at": "2026-01-01T00:00:00Z",
+  "title": "ExampleBrand Sample Storage Box",
+  "brand": "ExampleBrand",
+  "bullet_points": [
+    "One sample storage box; synthetic schema example."
+  ],
+  "product_details": {
+    "Material": "Plastic"
+  },
+  "images": [],
+  "a_plus": {
+    "text_blocks": [],
+    "image_urls": []
+  },
+  "review_count": 0,
+  "rating": null
+}

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "updated": "2026-11-13",
-  "total": 35,
+  "total": 30,
   "scope": "正式索引中的amazon-ecommerce入口；路径保持不变，分类用于中文导航。",
-  "validation_scope": "功能说明与源技能核对、覆盖和链接检查；未逐项执行业务任务。",
+  "validation_scope": "30项功能卡与入口覆盖；本轮6项改动技能通过元数据校验，两套恢复项目有离线合成测试，不代表全量业务验证。",
   "path_base": "repository_root",
   "categories": [
     {
@@ -21,13 +21,13 @@
     {
       "id": "search",
       "name_zh": "关键词资产与搜索表现",
-      "count": 3,
+      "count": 2,
       "summary": "沉淀产品线词库、分析SQP搜索表现，梳理流量路径与多ASIN分工。"
     },
     {
       "id": "listing",
       "name_zh": "Listing文案与本地化",
-      "count": 5,
+      "count": 3,
       "summary": "从零生成内容、优化已有页面、只改标题，或跨站点/跨平台本地化。"
     },
     {
@@ -51,14 +51,14 @@
     {
       "id": "planning",
       "name_zh": "业绩计划与库存清货",
-      "count": 3,
+      "count": 2,
       "summary": "拆月度业绩与广告预算，比较清货渠道、库存持有和弃置的经济结果。"
     },
     {
       "id": "monitoring",
-      "name_zh": "页面监控与新品准备度",
-      "count": 2,
-      "summary": "搭建ASIN页面变化监控，或评估新品展示机会的准备缺口。"
+      "name_zh": "页面变化监控",
+      "count": 1,
+      "summary": "搭建ASIN页面变化监控，记录页面、可售与变体变化。"
     },
     {
       "id": "support",
@@ -157,9 +157,9 @@
       "name_zh": "VOC到Listing、图片与A+完整方案",
       "function": "联动评论、Listing、问答和竞品视觉资料，完成诊断、竞品对比及运营产出。",
       "inputs": "评论库与目标产品范围；完整方案还需竞品Listing、图片、A+、问答等资料及相应接口。",
-      "outputs": "18章交互HTML报告、P0/P1/P2动作、图片策略、A+计划及Listing文案。",
+      "outputs": "按资料与任务生成VOC交互HTML、证据台账、动作建议、图片/A+策略及Listing方案；不强制固定章节数。",
       "example": "把评论和竞品页面一起分析，交付VOC报告、图片表达方案与A+内容计划。",
-      "boundary": "适合需要从评论走到运营物料的完整任务；资料不齐时不能假装做过完整竞品视觉验证。",
+      "boundary": "可复用代码、规则与模板已恢复并完成离线合成测试。仍需本次资料和模型环境；在线采集、飞书及完整业务产出未验证。历史字符政策需按站点类目核实。",
       "category": "voc",
       "category_zh": "评论分析与用户洞察（VOC）",
       "preferred_path": "skills/amazon-ecommerce/review-analyzer-v3",
@@ -169,7 +169,7 @@
     {
       "id": "keyword-asset-library",
       "name_zh": "产品线关键词资产库",
-      "function": "合并产品、Listing、广告和搜索词报表及卖家精灵数据，做关键词分类、评分和产品线机会分析。",
+      "function": "合并产品、Listing、广告和搜索词报表及卖家精灵数据，做关键词分类、评分和产品线机会分析。 支持多ASIN词群分工、覆盖缺口与互补流量矩阵。",
       "inputs": "产品表、Listing表、广告推广商品报告、搜索词报告及SellerSprite MCP。",
       "outputs": "13个Sheet的关键词资产Excel，含分层、分级与四象限等分析。",
       "example": "给这条产品线建立可供SEO、广告和新品扩展共同使用的关键词资产库。",
@@ -195,37 +195,23 @@
       "dependency_review": false
     },
     {
-      "id": "ecommerce-related-traffic-optimizer",
-      "name_zh": "关联流量地图与多ASIN分工",
-      "function": "从搜索意图、替代与互补关系梳理流量路径，结合Listing、广告和同产品线ASIN分工找缺口。",
-      "inputs": "单个或多个ASIN/链接、站点、产品事实、关键词或广告数据；部分步骤依赖原项目规则文件。",
-      "outputs": "关联流量地图、关键词矩阵、页面修改建议、广告结构和分ASIN行动卡。",
-      "example": "分析这5个同类ASIN的流量重叠，给每个产品划分关键词领地并找互补流量。",
-      "boundary": "偏全链路策略与产品线分工；详细文案或否词需对应专门技能及可用资源。",
-      "category": "search",
-      "category_zh": "关键词资产与搜索表现",
-      "preferred_path": "skills/amazon-ecommerce/ecommerce-related-traffic-optimizer",
-      "original_path": "skills/amazon-ecommerce/ecommerce-related-traffic-optimizer",
-      "dependency_review": false
-    },
-    {
       "id": "amazon-listing-generator",
       "name_zh": "从关键词到完整上架内容包",
       "function": "从关键词、属性或ASIN开始，经过市场与产品簇、竞品、评论和模块分配，生成整套Listing内容。",
       "inputs": "关键词/ASIN、真实产品规格与市场资料；完整流程依赖项目资源和相关数据接口。",
       "outputs": "标题、Item Highlights、五点、图片脚本、A+、长描述和后台搜索词等内容包。",
       "example": "从这个关键词和产品规格开始，先做定位与竞品研究，再生成完整美国站上架内容。",
-      "boundary": "适合从零做全案；正式索引标记有依赖待核，原技能中的字符规则执行前需按站点与类目核实。",
+      "boundary": "可复用代码、规则与模板已恢复并完成离线合成测试。仍需本次资料和模型环境；在线采集、飞书及完整业务产出未验证。历史字符政策需按站点类目核实。",
       "category": "listing",
       "category_zh": "Listing文案与本地化",
       "preferred_path": "skills/amazon-ecommerce/amazon-listing-generator",
       "original_path": "skills/amazon-ecommerce/amazon-listing-generator",
-      "dependency_review": true
+      "dependency_review": false
     },
     {
       "id": "listing-optimizer",
       "name_zh": "已有Listing诊断与重写",
-      "function": "按提取、诊断、确认和重写四阶段优化现有页面，支持单品、父子体和批量产品。",
+      "function": "按提取、诊断、确认和重写四阶段优化现有页面，支持单品、父子体和批量产品。 也可只改标题，提供CTR/SEO两版，并将买家问题映射到真实证据和模块。",
       "inputs": "已有Listing文本/链接/ASIN，产品事实与目标关键词；竞品数据按需补充。",
       "outputs": "英文优化文案、中文逐模块诊断和HTML汇总。",
       "example": "诊断这个父体和三个子体的标题、五点与搜索词，再按确认方向输出重写版。",
@@ -234,34 +220,6 @@
       "category_zh": "Listing文案与本地化",
       "preferred_path": "skills/amazon-ecommerce/listing-optimizer",
       "original_path": "skills/amazon-ecommerce/listing-optimizer",
-      "dependency_review": false
-    },
-    {
-      "id": "amazon-listing-writer",
-      "name_zh": "围绕买家问题写Listing",
-      "function": "把买家问题转成直接答案，再分配到标题、五点、描述和搜索词等模块。",
-      "inputs": "产品真实规格、买家问题、竞品痛点、品牌语气和目标词。",
-      "outputs": "以问答语义组织的Listing文案及模块布局建议。",
-      "example": "围绕买家最关心的兼容性、规格和使用场景，为这个产品写英文Listing。",
-      "boundary": "偏文案写法与模块分工；技能中关于算法和重复词的主张是其方法框架，不当成已独立核实的平台规则。",
-      "category": "listing",
-      "category_zh": "Listing文案与本地化",
-      "preferred_path": "skills/amazon-ecommerce/amazon-listing-writer",
-      "original_path": "skills/amazon-ecommerce/amazon-listing-writer",
-      "dependency_review": false
-    },
-    {
-      "id": "amz-title-optimize",
-      "name_zh": "标题压缩与关键词重构",
-      "function": "结合卖家精灵关键词数据，选择核心词与属性，重构标题和商品亮点。",
-      "inputs": "原标题、真实规格、目标站点及SellerSprite MCP数据。",
-      "outputs": "CTR/SEO两个标题版本、Item Highlights、Search Terms建议与关键词分层。",
-      "example": "只优化这个美国站标题，保留准确规格，给点击导向和搜索导向两个版本。",
-      "boundary": "只改标题时优先选它；原技能采用75/125字符口径，需先核实本次站点与类目要求。",
-      "category": "listing",
-      "category_zh": "Listing文案与本地化",
-      "preferred_path": "skills/amazon-ecommerce/amz-title-optimize",
-      "original_path": "skills/amazon-ecommerce/amz-title-optimize",
       "dependency_review": false
     },
     {
@@ -281,7 +239,7 @@
     {
       "id": "amazon-ai-listing-auditor",
       "name_zh": "Listing通用AI购物可读性体检",
-      "function": "兼顾SEO、转化和AI问答，检查购物助手是否能准确理解、概括和比较产品。",
+      "function": "兼顾SEO、转化和AI问答，检查购物助手是否能准确理解、概括和比较产品。 包含新品页面准备检查，不预测获标资格或概率。",
       "inputs": "Amazon链接、截图或Listing文本；产品事实与图片、问答等资料按可用范围提供。",
       "outputs": "页面评分卡、问题诊断、修改建议及FAQ/Q&A内容，按任务可重写文案。",
       "example": "检查这份页面是否能让AI购物助手说清产品规格、适用对象和购买理由。",
@@ -463,7 +421,7 @@
     {
       "id": "amazon-clearance-jp-us",
       "name_zh": "日本/美国逐SKU清货与弃置测算",
-      "function": "比较提前弃置、原速清货和增投清完的未来净回收，明确仓储、超龄与广告等费用。",
+      "function": "比较提前弃置、原速清货和增投清完的未来净回收，明确仓储、超龄与广告等费用。 可统一口径比较Outlet、Coupon等可用渠道。",
       "inputs": "JP/US SKU库存、单件包装尺寸重量、采购头程、售价费用、销量与计划截止日。",
       "outputs": "逐SKU方案、总亏损、未来净回收、预算上限和截止剩货处理比较。",
       "example": "比较这批日本和美国库存提前弃置、按原速卖和增投清完，给出每个SKU的亏损与操作上限。",
@@ -475,20 +433,6 @@
       "dependency_review": false
     },
     {
-      "id": "clearance-sales-boost",
-      "name_zh": "清货渠道快速回款对比",
-      "function": "比较Outlet、Coupon加广告、正常销售、FBA清货与移除等通道的回收和损失。",
-      "inputs": "产品成本/售价/FBA费、库存与日销；Outlet资格和原项目配置按需提供。",
-      "outputs": "按产品的渠道对比表与项目HTML报告，原技能使用JPY口径。",
-      "example": "快速比较这些滞销品做Outlet、Coupon加广告还是FBA清货，哪个能多回款。",
-      "boundary": "原流程带固定费率、周期和历史店铺参数，需先更新；完整JP/US截止清货测算优先amazon-clearance-jp-us。",
-      "category": "planning",
-      "category_zh": "业绩计划与库存清货",
-      "preferred_path": "skills/amazon-ecommerce/clearance-sales-boost",
-      "original_path": "skills/amazon-ecommerce/clearance-sales-boost",
-      "dependency_review": false
-    },
-    {
       "id": "amazon-listing-monitor",
       "name_zh": "ASIN页面变化监控系统",
       "function": "搭建定时采集与基线对比流程，监控标题、价格、五点、可售、卖家、类目、变体等变化。",
@@ -497,23 +441,9 @@
       "example": "给这批ASIN搭一个每天检查标题、价格和可售变化的监控，并配置飞书提醒。",
       "boundary": "这是建设监控系统的技能，不表示监控已启用；正式入口在curated/overrides，实际提醒需明确配置与授权。",
       "category": "monitoring",
-      "category_zh": "页面监控与新品准备度",
+      "category_zh": "页面变化监控",
       "preferred_path": "curated/overrides/amazon-listing-monitor",
       "original_path": "skills/amazon-ecommerce/amazon-listing-monitor",
-      "dependency_review": false
-    },
-    {
-      "id": "notable-arrivals-checker",
-      "name_zh": "新品展示机会准备度检查",
-      "function": "从同类热门产品结构、点击吸引力、转化准备和冷启动动量，检查新品展示机会的准备程度。",
-      "inputs": "新品ASIN/页面、上线时间、同类竞品与可用销售/流量/互动证据。",
-      "outputs": "准备度评分、缺口、页面/优惠建议及7天/30天行动计划。",
-      "example": "检查这个新品的Notable Arrivals准备情况，指出证据缺口和下阶段动作。",
-      "boundary": "技能的100分模型是卖家侧诊断框架，不是官方获标门槛、概率估计或获标保证。",
-      "category": "monitoring",
-      "category_zh": "页面监控与新品准备度",
-      "preferred_path": "skills/amazon-ecommerce/notable-arrivals-checker",
-      "original_path": "skills/amazon-ecommerce/notable-arrivals-checker",
       "dependency_review": false
     },
     {
@@ -566,5 +496,15 @@
     "rufus-listing-probe",
     "rufus-research"
   ],
-  "retirement_report": "reports/rufus-skill-retirement-2026-11-13.md"
+  "retirement_report": "reports/rufus-skill-retirement-2026-11-13.md",
+  "consolidation": {
+    "report": "reports/amazon-skill-consolidation-2026-11-13.md",
+    "mapping": {
+      "clearance-sales-boost": "amazon-clearance-jp-us",
+      "amazon-listing-writer": "listing-optimizer",
+      "amz-title-optimize": "listing-optimizer",
+      "ecommerce-related-traffic-optimizer": "keyword-asset-library",
+      "notable-arrivals-checker": "amazon-ai-listing-auditor"
+    }
+  }
 }

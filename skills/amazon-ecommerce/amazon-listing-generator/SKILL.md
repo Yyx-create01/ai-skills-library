@@ -1,25 +1,13 @@
 ---
 name: amazon-listing-generator
 description: >
-  TRIGGER when the user wants to generate a complete Amazon listing package from a keyword,
-  keyword + attributes, or ASIN. Also trigger when the user talks about 一键生成Listing,
-  关键词出全案, 亚马逊全案生成, 产品锚点卡, 产品簇分析, 市场结构分析, 上架策略蓝图.
-  Phase 1: Market analysis, product cluster identification, anchor card generation.
-  Phase 2: Competitor tiering, parameter matrix, selling point ranking, differentiation
-  strategy, buyer decision path, keyword layering, Listing information allocator with
-  Title↔Item Highlights validation (≤75/≤125 new rules), Stage 3 Generation Contract.
-  Phase 2.5: Review Deep — full Review text analysis with time-decay weighting,
-  buyer language extraction (raw/safe dual-layer), 6-field signal quality scoring,
-  pending pool state flow (pending→buyer_validated/still_pending/risk_detected),
-  Review Delta Contract with JSON Patch operations (replace/append/remove) driving
-  Stage 3 local re-generation with delta-aware validation.
-  Phase 3: Seven-module generation engine — Title, Item Highlights, Bullet Points,
-  Image Scripts, A+ Content, Product Description (HTML+Plain Text), Backend Search Terms.
-  Reads Contract + routing_table, fills slots, runs 10-item cross-module validation,
-  compresses over-char content, re-validates, outputs complete listing package.
-  Phase 4: Image/A+ deep analysis, visual optimization, opportunity gap filling.
-  Rule baseline date: July 27, 2026.
+  为亚马逊从关键词、商品属性或ASIN组织完整Listing方案：市场与竞品分析、产品锚点、买家决策路径、关键词分层、评论证据增强、生成契约、文案及图片/A+脚本。适用于从零规划上架全案；只改标题或已有页面时选listing-optimizer。模型负责研究与内容生成，随包工具负责评论清洗、契约构建、增量处理和结构校验。
 ---
+
+## 本包运行方式与规则优先级
+
+先读 [恢复后的运行说明](references/runtime.md)，从本技能目录运行离线模块。评论打标和业务策略仍需AI及真实证据；工具不自动完成研究，也不保证销量。字符、费用或政策以本次站点/类目已核实要求优先，正文和rules中的历史75/125等值不是全站现行规则。
+
 
 # Amazon Listing Generator
 
@@ -165,7 +153,7 @@ visible_specs: {
   image_type: "dimension_diagram",
   extracted_params: {
     "Length": "72 inches",
-    "Width": "24 inches", 
+    "Width": "24 inches",
     "Thickness": "8mm (0.31 inch)"
   },
   confidence: "high",              // high | medium | low
@@ -434,11 +422,21 @@ AI 提取差异轴时必须遵守：
 ```
 产品簇表格（含簇 ID / 建议动作）
     ↓
-用户：回复"锁定 A" / "锁定 B" / "C，但厚度是 10mm"
+Step 1: 用户锁定簇
+  用户：回复"锁定 A" / "锁定 B" / "C，但厚度是 10mm"
     ↓
-系统生成 → 基础锚点卡
+Step 2: 变体确认（锚定后立即触发，不可跳过）
+  系统：主动提问 ——
+  Q: 这个产品是单变体还是多变体？
+     A. 单变体 — 只有一个 SKU，没有父子变体关系
+     B. 多变体 — 有多个子体，按 [数量/颜色/尺寸] 区分
+     如选 B，追问：变体轴是什么？有哪些子体值？
+     示例回答："数量，120pcs / 220pcs / 420pcs / 650pcs"
+     如用户不确定，从抓取数据中查找同品牌同品类 ASIN 推断，再请用户确认
     ↓
-用户确认或再修正
+Step 3: 系统生成基础锚点卡（含变体信息）
+    ↓
+Step 4: 用户确认或再修正
     ↓
 竞品筛选规则生成 → 候选竞品池分级
 ```
@@ -449,6 +447,22 @@ AI 提取差异轴时必须遵守：
 - 用户可追加修正（"C，但厚度是10mm"）
 - 如果用户选的簇与硬参数矛盾，系统必须回显冲突，不得自动覆盖用户选择
 - 用户不确认时，允许暂停、换词、换模式
+- **变体确认是必问项**——单变体/多变体直接影响后续所有阶段的输出格式，不得跳过或猜测
+- 如果用户一开始就提供了变体信息（如"我们有三个规格"），跳过追问，直接进入 Step 3
+
+### 变体信息写入锚点卡
+
+确认后写入锚点卡 ① 产品身份的 `variation_structure` 字段：
+
+```
+单变体：{ "mode": "single" }
+多变体：{
+  "mode": "multi",
+  "axis": "quantity",
+  "values": ["120", "220", "420", "650"],
+  "shared_attributes": ["AWG 22-10", "Nylon Insulated", "Tinned Copper", "Male & Female"]
+}
+```
 
 ---
 
@@ -578,6 +592,75 @@ AI 提取差异轴时必须遵守：
 5. 排除场景必须作为锚点卡核心字段
 6. "vs 竞品差异声明"不得在锚定阶段生成正式结论，只能生成差异化假设
 7. 正式差异声明必须等核心竞品和 Review 分析完成后生成
+
+---
+
+## 十一-A、变体模式识别与处理
+
+阶段1 锚定时必须判断产品是**单变体**还是**多变体**，这决定了后续所有阶段的生成策略。
+
+### 变体识别
+
+| 条件 | 判定 |
+|------|------|
+| 用户只提供一个 SKU，无变体计划 | **单变体模式** |
+| 用户提供多个子 ASIN 或描述变体关系（如"我们有 120/220/420 件三个规格"） | **多变体模式** |
+| 抓取数据中发现同一品牌下有多个同品类 ASIN（仅数量/颜色/尺寸差异） | 提示用户确认是否为多变体 |
+
+### 两种模式的区别
+
+| | 单变体 | 多变体 |
+|------|------|------|
+| **Title** | 写死具体规格，一条到底 | 生成**母模板**，`{qty}` 等变量由各子体替换 |
+| **Highlights** | 写死 | 通用模板——认证/材质/AWG 共享，件数标注为"可选多种规格" |
+| **Bullets** | 固定五条 | 模板化——bullet_4 写"可选 120/220/420/650 件"，其余四条通用 |
+| **Image Scripts** | 7 张对应一个 SKU | 主图每个子体不同（展示对应数量/颜色）；副图 2-7 **通用**（特写/场景/安装一样） |
+| **A+ Content** | 一版 | **一版全子体共用**，不做任何变体特定内容 |
+| **Description** | 写死 | 通用模板，仅规格相关句改为"提供多种规格" |
+| **Search Terms** | 不变，同品类通用 | 不变，同品类通用 |
+
+### 多变体母模板规则
+
+阶段3 生成时，产出的是**母模板**（以中间规格为例，如 220pcs），附带一份**子体替换清单**：
+
+```
+子体替换清单：
+  120pcs → Title: ... 120 Pcs ... | Bullet 4: 120 piece kit | Image 1: 拍120pcs版本
+  220pcs → Title: ... 220 Pcs ... | Bullet 4: 220 piece kit | Image 1: 拍220pcs版本
+  420pcs → Title: ... 420 Pcs ... | Bullet 4: 420 piece kit | Image 1: 拍420pcs版本
+  650pcs → Title: ... 650 Pcs ... | Bullet 4: 650 piece kit | Image 1: 拍650pcs版本
+```
+
+### 变体信息在 Contract 中的标记
+
+阶段2 生成合约时，每个 info_unit 标注 `variant_scope`：
+
+| scope | 含义 | 示例 |
+|------|------|------|
+| `shared` | 所有子体通用 | 品牌名、材质、认证、AWG 范围、场景、使用边界 |
+| `variant_specific` | 每个子体不同 | 件数、颜色、尺寸（仅当尺寸是变体轴时） |
+| `variant_label` | 仅用于子体替换清单，不进母模板正文 | 各变体的具体数值 |
+
+阶段3 生成时，母模板只使用 `shared` 和 `variant_label`（作为"可选"表述），不写入任何具体 `variant_specific` 数值。
+
+### 多变体 Review 卖点分配原则
+
+Phase 2.5 提取的 Review 信号按以下规则分配给各子体：
+
+```
+通用好评（跟买多少/什么规格无关）
+  → 全部子体共享
+  例："铜材质好"、"压接牢固"、"色码标识清晰"
+  → 写入母模板的共享 Bullet（Bullet 1-3,5）
+
+规格相关卖点（Review 明确提到某子体的属性）
+  → 只分配给对应子体
+  例："200 Pcs 的收纳盒很方便" → 只分配给 200 Pcs 子体
+  → 写入该子体的 bullet_overrides
+
+没有明确子体指向的卖点
+  → 全部子体共享，不强行分配
+```
 
 ---
 
@@ -1009,7 +1092,7 @@ Fit      ├───────────┼──────────�
 
 ```
 Title (75字符)      → 最高意图词 2-3 个 → "是什么、给谁用"
-Item Highlights     → 属性长尾词，短词短语 → "有什么"
+Item Highlights     → 标题之外的可搜索特性/优势短语 → "还有什么值得比较"
 Bullet Points       → 场景词、细节参数 → "为什么选它"
 Backend Search Terms → 同义词、变体、长尾词 → 250 字节补漏
 ```
@@ -1020,6 +1103,16 @@ Backend Search Terms → 同义词、变体、长尾词 → 250 字节补漏
 
 竞品品牌词 / 无关品类词 / 促销词 / 主观最高级 / rules.md 禁用词 / 前端已覆盖词 / 反定位场景词
 
+### 竞品关键词交叉对比
+
+从 P0 竞品标题和五点中提取高频关键词后，做三类交叉对比：
+
+| 类型 | 含义 | 处理 |
+|------|------|------|
+| ⚠️ **竞品在用、你未列出** | 竞品标题/五点中高频出现但你的合约未覆盖的词 | 确认是否补充到 Highlights 或 Search Terms |
+| ✅ **你有、竞品未覆盖** | 你的差异化入口词，竞品没有用 | 重点保留在 Title 或 Bullet 1，是天然差异化位 |
+| 🔄 **所有竞品都在堆的通用词** | `durable`/`heavy duty`/`high quality` 等 | 不照搬，用差异化角度重新表达。如果不加差异化重写就等于没写。 |
+
 ---
 
 ## 七、Listing 信息分配器
@@ -1029,38 +1122,40 @@ Backend Search Terms → 同义词、变体、长尾词 → 250 字节补漏
 | 标签 | 默认归属 | | 标签 | 默认归属 |
 |------|---------|---|------|---------|
 | `brand` | Title 必留 | | `compatibility` | Highlights/Bullet |
-| `category` | Title 必留 | | `scenario` | Highlights/Bullet |
+| `category` | Title 必留 | | `scenario` | Bullet/A+ |
 | `compound_category` | Title 可留 | | `audience` | Bullet/A+ |
 | `core_differentiator` | Title 优先 | | `package_contents` | Highlights/Image/Bullet |
 | `critical_spec` | Title 优先 | | `benefit_claim` | Bullet/Image |
-| `variant_spec` | Title/Highlights | | `search_synonym` | Backend/Bullet |
+| `variant_spec` | Title优先；未进入Title且影响选择时可进Highlights | | `search_synonym` | Backend/Bullet |
 | `material` | Highlights | | `risk_claim` | 待验证/不写 |
 | `certification` | Highlights/Bullet | | `promo_or_subjective` | 删除 |
 | `performance_metric` | Title/Highlights | | | |
+
+Highlights 额外使用两层标签：事实类型为 `feature` / `benefit_led_feature` / `comparison_relevant_detail`；决策作用为 `selection_relevant` / `comparison_relevant` / `differentiating`。规格、数量、场景只是候选信息，不会自动获得 Highlights 准入资格。
 
 规则：`type_tags` 可多个，`title_role` 只能一个。
 
 ### Title 结构
 
 ```
-Required: Brand + Category/Compound Category + Critical Spec
-Optional: Core Differentiator or Variant Spec
-优先级：Brand → Category → Critical Spec → Variant Spec → Core Differentiator
+Required: Brand + Category/Compound Category
+Selection fields: Critical Spec / Variant Spec / Core Differentiator，按品类与证据动态选择
+优先级：先保证 Brand → Category/Compound Category；其余空间按买家选型重要性、证据强度、短字符清晰度与点击价值动态排序
 ```
 
 广告位适配：前 50 字符含 Brand + Category/Differentiator。
 
 ### Title ↔ Item Highlights 校验器（十步）
 
-Step 1-3：拆解 → 打标签 → 非核心移出 / Step 4：补缺 / Step 5：≤75 校验，超了先迁移后压缩 / Step 6：移出的高价值信息写入亮点 / Step 7：亮点去重（品牌名/品类词/重复卖点）/ Step 8：≤125 校验，超了按优先级倒序删 / Step 9：输出最终版 / Step 10：终验
+Step 1-3：拆解 → 打标签 → 非核心移入候选池 / Step 4：补缺 / Step 5：≤75 校验 / Step 6：候选信息重新通过类型、证据、决策价值、去重和短语格式校验 / Step 7：禁止重复 Title 的品牌、品类、数量、单位、范围、性别和核心规格 / Step 8：≤125 与单位语义校验 / Step 9：输出最终版 / Step 10：终验
 
-三原则：不硬删（先迁移）、不硬塞（additional details 走亮点）、不重复。
+三原则：先候选再准入、不为了填满125字符硬塞、不做无增量重复。
 
 ### Item Highlights 写入
 
-亮点 = Title 的高价值补充，不是重复也不是垃圾桶。
+亮点 = Title 之外的可搜索特性、优势驱动特性和比较辅助短语，不是第0条Bullet，也不是标题溢出垃圾桶。Title 已表达的信息单元不得展开后重复。排序以买家决策价值为主序，竞品差异只加权：首要购买触发/阻碍 → 强化该决策的客观差异 → 选型与安装防错 → 具体任务场景 → 不重复Title的自然流量词。竞品也提到的品类关键卖点仍可进入，但不得冒充独有差异。
 
-优先写入：未在 Title 表达的关键规格/兼容性 → 材质/结构 → 已验证认证 → 量化性能 → 主场景 → 包装 → 人群。实际顺序由买家决策路径 + 竞品对比 + 标题覆盖度 + 字符容量 + 合规风险动态决定。
+优先写入：未在 Title 表达且影响选择/比较的关键规格或兼容性 → 优势驱动结构特性 → 材质/认证 → 量化性能 → 短场景 → 包装。实际顺序由买家决策路径 + 竞品对比 + 标题覆盖度 + 证据 + 合规风险动态决定；人群长描述不进入 Highlights。
 
 ### Bullet Points 格式
 
@@ -1076,7 +1171,7 @@ Decision Label: Extra Cushioning / Fit & Compatibility / What's Included / Use C
 
 ## 八、新规则合规审查
 
-详见 [Listing文案优化/rules.md](../../Listing文案优化/rules.md)，基准日期 **2026年7月27日**。
+详见 [本包文案规则](references/listing-rules.md)，基准日期 **2026年7月27日**。
 
 **核心变更**：Title ≤75 / Item Highlights ≤125 / 五点不再堆关键词 / Search Terms 250字节
 
@@ -1113,7 +1208,12 @@ marketplace / language / category_type / unit_system / variation_scope
 
 ### 3. Information Unit Routing
 
-`info_unit_id / label / source / evidence_score / allowed_modules / required_module / forbidden_modules / priority / fallback / compression_rank`
+`info_unit_id / label / source / evidence_score / allowed_modules / required_module / forbidden_modules / priority / fallback / compression_rank / variant_scope`
+
+其中 `variant_scope` 取值：
+- `shared` — 所有子体通用（品牌、材质、认证、AWG 范围、场景、使用边界）
+- `variant_specific` — 每个子体不同（件数、颜色、尺寸）
+- `variant_label` — 仅用于子体替换清单，不进母模板正文
 
 ### 4. 校验规则
 
@@ -1125,7 +1225,22 @@ marketplace / language / category_type / unit_system / variation_scope
 
 ### 6. 待验证清单
 
-参数名 / 买家在乎度 / 证据缺口 / 验证建议 / 受影响模块
+**强制格式** — 每一项 must include:
+
+| 字段 | 说明 |
+|------|------|
+| `item` | 参数名/声明内容 |
+| `buyer_care_level` | high / medium / low — 买家有多在乎 |
+| `evidence_gap` | **必填** — 为什么证据不足？缺什么？（≥ 20 字） |
+| `verification_method` | 建议的验证方式（测试/证书/竞品对比/买家调研） |
+| `affected_modules` | 如果验证通过，会影响哪些模块 |
+| `why_not_confirmed` | **必填** — 为什么没进 confirmed_pool？（数据不足/矛盾/AI推测/来源可靠性低） |
+
+**报告规则**：
+- pending_pool 每一项都必须在报告中展开说明，不可只报总数
+- 如果 pending 数量 ≤ 3，逐条列出完整信息
+- 如果 pending 数量 ≥ 4，列表格 + 每条至少一行解释
+- 报告末尾总结 confirmed/pending/forbidden 占比，判断数据充分性
 
 ### 7. 阶段3 铁律
 
@@ -1201,6 +1316,18 @@ marketplace / language / category_type / unit_system / variation_scope
 | 5 | forbidden_pool 不出现于任何模块（含 Search Terms） |
 | 6 | 反定位词不出现于全部七个模块 |
 
+### 写作五条铁律
+
+以下五条是阶段3 生成每个模块时的底层判断标准，贯穿 Title / Highlights / Bullets / Description 全部写作动作。
+
+| 铁律 | 内容 | 说明 |
+|:--:|------|------|
+| 一 | **买家视角** | 信息按买家决策顺序排列，不是按参数重要度。买家先想知道"能用在什么线上"（兼容性），再想知道"质量靠不靠谱"（材质），最后才关心"包装里有什么"。顺序错了，买家在第一屏没找到他要的答案，就滑走了。 |
+| 二 | **念出声自然通顺** | 每句话读出来像人说的话。杜绝强行断词、生硬堆砌。念一遍，如果有任何一个地方需要"解释"才懂，就重写。 |
+| 三 | **按判断路径分配信息** | 标题做识别（这是什么），亮点做筛选（有什么），五点做说服（为什么选它）。同一个词不在不同模块中以相同形式出现两次。 |
+| 四 | **给证据不给结论** | 不用形容词下结论（"优质"、"耐用"），用具体事实让买家自己得出"这个好"的判断。`Tinned copper contacts` 是证据，`high quality` 是结论。证据可追溯，结论不可信。 |
+| 五 | **规格绑定对象** | 每个数字紧跟它所描述的对象，不让买家猜"这个数字说的是什么"。`Fits wire sizes from AWG 22 to 10` 比 `AWG 22-10` 清晰。数字前置 + 绑定对象 + 补充好处 = 完整表达。 |
+
 ---
 
 ## Step 1：读取并理解 Contract
@@ -1258,35 +1385,67 @@ marketplace / language / category_type / unit_system / variation_scope
 ### 写作规则
 
 ```
-#1 这是一句人话，不是关键词堆砌。
+#1 关键词自然融入通顺语句，不是放弃 SEO，是杜绝强行断词和生硬堆砌。
 
-   ✅ "haisstronica 220PCS Heat Shrink Wire Connector Kit, AWG 22-10"
-   ❌ "haisstronica Nylon Spade Connectors Kit, AWG 22-10 compatibility, Nylon Insulated"
+   关键词必须自然融入一个完整的、读得通的句子中。不用逗号串连关键词列表。
+   每个词都是句子结构的一部分，不是外加的"标签"。
 
-   前者读起来像产品名称，AI 能理解这是什么。后者读起来像搜索引擎饲料。
+   ✅ "ExampleBrand 220PCS Heat Shrink Wire Connector Kit, AWG 22-10"
+      读起来像产品名称，同时包含了品类词 "Heat Shrink Wire Connector Kit" 和规格 "AWG 22-10"
+   ❌ "ExampleBrand Nylon Spade Connectors Kit, AWG 22-10 compatibility, Nylon Insulated"
+      逗号后面全是强行断词拼接，自然语言中没人这样说话
 
 #2 不重复。
    Brand 只说一次。Category 只说一次。
    Differentiator 和 Critical Spec 如果是同一个东西（如 "8mm" 既是规格也是差异），
    只出现一次——不要用不同说法写两遍。
 
-#3 用自然连接词（with / for / in），不用逗号堆砌关键词。
+#3 自然连接词 + 数字前置 + 杜绝通用营销形容词。
 
-   ❌ "Yoga Mat, Non Slip, 8mm, 72 inch, Natural Rubber"
-   ✅ "Natural Rubber Yoga Mat, 8mm Extra Thick, Non-Slip Exercise Mat"
+   规格数字 > 承重/尺寸/容量 > 数量 > 材质厚度，全部优先前移。
+   数字是客观量化证据，瞬间建立产品确定性。
 
-#4 前 50 字符必须包含 Brand + Category（或 Differentiator），
-   确保移动端搜索截断后仍能识别产品身份。
+   两层筛选：
+   第一层直接剔除：high quality / durable / premium / reliable / heavy duty / multipurpose / great 等全网通用万能词，果断删除。
+   第二层选择性精简：同品类竞品统一标配卖点（如五金全部标 rust resistant）不在标题中重复，挪到五点做深化。标题留给竞品没突出的独有优势（加厚螺纹、配套垫圈、收纳盒包装等）。
 
-#5 写不下时（>75 字符）：
-   保留 Brand → Category → Critical Spec。
-   Differentiator 迁移到 Item Highlights。
+   基础必要属性不在此列：材质、尺寸、适用场景是刚需信息，不是废话。
+   保留无法用数字替代的关键属性（waterproof、rust-proof、BPA-free），紧跟数字后做补充。
+
+   用自然连接词（with / for / in），不用逗号堆砌。
+   ❌ "High Strength Premium Stainless Screws"
+   ✅ "1/4 inch x 20mm 500PCS Stainless Steel Screws"
+   ⚠️ 数字必须和实物匹配——虚假数字触发合规审核。
+
+#4 移动端优先：70% 流量来自手机。
+   标题前 60 字符必须完整讲清"这是什么产品"——短句、少从句、符合人快速扫视习惯。
+   买家在手机搜索结果页扫一眼 2-3 秒，必须在这一瞬间完成识别。
+   自然搜索结果完整展示 75 字符，广告位只展示前 ~50 字符——品牌 + 品类必须在前 50 字符内出现。
+
+#5 区分工厂语言和买家语言。
+
+   工厂 B 端术语 ≠ 终端 C 端买家场景话术。
+   不要直接复制供应商的英文参数——把它转译成买家能读懂的、带场景的自然语言。
+
+   ❌ "304 SUS fastener M6*30 thread bolt"
+      → 供应商说明书语言，买家看起来像零件编号。
+   ✅ "M6 x 30mm 304 Stainless Steel Bolts for Furniture Assembly"
+      → 保留规格数字 + 材质 + 使用场景（furniture assembly），买家一眼判断是否适配。
+
+   不只是翻译参数——结合使用场景补充，让买家瞬间知道"这就是我要的"。
+   差异化红利：大部分同行直接复制供应商英文参数，你转生活化语言，点击率天然拉开差距。
+   场景词（deck / cabinet / electronics / automotive）能同时提升搜索匹配和买家理解度。
+
+#6 写不下时（>75 字符）：
+   固定保留 Brand → Category/Compound Category。
+   Critical Spec、Variant Spec、Differentiator 按选型重要性、证据、短字符清晰度和点击价值动态取舍。
+   被移出的信息只回候选池；不得自动迁移到 Item Highlights。
    不硬塞、不缩写到不可读。
 ```
 
 ### 压缩顺序（仅超字符时触发）
 
-Brand → Category → Critical Spec 不可删。优先缩短 Variant Spec（如 "22-10 AWG" 可缩写为 "22-10"）。其次迁移 Differentiator 到 Highlights。最后删除其他次要信息。
+Brand → Category/Compound Category 不可删。其余字段按选型重要性、证据强度、短字符清晰度和点击价值排序；优先缩短最低价值的可选字段。所有移出信息只回候选池，必须重新通过目标模块门禁。
 
 ---
 
@@ -1294,12 +1453,45 @@ Brand → Category → Critical Spec 不可删。优先缩短 Variant Spec（如
 
 **输入：** `item_highlights_contract` + routing_table 中 `allowed_modules` 含 `item_highlights` 的 info_unit。
 
-**硬限制：≤125 字符。**
-**格式：短词短语，逗号分隔。不是完整句子。**
+**硬限制：≤125 字符。格式：短词短语，逗号分隔。不是完整句子。**
 
-### 内容来源
+### 定位
 
-排除 Title 中已经出现的品牌名和完整品类词。从 routing_table 中取 `allowed_modules` 含 `item_highlights` 的 info_unit，按 priority 从高到低排列。
+商品亮点回答一个问题：**「这个产品有什么？」**
+
+```
+标题 = 这个产品叫什么 → 亮点 = 这个产品有什么 → 五点 = 为什么选这个产品
+```
+
+### 允许进入的类型
+
+**只允许短原子信息，不允许长句、价格、人群画像、完整 buyer persona、主观 benefit claim。**
+
+| 类型 | 说明 | 示例 |
+|------|------|------|
+| `critical_spec` | 关键规格参数 | `AWG 22-10`, `24 oz` |
+| `variant_spec` | 变体规格（尺寸/颜色/数量） | `120 Pieces`, `3 Colors` |
+| `material` | 材质成分 | `99.9% Pure Copper`, `304 Stainless Steel` |
+| `certification` | 认证信息 | `UL Listed`, `FDA Approved`, `BPA-Free` |
+| `compatibility` | 适配性/兼容性 | `Fits 1/2 inch Pipe`, `Mac and Windows Compatible` |
+| `package_contents` | 包装内容概述 | `Includes Crimping Tool`, `Mounting Screws Included` |
+| `performance_metric` | 性能参数 | `Keeps Cold 12hrs`, `Up to 500 Wash Cycles` |
+| `usage_boundary` | 使用边界/限制 | `Indoor Use Only`, `Not Microwave Safe` |
+| `short_scenario` | 简短场景标签（2-5词） | `DIY Installation`, `Professional Grade` |
+
+### 禁止进入的类型
+
+| 类型 | 说明 | 示例（❌） |
+|------|------|-----------|
+| `brand` | 品牌名 | `ExampleBrand` |
+| `price / unit_price` | 价格或单价 | `$0.062/pc`, `Only $19.99` |
+| `audience_persona` | 完整人群画像/长句 | `DIY electrical repair enthusiasts and professional contractors` |
+| `long_scenario` | 长场景描述 | `Perfect for all your home and garage electrical projects` |
+| `raw_buyer_language` | 买家口语化表达 | `I love how easy this is to install` |
+| `full_sentence` | 完整句子 | `This wire connector kit includes everything you need` |
+| `unverified_benefit` | 未验证的好处声明 | `Saves you 50% on installation time` |
+| `promo / subjective` | 促销用语/主观评价 | `Best Value`, `Amazing Quality`, `Top Rated` |
+| `competitor_comparison` | 竞品比较 | `Better than brand X` |
 
 ### 写入优先级
 
@@ -1308,17 +1500,20 @@ Brand → Category → Critical Spec 不可删。优先缩短 Variant Spec（如
 3. 材质/工艺（Tinned Copper / 304 Stainless Steel / Nylon Insulated）
 4. 适配性（Compatible with / Fits）
 5. 包装内容（220 Pieces / Includes Crimping Tool）
-6. 场景词/搜索词价值高的短语
+6. 简短场景标签（2-5 词）
 
 ### 写作规则
 
 ```
-#1 每条是关键词价值高的短词短语，不是句子。
+#1 只写短原子信息，每个属性短语控制在 2-5 个词，逗号分隔。
    ✅ "UL Listed, Tinned Copper Contacts, 22-10 AWG, Color-Coded Tubing, 220 Pieces"
    ❌ "This kit includes 220 pieces of high quality connectors that are UL Listed."
 
-#2 ≤125 字符。超了按买家决策优先级倒序删除：
-   先删受益类（benefit_claim）→ 再删场景（scenario）→ 保留认证和关键规格。
+#2 标题已出现的品类词/核心词/品牌词，亮点不再重复。
+   标题写了 "Nylon Spade Connectors Kit"，亮点不写 "Nylon Spade Connectors"。
+
+#3 ≤125 字符。超了按买家决策优先级倒序删除：
+   先删受益类 → 再删场景 → 保留认证和关键规格。
 ```
 
 ---
@@ -1358,35 +1553,61 @@ Bullet 5 → 使用边界/避坑提醒                        — "什么情况�
    → 明确回答了"这个接头能用在我的线上吗"。
 ```
 
-**#2 数字胜于形容词。**
+**#2 数字胜于形容词，弱化空洞夸赞。**
 
 ```
-❌ "strong and durable connection"
-   → 每个竞品都这么说，AI 无法区分你和竞品。
+形容词（durable、high quality、premium、strong、reliable）是主观虚标——
+所有竞品都在用，买家看了无感，无法建立信任。
 
-❌ "easy to install"
-   → 毫无信息量。
+数字是客观、可量化的证据，瞬间建立产品确定性。
+优先级：规格数字 > 承重/尺寸/容量 > 数量 > 材质厚度，全部前置。
+
+❌ "strong and durable connection"
+   → 空洞，和竞品无差异。AI 无法对比。
+
+❌ "Our connectors are premium quality with excellent performance"
+   → 没有一个数字，买家读完后什么也没得到。
 
 ✅ "Crimps securely onto wire and holds under 15+ lbs of pull force"
-   → 量化了"有多牢固"。
+   → 量化了"到底有多牢固"，买家可以想象。
 
-✅ "Color-coded tubing in 3 sizes for instant AWG identification — no guessing"
-   → 量化了"为什么好装"。
+✅ "Color-coded tubing in 3 sizes identifies AWG 22-18, 16-14, and 12-10 instantly"
+   → 量化了"为什么好装"和"用在哪里"。
+
+形容词不完全删掉——保留无法用数字替代的关键属性（waterproof、rust-proof、flame-retardant），
+紧跟数字后做补充，而非替代数字。
+⚠️ 数字必须和实物匹配——虚假数字触发合规审核，且买家收到货后会留差评。
 ```
 
-**#3 不说竞品也在说的废话。**
+**#3 不说竞品也在说的废话——两层筛选，写出真正差异。**
 
-如果所有 P0 竞品都在堆 "durable"、"high quality"、"heavy duty"、"easy to use"——这些词对你没有差异化价值。你必须写出**为什么**：
-- 材质差异？（"Tinned copper" vs 竞品的 bare brass）
-- 工艺优势？（"Flared barrel design" vs 竞品的 straight barrel）
-- 认证背书？（"UL Listed" vs 竞品无认证）
-- 测试数据？（"Withstands 15+ lbs pull force" vs 竞品无数据）
+平台同质化严重，千篇一律的通用话术让产品在搜索结果中完全无记忆点。
+
+**第一层：全网通用万能词直接剔除。**
+high quality / durable / multipurpose / easy to use / great gift / excellent workmanship / premium / reliable / heavy duty ——这些词在任何一个品类都是通货膨胀的无效货币，果断删除。
+
+**第二层：同品类竞品统一标配卖点，选择性精简。**
+比如五金类目全都标 "rust resistant"——你的标题不必重复，挪到五点做深化（"304 stainless steel resists rust in outdoor deck and marine environments"）。标题留给竞品没突出的独有优势：加厚螺纹、配套垫圈、收纳盒包装等。
+
+**边界：基础必要属性不是废话。**
+材质、尺寸、适用场景是刚需信息，只是杜绝无佐证的营销空话。不是让人完全不写材质和尺寸——是把同质化的营销形容词替换为具体的结构、数据、使用场景。
+
+**你必须写出「为什么」——**
+材质差异？（"Tinned copper" vs 竞品的 bare brass）
+工艺优势？（"Flared barrel design" vs 竞品的 straight barrel）
+认证背书？（"UL Listed" vs 竞品无认证）
+测试数据？（"Withstands 15+ lbs pull force" vs 竞品无数据）
 否则这条 bullet 等于没写。
 
-**#4 不搬运 info_unit 原文。转译成买家语言。**
+**#4 区分工厂语言和买家语言，不搬运 info_unit 原文。**
 
-routing_table 里的 info_unit 是信息块：
 ```
+工厂 B 端术语 ≠ 终端 C 端买家场景话术。
+routing_table 里的 info_unit 是信息块——你的任务是把它们转译成买家能读懂的、带场景的自然语言。
+不只是翻译参数，补充使用场景让买家瞬间知道"这就是我要的"。
+
+差异化红利：大部分同行直接复制供应商英文参数，你转生活化语言，点击率天然拉开差距。
+
 "22-10 AWG"          → "Supports a full range of wire sizes from 22 to 10 gauge,
                         eliminating the need for multiple connector kits"
 "Tinned Copper"      → "Tinned copper contacts resist corrosion and maintain conductivity
@@ -1395,9 +1616,12 @@ routing_table 里的 info_unit 是信息块：
                         and provides strain relief at the connection point"
 "UL Listed"          → "Independently tested and UL Listed for safety — meets
                         rigorous electrical standards"
-```
+"304 Stainless Steel"→ "304 stainless steel hardware stands up to outdoor deck and
+                        cabinet installations without rusting"
 
-你是写 listing 的人，不是搬运工。买家看不懂 AWG、看不懂 Tinned Copper——你要帮他们翻译。
+你是写 listing 的人，不是搬运工。买家看不懂 AWG、看不懂 Tinned Copper——
+你要帮他们翻译成生活化语言。
+```
 
 **#5 每条独立可读。**
 
@@ -1407,8 +1631,52 @@ routing_table 里的 info_unit 是信息块：
 ❌ 需要在其他 bullet 里找上下文才能理解的写法。
 ✅ 一条 bullet 自成一体。
 
-**#6 结尾无标点符号（Amazon 规范）。**
-Decision Label 简短有力，不重复 Title/Highlights 原词。
+**#6 结尾无标点符号。一条 bullet 内有多个陈述时用分号（`;`）分隔。数字与单位之间空格（`60 ml` 非 `60ml`）。使用阿拉伯数字（`3 Pack` 非 `Three Pack`）。**
+
+**#7 Decision Label 简短有力，不重复 Title/Highlights 原词。卖点标签（冒号前的部分）最好是搜索高频词。**
+
+**#8 Bullet 2 避免空洞耐用词。** 不要默认写 `Durable Construction`、`Built to Last`、`Long-Lasting`。用具体的材质/结构/工艺细节代替——让买家自己得出"耐用"的结论，而非喊口号。✅ `Tinned Copper Contacts, Nylon Insulated Housing` ❌ `Durable Construction`
+
+**#9 Bullet 5 不写售后保障。** 亚马逊禁止保证、退款、满意承诺类表达。Bullet 5 改为写包装内容（`What's Included`）、使用边界（`Before You Buy`）或购买前确认事项。✅ `Check your wire gauge before crimping` ❌ `Satisfaction guaranteed or your money back`
+
+---
+
+### 跨模块关键词分工（写入前必须对照）
+
+**核心理念：标题只答「是什么」，亮点只答「有什么」，五点只答「为什么」。** 三个模块各司其职，同一个词不在不同模块中以相同形式出现两次。
+
+```
+第一层：标题 (75字符)
+  → 最高意图词 2-3 个
+  → 回答："这是什么产品？给谁用？"
+  → Required: brand + category/compound_category + critical_spec
+  → Optional: variant_spec 或 core_differentiator
+  → 场景词、材质词、认证词默认不进标题（例外：材质词如果是 compound_category 或认证词是强购买门槛且证据充分，可进入）
+
+第二层：商品亮点 (125字符)
+  → 属性长尾词，短词短语形式
+  → 回答："材质是什么？性能怎样？兼容什么？有什么认证？"
+  → 标题已出现的品类词/核心词/品牌词，亮点不再重复
+
+第三层：五点 (5×255字符)
+  → 场景词、售后词、细节参数
+  → 回答："为什么选它？在什么场景下用？"
+  → 亮点出现过的特征，五点可以进一步展开说「为什么能做到」，但不用原词照搬
+  → 亮点说「有没有」，五点说「为什么能做到」
+
+第四层：后台 Search Terms (250字节)
+  → 同义词、拼写变体、前端三栏都放不下的长尾词
+  → 前端出现的词不重复填
+```
+
+**跨模块重复规则：**
+
+| 规则 | 说明 | 示例 |
+|------|------|------|
+| 标题 ↔ 亮点：禁止同词 | 标题已占的品类词/核心词，亮点不重复 | 标题有 "Water Bottle"，亮点不写 "Water Bottle" |
+| 亮点 ↔ 五点：禁止原词照搬 | 亮点写了 "Leak-Proof Lid"，五点写 "Secure Seal Cap: tested at..."——允许概念重申，不允许原词照搬 |
+| 亮点内部：每条信息只出现一次 | 125字符本身极短，不应出现任何重复短语 |
+| 变体词统一 | 单复数/英美拼写/词根变体，只在权重最高的模块埋一次，亚马逊会自动覆盖 |
 
 ---
 
@@ -1458,6 +1726,36 @@ Decision Label 简短有力，不重复 Title/Highlights 原词。
 
 ---
 
+## Step 8.5：五条铁律自查（生成后必须逐条过，不可跳过）
+
+全部七个模块生成完毕后，在进入字符校验之前，必须逐条对照五条铁律自查。发现违规，立即修正后再进入 Step 9。
+
+```
+铁律一 · 买家视角：信息是否按买家决策顺序排列？
+  → 买家最先想知道"能用在什么线上"（兼容性），不是"包装里有什么"。
+  → 检查：Bullet 1 是否为买家第一决策因子？Bullet 5 是否为使用边界/避坑？
+
+铁律二 · 念出声自然通顺：每句话读出来像人话吗？
+  → 念一遍。有任何地方需要"解释"才懂，就重写。
+  → 检查：是否有强行断词？是否有关键词堆砌？
+
+铁律三 · 按判断路径分配信息：同一个词是否在不同模块中以相同形式出现？
+  → 标题出现的品类词/核心词/规格，亮点和五点不能原词照搬。
+  → 检查：逐模块扫描，Title 有的词 → Highlights 必须没有 → Bullets 只能概念展开不能原词。
+     例：Title 写了"22-10 AWG" → Highlights 不能有"22-10 AWG" → Bullet 1 只能写"Supports wire sizes from 22 to 10 AWG"
+
+铁律四 · 给证据不给结论：有无主观承诺词？
+  → 检查：是否有 durable / high quality / premium / reliable / built to last 等空洞结论词？
+      Decision Label 是否也犯了同样的问题？
+      "BUILT TO LAST" → ❌，"GENUINE COPPER CONTACTS" → ✅
+
+铁律五 · 规格绑定对象：每个数字是否紧跟它所描述的对象？
+  → 检查：裸规格数字（如单独出现"22-10 AWG"）→ 绑定对象（"Fits wire sizes from AWG 22 to 10"）
+  → 所有数字必须有归属，买家不需猜。
+```
+
+---
+
 ## Step 9-11：校验 → 压缩 → 二次校验
 
 ### Step 9：十项跨模块校验
@@ -1488,8 +1786,8 @@ Decision Label 简短有力，不重复 Title/Highlights 原词。
 ### Step 10：超字符自动压缩
 
 ```
-Title 压缩：Brand → Category → Critical Spec (不可删)
-            缩短 Variant Spec → 迁移 Differentiator 到 Highlights
+Title 压缩：Brand → Category/Compound Category (不可删)
+            其余选型字段动态排序；移出信息只回候选池，不自动迁移
 Highlights 压缩：按买家决策优先级倒序删除
 Bullet 压缩：缩短描述，保留 Decision Label 和核心数字
 ```
@@ -1524,10 +1822,50 @@ Bullet 压缩：缩短描述，保留 Decision Label 和核心数字
   "compression_log": [],
   "traceability_table": [],
   "pending_verification_list": []
+  "variant_mode": "single"
 }
 ```
 
-同时生成 `listing_pack.html`（浏览器可预览）。
+`variant_mode` 取值：
+- `"single"` — 单变体，Title/Bullet/Image 1 写死
+- `"multi"` — 多变体，产出母模板 + 子体替换清单
+
+### 多变体额外输出
+
+当 `variant_mode` = `"multi"` 时，额外附带 `variant_children` 数组：
+
+```json
+{
+  "variant_mode": "multi",
+  "variant_axis": "quantity",
+  "variant_children": [
+    {
+      "variant_value": "120",
+      "variant_label": "120 Pcs",
+      "title": "... 120PCS ...",
+      "bullet_overrides": { "bullet_4": "120 piece kit..." },
+      "image_overrides": { "image_1": "拍120pcs版本收纳盒" }
+    }
+  ],
+  "variant_shared_note": "Highlights / Bullet 1-3,5 / Image 2-7 / A+ / Description / Search Terms 所有子体通用，不重复列出"
+}
+```
+
+### 变体替换规则
+
+| 模块 | 单变体 | 多变体 |
+|------|------|------|
+| Title | 写死具体规格 | 母模板含 `{qty}`，各子体替换 |
+| Highlights | 写死 | 通用：件数改为"多规格可选" |
+| Bullet 4 | 写死 | 母模板"可选 120/220/420/650 件"，子体替换 |
+| Bullet 1-3,5 | 写死 | 通用 |
+| Image 1 | 拍对应 SKU | 每个子体不同 |
+| Image 2-7 | 通用 | 通用 |
+| A+ | 一版 | 一版，全子体共用 |
+| Description | 写死 | 通用模板 |
+| Search Terms | 不变 | 不变 |
+
+同时生成 `listing_pack.html`。多变体模式下，母模板 + 各子体替换清单一并写入 HTML。
 
 ---
 
@@ -1647,9 +1985,60 @@ review-tagger 执行 9 步确定性计算（不调用 AI）：
 6. **加权统计**（combined_weight 加权、ASIN 覆盖率、时间桶分布、置信度 high/medium/low/product_specific）
 7. 买家用语候选（从 function_specific/scenario_usage/competitor_comparison 提取高频值 → safe_expression）
 8. 风险信号（quality_:差/易坏 × negative sentiment 交叉 → 严重度分级）
+
+**风险信号输出格式（强制）** — 每个风险信号必须同时包含绝对数和占比：
+
+```
+风险: 材质质量差 — 95/367 条 (25.9%)，其中负面情感 42 条 (44.2% of mentions)
+      严重度: high | 置信度: high
+      根因: [具体描述]
+```
+
+- **禁止只写绝对数字**（如"95 条提及"），必须附 `n/total (xx.x%)`
+- 分母 = 分析用评论总数（来自 `_review_sources.total_reviews`）
+- 如果数据来源包含多个 ASIN，标注 per-ASIN 分布差异
 9. 标签完整率（每个维度的 fill_rate）
+10. **数据溯源** — 必须记录评论来源，在报告中显式展示
 
 `*_review_stats.json` 是 Step B 的**唯一数据输入**。
+
+### 1.3 数据溯源（强制）
+
+每份 Review 分析输出**必须**附带 `_review_sources` 字段，说明数据覆盖范围：
+
+```
+_review_sources = {
+  total_reviews: 367,              // 分析用评论总数
+  asin_breakdown: [                // 每个 ASIN 各贡献多少条
+    { asin: "B000TEST01", count: 82 },
+    { asin: "B000TEST01", count: 75 },
+    ...
+  ],
+  time_range: {                     // 时间范围
+    earliest: "2024-03-15",
+    latest: "2026-06-20"
+  },
+  time_bucket_distribution: {       // 时间分层
+    recent_12m: 245,
+    mid_13_24m: 89,
+    older_24m_plus: 33
+  },
+  data_source: "review-normalizer CSV export" | "review_lite scraper" | "mixed",
+  overlap_with_other_sources: ""    // 如与 VOC 报告重叠，说明差异原因
+}
+```
+
+**报告中必须展示以下行**：
+```
+数据来源：367 条评论来自 5 个 P0 竞品 ASIN（B000TEST01: 82条, B000TEST01: 75条, ...），
+时间范围 2024-03-15 ~ 2026-06-20（最近12个月 245 条，占比 67%）。
+```
+
+如果存在外部对比数据（如 VOC 报告 487 条），必须解释数字差异：
+```
+注：本报告分析 367 条评论。同期 VOC 报告使用 487 条（含 P1 竞品），
+差异来自竞品范围不同——VOC 额外覆盖了 3 个 P1 竞品共 120 条。
+```
 
 ------
 
@@ -1676,7 +2065,21 @@ Claude 读取：
 | `dimensional_stats` quality_* 负面 + 统计显著 | `module_contract_patches` | 追加 required_info_units 或调整 purpose |
 | `repurchase_intent:不会` 高计数 | `meta.confidence = "medium"` | 复购意愿崩塌降低合约信心 |
 
-### 2.3 买家语言提取（从打标数据，非原始文本）
+### 2.3 VOC 报告交叉验证（如有）
+
+如果同一产品存在独立的 **VOC（Voice of Customer）分析报告**（不论生成日期先后），Step B **必须**执行以下交叉比对：
+
+| 比对项 | 操作 |
+|--------|------|
+| 评论总数差异 | 解释差异原因（竞品范围不同 / 时间窗口不同 / 数据源不同） |
+| P0/P1 痛点差异 | VOC 中的 P1-P4 痛点如果在 Review Deep 中未出现，标注为"需要验证"并补入 pending_pool |
+| Rufus 买家必答题 | VOC 中的 Rufus 问题如未在 buyer_language 中覆盖，补入 buyer_language_candidates |
+| 视觉建议 | VOC 中的视觉钩子（如"磁铁测试"）直接注入 image_scripts 的 visual_notes |
+| 材质/功能声明 | VOC 中更具杀伤力的声明措辞（如 "Not Brass, Not Steel, Not Aluminum"）替换 or 补充 existing claims |
+
+**报告规则**：如果至少一份 VOC 报告存在，Phase 2.5 输出必须包含 `_voc_cross_reference` 字段，记录比对结果。
+
+### 2.4 买家语言提取（从打标数据，非原始文本）
 
 **数据来源切换**：从 `*_review_stats.json` 的 `buyer_language_candidates` 字段提取，而非从原始 Review 文本中重新挖掘。
 
@@ -1687,7 +2090,7 @@ Claude 读取：
 
 Claude 只需验证和筛选，不做从零提取。
 
-### 2.4 信号质量评分（由 review-tagger 计算）
+### 2.5 信号质量评分（由 review-tagger 计算）
 
 以下六个字段已由 review-tagger 的 `weighted_stats` 计算完成：
 
@@ -1700,7 +2103,7 @@ Claude 只需验证和筛选，不做从零提取。
 
 Claude 不需要重新计算这些字段。直接引用即可。
 
-### 2.5 时间分层权重
+### 2.6 时间分层权重
 
 已由 review-normalizer 在管道前端处理：
 
@@ -1756,6 +2159,18 @@ Claude 只需做**质量审核**（检查 safe_expression 是否合规），不�
 
 用 `weighted_stats` 中 confidence=high 的条目，对比阶段2 Review Lite 阶段的买家在乎度，验证或修正。
 
+### 3.5 Review 信号 → 阶段3 写作动作
+
+从 Review Deep 提取的信号，不是只展示在分析报告里，而是直接驱动阶段3 的写作：
+
+| Review 信号 | 写作动作 | 落点 |
+|------|------|------|
+| 差评共同主题 Top 3 | 在五点中逐条提前回应，用数据和事实打消顾虑 | Bullet 2, Bullet 5 |
+| 买家自然用词 | 不只是加进 Search Terms，还用于校准全文措辞风格 | 全部模块的措辞 |
+| 惊喜场景（买家提到但 listing 未写的使用方式） | 补入描述和 A+，丰富场景化内容 | Description, A+ Module 2 |
+| 品牌调性校准（买家实际描述 vs 品牌自称定位） | 如果买家说"great for beginners"但品牌自称"Professional Grade"，以买家为准调整措辞 | 全文 tone |
+| 评分-文本背离（5★差评/低★好评） | 隐藏痛点/隐藏卖点，在文案中隐性回应 | Bullet 2-5 |
+
 ---
 
 ## 四、信号质量评分（由 review-tagger 计算）
@@ -1768,24 +2183,24 @@ Claude 只需做**质量审核**（检查 safe_expression 是否合规），不�
 {
   dimension:            "quality_material",
   value:                "差",
-  
+
   // 原始量级
   raw_count:            95,
-  
+
   // 加权量级（combined_weight 求和）
   weighted_count:       63.4,
-  
+
   // 分散度
   asin_coverage:        "1/1",
-  
+
   // 时间分层
   recent_12m_count:     45,
   mid_13_24m_count:     30,
   older_24m_count:      20,
-  
+
   // 评分分布
   rating_distribution:  "1星:48, 2星:22, 3星:15, 4星:8, 5星:2",
-  
+
   // 可信度（按以下规则判定）
   confidence:           "high"
 }
@@ -1847,21 +2262,21 @@ pending
 
 ```
 买家心智 = {
-  
+
   买家原生语言（双层）：
     产品名词 / 属性描述 / 场景短语 / 决策词 / 比较语言
     每条 = { raw_buyer_phrase, safe_expression, compliance_status, allowed_modules }
-    
+
   好评驱动力：
     惊喜点 / 确认的 Purchase Trigger / 验证的差异化
-    
+
   差评根因：
     根因分类（耐久/期望落差/信息缺失/功能缺失）
     可攻克痛点 / 品类固有边界
-    
+
   决策因子验证：
     升级的参数 / 降级的参数 / 新发现的参数
-    
+
   买家满意度信号：
     positive_review_share / negative_review_share
     repeat_praise_themes / repeat_complaint_themes
@@ -1882,7 +2297,7 @@ expression_enhancement         替换买家语言、调整语气、优化措辞
 buyer_language_update          新增 info_unit 到 routing_table
 priority_adjustment            升级/降级卖点权重、调整模块顺序
 blocker_response_update        新增卡点回应任务、重写 Bullet 目的
-risk_correction                降级 info_unit / 移除模块 / 
+risk_correction                降级 info_unit / 移除模块 /
                                追加 forbidden / 增加使用边界 /
                                弱化语气 / 改为显式边界声明
 ```
@@ -1891,7 +2306,7 @@ risk_correction                降级 info_unit / 移除模块 /
 
 ```
 Review Delta Contract = {
-  
+
   meta: {
     version:            "v2",
     base_contract_id:   "stage3_contract_v1",
@@ -2123,7 +2538,7 @@ A+ 层：
 
 ```
 每个 P0 竞品 → 视觉特征卡：
-  主图构图 / 产品占比 / 背景 / 副图风格 / 标注方式 / 
+  主图构图 / 产品占比 / 背景 / 副图风格 / 标注方式 /
   A+ 模板 / 色彩体系 / 信息密度 / 首屏主张
 ```
 

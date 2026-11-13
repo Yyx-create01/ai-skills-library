@@ -1,14 +1,12 @@
 ---
 name: listing-optimizer
-description: >
-  TRIGGER IMMEDIATELY when the user:
-  - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bullets/bullet points/五点, description/描述, search terms/搜索词/关键词
-  - Shares an Amazon URL (amazon.com/.de/.co.jp/.co.uk/.fr/.es/.it 等任意站点，含 dp/, gp/, /ASIN/) or ASIN — assume they want the listing audited or optimized
-  - Mentions "listing优化", "改标题", "优化五点", "改描述", "搜索词优化", "Listing打分", "listing review", "Amazon SEO"
-  - Pastes listing content (title, bullets, description blocks) even without an explicit optimization request
-  - Asks "这个listing怎么样", "帮我看下这个产品", "怎么提升转化", "帮我改一下listing"
-  This skill does structured 4-phase analysis (extract → diagnose → confirm → rewrite) across title, item highlights, bullet points, product description, and backend search terms. Output: optimized English copy + Chinese analysis. Supports single product, parent ASIN with multiple children, or batch of unrelated products.
+description: 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有URL就自动重写整页。
 ---
+
+## 合并模式与规则优先级
+
+本入口同时承接原amazon-listing-writer和amz-title-optimize。买家问题写作、只改标题、CTR/SEO双版本或SellerSprite选词时，读 [写作与标题模式](references/buyer-questions-and-titles.md)。只改已给模块，不强制整页重写。当前站点/类目已核实政策和本次明确要求优先于正文及rules.md中的历史字符口径；不能仅凭旧75/125或200字符就宣称现行合规。
+
 
 # Listing 优化工具
 
@@ -188,7 +186,7 @@ Phase 2 → 收集卖家信息 + 逐模块分析
   - 最后一条优先写包装内容、使用边界或购买前确认事项；不默认写保证、退款、满意承诺类信息
 
   **竞品参考：** 如果第 3 项收集了竞品 ASIN 或竞品内容，从以下四个维度对比分析：
-  
+
   1. **标题结构** — 竞品标题的信息层级、长度、句式
   2. **五点布局** — 竞品每条 Bullet 的卖点侧重和排序策略
   3. **描述角度** — 竞品如何展开场景化叙述

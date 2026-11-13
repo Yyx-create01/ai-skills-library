@@ -1,6 +1,6 @@
 ---
 name: amazon-ai-listing-auditor
-description: audit amazon product listings from amazon urls, screenshots, or provided listing text for ai shopping readiness, alexa for shopping question-answer clarity, seo, conversion, and content quality. use when an amazon operator asks to check or optimize a listing, generate a listing scorecard, identify issues, rewrite title bullets description, or create an faq/q&a knowledge base for rufus, alexa, or amazon ai shopping discovery.
+description: 审查亚马逊页面对Alexa for Shopping等AI购物问答的事实可读性、搜索表达与购买决策信息。适用于Listing体检、问答知识库和新品页面准备检查，输出证据缺口与改进建议；不预测Notable Arrivals获标概率，不代表已验证购物助手自动采集。
 ---
 
 # Amazon AI Listing Auditor
@@ -161,3 +161,8 @@ When auditing, explicitly check whether the listing answers:
 - Do not claim Amazon's internal algorithm weights unless supported by provided sources.
 - For rewritten listing copy, avoid prohibited or risky absolute claims such as "best", "guaranteed", "100%", or medical/safety claims unless verified.
 - Preserve brand positioning and product facts from the source listing.
+
+
+## 新品准备检查
+
+用户要求新品页面冷启动准备或展示机会检查时，读 [新品准备清单](references/new-product-readiness.md)。原notable-arrivals-checker的独立100分获标入口已停用；不要将通用检查分数包装为官方获标概率。

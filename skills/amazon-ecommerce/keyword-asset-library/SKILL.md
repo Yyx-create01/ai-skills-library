@@ -1,7 +1,6 @@
 ---
 name: keyword-asset-library
-description: |
-  Build a complete 13-sheet keyword asset library for any Amazon product line. Use when the user asks to build a keyword library, keyword asset library, or keyword database for a product line; when they have advertising reports (promoted products report, search term report), listing data, and Seller Sprite MCP access; when they need structured keyword assets for SEO, advertising, new product expansion, and product matrix decisions. Integrates product info, listing data, ad reports, search term reports, and Seller Sprite MCP data into a single decision-grade Excel workbook.
+description: 为亚马逊产品线构建关键词资产库，融合产品、Listing、广告、搜索词与卖家精灵数据，做分类分级和机会分析。也用于多ASIN词群领地、覆盖重叠、互补流量与主承接分工，可单独交付矩阵；完整词库模式输出13-Sheet工作簿。
 ---
 
 # Amazon Product Line Keyword Asset Library Builder
@@ -135,3 +134,8 @@ After generating the Excel, verify:
 - **Windows paths**: Always use `path.join('C:', 'Users', ...)` in Node.js eval
 - **MCP spacing**: Space out MCP calls, especially traffic_keyword (5 separate calls)
 - **Script approach**: Build a single self-contained .js script with all MCP data hardcoded as arrays, then run it once to generate the Excel
+
+
+## 多ASIN分工模式
+
+需要产品线关键词领地、流量重叠或互补机会时，读 [多ASIN关联流量矩阵](references/multi-asin-traffic.md)。仅做该任务不强制完整13-Sheet；原文评分阈值是模板，不能替代本次经济条件和证据。

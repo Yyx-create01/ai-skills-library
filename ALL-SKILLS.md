@@ -1,8 +1,8 @@
 # 当前技能文件包总表
 
-新增交付：[Zach公众号与配套资料的11个Skill草稿](reports/zach-cangjie-20261113.md)（25张能力卡，单列草稿，不计入现有709项正式统计）。
+新增交付：[Zach公众号与配套资料的11个Skill草稿](reports/zach-cangjie-20261113.md)（25张能力卡，单列草稿，不计入现有704项正式统计）。
 
-正式工作入口 **709 项**；仓库共保留 **1,293 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
+正式工作入口 **704 项**；仓库共保留 **1,288 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
@@ -34,20 +34,18 @@
 | [airtable-cli](<skills/development-automation/airtable-cli/SKILL.md>) | 首选 | Lists bases, reads and writes records, manages tables and fields, filters and searches data in Airtable via the `airtable-mcp` CLI. Use when the task involves A |
 | [airtable-filters](<skills/general/airtable-filters/SKILL.md>) | 首选 | Use this skill when the user wants to find, filter, or narrow down Airtable records by field values, even when they don't explicitly say "filter." |
 | [airtable-overview](<skills/general/airtable-overview/SKILL.md>) | 首选 | Explains what Airtable is and how data is structured — bases, tables, fields, records, views, automations, and interfaces. Use when you need context about the A |
-| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | 首选 | audit amazon product listings from amazon urls, screenshots, or provided listing text for ai shopping readiness, alexa for shopping question-answer clarity, seo |
+| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | 首选 | 审查亚马逊页面对Alexa for Shopping等AI购物问答的事实可读性、搜索表达与购买决策信息。适用于Listing体检、问答知识库和新品页面准备检查，输出证据缺口与改进建议；不预测Notable Arrivals获标概率，不代表已验证购物助手自动采集。 |
 | [amazon-bundle-automation](<skills/amazon-ecommerce/amazon-bundle-automation/SKILL.md>) | 首选 | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-automation](<variants/amazon-bundle-automation/5926c5e1d726/SKILL.md>) | 其他保留版本 | Read two-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-automation](<variants/amazon-bundle-automation/f146438287c3/SKILL.md>) | 其他保留版本 | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-image-composer](<skills/amazon-ecommerce/amazon-bundle-image-composer/SKILL.md>) | 首选 | Batch-compose Amazon Bundle main images from grouped white-background product photos. Trigger for requests such as 生成bundle图片、Bundle主图、组合产品图、端子加工具合成，or when pro |
-| [amazon-clearance-jp-us](<skills/amazon-ecommerce/amazon-clearance-jp-us/SKILL.md>) | 首选 | 为亚马逊日本站和美国站制定或复核逐SKU清货计划，计算采购头程、广告、月度仓储、仓储利用率、超龄附加及弃置费用，比较提前弃置、原速清货和增投清完的预计亏损。适用于库存清货报告、预算和费用公式，不替代正常补货或全店业绩计划。 |
-| [amazon-listing-generator](<skills/amazon-ecommerce/amazon-listing-generator/SKILL.md>) | 首选 | TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about  |
+| [amazon-clearance-jp-us](<skills/amazon-ecommerce/amazon-clearance-jp-us/SKILL.md>) | 首选 | 为亚马逊日本/美国站制定逐SKU清货方案，比较提前弃置、原速销售、增投以及具备资格的Outlet/Coupon/FBA清货等渠道的未来净回收与总亏损。核算采购头程、广告、仓储、超龄及移除费用，输出预算上限、截止余货与决策条件。适用于清库存和渠道比较，不替代正常补货或全店业绩计划。 |
+| [amazon-listing-generator](<skills/amazon-ecommerce/amazon-listing-generator/SKILL.md>) | 首选 | 为亚马逊从关键词、商品属性或ASIN组织完整Listing方案：市场与竞品分析、产品锚点、买家决策路径、关键词分层、评论证据增强、生成契约、文案及图片/A+脚本。适用于从零规划上架全案；只改标题或已有页面时选listing-optimizer。模型负责研究与内容生成，随包工具负责评论清洗、契约构建、增量处理和结构校验。 |
 | [amazon-listing-generator](<variants/amazon-listing-generator/d9f3901fefdc/SKILL.md>) | 其他保留版本 | TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about  |
 | [amazon-listing-generator](<variants/amazon-listing-generator/e7df14e1f30d/SKILL.md>) | 其他保留版本 | TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about  |
 | [amazon-listing-generator](<variants/amazon-listing-generator/f8d8822b7d5e/SKILL.md>) | 其他保留版本 | TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about  |
 | [amazon-listing-monitor](<skills/amazon-ecommerce/amazon-listing-monitor/SKILL.md>) | 首选 |  |
-| [amazon-listing-writer](<skills/amazon-ecommerce/amazon-listing-writer/SKILL.md>) | 首选 | Write or optimize Amazon product listings using the AI Semantic Understanding paradigm. Use when creating new listings, optimizing existing ones, or auditing li |
 | [amazon-voc-analysis](<skills/amazon-ecommerce/amazon-voc-analysis/SKILL.md>) | 首选 | Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, brand/ASIN weakness — |
-| [amz-title-optimize](<skills/amazon-ecommerce/amz-title-optimize/SKILL.md>) | 首选 | 基于Amazon新规（标题≤75字符、Item Highlights≤125字符）和卖家精灵(SellerSprite)MCP关键词数据， 对Amazon US站Listing标题进行数据驱动的优化重构。生成2个标题版本（CTR/SEO）， 并输出Item Highlights、Search Terms建议和关键词分层 |
 | [analyze-data-quality](<skills/general/analyze-data-quality/SKILL.md>) | 首选 | Assess whether structured data, query results, dashboards, or analytical evidence are trustworthy enough to use. Use when the task is to check data quality, rec |
 | [analyze-prompt](<skills/general/analyze-prompt/SKILL.md>) | 首选 | Runs Chat Customizations Evaluations analysis for the active customization file and summarizes the findings from the Problems panel. |
 | [archive-crawler](<skills/general/archive-crawler/SKILL.md>) | 首选 | Universal archivist for personal file archives (Dropbox/B2/Gmail-takeout/local-mount/hard-drive-dump). Filters for high-value content (the user's own writing, i |
@@ -215,7 +213,6 @@
 | [claude-md-improver](<skills/general/claude-md-improver/SKILL.md>) | 首选 | Audit and improve CLAUDE.md files in repositories. Use when user asks to check, audit, update, improve, or fix CLAUDE.md files. Scans for all CLAUDE.md files, e |
 | [claude-security](<skills/development-automation/claude-security/SKILL.md>) | 首选 | The Claude Security menu — pick a job: scan the codebase (the whole repository or a scoped part of it), scan changes (this branch's or a pull request's diff, or |
 | [clean-up-dropbox-content](<skills/general/clean-up-dropbox-content/SKILL.md>) | 首选 | Clean up Dropbox content by identifying obsolete, duplicate, temporary, or unwanted files and deleting only after explicit review. Use when the user explicitly  |
-| [clearance-sales-boost](<skills/amazon-ecommerce/clearance-sales-boost/SKILL.md>) | 首选 | TRIGGER when the user talks about 清货, 清库存, 动销, 滞销, 滞销库存, liquidation, clearance, sales velocity, 亚马逊清货, 清货利润分析, 清货对比. Also trigger when user pastes Amazon inven |
 | [cli-creator](<skills/development-automation/cli-creator/SKILL.md>) | 首选 | Build a composable CLI for Codex from API docs, an OpenAPI spec, existing curl examples, an SDK, a web app, an admin tool, or a local script. Use when the user  |
 | [click-whirr](<skills/marketing-copywriting/click-whirr/SKILL.md>) | 首选 | 用户在分析自己或他人为何做出"不理性"的快速决策时激活；用户提到"下意识""直觉反应""条件反射""习惯性"等触发词时激活。 典型场景：用户困惑于"为什么涨价反而卖得更好""为什么一说'因为'别人就同意了""为什么我没想就答应了"。 不适用于：纯信息查询、有充分时间深思熟虑后的决策分析、需要概率/统计工具的问题。  |
 | [cloudflare](<skills/general/cloudflare/SKILL.md>) | 首选 | Comprehensive Cloudflare platform skill covering Workers, Pages, storage (KV, D1, R2), AI (Workers AI, Vectorize, Agents SDK), networking (Tunnel, Spectrum), se |
@@ -446,7 +443,6 @@
 | [doubao-video-extract](<skills/apps-integrations/doubao-video-extract/SKILL.md>) | 首选 | 可提取、下载、解析、理解在线视频或本地视频文件。支持快手、B 站、AcFun、芒果 TV、梨视频、微博、X 平台、Facebook、Instagram、TikTok、Twitch、YouTube等视频平台、视频直链和本地视频。可提取内容包含视频的音频、字幕、逐字稿、文案、脚本、总结、时间轴。可理解的视频内容包含画面、人 |
 | [draft-in-voice](<skills/general/draft-in-voice/SKILL.md>) | 首选 | Ghostwrite content in a specific person's voice from a VALIDATED voice profile — tweets, replies, short posts, launch copy, recruiting blurbs, emails. Loads the |
 | [durable-objects](<skills/general/durable-objects/SKILL.md>) | 首选 | Create and review Cloudflare Durable Objects. Use when building stateful coordination (chat rooms, multiplayer games, booking systems), implementing RPC methods |
-| [ecommerce-related-traffic-optimizer](<skills/amazon-ecommerce/ecommerce-related-traffic-optimizer/SKILL.md>) | 首选 | amazon marketplace listing and traffic optimization workflow for products identified by amazon product links or asins. supports single-ASIN deep-dive analysis a |
 | [editing-review](<skills/development-automation/editing-review/SKILL.md>) | 首选 | 在用户要求审片、剪辑质量检查或返修验收时，基于当前版本的素材、草稿和成片证据，核对指定维度并给出有证据的结论、缺口和返修建议；不自动追加剪辑后审片阶段。 |
 | [eiirp](<skills/general/eiirp/SKILL.md>) | 首选 | Everything In Its Right Place. The universal post-work organizer. After any significant work session, EIIRP runs a 7-phase audit: (1) inventory every output, (2 |
 | [email](<skills/general/email/SKILL.md>) | 首选 | Email sending integration guidance — Resend (native Vercel Marketplace) with React Email templates. Covers API setup, transactional emails, domain verification, |
@@ -639,7 +635,7 @@
 | [jupyter-notebook](<skills/general/jupyter-notebook/SKILL.md>) | 首选 | Use when the user asks to create, scaffold, or edit Jupyter notebooks (`.ipynb`) for experiments, explorations, or tutorials; prefer the bundled templates and r |
 | [jupyter-notebooks](<skills/general/jupyter-notebooks/SKILL.md>) | 首选 | Create, edit, or validate reproducible SQL or Python notebooks. Use for notebooks, SQL/Python scratchpads, reproducible exploration, audit trails, or runnable c |
 | [justified-consumption](<skills/marketing-copywriting/justified-consumption/SKILL.md>) | 首选 | 当用户在撰写文案时需要消除读者"花钱的负罪感"，或产品本身属于"享受型/非刚需"品类时调用此 skill。核心任务是将购买理由重新归类到四大正当消费类别之一（上进、送礼、健康、孩子），让读者觉得"这笔钱花得对"。不适用于功能性刚需产品（如冰箱、洗衣机），也不适用于 B2B 场景。关键触发信号：用户提到"客单价高""客户 |
-| [keyword-asset-library](<skills/amazon-ecommerce/keyword-asset-library/SKILL.md>) | 首选 | Build a complete 13-sheet keyword asset library for any Amazon product line. Use when the user asks to build a keyword library, keyword asset library, or keywor |
+| [keyword-asset-library](<skills/amazon-ecommerce/keyword-asset-library/SKILL.md>) | 首选 | 为亚马逊产品线构建关键词资产库，融合产品、Listing、广告、搜索词与卖家精灵数据，做分类分级和机会分析。也用于多ASIN词群领地、覆盖重叠、互补流量与主承接分工，可单独交付矩阵；完整词库模式输出13-Sheet工作簿。 |
 | [knowledge-update](<skills/general/knowledge-update/SKILL.md>) | 首选 | Corrects outdated LLM knowledge about the Vercel platform and introduces new products. Injected at session start. |
 | [kpi-reporting](<skills/general/kpi-reporting/SKILL.md>) | 首选 | Prepare KPI readouts, scorecards, WBR/MBR/QBR updates, and executive summaries from quantitative business or product metrics; use when the task is to report sta |
 | [land-and-deploy](<skills/development-automation/land-and-deploy/SKILL.md>) | 首选 | Land and deploy workflow. Merges the PR, waits for CI and deploy, verifies production health via canary checks. Takes over after /ship creates the PR. Use when: |
@@ -699,7 +695,7 @@
 | [learn](<variants/learn/f9786d4f68b2/SKILL.md>) | 其他保留版本 | Manage project learnings. Review, search, prune, and export what gstack has learned across sessions. Use when asked to "what have we learned", "show learnings", |
 | [liking](<skills/marketing-copywriting/liking/SKILL.md>) | 首选 | 当用户发现自己对提出请求的人产生了超乎寻常的好感、或意识到好感正在影响自己的判断时激活此 skill。 典型场景：被销售员的热情和相似性打动、因为朋友推荐而购买不需要的东西、被恭维后难以拒绝请求、因外表魅力而信任陌生人。 不适用于：基于理性的产品和方案比较、正常社交中自然产生的好感、已建立长期信任关系的人际互动。  |
 | [linear](<skills/apps-integrations/linear/SKILL.md>) | 首选 | Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear. |
-| [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | 首选 | TRIGGER IMMEDIATELY when the user: - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bullets/bullet  |
+| [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | 首选 | 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有UR |
 | [listing-optimizer](<variants/listing-optimizer/9a7c19c89d1a/SKILL.md>) | 其他保留版本 | TRIGGER IMMEDIATELY when the user: - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bullets/bullet  |
 | [long-vs-short-copy](<skills/marketing-copywriting/long-vs-short-copy/SKILL.md>) | 首选 | 当用户纠结文案该写长还是写短时调用。适用于：规划广告/邮件/着陆页篇幅、 别人说"没人看长文案"时需要决策依据、产品复杂不知道该写多少。 核心信号：用户在问"文案写多长合适""会不会太长了"。 不适用于：已有明确篇幅要求、纯社交媒体短文案。  |
 | [lowball](<skills/marketing-copywriting/lowball/SKILL.md>) | 首选 | 当优惠条件在交易即将完成时被悄悄撤回，或用户发现最初做决定的理由已不存在却仍想继续时激活。用于识别"承诺自生长"机制并做出理性重评估。 不适用于: 正常的价格调整、交易条款的透明变更、无承诺情境下的条件变化。  |
@@ -750,7 +746,6 @@
 | [next-upgrade](<skills/general/next-upgrade/SKILL.md>) | 首选 | Upgrade Next.js to the latest version following official migration guides and codemods. Use when upgrading Next.js versions, running codemods, or migrating betw |
 | [nextjs](<skills/general/nextjs/SKILL.md>) | 首选 | Next.js App Router expert guidance. Use when building, debugging, or architecting Next.js applications — routing, Server Components, Server Actions, Cache Compo |
 | [node-link-and-diagram-layout](<skills/general/node-link-and-diagram-layout/SKILL.md>) | 首选 | Choose and apply automatic layout strategies for node-link diagrams and connected-node visuals. Use when the user asks how to auto-arrange nodes, reduce line cr |
-| [notable-arrivals-checker](<skills/amazon-ecommerce/notable-arrivals-checker/SKILL.md>) | 首选 | audit amazon new products for new arrival or notable arrival badge readiness using amazon's official badge logic: time-bound new selection, forecasted customer  |
 | [notion-knowledge-capture](<skills/apps-integrations/notion-knowledge-capture/SKILL.md>) | 首选 | Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linkin |
 | [notion-knowledge-capture](<variants/notion-knowledge-capture/ba823959c2ac/SKILL.md>) | 其他保留版本 | Capture conversations and decisions into structured Notion pages; use when turning chats/notes into wiki entries, how-tos, decisions, or FAQs with proper linkin |
 | [notion-meeting-intelligence](<skills/apps-integrations/notion-meeting-intelligence/SKILL.md>) | 首选 | Prepare meeting materials with Notion context and Codex research; use when gathering context, drafting agendas/pre-reads, and tailoring materials to attendees. |
@@ -991,7 +986,7 @@
 | [review](<variants/review/b16466610599/SKILL.md>) | 其他保留版本 | Pre-landing PR review. Analyzes diff against the base branch for SQL safety, LLM trust boundary violations, conditional side effects, and other structural issue |
 | [review-agent](<skills/development-automation/review-agent/SKILL.md>) | 首选 | Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted  |
 | [review-analyzer-skill](<skills/development-automation/review-analyzer-skill/SKILL.md>) | 首选 | Agent 原生的电商评论深度分析工具。 支持22维度智能标签、14章深度洞察报告、简约可视化看板。 Phase 3 双模式：CLI 自动生成 / AI 深度分析（按模型能力自动适配）。 用户只需将评论数据文件放入 data/ 文件夹即可开始分析。 当用户需要以下功能时触发： - 分析电商产品评论（Amazon等平台） |
-| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | 首选 | Amazon VOC deep analysis skill. Produces an 18-chapter interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competitor benc |
+| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | 首选 | 将亚马逊评论、Listing、问答与竞品视觉资料整理为可追溯VOC诊断，并按任务生成交互HTML、图片策略、A+计划与Listing文案；支持老链接优化、新品开发或分开交付两者。适用于评论到运营物料的完整方案；只要逐条Excel时用voc-comment-analysis，只做买前疑虑洞察时用voc-insight。 |
 | [review-analyzer-v3](<variants/review-analyzer-v3/2ad547109037/SKILL.md>) | 其他保留版本 | Amazon VOC deep analysis skill. Produces a 19-chapter (〇~十八) interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competito |
 | [review-analyzer-v3](<variants/review-analyzer-v3/360b009ee397/SKILL.md>) | 其他保留版本 | Amazon VOC deep analysis skill. Produces a 19-chapter (〇~十八) interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competito |
 | [revision-quality](<skills/general/revision-quality/SKILL.md>) | 首选 | Doubao Book Writer 的质检与修订方法论。负责句、段、章、篇四个层级的质量检查、跨章节一致性、全书级一致性、去 AI 味和终稿清洁。用户说"质量检查、去 AI 味、质检、定稿检查"时参考此方法论。 |

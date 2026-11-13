@@ -1,11 +1,11 @@
 {
   "date": "2026-11-13",
-  "total": 709,
+  "total": 704,
   "domains": [
     {
       "key": "commerce",
       "name": "电商运营与店铺开发",
-      "count": 69,
+      "count": 64,
       "purpose": "选品、Listing、评论/VOC、广告、清库存、在线客服，以及 Shopify 店铺与扩展开发。"
     },
     {
@@ -76,7 +76,7 @@
     }
   ],
   "source_packages": 65,
-  "reference_review": 76,
+  "reference_review": 75,
   "explicit_internal_subflows_lower_bound": 1,
   "method": "根据正式索引的用途描述与归档来源，按主要任务分配一个领域；跨领域条目只计一次。来源包不等于已安装工具。",
   "family_counts": [
@@ -132,7 +132,7 @@
     {
       "key": "personal-amazon",
       "name": "个人亚马逊运营技能",
-      "count": 23,
+      "count": 18,
       "purpose": "完成 Listing/AI购物内容审核、评论分析、关键词广告优化、组合商品素材和库存清理。",
       "dependency": "依任务需要商品/评论/广告/库存数据，部分依赖飞书、浏览器或具体项目脚本。"
     },
@@ -539,5 +539,9 @@
   "rufus_retirement": {
     "removed_entries": 5,
     "report": "reports/rufus-skill-retirement-2026-11-13.md"
+  },
+  "amazon_consolidation": {
+    "removed_entries": 5,
+    "report": "reports/amazon-skill-consolidation-2026-11-13.md"
   }
 }

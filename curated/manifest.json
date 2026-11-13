@@ -4,15 +4,15 @@
     "scope": "保留电商、办公、设计、数据与通用开发；移出六类非工作用途275项，并清理专用开发工具67项。",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 709,
+    "curated_entries": 704,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
     "yaml_repairs": 2,
     "historical_bundles_retained": 586,
-    "dependency_review_entries": 76,
+    "dependency_review_entries": 75,
     "categories": {
-      "amazon-ecommerce": 35,
+      "amazon-ecommerce": 30,
       "apps-integrations": 91,
       "development-automation": 123,
       "documents-data": 38,
@@ -32,7 +32,7 @@
   "entries": [
     {
       "name": "amazon-ai-listing-auditor",
-      "description": "audit amazon product listings from amazon urls, screenshots, or provided listing text for ai shopping readiness, alexa for shopping question-answer clarity, seo, conversion, and content quality. use when an amazon operator asks to check or optimize a listing, generate a listing scorecard, identify issues, rewrite title bullets description, or create an faq/q&a knowledge base for rufus, alexa, or amazon ai shopping discovery.",
+      "description": "审查亚马逊页面对Alexa for Shopping等AI购物问答的事实可读性、搜索表达与购买决策信息。适用于Listing体检、问答知识库和新品页面准备检查，输出证据缺口与改进建议；不预测Notable Arrivals获标概率，不代表已验证购物助手自动采集。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
       "original_archive_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
@@ -77,7 +77,7 @@
     },
     {
       "name": "amazon-clearance-jp-us",
-      "description": "为亚马逊日本站和美国站制定或复核逐SKU清货计划，计算采购头程、广告、月度仓储、仓储利用率、超龄附加及弃置费用，比较提前弃置、原速清货和增投清完的预计亏损。适用于库存清货报告、预算和费用公式，不替代正常补货或全店业绩计划。",
+      "description": "为亚马逊日本/美国站制定逐SKU清货方案，比较提前弃置、原速销售、增投以及具备资格的Outlet/Coupon/FBA清货等渠道的未来净回收与总亏损。核算采购头程、广告、仓储、超龄及移除费用，输出预算上限、截止余货与决策条件。适用于清库存和渠道比较，不替代正常补货或全店业绩计划。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-clearance-jp-us",
       "original_archive_path": "skills/amazon-ecommerce/amazon-clearance-jp-us",
@@ -93,24 +93,23 @@
     },
     {
       "name": "amazon-listing-generator",
-      "description": "TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about 一键生成Listing, 关键词出全案, 亚马逊全案生成, 产品锚点卡, 产品簇分析, 市场结构分析, 上架策略蓝图. Phase 1: Market analysis, product cluster identification, anchor card generation. Phase 2: Competitor tiering, parameter matrix, selling point ranking, differentiation strategy, buyer decision path, keyword layering, Listing information allocator with Title↔Item Highlights validation (≤75/≤125 new rules), Stage 3 Generation Contract. Phase 2.5: Review Deep — full Review text analysis with time-decay weighting, buyer language extraction (raw/safe dual-layer), 6-field signal quality scoring, pending pool state flow (pending→buyer_validated/still_pending/risk_detected), Review Delta Contract with JSON Patch operations (replace/append/remove) driving Stage 3 local re-generation with delta-aware validation. Phase 3: Seven-module generation engine — Title, Item Highlights, Bullet Points, Image Scripts, A+ Content, Product Description (HTML+Plain Text), Backend Search Terms. Reads Contract + routing_table, fills slots, runs 10-item cross-module validation, compresses over-char content, re-validates, outputs complete listing package. Phase 4: Image/A+ deep analysis, visual optimization, opportunity gap filling. Rule baseline date: July 27, 2026.",
+      "description": "为亚马逊从关键词、商品属性或ASIN组织完整Listing方案：市场与竞品分析、产品锚点、买家决策路径、关键词分层、评论证据增强、生成契约、文案及图片/A+脚本。适用于从零规划上架全案；只改标题或已有页面时选listing-optimizer。模型负责研究与内容生成，随包工具负责评论清洗、契约构建、增量处理和结构校验。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-listing-generator",
       "original_archive_path": "skills/amazon-ecommerce/amazon-listing-generator",
       "selection": "original-preferred",
       "static_frontmatter_valid": true,
       "runtime_verified": false,
-      "dependency_review": true,
-      "unresolved_explicit_links": [
-        {
-          "target": "../../Listing文案优化/rules.md",
-          "found_in_source": false,
-          "source_matches": []
-        }
-      ],
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
       "source_classes": [
         "claude-installed"
-      ]
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/amazon-skill-consolidation-2026-11-13.md",
+        "scope": "合成输入、数据边界、契约、阻断校验、模板；模型与在线采集未验证"
+      }
     },
     {
       "name": "amazon-listing-intent-auditor",
@@ -143,21 +142,6 @@
       ]
     },
     {
-      "name": "amazon-listing-writer",
-      "description": "Write or optimize Amazon product listings using the AI Semantic Understanding paradigm. Use when creating new listings, optimizing existing ones, or auditing listing quality from an AI shopping assistant (Rufus/Alexa) perspective. This skill treats every listing sentence as an answer to a buyer question, following modular division (Title/Bullets/Description/Search Terms) with no cross-module keyword repetition.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/amazon-listing-writer",
-      "original_archive_path": "skills/amazon-ecommerce/amazon-listing-writer",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
       "name": "amazon-voc-analysis",
       "description": "Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, brand/ASIN weakness — feeding downstream bundle/listing/image. Trigger on \"做VOC分析\" / \"竞品评论分析\" / \"VOC报告\". Separately, triggers the **pain-point deep-dive** (Phase 7) — mechanism-level per-ASIN breakdown + bilingual review CSV for one pain — on \"把P1/P2/P3细化\" / \"这个痛点到底是哪里的问题\".",
       "category": "amazon-ecommerce",
@@ -174,21 +158,6 @@
       ]
     },
     {
-      "name": "amz-title-optimize",
-      "description": "基于Amazon新规（标题≤75字符、Item Highlights≤125字符）和卖家精灵(SellerSprite)MCP关键词数据， 对Amazon US站Listing标题进行数据驱动的优化重构。生成2个标题版本（CTR/SEO）， 并输出Item Highlights、Search Terms建议和关键词分层。\n使用此skill当用户提到：标题优化、title优化、75字符、新规标题、listing标题、标题压缩、 标题重写、title rewrite、AMZ新规、Item Highlights优化、标题字符超标、title too long、 或需要基于关键词数据重构Amazon标题。即使用户只说\"优化一下这个标题\"或\"标题太长了\"， 也应触发此skill。",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/amz-title-optimize",
-      "original_archive_path": "skills/amazon-ecommerce/amz-title-optimize",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
       "name": "artifact-template-amazon-performance-plan",
       "description": "为亚马逊老品制定可执行的月度业绩与广告增量计划，按父体/子体目标反推点击、预算、订单毛利润、分阶段日均和B端/C端SP/SB活动增投。适用于复用这份业绩计划、销量/市占/排名达成路径及更新同类计划表。",
       "category": "amazon-ecommerce",
@@ -201,21 +170,6 @@
       "unresolved_explicit_links": [],
       "source_classes": [
         "codex-installed"
-      ]
-    },
-    {
-      "name": "clearance-sales-boost",
-      "description": "TRIGGER when the user talks about 清货, 清库存, 动销, 滞销, 滞销库存, liquidation, clearance, sales velocity, 亚马逊清货, 清货利润分析, 清货对比. Also trigger when user pastes Amazon inventory data or mentions Outlet/奥特莱斯, 促销清货, 降价清货. Analyzes profit/loss across multiple channels (Outlet, Coupon+Ads, normal sales, FBA liquidation, removal) and recommends the optimal clearance strategy per product. Output: clean comparison table in JPY.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/clearance-sales-boost",
-      "original_archive_path": "skills/amazon-ecommerce/clearance-sales-boost",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
       ]
     },
     {
@@ -309,23 +263,8 @@
       ]
     },
     {
-      "name": "ecommerce-related-traffic-optimizer",
-      "description": "amazon marketplace listing and traffic optimization workflow for products identified by amazon product links or asins. supports single-ASIN deep-dive analysis and batch multi-ASIN category-level analysis. use when auditing an amazon listing, building a keyword matrix, improving title/bullets/a+ content, designing ppc/ad keyword structure, mapping associated traffic paths, cross-comparing multiple ASINs, identifying keyword coverage gaps across a product line, or creating an execution checklist to increase keyword relevance, search weight, and conversion through related traffic signals.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/ecommerce-related-traffic-optimizer",
-      "original_archive_path": "skills/amazon-ecommerce/ecommerce-related-traffic-optimizer",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
       "name": "keyword-asset-library",
-      "description": "Build a complete 13-sheet keyword asset library for any Amazon product line. Use when the user asks to build a keyword library, keyword asset library, or keyword database for a product line; when they have advertising reports (promoted products report, search term report), listing data, and Seller Sprite MCP access; when they need structured keyword assets for SEO, advertising, new product expansion, and product matrix decisions. Integrates product info, listing data, ad reports, search term reports, and Seller Sprite MCP data into a single decision-grade Excel workbook.",
+      "description": "为亚马逊产品线构建关键词资产库，融合产品、Listing、广告、搜索词与卖家精灵数据，做分类分级和机会分析。也用于多ASIN词群领地、覆盖重叠、互补流量与主承接分工，可单独交付矩阵；完整词库模式输出13-Sheet工作簿。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/keyword-asset-library",
       "original_archive_path": "skills/amazon-ecommerce/keyword-asset-library",
@@ -340,7 +279,7 @@
     },
     {
       "name": "listing-optimizer",
-      "description": "TRIGGER IMMEDIATELY when the user: - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bullets/bullet points/五点, description/描述, search terms/搜索词/关键词 - Shares an Amazon URL (amazon.com/.de/.co.jp/.co.uk/.fr/.es/.it 等任意站点，含 dp/, gp/, /ASIN/) or ASIN — assume they want the listing audited or optimized - Mentions \"listing优化\", \"改标题\", \"优化五点\", \"改描述\", \"搜索词优化\", \"Listing打分\", \"listing review\", \"Amazon SEO\" - Pastes listing content (title, bullets, description blocks) even without an explicit optimization request - Asks \"这个listing怎么样\", \"帮我看下这个产品\", \"怎么提升转化\", \"帮我改一下listing\" This skill does structured 4-phase analysis (extract → diagnose → confirm → rewrite) across title, item highlights, bullet points, product description, and backend search terms. Output: optimized English copy + Chinese analysis. Supports single product, parent ASIN with multiple children, or batch of unrelated products.",
+      "description": "优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有URL就自动重写整页。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/listing-optimizer",
       "original_archive_path": "skills/amazon-ecommerce/listing-optimizer",
@@ -369,23 +308,8 @@
       ]
     },
     {
-      "name": "notable-arrivals-checker",
-      "description": "audit amazon new products for new arrival or notable arrival badge readiness using amazon's official badge logic: time-bound new selection, forecasted customer popularity, objective product-quality analysis, comparison with similar popular items, and ongoing customer feedback or engagement signals. use when a seller asks whether a new asin or listing can qualify for notable arrivals, wants a 100-point score, cold-start plan, listing fixes, keyword plan, seller central export analysis, or article-ready case study about amazon new arrival badges.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/notable-arrivals-checker",
-      "original_archive_path": "skills/amazon-ecommerce/notable-arrivals-checker",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
       "name": "review-analyzer-v3",
-      "description": "Amazon VOC deep analysis skill. Produces an 18-chapter interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competitor benchmarking (Listing + reviews + Q&A + visual comparison), P0/P1/P2 action matrix, image strategy brief, A+ content plan, and CDQ-compliant listing copy. Integrates with Feishu for listing data, main images, A+ previews, and Alexa Q&A. TRIGGER: user wants to analyze Amazon product reviews, generate VOC reports, do competitor analysis, or produce listing/image/A+ deliverables for a product category.",
+      "description": "将亚马逊评论、Listing、问答与竞品视觉资料整理为可追溯VOC诊断，并按任务生成交互HTML、图片策略、A+计划与Listing文案；支持老链接优化、新品开发或分开交付两者。适用于评论到运营物料的完整方案；只要逐条Excel时用voc-comment-analysis，只做买前疑虑洞察时用voc-insight。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/review-analyzer-v3",
       "original_archive_path": "skills/amazon-ecommerce/review-analyzer-v3",
@@ -396,7 +320,12 @@
       "unresolved_explicit_links": [],
       "source_classes": [
         "claude-installed"
-      ]
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/amazon-skill-consolidation-2026-11-13.md",
+        "scope": "合成输入、数据边界、契约、阻断校验、模板；模型与在线采集未验证"
+      }
     },
     {
       "name": "sqp-brand-analysis",
@@ -16489,5 +16418,17 @@
     ],
     "report": "reports/rufus-skill-retirement-2026-11-13.md",
     "remaining_amazon_formal_entries": 35
+  },
+  "amazon_consolidation": {
+    "date": "2026-11-13",
+    "removed_names": [
+      "amazon-listing-writer",
+      "amz-title-optimize",
+      "clearance-sales-boost",
+      "ecommerce-related-traffic-optimizer",
+      "notable-arrivals-checker"
+    ],
+    "report": "reports/amazon-skill-consolidation-2026-11-13.md",
+    "amazon_formal_entries": 30
   }
 }

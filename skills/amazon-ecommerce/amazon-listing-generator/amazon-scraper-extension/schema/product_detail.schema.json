@@ -1,0 +1,251 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://listing-generator/schemas/product_detail.json",
+  "title": "Amazon Product Detail + Review Lite — Layer 2 + 2.5 Output",
+  "description": "Browser extension output: single ASIN detail page + on-page review data. Consumed by Phase 1-2 of listing-generator SKILL.md.",
+  "type": "object",
+  "required": ["asin", "captured_at"],
+  "properties": {
+    "asin": {
+      "type": "string",
+      "pattern": "^[A-Z0-9]{10}$",
+      "description": "Amazon Standard Identification Number."
+    },
+    "marketplace": {
+      "type": "string",
+      "description": "Amazon marketplace domain.",
+      "examples": ["amazon.com"]
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp of when this detail page was scraped."
+    },
+    "title": {
+      "type": "string",
+      "description": "Full product title from the detail page."
+    },
+    "brand": {
+      "type": "string",
+      "description": "Brand name extracted from byline or Product Details table."
+    },
+    "price": {
+      "type": "string",
+      "description": "Current selling price (numeric string, no currency symbol).",
+      "examples": ["29.99"]
+    },
+    "original_price": {
+      "type": "string",
+      "description": "Strikethrough price if discounted."
+    },
+    "rating": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 5,
+      "description": "Average star rating. null if no ratings."
+    },
+    "review_count": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Total number of ratings/reviews."
+    },
+    "bullet_points": {
+      "type": "array",
+      "description": "Product bullet points (About this item). Typically 5 items.",
+      "items": { "type": "string" }
+    },
+    "product_details": {
+      "type": "object",
+      "description": "Key-value pairs from the Product Details table. Keys are normalized (e.g. 'Material', 'Size', 'Item Weight').",
+      "additionalProperties": { "type": "string" }
+    },
+    "technical_details": {
+      "type": "object",
+      "description": "Key-value pairs from the Technical Specifications section.",
+      "additionalProperties": { "type": "string" }
+    },
+    "images": {
+      "type": "array",
+      "description": "All product image URLs from the image gallery, converted to high resolution.",
+      "items": { "type": "string", "format": "uri" }
+    },
+    "a_plus": {
+      "type": "object",
+      "description": "A+ Content (Enhanced Brand Content / Premium A+).",
+      "properties": {
+        "text_blocks": {
+          "type": "array",
+          "description": "Plain-text content extracted from A+ modules, one string per visible text block.",
+          "items": { "type": "string" }
+        },
+        "image_urls": {
+          "type": "array",
+          "description": "Image URLs found within A+ content modules.",
+          "items": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "screenshots": {
+      "type": "array",
+      "description": "Viewport screenshots captured by the extension (Stage 5 visual sampling).",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "description": "Short identifier for this screenshot.",
+            "enum": ["hero", "a_plus"]
+          },
+          "description": { "type": "string" },
+          "format": { "type": "string", "enum": ["jpeg", "png"] },
+          "data_url": {
+            "type": "string",
+            "description": "Base64 data URL of the screenshot."
+          }
+        }
+      }
+    },
+    "variations": {
+      "type": "array",
+      "description": "Available variations (size/color/etc.) for this ASIN.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "asin": { "type": "string" },
+          "label": { "type": "string" },
+          "is_available": { "type": "boolean" }
+        }
+      }
+    },
+    "bsr": {
+      "type": "array",
+      "description": "Best Sellers Rank entries. Multiple if ranked in multiple categories.",
+      "items": {
+        "type": "object",
+        "properties": {
+          "rank": { "type": "integer" },
+          "category": { "type": "string" }
+        }
+      }
+    },
+    "category_path": {
+      "type": "array",
+      "description": "Category breadcrumb from the detail page.",
+      "items": { "type": "string" }
+    },
+    "pack_quantity": {
+      "type": "integer",
+      "description": "Number of items in the package (1 for single items)."
+    },
+    "material": {
+      "type": "string",
+      "description": "Material extracted from Product Details."
+    },
+    "size": {
+      "type": "string",
+      "description": "Size extracted from Product Details."
+    },
+    "color": {
+      "type": "string",
+      "description": "Color extracted from Product Details."
+    },
+    "item_weight": {
+      "type": "string",
+      "description": "Item weight from Product Details."
+    },
+    "dimensions": {
+      "type": "string",
+      "description": "Product dimensions from Product Details."
+    },
+    "model_number": {
+      "type": "string",
+      "description": "Manufacturer model number."
+    },
+    "country_of_origin": {
+      "type": "string",
+      "description": "Country of origin from Product Details."
+    },
+    "availability": {
+      "type": "string",
+      "description": "Stock availability status text."
+    },
+    "coupon": {
+      "type": "string",
+      "description": "Coupon/discount text if present on the detail page."
+    },
+    "answered_questions": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Number of answered Q&A questions for this product."
+    },
+    "review_lite": {
+      "type": "object",
+      "description": "On-page review data extracted at low extra cost (same page load). NOT full Review Deep.",
+      "properties": {
+        "customers_say": {
+          "type": "string",
+          "description": "AI-generated review summary shown on the detail page ('Customers say' widget)."
+        },
+        "review_keywords": {
+          "type": "array",
+          "description": "Keywords from the 'Read reviews that mention' cloud.",
+          "items": { "type": "string" }
+        },
+        "rating_distribution": {
+          "type": "object",
+          "description": "Percentage distribution across star ratings.",
+          "properties": {
+            "5": { "type": "integer", "minimum": 0, "maximum": 100 },
+            "4": { "type": "integer", "minimum": 0, "maximum": 100 },
+            "3": { "type": "integer", "minimum": 0, "maximum": 100 },
+            "2": { "type": "integer", "minimum": 0, "maximum": 100 },
+            "1": { "type": "integer", "minimum": 0, "maximum": 100 }
+          }
+        },
+        "top_reviews": {
+          "type": "array",
+          "description": "First 8-10 reviews visible in the embedded carousel.",
+          "maxItems": 10,
+          "items": {
+            "type": "object",
+            "properties": {
+              "rating": { "type": ["integer", "null"] },
+              "title": { "type": "string" },
+              "body": { "type": "string" },
+              "author": { "type": "string" },
+              "date": { "type": "string" },
+              "is_verified_purchase": { "type": "boolean" },
+              "helpful_count": { "type": "integer" }
+            }
+          }
+        },
+        "critical_reviews": {
+          "type": "array",
+          "description": "Low-rating reviews (1-2 stars) visible on page, up to 3.",
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "properties": {
+              "rating": { "type": ["integer", "null"] },
+              "title": { "type": "string" },
+              "body": { "type": "string" },
+              "date": { "type": "string" }
+            }
+          }
+        },
+        "qa": {
+          "type": "array",
+          "description": "Questions & Answers visible on the detail page (not full QA crawl).",
+          "items": {
+            "type": "object",
+            "properties": {
+              "question": { "type": "string" },
+              "answer": { "type": "string" },
+              "votes": { "type": "integer" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

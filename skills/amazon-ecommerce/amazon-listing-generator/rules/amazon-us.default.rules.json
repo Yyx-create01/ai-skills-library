@@ -1,0 +1,46 @@
+{
+  "marketplace": "amazon.com",
+  "language": "en-US",
+  "rule_baseline_date": "2026-07-27",
+  "limits": {
+    "title_max_chars": 75,
+    "item_highlights_max_chars": 125,
+    "bullet_min_chars": 10,
+    "bullet_max_chars": 255,
+    "backend_search_terms_max_bytes": 250
+  },
+  "banned_terms": {
+    "promo": ["free", "discount", "sale", "buy now", "limited time", "act now", "don't miss", "hurry"],
+    "subjective": ["best", "perfect", "ultimate", "superior", "number one", "top rated", "amazing", "incredible"],
+    "guarantee": ["guaranteed", "risk-free", "full refund", "100%", "lifetime", "forever", "never fail"],
+    "unverified_claims": ["professional grade", "medical grade", "military grade", "industrial grade"],
+    "category_sensitive": ["eco-friendly", "sustainable", "antimicrobial", "bamboo", "odor-free", "chemical-free"]
+  },
+  "special_character_rules": {
+    "forbid_symbols": ["™", "®", "✅", "❌", "⭐", "★"],
+    "allow_basic_punctuation": true
+  },
+  "claim_rules": {
+    "performance_claim_min_evidence": 8,
+    "frontend_claim_min_evidence": 6,
+    "spec_neutral_expression_min_evidence": 4,
+    "certification_min_evidence": 9
+  },
+  "visual_delta_allowed_paths": [
+    "image_*.visual_composition",
+    "image_*.visual_style_hint",
+    "image_*.avoid_pattern",
+    "image_*.forbidden_elements",
+    "image_*.copy_density",
+    "image_*.brand_style",
+    "image_*.designer_notes",
+    "image_*.content_goal",
+    "image_*.visual_goal",
+    "image_*.proof_needed",
+    "image_*.copy_candidate",
+    "aplus_*.visual_layout",
+    "aplus_*.visual_hierarchy",
+    "aplus_*.design_brief",
+    "aplus_*.visual_style_hint"
+  ]
+}

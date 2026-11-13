@@ -1,10 +1,10 @@
 # Amazon Listing Generator — System Specification
 
-**Status:** FROZEN v1.0  
-**Last Modified:** 2026-06-15  
-**Changelog:** See end of document.  
-**Rule Baseline:** July 27, 2026  
-**Target Marketplace:** amazon.com (configurable)  
+**Status:** FROZEN v1.0
+**Last Modified:** 2026-06-15
+**Changelog:** See end of document.
+**Rule Baseline:** July 27, 2026
+**Target Marketplace:** amazon.com (configurable)
 
 ## Changelog
 
@@ -378,7 +378,7 @@ Step 12 Output package
 
 | # | Module | Constraints |
 |---|--------|-------------|
-| M1 | Title | ≤75 chars, Brand+Category+Critical Spec+(Diff) |
+| M1 | Title | ≤75 chars, Brand+Category/Compound Category+dynamic selection field(s) |
 | M2 | Item Highlights | ≤125 chars, comma-separated phrases, no full sentences |
 | M3 | Bullet Points ×5 | 10-255 chars each, [Decision Label]: format |
 | M4 | Image Scripts ×7 | 10-field executable brief |

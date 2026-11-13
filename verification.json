@@ -1,7 +1,7 @@
 {
   "valid": true,
-  "bundles_verified": 1282,
-  "formal_work_entries": 709,
+  "bundles_verified": 1277,
+  "formal_work_entries": 704,
   "archive_packages_deleted": 385,
   "errors": [],
   "details": "curated/specialized-purge-validation.json",
@@ -23,5 +23,14 @@
     "report": "reports/rufus-skill-retirement-2026-11-13.md",
     "current_packaged_bundles": 1298,
     "scope": "五个包删除与当前索引一致性检查；保留此前测试证据，未重跑全库业务，16个草稿不晋级。"
+  },
+  "amazon_consolidation": {
+    "date": "2026-11-13",
+    "removed_packages": 5,
+    "removed_files": 51,
+    "resource_recovery_packages": 2,
+    "report": "reports/amazon-skill-consolidation-2026-11-13.md",
+    "current_packaged_bundles": 1288,
+    "scope": "本轮变更包与索引核验，保留此前证据；未重跑全库业务，11个草稿不晋级。"
   }
 }
