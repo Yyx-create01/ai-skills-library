@@ -1,0 +1,92 @@
+{
+  "author": "Zach",
+  "repository": "https://github.com/zach22-1999/generic-skills",
+  "commit": "59d5974184cebb4663210009d1c132ab034965d5",
+  "source_path": "skills/zach-term-miner",
+  "license": "MIT",
+  "original_files": [
+    {
+      "path": ".gitignore",
+      "sha256": "cb222fe3a3264fee33f6014c8ba1963c8d94e0d176a4995e5bd73874a93c608d",
+      "bytes": 60
+    },
+    {
+      "path": "examples/listing-bullets.html",
+      "sha256": "02692a48e187eecf6d3dd7ae58eda0b27cc28d7c09acb74802520b671904b383",
+      "bytes": 20953
+    },
+    {
+      "path": "examples/non-ecommerce.html",
+      "sha256": "6668eb4914fb2d89d785026ec882c61402ed793fd02c172cc30ed734e7bc0bd9",
+      "bytes": 20819
+    },
+    {
+      "path": "examples/review-mining.html",
+      "sha256": "feec23bf74067735c7bdb2b7c15fbb7391bd4a883b8d565a3f7fbecb1fd90990",
+      "bytes": 21764
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "9878dc9ec255fedb1dd8a1430411977faebd88dee437aa3420ec25c0b576c539",
+      "bytes": 1061
+    },
+    {
+      "path": "README.md",
+      "sha256": "d2ee3439d629093bec32f29a18a5f071ebaa354c9934edeb24b5412179c0f5a1",
+      "bytes": 5155
+    },
+    {
+      "path": "references/prompt-rewrite-guide.md",
+      "sha256": "910c5a3a841da7047faa23579c61efe1c4316d74a072b21014266778b206c57e",
+      "bytes": 3419
+    },
+    {
+      "path": "references/term-prompt-pack.schema.json",
+      "sha256": "1530eb2fbb6f2f30763b8f2a211bbb8fe3cd03693d1e533d35f4d5e05eeac30f",
+      "bytes": 4892
+    },
+    {
+      "path": "references/term-selection-rubric.md",
+      "sha256": "87214883a9f0a36788e90d65b8a35716c59b0d54980371c51f21b30a349c553d",
+      "bytes": 2799
+    },
+    {
+      "path": "scripts/fixtures/listing-bullets.json",
+      "sha256": "ef4c79f4ae68ebe0b5a7bc1edadbc6a4dd100ddb628b3d7bf421aa0155789e69",
+      "bytes": 7723
+    },
+    {
+      "path": "scripts/fixtures/non-ecommerce.json",
+      "sha256": "14c18dabd6c4b88a6ee4934d0a8c4a7ddd47fff74ff506d66092f5cd21765a26",
+      "bytes": 7696
+    },
+    {
+      "path": "scripts/fixtures/review-mining.json",
+      "sha256": "00cf711e20ebabe403ee7232f30bfa1a30257919adf74ae84a26598de99ab8d3",
+      "bytes": 8148
+    },
+    {
+      "path": "scripts/render_pack.py",
+      "sha256": "4a58a5b62ce3c9a504958a136d51485effcad2b04848b7f51befca29839f2823",
+      "bytes": 13177
+    },
+    {
+      "path": "scripts/test_pipeline.py",
+      "sha256": "070963b6e8c5152592f42c33ea137f05b6ca59200b4288706c9dd0855f943609",
+      "bytes": 6605
+    },
+    {
+      "path": "scripts/validate_pack.py",
+      "sha256": "03570eabbd250a100abf41460a152e44969cc1053b21d86ad064b6c58314d907",
+      "bytes": 15378
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "b4b203e36d0ff746ca9cdc3e3530b9fcda166e02818d36b04e70f8f656fec5b1",
+      "bytes": 5878
+    }
+  ],
+  "original_bytes_unchanged": true,
+  "installed_in_codex": true,
+  "verification_scope": "作者29项校验、渲染及负向检查通过；实时来源核验需可用搜索工具。"
+}

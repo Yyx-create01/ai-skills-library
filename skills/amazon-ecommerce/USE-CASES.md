@@ -1,8 +1,8 @@
-# 35个技能：功能、资料与调用示例
+# 42个已收录Skill：功能、资料与调用示例
 
 [返回分类导航](README.md) · [结构化目录](catalog.zh-CN.json)
 
-下列说明来自技能正文与正式索引，描述其设计用途；不代表本轮逐项运行通过。示例中的产品与数据均为使用情境，不含真实业务数据。
+既有35项来自项目/工具与Hanna课程定制，本次新增7项来自Zach公开仓库原版。下列说明来自技能正文与索引，描述其设计用途；不代表本轮逐项运行通过。示例中的产品与数据均为使用情境，不含真实业务数据。
 
 可直接用自然语言描述任务。技能已安装且当前环境支持显式调用时，也可使用 `$技能ID`。仓库里有文件不等于当前环境已经安装，连接器、脚本、账号与源数据仍需可用。
 
@@ -470,3 +470,82 @@
 - **交付内容**：风险与资料缺口清单、核验路径、单证建议或有来源的成本测算文件。
 - **调用示例**：用 `$doubao-ecommerce-compliance-tax-logistics`：检查这批五金配件发往美国FBA需要哪些合规和清关资料，并复核报价与落地成本。
 - **何时选它 / 边界**：属于跨境配套；税务、法规与费用需核对当前权威资料，不把方法建议当最终法律认定。
+
+## 本次新增：Zach作者原版
+
+<a id="zach-product-research"></a>
+
+### Sorftime选品调研与完整报告
+
+- Skill：`zach-product-research`（Zach原版）
+- 输入：品类关键词、目标站点、预算与成本假设；Sorftime账号及MCP接口。
+- 交付：市场与Top100分析、产品属性交叉表、Go/No-Go建议、Markdown/HTML/看板/Excel。
+- 验证与依赖：已通过作者示例渲染校验；当前会话无Sorftime工具，在线采集尚待连接。
+
+示例：用zach-product-research调研美国站便携风扇，先确认Sorftime数据与成本参数。
+
+<a id="zach-feature-demand-validator"></a>
+
+### 评论、搜索与社区交叉验证功能需求
+
+- Skill：`zach-feature-demand-validator`（Zach原版）
+- 输入：品类或ASIN、待验证功能、站点；Sorftime数据或可追溯评论证据包及公开搜索资料。
+- 交付：需求判断报告和五份来源CSV，含支持、反对、信号强弱与数据缺口。
+- 验证与依赖：评论证据包解析已运行；三路真实采集和整份需求判断未执行。
+
+示例：用zach-feature-demand-validator验证便携风扇可换电池功能的需求。
+
+<a id="zach-search-term-analyzer"></a>
+
+### BA热门搜索词与自家ASIN份额分析
+
+- Skill：`zach-search-term-analyzer`（Zach原版）
+- 输入：Brand Analytics Top Search Terms原始CSV、自家ASIN；可选品类词表与阈值。
+- 交付：场景A/B路由、品牌/词频/市场结构/成交系数/趋势七类分析与图表。
+- 验证与依赖：本地脚本和合成BA报表验证；BA份额系数不等于实际CVR，阈值为作者默认。
+
+示例：用zach-search-term-analyzer分析这份BA周报，自家ASIN为B012345678。
+
+<a id="zach-search-term-report-analyzer"></a>
+
+### 广告搜索词清洗、分类与决策报告
+
+- Skill：`zach-search-term-report-analyzer`（Zach原版）
+- 输入：SP/SB/SD搜索词CSV或Excel、单个ASIN、品牌、目标ACoS；Listing快照可选。
+- 交付：词根分类工作簿、明细CSV、否词候选、报告、HTML操作台与运行JSON。
+- 验证与依赖：作者107项本地测试通过；语义分类需AI或人工完成，输出候选不直接改广告。
+
+示例：用zach-search-term-report-analyzer分析搜索词报告，品牌Example，目标ACoS20%。
+
+<a id="zach-listing-health-checker"></a>
+
+### Listing前台巡检与搜索可见性检查
+
+- Skill：`zach-listing-health-checker`（Zach原版）
+- 输入：ASIN列表、站点；期望卖家、关键词与输出目录可选。
+- 交付：前台价格、购物车、卖家、配送、排名等检查结果及关键词可见性报告。
+- 验证与依赖：CLI与离线解析检查；真实Amazon访问可能受地区、验证码和页面结构影响，未宣称在线巡检跑通。
+
+示例：用zach-listing-health-checker检查这些ASIN的购物车和配送状态。
+
+<a id="zach-sif-cvr-threshold-analyzer"></a>
+
+### 业务日报与SIF排名联合测算预警阈值
+
+- Skill：`zach-sif-cvr-threshold-analyzer`（Zach原版）
+- 输入：单ASIN日级业务报表、SIF日级关键词缓存；核心词、起投日可选。
+- 交付：候选CVR阈值、预警指标、排名事件及CSV/HTML分析报告。
+- 验证与依赖：作者5项本地测试通过，含样例端到端；真实分析仍需SIF缓存和业务报表。
+
+示例：用zach-sif-cvr-threshold-analyzer分析这份业务日报与SIF缓存。
+
+<a id="zach-seller-skill-creator"></a>
+
+### 把卖家工作流程编成可复用Skill
+
+- Skill：`zach-seller-skill-creator`（Zach原版）
+- 输入：重复性运营流程、业务目标、步骤、方法、触发方式、输出要求与样例。
+- 交付：Skill文件与支持资源、评测任务、结果对照和打包材料，按所选阶段推进。
+- 验证与依赖：UTF-8模式自校验通过；六问引导可用，Claude/API描述优化链尚未实测。
+
+示例：用zach-seller-skill-creator把我的每周广告复盘流程写成Skill。

@@ -1,34 +1,34 @@
 {
   "summary": {
     "scan_date": "2026-11-11",
-    "current_bundles": 1293,
-    "bundles": 1293,
-    "current_formal_entries": 709,
-    "distinct_skill_names": 721,
-    "preferred": 710,
-    "variants": 572,
-    "packaged_bytes": 260511439,
+    "current_bundles": 1290,
+    "bundles": 1290,
+    "current_formal_entries": 717,
+    "distinct_skill_names": 718,
+    "preferred": 718,
+    "variants": 574,
+    "packaged_bytes": 261742763,
     "archive_packages_deleted": 385,
     "scope_removed_entries": 342,
     "categories": {
-      "amazon-ecommerce": 35,
+      "amazon-ecommerce": 42,
       "general": 363,
-      "development-automation": 122,
+      "development-automation": 123,
       "documents-data": 38,
       "marketing-copywriting": 58,
       "learning-life": 3,
       "apps-integrations": 91
     },
-    "note": "当前内容统计；原始扫描快照另存original_scan_snapshot，已删除包不在skills数组中。",
+    "note": "当前Skill文件包统计；公众号蒸馏知识单列knowledge/，不计入Skill。收录不等于真实业务验收或全部已安装。",
     "last_updated": "2026-11-13",
-    "draft_bundles": 11,
-    "draft_catalog": "curated/zach-cangjie-drafts.json",
-    "draft_note": "按用户要求保留11个Zach来源范围草稿、25张能力卡；现有709项正式入口不变。",
+    "draft_bundles": 0,
     "rufus_retirement": {
       "removed_packages": 5,
       "report": "reports/rufus-skill-retirement-2026-11-13.md",
       "reason": "用户停用Rufus专用流程；保留Alexa/通用AI购物审计及其他技能。"
-    }
+    },
+    "knowledge_entries": 11,
+    "knowledge_catalog": "curated/zach-knowledge-index.json"
   },
   "skills": [
     {
@@ -28375,274 +28375,172 @@
       "frontmatter_warning": null
     },
     {
-      "name": "zach-03-report-skill-iteration",
+      "name": "zach-product-research",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "Skill：新的一年亚马逊运营最应该掌握的AI技能",
+      "path": "skills/amazon-ecommerce/zach-product-research",
+      "preferred": true,
+      "status": "upstream-original",
+      "description": "基于Sorftime MCP的选品分析，发现高潜力市场机会、多维度属性标注与交叉分析、验证竞争格局、测算投入产出、输出Go/No-Go决策与选品报告。\n使用时机：选品立项前的市场调研。新品上架工作流第一步。\n触发词：/zach-product-research",
       "runtime_verified": false,
-      "bundle_sha256": "7ebb1c26cca57a57b8ea19069634299aa6351cccda2bbcda9f515ef339485416",
-      "entry_sha256": "b64a091192ca541e98d4b0abced3240b8a85919ab59a34fe15c57d3fdfb244a8",
-      "file_count": 12,
-      "bytes": 23807,
+      "bundle_sha256": "9a7d677fb2fd524e0a06cdf9c93d0c67831b88f3bb6de74cb48470898b01df42",
+      "entry_sha256": "5221ae48773213a2ac2436ee280e322f6211c3a082f499097da7d047cfe42c6a",
+      "file_count": 22,
+      "bytes": 252040,
       "sources": [
         {
-          "path": "https://github.com/zach22-1999/amazon-skills",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://mp.weixin.qq.com/s/EqqZctX41ipcaFeNkRkBtw",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
+          "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-product-research",
+          "class": "upstream-github-original",
+          "origin": "https://github.com/zach22-1999/amazon-skills"
         }
-      ]
+      ],
+      "provenance_file": "skills/amazon-ecommerce/zach-product-research/UPSTREAM.json"
     },
     {
-      "name": "zach-04-product-research-evidence-audit",
+      "name": "zach-feature-demand-validator",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "我决定把烧掉了1000美金Token的选品Skill开源给大家用",
+      "path": "skills/amazon-ecommerce/zach-feature-demand-validator",
+      "preferred": true,
+      "status": "upstream-original",
+      "description": "功能需求真伪验证器。用三维数据（Review/关键词/社区）验证微创新是否真实需求。\n使用时机：品类选定后评估微创新、竞品分析发现差异点后判断要不要跟进。\n触发词：/zach-feature-demand-validator",
       "runtime_verified": false,
-      "bundle_sha256": "e712e867ca92074638048672cb15ba46f3162c4a51e788472ce924ebcabf1e15",
-      "entry_sha256": "97a7cd7821c3750fd89d153cda9cc005da4378065b5fcb761c22c6dd32988ec8",
-      "file_count": 9,
-      "bytes": 23271,
+      "bundle_sha256": "5f0f5237c06c8c946768e8b8d1059cac759396ffe4905313e54fbd1a7725e6dc",
+      "entry_sha256": "e166fd46745a758a066091d40324f2b2b04c3514a3422f081584da24f8cb5832",
+      "file_count": 21,
+      "bytes": 88588,
       "sources": [
         {
-          "path": "https://github.com/zach22-1999/amazon-skills",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://github.com/zach22-1999/amazon-skills/blob/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-product-research/SKILL.md",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://mp.weixin.qq.com/s/leSsW4_o-Imi-3YEtc_HOw",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
+          "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-feature-demand-validator",
+          "class": "upstream-github-original",
+          "origin": "https://github.com/zach22-1999/amazon-skills"
         }
-      ]
+      ],
+      "provenance_file": "skills/amazon-ecommerce/zach-feature-demand-validator/UPSTREAM.json"
     },
     {
-      "name": "zach-05-feature-demand-triangulation",
+      "name": "zach-search-term-analyzer",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "继续开源Skill——验证你的选品想法是真需求还是自嗨",
+      "path": "skills/amazon-ecommerce/zach-search-term-analyzer",
+      "preferred": true,
+      "status": "upstream-original",
+      "description": "分析 Amazon Brand Analytics 热门搜索词报告（Top Search Terms）。场景化框架：自家 ASIN 在/不在该词点击 TOP3 走完全不同的业务判断（存量经营 vs 市场进入），确定性脚本输出场景状态、市场结构象限与成交系数，直接对接广告分池和 Listing 关键词布局。\n使用时机：拿到 Brand Analytics Top Search Terms（热门搜索词）报告后，做关键词策略、市场进入判断或自家词份额监控。\n触发词：/zach-search-term-analyzer",
       "runtime_verified": false,
-      "bundle_sha256": "cafb56a20c678f09595386767d8f42e02c26b4e0762eb05b3b40514e03dc8643",
-      "entry_sha256": "079b490385af712a2fe4eb846801842951c04b4c56078fc41769a7044ba53237",
-      "file_count": 9,
-      "bytes": 23602,
-      "sources": [
-        {
-          "path": "https://github.com/zach22-1999/amazon-skills",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://github.com/zach22-1999/amazon-skills/blob/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-feature-demand-validator/SKILL.md",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://mp.weixin.qq.com/s/LEX-gwKM8RE5AkLaKWjZrA",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        }
-      ]
-    },
-    {
-      "name": "zach-skill-constraint-spectrum",
-      "category": "development-automation",
-      "path": "skills/development-automation/zach-skill-constraint-spectrum",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "Claude Code 官方的 Skill 分类不适合亚马逊卖家，我重新搞了一套",
-      "runtime_verified": false,
-      "bundle_sha256": "2934c5da592a32f2e130961cbadf82418eba297eb7172ba7408900536ffe7b89",
-      "entry_sha256": "6735551906d5d065382101a06756d900f69e07e74288725b0c608ede41f233c8",
+      "bundle_sha256": "6e5cae552c440c43fe16a775a709333a02deb5e8a2ef61c29680c4fbfa27c178",
+      "entry_sha256": "e3d9c3b72c51ab8d7e9b7b4004768dc07858769216d21b2db70f381ce199ef19",
       "file_count": 10,
-      "bytes": 17761,
+      "bytes": 104179,
       "sources": [
         {
-          "path": "https://mp.weixin.qq.com/s/mlIS8_H0GC01GhStIh6_Lw",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
+          "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-search-term-analyzer",
+          "class": "upstream-github-original",
+          "origin": "https://github.com/zach22-1999/amazon-skills"
         }
-      ]
+      ],
+      "provenance_file": "skills/amazon-ecommerce/zach-search-term-analyzer/UPSTREAM.json"
     },
     {
-      "name": "zach-seller-skill-six-questions",
+      "name": "zach-search-term-report-analyzer",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "不会写 Skill？我开源了一个能帮你写的 Skill",
+      "path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
+      "preferred": true,
+      "status": "upstream-original",
+      "description": "分析 Amazon Ads SP / SB / SD 搜索词报告。确定性脚本负责清洗、时间窗聚合、词根聚类和决策计算，AI 助手或人工负责词根级语义分类；通过词根继承减少长尾词的待判定比例，输出 Markdown、CSV、HTML 和 JSON 六类结果。\n使用时机：判断搜索词是否应该否定、控成本、继续测试或放量，分析 7/14/30 天 CVR 与 ACOS 变化，或者提炼可反馈给 Listing 的属性词和场景词。\n触发词：/zach-search-term-report-analyzer",
       "runtime_verified": false,
-      "bundle_sha256": "13d38b4d9733506783db1d20572184dbe7b7b4883e6652ccfadf7df908c39248",
-      "entry_sha256": "174d48082ddf46b43f4070fccd189969850d031987259a917eab49b9646298d6",
+      "bundle_sha256": "9a90be26b5c487eb0109fd1a98215bf95ecb2d65c6fd7022560226332fd45ced",
+      "entry_sha256": "e127e699e1572f312c447c1c5fab66504d5685b99df28849217149eb91a58ecc",
+      "file_count": 34,
+      "bytes": 450113,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-search-term-report-analyzer",
+          "class": "upstream-github-original",
+          "origin": "https://github.com/zach22-1999/amazon-skills"
+        }
+      ],
+      "provenance_file": "skills/amazon-ecommerce/zach-search-term-report-analyzer/UPSTREAM.json"
+    },
+    {
+      "name": "zach-listing-health-checker",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-listing-health-checker",
+      "preferred": true,
+      "status": "upstream-original",
+      "description": "以真实消费者视角检查亚马逊Listing健康状态。通过网页抓取模拟消费者浏览体验，\n检查页面可见性、价格、卖家信息、购物车、配送、类目节点、排名、差评等关键指标，\n并验证关键词搜索可见性。使用时机：新品上架后验收、日常巡检、排查Listing异常。\n触发词：/zach-listing-health-checker",
+      "runtime_verified": false,
+      "bundle_sha256": "f3731b4742496712c617603e329ac7b5e3d1aa43f9fce823c0ae3e98183b1393",
+      "entry_sha256": "efba0d36b01e24738d0d3e0c14cf2f546a9e111be5ecc7ad47289ff1976a1ab9",
+      "file_count": 9,
+      "bytes": 72565,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-listing-health-checker",
+          "class": "upstream-github-original",
+          "origin": "https://github.com/zach22-1999/amazon-skills"
+        }
+      ],
+      "provenance_file": "skills/amazon-ecommerce/zach-listing-health-checker/UPSTREAM.json"
+    },
+    {
+      "name": "zach-sif-cvr-threshold-analyzer",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer",
+      "preferred": true,
+      "status": "upstream-original",
+      "description": "基于领星 ASIN 360 或同类日业务报表，以及用户自己 SIF MCP 导出的日级关键词自然排名 JSON，回测 CVR 与核心词/稳定词自然排名波动的关系，并输出观察线、危险线、广告 CVR 确认线。\n使用时机：站外放量、达人投放、联盟投放或内容种草后，需要判断 CVR 低到什么区间会增加自然排名波动风险。\n触发词：/zach-sif-cvr-threshold-analyzer",
+      "runtime_verified": false,
+      "bundle_sha256": "e75f151195a66099dded981e0bc6bd989249a6bc7cbf576641badad7c73155df",
+      "entry_sha256": "80ded70cdd8521e4a711e59f52a2d5c288450ba274b9a30bba76d89ad408f510",
       "file_count": 11,
-      "bytes": 14616,
+      "bytes": 83095,
       "sources": [
         {
-          "path": "https://github.com/zach22-1999/amazon-skills",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://mp.weixin.qq.com/s/TwSce2A-mReW8rEFHjFzAg",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
+          "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-sif-cvr-threshold-analyzer",
+          "class": "upstream-github-original",
+          "origin": "https://github.com/zach22-1999/amazon-skills"
         }
-      ]
+      ],
+      "provenance_file": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer/UPSTREAM.json"
     },
     {
-      "name": "zach-search-term-evidence-review",
+      "name": "zach-seller-skill-creator",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "广告花出去的钱买回了什么？开源一个搜索词报告分析 Skill",
+      "path": "skills/amazon-ecommerce/zach-seller-skill-creator",
+      "preferred": true,
+      "status": "upstream-original",
+      "description": "亚马逊卖家专用的 skill 创建器（中文）。当用户想把一个亚马逊运营/自媒体/日常工作流程变成可复用的 skill 时使用。触发场景包括但不限于：用户说\"我想做一个 skill\"\"把这个流程变成 skill\"\"帮我写个自动化\"\"优化我已有的 skill\"\"给这个工作流做个自动化\"，即使用户没用\"skill\"这个词，只要在描述\"以后每次都这样做\"的重复性工作时也应触发。本 skill 的核心差异：强制用户先回答 6 个业务问题（业务目标/过去做法/具体步骤/方法论/调用方式/期望输出）再进入创建流程，防止产出空洞 skill。Create new skills, improve existing skills, run evals and benchmarks — tailored for Amazon sellers with a Chinese-first workflow.",
       "runtime_verified": false,
-      "bundle_sha256": "7bb91ff1475a2e048d834413e8ad7dd826410acbff9b62e7ee88990600938cb1",
-      "entry_sha256": "a5a0440f260b293fee6b6f82d8f4627b32a261ac808bb3a0934e411fd4747b00",
-      "file_count": 12,
-      "bytes": 20103,
+      "bundle_sha256": "691d73c60b6a907a333ccf857bca06213bc7384a7daa14f53069069da76d9911",
+      "entry_sha256": "7678ba58976ff7daff0b6cbaceb7899e59883d3d4aef58253bf93e496ea50e51",
+      "file_count": 25,
+      "bytes": 256261,
       "sources": [
         {
-          "path": "https://github.com/zach22-1999/amazon-skills",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://mp.weixin.qq.com/s/a8fo9CPgdnLInXimAFJloA",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
+          "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-seller-skill-creator",
+          "class": "upstream-github-original",
+          "origin": "https://github.com/zach22-1999/amazon-skills"
         }
-      ]
+      ],
+      "provenance_file": "skills/amazon-ecommerce/zach-seller-skill-creator/UPSTREAM.json"
     },
     {
-      "name": "zach-business-context-memory-audit",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "全网第一本GBrain实战手册：打造跨境卖家的第二大脑（76页PDF全部开源）",
-      "runtime_verified": false,
-      "bundle_sha256": "9a12167a90bd91fc053c1ab9a5b4ee57ac3fd655cbc65a37a26e329d5ea52f14",
-      "entry_sha256": "82f3f67c9a85cf9b921dac57ff67c777e1b872cee398261ceb071e1a8c3fb27b",
-      "file_count": 12,
-      "bytes": 20787,
-      "sources": [
-        {
-          "path": "https://github.com/zach22-1999/seller-second-brain",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://mp.weixin.qq.com/s/PAqtjXMjE0CRWi0gBQHYNw",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        }
-      ]
-    },
-    {
-      "name": "zach-cvr-warning-audit",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "影响自然排名的CVR到底是多少？用 SIF + 业务报告做成开源 Skill 告诉你！",
-      "runtime_verified": false,
-      "bundle_sha256": "64ad90f7a1204f837a276aedf2a4111d7e909e3e275ffdbdfbdf2ccb20573f31",
-      "entry_sha256": "e02a07b0086b2953a6bba960d56cf20938c1f622f093a41bc6b4342e48066065",
-      "file_count": 13,
-      "bytes": 23004,
-      "sources": [
-        {
-          "path": "https://github.com/zach22-1999/amazon-skills",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://mp.weixin.qq.com/s/mnrQHWLVkMEcpk0Yxot2vA",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        }
-      ]
-    },
-    {
-      "name": "zach-reference-price-audit",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-reference-price-audit",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "怎么在会员日之前搞定你的 List Price？一口气给你拆清楚亚马逊的混乱的价格体系",
-      "runtime_verified": false,
-      "bundle_sha256": "8cffd567be4294bd660d7115f9d7b298cdcaebe90149eac70fa2a179e91e17fc",
-      "entry_sha256": "a4b68a714df1ee727cdaf7d1f4f5740e4de8c53447dc6749ef9e66df1dc6314f",
-      "file_count": 9,
-      "bytes": 14709,
-      "sources": [
-        {
-          "path": "https://mp.weixin.qq.com/s/ml-I9fwPdQSAfHCuRpGjzQ",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        }
-      ]
-    },
-    {
-      "name": "zach-affiliate-cost-attribution",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "亚马逊联盟营销：归因逻辑、三方博弈和真实成本（写给卖家的全景版）",
-      "runtime_verified": false,
-      "bundle_sha256": "3aed422a93d4b1431575c33ccb4c84fffaabd8b03b580e05bfa4190d675c49b9",
-      "entry_sha256": "198fda9a4f34e7fae3f973745b1ab602608bba9e4f6705e46a03e8920621f160",
-      "file_count": 9,
-      "bytes": 15079,
-      "sources": [
-        {
-          "path": "https://mp.weixin.qq.com/s/fmd8P_nT0DpEoY0XWmkfsg",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        }
-      ]
-    },
-    {
-      "name": "zach-terminology-framework-brief",
+      "name": "zach-term-miner",
       "category": "development-automation",
-      "path": "skills/development-automation/zach-terminology-framework-brief",
-      "preferred": false,
-      "status": "source-scoped-draft",
-      "description": "跟 AI 协作的一个心得：用专业术语说话，比大白话准得多（附开源 Skill ）",
+      "path": "skills/development-automation/zach-term-miner",
+      "preferred": true,
+      "status": "upstream-original",
+      "description": "术语挖掘：做一件事之前，先弄清楚这个领域里 AI 听得懂的专业术语，再用这些术语改写你的 prompt。\n输入三句话（要做什么 / 已经知道什么 / 哪个领域），产出一个离线 HTML：5 个核验过来源的必要术语、\n每个术语对应的「大白话 prompt → 术语版 prompt」前后对照、以及一条 30 分钟学习顺序。\n用户说\"术语挖掘\"\"我要做 X，需要懂哪些术语才能跟你讲清楚\"\"AI 总是理解偏\"\"这个 prompt 怎么写得更专业\"\n\"帮我看看我该学什么术语\"时使用。普通词义查询、已有完整 prompt 只想执行、或用户明确要求直接开始做原任务时不要触发。\n本 skill 只出术语和 prompt 改写，不执行原任务；不编造术语和来源。",
       "runtime_verified": false,
-      "bundle_sha256": "d74aa51c644db2eaa7c2a403962cbe7abd22b8343d010cdbacae5da28dec0950",
-      "entry_sha256": "51e59c972ddb3c126424bdea57ae3edaaf095018d7fd0a7ff25ee03969cdb1ec",
-      "file_count": 13,
-      "bytes": 29462,
+      "bundle_sha256": "d9a0393b2fcde16b8eb65f36c85cd9ebb14ded421b2b8e5bdd9604869fc1a73e",
+      "entry_sha256": "b4b203e36d0ff746ca9cdc3e3530b9fcda166e02818d36b04e70f8f656fec5b1",
+      "file_count": 19,
+      "bytes": 150684,
       "sources": [
         {
-          "path": "https://github.com/zach22-1999/generic-skills",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
-        },
-        {
-          "path": "https://mp.weixin.qq.com/s/w0xih8VW469P0Qmwez2vkQ",
-          "class": "cangjie-distillation-source",
-          "origin": "Zach"
+          "path": "https://github.com/zach22-1999/generic-skills/tree/59d5974184cebb4663210009d1c132ab034965d5/skills/zach-term-miner",
+          "class": "upstream-github-original",
+          "origin": "https://github.com/zach22-1999/generic-skills"
         }
-      ]
+      ],
+      "provenance_file": "skills/development-automation/zach-term-miner/UPSTREAM.json"
     }
   ],
   "original_scan_snapshot": {

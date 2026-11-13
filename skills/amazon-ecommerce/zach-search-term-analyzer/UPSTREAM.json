@@ -1,0 +1,47 @@
+{
+  "author": "Zach",
+  "repository": "https://github.com/zach22-1999/amazon-skills",
+  "commit": "db1f7d108eb8c43b6de36c6a3e230ebff107e227",
+  "source_path": "skills/zach-search-term-analyzer",
+  "license": "MIT",
+  "original_files": [
+    {
+      "path": "README.md",
+      "sha256": "43a01575624869b6e1d2f0bd56b395425fe1d34fb9d711744a0758f196cbdcd7",
+      "bytes": 4925
+    },
+    {
+      "path": "references/关键词分类逻辑说明.md",
+      "sha256": "4c51b9fdd0672e42f474b7057616b2082f80bef29caf89b246c5a476cf3b5c01",
+      "bytes": 7632
+    },
+    {
+      "path": "references/分析角度和方法.md",
+      "sha256": "62073f4871b4bddd9202e1ff01f791a2a2ae8992269ea451d19442da26bd9645",
+      "bytes": 7426
+    },
+    {
+      "path": "references/字段说明.md",
+      "sha256": "2775bafbca0c3066819474e15b5dc0c95d3594c1067fbf994a658c99d2e868e8",
+      "bytes": 6032
+    },
+    {
+      "path": "scripts/analyze_search_terms.py",
+      "sha256": "1c87fef4619fd4c9105f03ca0d12405e09385623669a9d4f2d485395e4abfaa1",
+      "bytes": 64047
+    },
+    {
+      "path": "scripts/requirements.txt",
+      "sha256": "b384077056ec4d265cb9f4d7f3d5bb2bf1e40bea1f7e942d99fd519c2cf51ca1",
+      "bytes": 41
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "e3d9c3b72c51ab8d7e9b7b4004768dc07858769216d21b2db70f381ce199ef19",
+      "bytes": 10351
+    }
+  ],
+  "original_bytes_unchanged": true,
+  "installed_in_codex": true,
+  "verification_scope": "本地脚本和合成BA报表验证；BA份额系数不等于实际CVR，阈值为作者默认。"
+}

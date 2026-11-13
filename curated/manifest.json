@@ -4,17 +4,17 @@
     "scope": "保留电商、办公、设计、数据与通用开发；移出六类非工作用途275项，并清理专用开发工具67项。",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 709,
+    "curated_entries": 717,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
     "yaml_repairs": 2,
-    "historical_bundles_retained": 586,
-    "dependency_review_entries": 76,
+    "historical_bundles_retained": 573,
+    "dependency_review_entries": 79,
     "categories": {
-      "amazon-ecommerce": 35,
+      "amazon-ecommerce": 42,
       "apps-integrations": 91,
-      "development-automation": 123,
+      "development-automation": 124,
       "documents-data": 38,
       "general": 361,
       "learning-life": 3,
@@ -12287,6 +12287,166 @@
         "report": "reports/hanna-amazon-ads-2026-11-13.md",
         "scope": "合成离线任务与显式加载；不代表真实广告效果或桌面自动发现已验证"
       }
+    },
+    {
+      "name": "zach-product-research",
+      "description": "基于Sorftime MCP的选品分析，发现高潜力市场机会、多维度属性标注与交叉分析、验证竞争格局、测算投入产出、输出Go/No-Go决策与选品报告。\n使用时机：选品立项前的市场调研。新品上架工作流第一步。\n触发词：/zach-product-research",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-product-research",
+      "original_archive_path": "skills/amazon-ecommerce/zach-product-research",
+      "selection": "upstream-github-original",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": true,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "upstream-github-original"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/zach-original-skills-20261113.md",
+        "scope": "已通过作者示例渲染校验；当前会话无Sorftime工具，在线采集尚待连接。"
+      }
+    },
+    {
+      "name": "zach-feature-demand-validator",
+      "description": "功能需求真伪验证器。用三维数据（Review/关键词/社区）验证微创新是否真实需求。\n使用时机：品类选定后评估微创新、竞品分析发现差异点后判断要不要跟进。\n触发词：/zach-feature-demand-validator",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-feature-demand-validator",
+      "original_archive_path": "skills/amazon-ecommerce/zach-feature-demand-validator",
+      "selection": "upstream-github-original",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": true,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "upstream-github-original"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/zach-original-skills-20261113.md",
+        "scope": "评论证据包解析已运行；三路真实采集和整份需求判断未执行。"
+      }
+    },
+    {
+      "name": "zach-search-term-analyzer",
+      "description": "分析 Amazon Brand Analytics 热门搜索词报告（Top Search Terms）。场景化框架：自家 ASIN 在/不在该词点击 TOP3 走完全不同的业务判断（存量经营 vs 市场进入），确定性脚本输出场景状态、市场结构象限与成交系数，直接对接广告分池和 Listing 关键词布局。\n使用时机：拿到 Brand Analytics Top Search Terms（热门搜索词）报告后，做关键词策略、市场进入判断或自家词份额监控。\n触发词：/zach-search-term-analyzer",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-search-term-analyzer",
+      "original_archive_path": "skills/amazon-ecommerce/zach-search-term-analyzer",
+      "selection": "upstream-github-original",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "upstream-github-original"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/zach-original-skills-20261113.md",
+        "scope": "本地脚本和合成BA报表验证；BA份额系数不等于实际CVR，阈值为作者默认。"
+      }
+    },
+    {
+      "name": "zach-search-term-report-analyzer",
+      "description": "分析 Amazon Ads SP / SB / SD 搜索词报告。确定性脚本负责清洗、时间窗聚合、词根聚类和决策计算，AI 助手或人工负责词根级语义分类；通过词根继承减少长尾词的待判定比例，输出 Markdown、CSV、HTML 和 JSON 六类结果。\n使用时机：判断搜索词是否应该否定、控成本、继续测试或放量，分析 7/14/30 天 CVR 与 ACOS 变化，或者提炼可反馈给 Listing 的属性词和场景词。\n触发词：/zach-search-term-report-analyzer",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
+      "original_archive_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
+      "selection": "upstream-github-original",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "upstream-github-original"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/zach-original-skills-20261113.md",
+        "scope": "作者107项本地测试通过；语义分类需AI或人工完成，输出候选不直接改广告。"
+      }
+    },
+    {
+      "name": "zach-listing-health-checker",
+      "description": "以真实消费者视角检查亚马逊Listing健康状态。通过网页抓取模拟消费者浏览体验，\n检查页面可见性、价格、卖家信息、购物车、配送、类目节点、排名、差评等关键指标，\n并验证关键词搜索可见性。使用时机：新品上架后验收、日常巡检、排查Listing异常。\n触发词：/zach-listing-health-checker",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-listing-health-checker",
+      "original_archive_path": "skills/amazon-ecommerce/zach-listing-health-checker",
+      "selection": "upstream-github-original",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "upstream-github-original"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/zach-original-skills-20261113.md",
+        "scope": "CLI与离线解析检查；真实Amazon访问可能受地区、验证码和页面结构影响，未宣称在线巡检跑通。"
+      }
+    },
+    {
+      "name": "zach-sif-cvr-threshold-analyzer",
+      "description": "基于领星 ASIN 360 或同类日业务报表，以及用户自己 SIF MCP 导出的日级关键词自然排名 JSON，回测 CVR 与核心词/稳定词自然排名波动的关系，并输出观察线、危险线、广告 CVR 确认线。\n使用时机：站外放量、达人投放、联盟投放或内容种草后，需要判断 CVR 低到什么区间会增加自然排名波动风险。\n触发词：/zach-sif-cvr-threshold-analyzer",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer",
+      "original_archive_path": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer",
+      "selection": "upstream-github-original",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "upstream-github-original"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/zach-original-skills-20261113.md",
+        "scope": "作者5项本地测试通过，含样例端到端；真实分析仍需SIF缓存和业务报表。"
+      }
+    },
+    {
+      "name": "zach-seller-skill-creator",
+      "description": "亚马逊卖家专用的 skill 创建器（中文）。当用户想把一个亚马逊运营/自媒体/日常工作流程变成可复用的 skill 时使用。触发场景包括但不限于：用户说\"我想做一个 skill\"\"把这个流程变成 skill\"\"帮我写个自动化\"\"优化我已有的 skill\"\"给这个工作流做个自动化\"，即使用户没用\"skill\"这个词，只要在描述\"以后每次都这样做\"的重复性工作时也应触发。本 skill 的核心差异：强制用户先回答 6 个业务问题（业务目标/过去做法/具体步骤/方法论/调用方式/期望输出）再进入创建流程，防止产出空洞 skill。Create new skills, improve existing skills, run evals and benchmarks — tailored for Amazon sellers with a Chinese-first workflow.",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-seller-skill-creator",
+      "original_archive_path": "skills/amazon-ecommerce/zach-seller-skill-creator",
+      "selection": "upstream-github-original",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": true,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "upstream-github-original"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/zach-original-skills-20261113.md",
+        "scope": "UTF-8模式自校验通过；六问引导可用，Claude/API描述优化链尚未实测。"
+      }
+    },
+    {
+      "name": "zach-term-miner",
+      "description": "术语挖掘：做一件事之前，先弄清楚这个领域里 AI 听得懂的专业术语，再用这些术语改写你的 prompt。\n输入三句话（要做什么 / 已经知道什么 / 哪个领域），产出一个离线 HTML：5 个核验过来源的必要术语、\n每个术语对应的「大白话 prompt → 术语版 prompt」前后对照、以及一条 30 分钟学习顺序。\n用户说\"术语挖掘\"\"我要做 X，需要懂哪些术语才能跟你讲清楚\"\"AI 总是理解偏\"\"这个 prompt 怎么写得更专业\"\n\"帮我看看我该学什么术语\"时使用。普通词义查询、已有完整 prompt 只想执行、或用户明确要求直接开始做原任务时不要触发。\n本 skill 只出术语和 prompt 改写，不执行原任务；不编造术语和来源。",
+      "category": "development-automation",
+      "path": "skills/development-automation/zach-term-miner",
+      "original_archive_path": "skills/development-automation/zach-term-miner",
+      "selection": "upstream-github-original",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "upstream-github-original"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/zach-original-skills-20261113.md",
+        "scope": "作者29项校验、渲染及负向检查通过；实时来源核验需可用搜索工具。"
+      }
     }
   ],
   "excluded_from_production_index": [
@@ -16489,5 +16649,11 @@
     ],
     "report": "reports/rufus-skill-retirement-2026-11-13.md",
     "remaining_amazon_formal_entries": 35
+  },
+  "zach_original_import": {
+    "date": "2026-11-13",
+    "added_original_skills": 8,
+    "knowledge_entries_separated": 11,
+    "report": "reports/zach-original-skills-20261113.md"
   }
 }

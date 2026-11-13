@@ -1,11 +1,11 @@
 {
   "date": "2026-11-13",
-  "total": 709,
+  "total": 717,
   "domains": [
     {
       "key": "commerce",
       "name": "电商运营与店铺开发",
-      "count": 69,
+      "count": 75,
       "purpose": "选品、Listing、评论/VOC、广告、清库存、在线客服，以及 Shopify 店铺与扩展开发。"
     },
     {
@@ -53,7 +53,7 @@
     {
       "key": "ai-tools",
       "name": "AI工具配置与技能开发",
-      "count": 68,
+      "count": 70,
       "purpose": "技能/插件/MCP 开发与评估、编辑器代理配置、提示词、工具安装和 AI 产品使用说明。"
     },
     {
@@ -75,7 +75,7 @@
       "purpose": "浏览器控制、网页采集、桌面操作、截图、录制回放和电脑性能整理。"
     }
   ],
-  "source_packages": 65,
+  "source_packages": 66,
   "reference_review": 76,
   "explicit_internal_subflows_lower_bound": 1,
   "method": "根据正式索引的用途描述与归档来源，按主要任务分配一个领域；跨领域条目只计一次。来源包不等于已安装工具。",
@@ -534,10 +534,22 @@
       "count": 1,
       "purpose": "创建交互图表、解释性可视化和小工具。",
       "dependency": "需要原技能指定的运行环境；涉及应用、服务或连接器时，还需要相应软件和权限。"
+    },
+    {
+      "key": "zach-upstream",
+      "name": "Zach原版公开技能",
+      "count": 8,
+      "purpose": "选品、需求验证、BA/PPC分析、Listing巡检、CVR预警、Skill编写和术语准备。",
+      "dependency": "本次已安装；数据采集、来源核验与模型优化仍分别需要MCP、网络或API。"
     }
   ],
   "rufus_retirement": {
     "removed_entries": 5,
     "report": "reports/rufus-skill-retirement-2026-11-13.md"
+  },
+  "zach_original_import": {
+    "count": 8,
+    "knowledge_excluded": 11,
+    "report": "reports/zach-original-skills-20261113.md"
   }
 }

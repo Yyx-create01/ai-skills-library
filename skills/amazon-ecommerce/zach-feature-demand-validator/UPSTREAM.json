@@ -1,0 +1,102 @@
+{
+  "author": "Zach",
+  "repository": "https://github.com/zach22-1999/amazon-skills",
+  "commit": "db1f7d108eb8c43b6de36c6a3e230ebff107e227",
+  "source_path": "skills/zach-feature-demand-validator",
+  "license": "MIT",
+  "original_files": [
+    {
+      "path": "examples/review-source-pack/raw/reviews.csv",
+      "sha256": "f206b5a384918b7266e175c3d3d8ffd9f523405b4b0a2bc95fcc0ae1d7cafa72",
+      "bytes": 246
+    },
+    {
+      "path": "examples/review-source-pack/raw/reviews.txt",
+      "sha256": "9055389132b2a186a0971433659c9a35dc9eb7433e1a0d289d48bcb139514691",
+      "bytes": 319
+    },
+    {
+      "path": "examples/review-source-pack/README.md",
+      "sha256": "05f555ff19b515741c2e3e2b109ac8383cdcd4ff4ef9d98261996235aa46bd90",
+      "bytes": 724
+    },
+    {
+      "path": "examples/review-source-pack/source_manifest.json",
+      "sha256": "37a7067623f36abdc324798d2980746211fb06e81afd647ee7942880d225b736",
+      "bytes": 304
+    },
+    {
+      "path": "README.md",
+      "sha256": "b5779526a1b032df29568a3357d65bdc1064b55fe36134c49ae3c6947186dcf7",
+      "bytes": 5993
+    },
+    {
+      "path": "references/csv_schema.md",
+      "sha256": "f4cf734e0a904d5b819a33b91c57fe7e577372ab558ccb18439a34c4a4fd9eed",
+      "bytes": 4971
+    },
+    {
+      "path": "references/judgment_criteria.md",
+      "sha256": "48567443fb1d57e308ba15e74c0a1d43385c4c8dcd9be5963fe303d154707782",
+      "bytes": 5796
+    },
+    {
+      "path": "references/keyword_construction_guide.md",
+      "sha256": "07ae87845fa85bf622e1332d0c33b65a302a9c0e01763f1da3aa86cd28cf20d0",
+      "bytes": 2787
+    },
+    {
+      "path": "references/report_template.md",
+      "sha256": "dca311762e66b6c596f1c861bc1c377143b01798133c56b61efe472cf1b009dc",
+      "bytes": 3899
+    },
+    {
+      "path": "references/review_fallback_pack.md",
+      "sha256": "39891bf8e408b5464fc18909932ab568c9f479c857fc962978cbadc9937e9674",
+      "bytes": 2720
+    },
+    {
+      "path": "scripts/__init__.py",
+      "sha256": "ddae49a71dc34271777cf2a7227054186a0d4a81bf66f221c126542c750eb18f",
+      "bytes": 59
+    },
+    {
+      "path": "scripts/generate_community_csv.py",
+      "sha256": "73af1b7898ffd9d595194b22eb4632f5eab5e694ce5fc34eb374e6b81ca127ca",
+      "bytes": 3463
+    },
+    {
+      "path": "scripts/generate_keyword_csv.py",
+      "sha256": "18e3faf6f17ddd8567cfdf00673a871df857f3b9a056768a67817d3ae1f5c37d",
+      "bytes": 4681
+    },
+    {
+      "path": "scripts/parse_review_source_pack.py",
+      "sha256": "0e378e79e49afc2d2d1155b002f8345fb26b377f5a9ffe2be3978a6651703b50",
+      "bytes": 9199
+    },
+    {
+      "path": "scripts/parse_reviews.py",
+      "sha256": "93e2ad5f0b2daa11002fcb1351f578b3c4625934c0bcead705b5600210c59718",
+      "bytes": 11941
+    },
+    {
+      "path": "scripts/validate_deliverables.py",
+      "sha256": "ae57d47e53c061b4cd6f5d17f9c03d4175c6920ec0492c5b7e5bb64ed2347366",
+      "bytes": 9548
+    },
+    {
+      "path": "scripts/WINDOWS_USAGE.md",
+      "sha256": "53797adc2e7eb72d50fc7f1ba7698fe4e7e22691b259dceadf09bc088ef63f9d",
+      "bytes": 1916
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "e166fd46745a758a066091d40324f2b2b04c3514a3422f081584da24f8cb5832",
+      "bytes": 14455
+    }
+  ],
+  "original_bytes_unchanged": true,
+  "installed_in_codex": true,
+  "verification_scope": "评论证据包解析已运行；三路真实采集和整份需求判断未执行。"
+}

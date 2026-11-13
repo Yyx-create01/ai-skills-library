@@ -1,0 +1,42 @@
+{
+  "author": "Zach",
+  "repository": "https://github.com/zach22-1999/amazon-skills",
+  "commit": "db1f7d108eb8c43b6de36c6a3e230ebff107e227",
+  "source_path": "skills/zach-listing-health-checker",
+  "license": "MIT",
+  "original_files": [
+    {
+      "path": "README.md",
+      "sha256": "bfd8250276c6b0e5b4009ccc892d03f50f3f161dfe9ca284bbfaad0b432d9006",
+      "bytes": 4838
+    },
+    {
+      "path": "scripts/browser_utils.py",
+      "sha256": "91efbbb9171d9d5c186c8b4cc14b6e55dbe1bfbceef7fa3ecdccfc3f21ab03b4",
+      "bytes": 3830
+    },
+    {
+      "path": "scripts/fetch_amazon_page.py",
+      "sha256": "ac05a966396b4130b1fdfb1a23a68359b308620458c721c813dfb5d787e6bf98",
+      "bytes": 9808
+    },
+    {
+      "path": "scripts/fetch_amazon_search.py",
+      "sha256": "ac95d13aa44d10870be728c4296027ae0561be2be55e8762a4fd55e5f22154fd",
+      "bytes": 3442
+    },
+    {
+      "path": "scripts/run_health_check.py",
+      "sha256": "1d88a21f73e5ec803e112c9fd7d25fdc1c6b9ab7e44bfc382b92128b385322f3",
+      "bytes": 29460
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "efba0d36b01e24738d0d3e0c14cf2f546a9e111be5ecc7ad47289ff1976a1ab9",
+      "bytes": 17612
+    }
+  ],
+  "original_bytes_unchanged": true,
+  "installed_in_codex": true,
+  "verification_scope": "CLI与离线解析检查；真实Amazon访问可能受地区、验证码和页面结构影响，未宣称在线巡检跑通。"
+}
