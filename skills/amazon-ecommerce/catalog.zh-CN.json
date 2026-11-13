@@ -1,70 +1,230 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "updated": "2026-11-13",
   "total": 34,
-  "scope": "34个已收录亚马逊Skill；本轮37→34，三组统一入口，Bundle两项独立。",
+  "scope": "34个亚马逊相关Skill，按8类运营业务和1类流程工具整理；分类是导航，不改变技能ID和路径。",
   "validation_scope": "本轮维护合并版离线校验；其他技能沿用此前验证状态，不代表全量业务验收。",
   "path_base": "repository_root",
   "categories": [
     {
       "id": "selection",
-      "name_zh": "选品、竞品与产品开发",
+      "name_zh": "选品与产品开发",
       "count": 5,
-      "summary": "筛选赛道、对比竞品，并把评论证据转成产品与组套开发候选。"
+      "summary": "决定做什么产品、怎么切入，以及哪些功能值得开发。",
+      "kind": "business",
+      "sections": [
+        {
+          "name_zh": "方向初筛",
+          "skill_ids": [
+            "doubao-product-selection"
+          ]
+        },
+        {
+          "name_zh": "市场与竞品调研",
+          "skill_ids": [
+            "zach-product-research",
+            "competitive-analysis"
+          ]
+        },
+        {
+          "name_zh": "需求验证与产品定义",
+          "skill_ids": [
+            "zach-feature-demand-validator",
+            "voc-product-strategist"
+          ]
+        }
+      ]
     },
     {
       "id": "voc",
-      "name_zh": "评论分析与用户洞察（VOC）",
+      "name_zh": "评论分析与买家洞察",
       "count": 4,
-      "summary": "逐条评论打标、统计场景任务、深挖痛点与疑虑，或进一步形成运营物料方案。"
+      "summary": "翻译和统计评论、追踪痛点，或把证据转成内容方案。",
+      "kind": "business",
+      "sections": [
+        {
+          "name_zh": "评论取证与统计",
+          "skill_ids": [
+            "amazon-voc-analysis",
+            "voc-comment-analysis"
+          ]
+        },
+        {
+          "name_zh": "深度洞察与运营方案",
+          "skill_ids": [
+            "voc-insight",
+            "review-analyzer-v3"
+          ]
+        }
+      ]
     },
     {
       "id": "search",
-      "name_zh": "关键词资产与搜索表现",
+      "name_zh": "关键词资产与搜索数据",
       "count": 3,
-      "summary": "沉淀产品线词库、分析SQP搜索表现，梳理流量路径与多ASIN分工。"
+      "summary": "维护关键词资产，分别分析BA热门搜索词和SQP品牌搜索漏斗。",
+      "kind": "business",
+      "sections": [
+        {
+          "name_zh": "产品线词库",
+          "skill_ids": [
+            "keyword-asset-library"
+          ]
+        },
+        {
+          "name_zh": "搜索报表",
+          "skill_ids": [
+            "zach-search-term-analyzer",
+            "sqp-brand-analysis"
+          ]
+        }
+      ]
     },
     {
       "id": "listing",
-      "name_zh": "Listing文案与本地化",
-      "count": 3,
-      "summary": "从零生成内容、优化已有页面、只改标题，或跨站点/跨平台本地化。"
-    },
-    {
-      "id": "ai-shopping",
-      "name_zh": "Alexa for Shopping与AI购物内容审计",
-      "count": 1,
-      "summary": "检查页面能否支持AI购物问答，以及六类搜索意图和购买路径。"
+      "name_zh": "Listing制作、审计与本地化",
+      "count": 4,
+      "summary": "从零规划内容、优化现有页面、检查问答和搜索意图，或跨市场改写。",
+      "kind": "business",
+      "sections": [
+        {
+          "name_zh": "生成与优化",
+          "skill_ids": [
+            "amazon-listing-generator",
+            "listing-optimizer"
+          ]
+        },
+        {
+          "name_zh": "内容审计与本地化",
+          "skill_ids": [
+            "amazon-ai-listing-auditor",
+            "doubao-listing-localization"
+          ]
+        }
+      ]
     },
     {
       "id": "ads",
-      "name_zh": "亚马逊广告投放与优化",
+      "name_zh": "广告投放与优化",
       "count": 8,
-      "summary": "处理广告选词、新品测试、赢家迁移、ACoS诊断、老品扩量、异常与否词。"
+      "summary": "按广告运营环节选入口，区分报表处理、成本诊断、测试与扩量。",
+      "kind": "business",
+      "sections": [
+        {
+          "name_zh": "综合诊断总入口",
+          "skill_ids": [
+            "hanna-amazon-ads"
+          ]
+        },
+        {
+          "name_zh": "选词与新品测试",
+          "skill_ids": [
+            "hanna-keyword-research",
+            "hanna-new-product-launch"
+          ]
+        },
+        {
+          "name_zh": "报表与成本诊断",
+          "skill_ids": [
+            "zach-search-term-report-analyzer",
+            "hanna-acos-diagnosis"
+          ]
+        },
+        {
+          "name_zh": "迁移与扩量",
+          "skill_ids": [
+            "hanna-res-per-migration",
+            "hanna-growth-plan"
+          ]
+        },
+        {
+          "name_zh": "异常处置",
+          "skill_ids": [
+            "hanna-scenario-triage"
+          ]
+        }
+      ]
     },
     {
-      "id": "bundle",
-      "name_zh": "Bundle组套内容与主图",
-      "count": 2,
-      "summary": "将已确定的组套方案落成白底组合图，或联动飞书完成主图与文案。"
+      "id": "creative",
+      "name_zh": "商品图片、Bundle与站外内容",
+      "count": 3,
+      "summary": "将确定的产品与卖点制作成组合主图、组套文案、视频或达人素材。",
+      "kind": "business",
+      "sections": [
+        {
+          "name_zh": "Bundle图片与图文流程",
+          "skill_ids": [
+            "amazon-bundle-image-composer",
+            "amazon-bundle-automation"
+          ]
+        },
+        {
+          "name_zh": "站外内容制作",
+          "skill_ids": [
+            "doubao-cross-border-growth-content"
+          ]
+        }
+      ]
     },
     {
       "id": "planning",
-      "name_zh": "业绩计划与库存清货",
-      "count": 2,
-      "summary": "拆月度业绩与广告预算，比较清货渠道、库存持有和弃置的经济结果。"
+      "name_zh": "经营计划、库存与合规",
+      "count": 4,
+      "summary": "安排业绩和活动、比较库存清退方案，并梳理跨境准入与履约风险。",
+      "kind": "business",
+      "sections": [
+        {
+          "name_zh": "目标与活动计划",
+          "skill_ids": [
+            "artifact-template-amazon-performance-plan",
+            "doubao-ecommerce-proposal"
+          ]
+        },
+        {
+          "name_zh": "库存与跨境风险",
+          "skill_ids": [
+            "amazon-clearance-jp-us",
+            "doubao-ecommerce-compliance-tax-logistics"
+          ]
+        }
+      ]
     },
     {
       "id": "monitoring",
-      "name_zh": "页面巡检、变化监控与CVR预警",
+      "name_zh": "页面巡检与转化排名预警",
       "count": 2,
-      "summary": "检查前台当前状态、比较确认身份快照，或回测CVR与排名预警。"
+      "summary": "检查页面现在是否正常、与过去有何变化，或回测转化与自然排名风险。",
+      "kind": "business",
+      "sections": [
+        {
+          "name_zh": "前台页面状态与变化",
+          "skill_ids": [
+            "amazon-listing-monitor"
+          ]
+        },
+        {
+          "name_zh": "转化与自然排名预警",
+          "skill_ids": [
+            "zach-sif-cvr-threshold-analyzer"
+          ]
+        }
+      ]
     },
     {
-      "id": "support",
-      "name_zh": "活动、站外内容与跨境配套",
-      "count": 4,
-      "summary": "制作活动方案、短视频/达人内容，并梳理跨境合规、税务与物流事项。"
+      "id": "tooling",
+      "name_zh": "运营流程沉淀工具",
+      "count": 1,
+      "summary": "把已经明确的工作流程编成可复用Skill。",
+      "kind": "tool",
+      "sections": [
+        {
+          "name_zh": "Skill编写与迭代",
+          "skill_ids": [
+            "zach-seller-skill-creator"
+          ]
+        }
+      ]
     }
   ],
   "skills": [
@@ -77,11 +237,31 @@
       "example": "我有10万元预算和五金工厂资源，想做美国站，帮我筛选细分品类。",
       "boundary": "适合先选赛道；不是单个ASIN的详细广告计划，推荐需验证供应链和小批量测试。",
       "category": "selection",
-      "category_zh": "选品、竞品与产品开发",
+      "category_zh": "选品与产品开发",
       "preferred_path": "skills/amazon-ecommerce/doubao-product-selection",
       "original_path": "skills/amazon-ecommerce/doubao-product-selection",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "方向初筛",
+      "use_when": "还没有确定品类，先比较多个生意方向。"
+    },
+    {
+      "id": "zach-product-research",
+      "name_zh": "Sorftime市场调研与选品评估",
+      "function": "通过Sorftime采集市场与竞品数据，标注产品属性、交叉比较供给，结合成本假设评估进入机会。",
+      "inputs": "品类关键词、目标站点、预算与成本假设；Sorftime账号及MCP接口。",
+      "outputs": "市场与Top100分析、产品属性交叉表、Go/No-Go建议、Markdown/HTML/看板/Excel。",
+      "example": "用zach-product-research调研美国站便携风扇，先确认Sorftime数据与成本参数。",
+      "boundary": "已通过作者示例渲染校验；当前会话无Sorftime工具，在线采集尚待连接。",
+      "category": "selection",
+      "category_zh": "选品与产品开发",
+      "preferred_path": "skills/amazon-ecommerce/zach-product-research",
+      "original_path": "skills/amazon-ecommerce/zach-product-research",
+      "dependency_review": true,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true,
+      "task_group": "市场与竞品调研",
+      "use_when": "已经选定方向，需要用Sorftime判断市场是否值得进入。"
     },
     {
       "id": "competitive-analysis",
@@ -92,11 +272,31 @@
       "example": "根据这份竞品表和评论表，分析hose clamp pliers的竞争格局。",
       "boundary": "适合有竞品清单时做横向调研；仅想逐条分析评论时选VOC类。",
       "category": "selection",
-      "category_zh": "选品、竞品与产品开发",
+      "category_zh": "选品与产品开发",
       "preferred_path": "skills/amazon-ecommerce/competitive-analysis",
       "original_path": "skills/amazon-ecommerce/competitive-analysis",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "市场与竞品调研",
+      "use_when": "已有竞品Excel，想横向比较竞争格局和机会。"
+    },
+    {
+      "id": "zach-feature-demand-validator",
+      "name_zh": "新功能需求验证：评论、搜索与社区",
+      "function": "交叉核对评论、关键词和社区中的需求证据，判断某项微创新是否值得继续验证与开发。",
+      "inputs": "品类或ASIN、待验证功能、站点；Sorftime数据或可追溯评论证据包及公开搜索资料。",
+      "outputs": "需求判断报告和五份来源CSV，含支持、反对、信号强弱与数据缺口。",
+      "example": "用zach-feature-demand-validator验证便携风扇可换电池功能的需求。",
+      "boundary": "评论证据包解析已运行；三路真实采集和整份需求判断未执行。",
+      "category": "selection",
+      "category_zh": "选品与产品开发",
+      "preferred_path": "skills/amazon-ecommerce/zach-feature-demand-validator",
+      "original_path": "skills/amazon-ecommerce/zach-feature-demand-validator",
+      "dependency_review": true,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true,
+      "task_group": "需求验证与产品定义",
+      "use_when": "想加某个功能，需要先确认消费者是否真的在意。"
     },
     {
       "id": "voc-product-strategist",
@@ -107,11 +307,13 @@
       "example": "从这批竞品评论中判断，是否值得做端子加压接工具套装，哪些规格还需要验证。",
       "boundary": "面向产品开发；不把评论频次当市场需求量，也不直接生成可发布Listing。",
       "category": "selection",
-      "category_zh": "选品、竞品与产品开发",
+      "category_zh": "选品与产品开发",
       "preferred_path": "skills/amazon-ecommerce/voc-product-strategist",
       "original_path": "skills/amazon-ecommerce/voc-product-strategist",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "需求验证与产品定义",
+      "use_when": "有评论证据，想决定产品定位、SKU或组套结构。"
     },
     {
       "id": "amazon-voc-analysis",
@@ -122,11 +324,13 @@
       "example": "分析飞书里的竞品评论，并把最严重痛点细化到部件与具体失效机制。",
       "boundary": "适合飞书评论库和可追溯查询；不是新品SKU决策的最终审批。",
       "category": "voc",
-      "category_zh": "评论分析与用户洞察（VOC）",
+      "category_zh": "评论分析与买家洞察",
       "preferred_path": "skills/amazon-ecommerce/amazon-voc-analysis",
       "original_path": "skills/amazon-ecommerce/amazon-voc-analysis",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "评论取证与统计",
+      "use_when": "评论存在飞书，需要追溯具体痛点和对应ASIN。"
     },
     {
       "id": "voc-comment-analysis",
@@ -137,11 +341,13 @@
       "example": "把这些评论逐条标注，分开统计汽车/摩托车载体与音响/照明系统，生成Excel。",
       "boundary": "适合要逐条明细和统计表；不自动把痛点变成产品卖点，不把不同维度拼成无证据场景。",
       "category": "voc",
-      "category_zh": "评论分析与用户洞察（VOC）",
+      "category_zh": "评论分析与买家洞察",
       "preferred_path": "skills/amazon-ecommerce/voc-comment-analysis",
       "original_path": "skills/amazon-ecommerce/voc-comment-analysis",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "评论取证与统计",
+      "use_when": "需要每条评论的翻译、标签和可核对的Excel统计。"
     },
     {
       "id": "voc-insight",
@@ -152,11 +358,13 @@
       "example": "判断买家真正担心的是接头压不好还是防水看不见，用评论证据验证并说明缺口。",
       "boundary": "当前为Beta方法技能；证据不足会降级，不代替SKU配比、包装、供应商或定价执行方案。",
       "category": "voc",
-      "category_zh": "评论分析与用户洞察（VOC）",
+      "category_zh": "评论分析与买家洞察",
       "preferred_path": "skills/amazon-ecommerce/voc-insight",
       "original_path": "skills/amazon-ecommerce/voc-insight",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "深度洞察与运营方案",
+      "use_when": "想理解买家任务为什么失败，以及买前有哪些疑虑。"
     },
     {
       "id": "review-analyzer-v3",
@@ -167,11 +375,13 @@
       "example": "把评论和竞品页面一起分析，交付VOC报告、图片表达方案与A+内容计划。",
       "boundary": "可复用代码、规则与模板已恢复并完成离线合成测试。仍需本次资料和模型环境；在线采集、飞书及完整业务产出未验证。历史字符政策需按站点类目核实。",
       "category": "voc",
-      "category_zh": "评论分析与用户洞察（VOC）",
+      "category_zh": "评论分析与买家洞察",
       "preferred_path": "skills/amazon-ecommerce/review-analyzer-v3",
       "original_path": "skills/amazon-ecommerce/review-analyzer-v3",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "深度洞察与运营方案",
+      "use_when": "需要把评论洞察进一步落成Listing、图片和A+方案。"
     },
     {
       "id": "keyword-asset-library",
@@ -182,11 +392,31 @@
       "example": "给这条产品线建立可供SEO、广告和新品扩展共同使用的关键词资产库。",
       "boundary": "适合长期产品线资产沉淀；仅做首轮广告选词可用hanna-keyword-research。",
       "category": "search",
-      "category_zh": "关键词资产与搜索表现",
+      "category_zh": "关键词资产与搜索数据",
       "preferred_path": "skills/amazon-ecommerce/keyword-asset-library",
       "original_path": "skills/amazon-ecommerce/keyword-asset-library",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "产品线词库",
+      "use_when": "多个ASIN需要共用词库、分工词群并找覆盖缺口。"
+    },
+    {
+      "id": "zach-search-term-analyzer",
+      "name_zh": "BA热门搜索词与ASIN份额分析",
+      "function": "按自家ASIN是否进入点击TOP3区分存量经营与市场进入，分析热词竞争结构及点击/转化份额。",
+      "inputs": "Brand Analytics Top Search Terms原始CSV、自家ASIN；可选品类词表与阈值。",
+      "outputs": "场景A/B路由、品牌/词频/市场结构/成交系数/趋势七类分析与图表。",
+      "example": "用zach-search-term-analyzer分析这份BA周报，自家ASIN为B012345678。",
+      "boundary": "本地脚本和合成BA报表验证；BA份额系数不等于实际CVR，阈值为作者默认。",
+      "category": "search",
+      "category_zh": "关键词资产与搜索数据",
+      "preferred_path": "skills/amazon-ecommerce/zach-search-term-analyzer",
+      "original_path": "skills/amazon-ecommerce/zach-search-term-analyzer",
+      "dependency_review": false,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true,
+      "task_group": "搜索报表",
+      "use_when": "手里是BA Top Search Terms，想看热词市场和点击/购买份额。"
     },
     {
       "id": "sqp-brand-analysis",
@@ -197,11 +427,13 @@
       "example": "对比最近4周SQP，找出品牌份额下滑词以及相对大盘逆势上涨的词。",
       "boundary": "需要SQP而非普通广告ST报表；脚本中的比率是筛选口径，不代表自然增量或因果效果。",
       "category": "search",
-      "category_zh": "关键词资产与搜索表现",
+      "category_zh": "关键词资产与搜索数据",
       "preferred_path": "skills/amazon-ecommerce/sqp-brand-analysis",
       "original_path": "skills/amazon-ecommerce/sqp-brand-analysis",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "搜索报表",
+      "use_when": "手里是SQP，想看品牌搜索漏斗和周变化。"
     },
     {
       "id": "amazon-listing-generator",
@@ -212,11 +444,13 @@
       "example": "从这个关键词和产品规格开始，先做定位与竞品研究，再生成完整美国站上架内容。",
       "boundary": "可复用代码、规则与模板已恢复并完成离线合成测试。仍需本次资料和模型环境；在线采集、飞书及完整业务产出未验证。历史字符政策需按站点类目核实。",
       "category": "listing",
-      "category_zh": "Listing文案与本地化",
+      "category_zh": "Listing制作、审计与本地化",
       "preferred_path": "skills/amazon-ecommerce/amazon-listing-generator",
       "original_path": "skills/amazon-ecommerce/amazon-listing-generator",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "生成与优化",
+      "use_when": "新产品需要从关键词和属性规划完整上架内容。"
     },
     {
       "id": "listing-optimizer",
@@ -227,11 +461,31 @@
       "example": "诊断这个父体和三个子体的标题、五点与搜索词，再按确认方向输出重写版。",
       "boundary": "适合已有页面的逐模块改进；诊断与重写有阶段安排，不等于自动发布。",
       "category": "listing",
-      "category_zh": "Listing文案与本地化",
+      "category_zh": "Listing制作、审计与本地化",
       "preferred_path": "skills/amazon-ecommerce/listing-optimizer",
       "original_path": "skills/amazon-ecommerce/listing-optimizer",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "生成与优化",
+      "use_when": "已有Listing需要诊断重写，或只改标题。"
+    },
+    {
+      "id": "amazon-ai-listing-auditor",
+      "name_zh": "Listing问答证据与搜索意图审计",
+      "function": "统一检查页面问答证据、六类搜索意图和新品准备缺口，输出一个证据台账。",
+      "inputs": "站点、ASIN/URL、页面文字/截图与真实规格，可选评论、Q&A和搜索词。",
+      "outputs": "证据台账、搜索路径、FAQ缺口、页面模块修改及优先级；按需改文案。",
+      "example": "审查这条Listing，结合AI购物问答和六类搜索意图，指出缺失证据。",
+      "boundary": "内容审计不代表实际Alexa采集、推荐或官方获标验证；缺资料标未知。",
+      "category": "listing",
+      "category_zh": "Listing制作、审计与本地化",
+      "preferred_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
+      "original_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
+      "dependency_review": false,
+      "origin_type": "maintained-consolidation",
+      "installed_in_codex": true,
+      "task_group": "内容审计与本地化",
+      "use_when": "想查页面是否回答买家问题、覆盖购买意图并有事实支撑。"
     },
     {
       "id": "doubao-listing-localization",
@@ -242,27 +496,13 @@
       "example": "把这份中文商品资料转成日本站表达，并检查属性、变体和页面可售问题。",
       "boundary": "适合跨站点或跨平台迁移；平台规则应查官方资料，不能套用统一的美国站文案规范。",
       "category": "listing",
-      "category_zh": "Listing文案与本地化",
+      "category_zh": "Listing制作、审计与本地化",
       "preferred_path": "skills/amazon-ecommerce/doubao-listing-localization",
       "original_path": "skills/amazon-ecommerce/doubao-listing-localization",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
-    },
-    {
-      "id": "amazon-ai-listing-auditor",
-      "name_zh": "AI购物问答与六类搜索意图审计",
-      "function": "统一检查页面问答证据、六类搜索意图和新品准备缺口，输出一个证据台账。",
-      "inputs": "站点、ASIN/URL、页面文字/截图与真实规格，可选评论、Q&A和搜索词。",
-      "outputs": "证据台账、搜索路径、FAQ缺口、页面模块修改及优先级；按需改文案。",
-      "example": "审查这条Listing，结合AI购物问答和六类搜索意图，指出缺失证据。",
-      "boundary": "内容审计不代表实际Alexa采集、推荐或官方获标验证；缺资料标未知。",
-      "category": "ai-shopping",
-      "category_zh": "Alexa for Shopping与AI购物内容审计",
-      "preferred_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
-      "original_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
-      "dependency_review": false,
-      "origin_type": "maintained-consolidation",
-      "installed_in_codex": true
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "内容审计与本地化",
+      "use_when": "要把商品内容改写到另一语言、站点或平台。"
     },
     {
       "id": "hanna-amazon-ads",
@@ -273,11 +513,13 @@
       "example": "用Hanna方法诊断这条链接的广告，先判断是流量、转化、预算还是结构问题。",
       "boundary": "不确定用哪个Hanna子技能时先选它；课程方法不是自动调广告，也不把固定天数或点击数当通用阈值。",
       "category": "ads",
-      "category_zh": "亚马逊广告投放与优化",
+      "category_zh": "广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-amazon-ads",
       "original_path": "skills/amazon-ecommerce/hanna-amazon-ads",
       "dependency_review": false,
-      "origin_type": "course-derived-custom-skill"
+      "origin_type": "course-derived-custom-skill",
+      "task_group": "综合诊断总入口",
+      "use_when": "广告问题涉及多个环节，还不确定先查哪里。"
     },
     {
       "id": "hanna-keyword-research",
@@ -288,11 +530,13 @@
       "example": "给新品建广告词库，区分核心、属性和场景词，并安排小规模测试。",
       "boundary": "适合广告选词与探索；不能把人工组合词当成真实搜索记录，长期产品线资产表选keyword-asset-library。",
       "category": "ads",
-      "category_zh": "亚马逊广告投放与优化",
+      "category_zh": "广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-keyword-research",
       "original_path": "skills/amazon-ecommerce/hanna-keyword-research",
       "dependency_review": false,
-      "origin_type": "course-derived-custom-skill"
+      "origin_type": "course-derived-custom-skill",
+      "task_group": "选词与新品测试",
+      "use_when": "要建立或扩充广告词库，安排受控词根测试。"
     },
     {
       "id": "hanna-new-product-launch",
@@ -303,26 +547,31 @@
       "example": "这个新品还没稳定出单，帮我设计首轮广告测试和预算情景。",
       "boundary": "适合从零测试；成熟赢家迁移选res-per-migration，突发异常选scenario-triage。",
       "category": "ads",
-      "category_zh": "亚马逊广告投放与优化",
+      "category_zh": "广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-new-product-launch",
       "original_path": "skills/amazon-ecommerce/hanna-new-product-launch",
       "dependency_review": false,
-      "origin_type": "course-derived-custom-skill"
+      "origin_type": "course-derived-custom-skill",
+      "task_group": "选词与新品测试",
+      "use_when": "新品或订单不稳定，需要首轮投放结构和测试节奏。"
     },
     {
-      "id": "hanna-res-per-migration",
-      "name_zh": "探索流量转入精细投放",
-      "function": "把已有真实表现的搜索词/ASIN，从RES探索转入PER精细管理，保护核心贡献并设计回滚。",
-      "inputs": "词级/ASIN级成熟表现、源RES与目标PER结构、归因与预算背景。",
-      "outputs": "迁移候选、验证步骤、源否定审核及回滚条件。",
-      "example": "这些搜索词已稳定出单，规划从自动/探索活动迁到精细活动，避免断流。",
-      "boundary": "先验证新PER获量与表现，再考虑源RES精否；首次测试不是迁移。",
+      "id": "zach-search-term-report-analyzer",
+      "name_zh": "广告搜索词分析、否词与测试止损",
+      "function": "清洗SP/SB/SD报表、语义分类、逐词否定审计，按目标CPA预警/暂停，区分归因、样本与经济止损。",
+      "inputs": "搜索词报表或轻量词/ASIN表；商品事实、品牌/ASIN、站点币种、目标ACoS、客单价/CPA与归因状态。",
+      "outputs": "六类报告、否词/否ASIN候选、独立暂停清单、预算与证据明细。",
+      "example": "分析这份搜索词报告，客单价30美元、目标ACoS20%，默认6美元预警、12美元暂停；先确认归因。",
+      "boundary": "逐词有证据才否定；词根不继承效果结论；测试暂停不等于否词；聚合建议须定位投放ID。离线90项通过，真实投放未验证。",
       "category": "ads",
-      "category_zh": "亚马逊广告投放与优化",
-      "preferred_path": "skills/amazon-ecommerce/hanna-res-per-migration",
-      "original_path": "skills/amazon-ecommerce/hanna-res-per-migration",
+      "category_zh": "广告投放与优化",
+      "preferred_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
+      "original_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
       "dependency_review": false,
-      "origin_type": "course-derived-custom-skill"
+      "origin_type": "maintained-consolidation",
+      "installed_in_codex": true,
+      "task_group": "报表与成本诊断",
+      "use_when": "已有SP/SB/SD搜索词报告，要筛否词、否ASIN和暂停测试候选。"
     },
     {
       "id": "hanna-acos-diagnosis",
@@ -333,11 +582,30 @@
       "example": "最近ACoS从可接受变成亏损，判断是点击贵了、转化掉了还是流量结构变了。",
       "boundary": "负责先定位原因；具体批量否词选negative-keyword-optimizer，竞价和预算实验可走Hanna总入口。",
       "category": "ads",
-      "category_zh": "亚马逊广告投放与优化",
+      "category_zh": "广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-acos-diagnosis",
       "original_path": "skills/amazon-ecommerce/hanna-acos-diagnosis",
       "dependency_review": false,
-      "origin_type": "course-derived-custom-skill"
+      "origin_type": "course-derived-custom-skill",
+      "task_group": "报表与成本诊断",
+      "use_when": "ACoS升高或花费无单，先判断是CPC、CVR、客单价还是流量结构问题。"
+    },
+    {
+      "id": "hanna-res-per-migration",
+      "name_zh": "探索流量转入精细投放",
+      "function": "把已有真实表现的搜索词/ASIN，从RES探索转入PER精细管理，保护核心贡献并设计回滚。",
+      "inputs": "词级/ASIN级成熟表现、源RES与目标PER结构、归因与预算背景。",
+      "outputs": "迁移候选、验证步骤、源否定审核及回滚条件。",
+      "example": "这些搜索词已稳定出单，规划从自动/探索活动迁到精细活动，避免断流。",
+      "boundary": "先验证新PER获量与表现，再考虑源RES精否；首次测试不是迁移。",
+      "category": "ads",
+      "category_zh": "广告投放与优化",
+      "preferred_path": "skills/amazon-ecommerce/hanna-res-per-migration",
+      "original_path": "skills/amazon-ecommerce/hanna-res-per-migration",
+      "dependency_review": false,
+      "origin_type": "course-derived-custom-skill",
+      "task_group": "迁移与扩量",
+      "use_when": "探索里已有真实赢家，要迁入精细管理并检查源否定。"
     },
     {
       "id": "hanna-growth-plan",
@@ -348,11 +616,13 @@
       "example": "核心广告已稳定但单量到瓶颈，帮我扩中长尾和ASIN流量，并控制试错成本。",
       "boundary": "适合稳定老品增量；按月拆父子体目标和利润表时再用业绩计划模板。",
       "category": "ads",
-      "category_zh": "亚马逊广告投放与优化",
+      "category_zh": "广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-growth-plan",
       "original_path": "skills/amazon-ecommerce/hanna-growth-plan",
       "dependency_review": false,
-      "origin_type": "course-derived-custom-skill"
+      "origin_type": "course-derived-custom-skill",
+      "task_group": "迁移与扩量",
+      "use_when": "老品已有稳定贡献，想在保护核心订单的前提下增加流量。"
     },
     {
       "id": "hanna-scenario-triage",
@@ -363,11 +633,13 @@
       "example": "补货后广告有点击却不出单，按可售、归因和转化漏斗帮我排查并制定恢复步骤。",
       "boundary": "适合事件触发的异常；日常ACoS治理和正常新品建架构用对应子技能。",
       "category": "ads",
-      "category_zh": "亚马逊广告投放与优化",
+      "category_zh": "广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-scenario-triage",
       "original_path": "skills/amazon-ecommerce/hanna-scenario-triage",
       "dependency_review": false,
-      "origin_type": "course-derived-custom-skill"
+      "origin_type": "course-derived-custom-skill",
+      "task_group": "异常处置",
+      "use_when": "断货、大促、竞品促销或转化突变，需要先分支排查再处置。"
     },
     {
       "id": "amazon-bundle-image-composer",
@@ -377,12 +649,14 @@
       "outputs": "2000×2000白底JPG组合主图。",
       "example": "把这些端子和工具的白底图按组拼成Bundle主图，保留原包装文字。",
       "boundary": "只做现有素材合成；生活方式场景、产品重绘或Listing文案需其他流程。",
-      "category": "bundle",
-      "category_zh": "Bundle组套内容与主图",
+      "category": "creative",
+      "category_zh": "商品图片、Bundle与站外内容",
       "preferred_path": "skills/amazon-ecommerce/amazon-bundle-image-composer",
       "original_path": "skills/amazon-ecommerce/amazon-bundle-image-composer",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "Bundle图片与图文流程",
+      "use_when": "已有产品照片，只需要本地拼成真实白底组套图。"
     },
     {
       "id": "amazon-bundle-automation",
@@ -392,12 +666,31 @@
       "outputs": "Bundle主图、标题、Item Highlights、五点与飞书字段更新。",
       "example": "根据这张飞书表的ASIN组生成Bundle图和文案，并写回指定Bundle字段。",
       "boundary": "适合已有组套方案后的图文执行；不代替组套产品验证，回写需当前任务授权及可用飞书接口。",
-      "category": "bundle",
-      "category_zh": "Bundle组套内容与主图",
+      "category": "creative",
+      "category_zh": "商品图片、Bundle与站外内容",
       "preferred_path": "skills/amazon-ecommerce/amazon-bundle-automation",
       "original_path": "skills/amazon-ecommerce/amazon-bundle-automation",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "Bundle图片与图文流程",
+      "use_when": "组套记录在飞书，希望串联资料、图片与文案流程。"
+    },
+    {
+      "id": "doubao-cross-border-growth-content",
+      "name_zh": "跨境短视频与达人内容运营",
+      "function": "基于已确认产品证据制作短视频、直播、UGC、达人Brief、本地化内容与创意测试安排。",
+      "inputs": "目标市场/渠道、真实规格卖点、可用素材、授权/优惠信息与内容目标。",
+      "outputs": "脚本、Hook矩阵、达人Brief、多语字幕、内容日历或测试方案，按任务选择。",
+      "example": "给美国站这款产品做3条UGC脚本和达人Brief，所有性能说法都要有资料支持。",
+      "boundary": "主责内容生产；纯预算、竞价、扩量和停投决策只做证据检查，详细广告动作使用广告技能。",
+      "category": "creative",
+      "category_zh": "商品图片、Bundle与站外内容",
+      "preferred_path": "skills/amazon-ecommerce/doubao-cross-border-growth-content",
+      "original_path": "skills/amazon-ecommerce/doubao-cross-border-growth-content",
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "站外内容制作",
+      "use_when": "要做短视频、达人Brief、UGC或多语言内容测试。"
     },
     {
       "id": "artifact-template-amazon-performance-plan",
@@ -408,11 +701,30 @@
       "example": "按这些历史报表，给下个月拆父子体目标、B/C端SP/SB预算和广告后订单毛利。",
       "boundary": "适合整月目标与经营预算；预算测算以效率和容量为条件，不保证达标，不直接调整真实广告。",
       "category": "planning",
-      "category_zh": "业绩计划与库存清货",
+      "category_zh": "经营计划、库存与合规",
       "preferred_path": "skills/amazon-ecommerce/artifact-template-amazon-performance-plan",
       "original_path": "skills/amazon-ecommerce/artifact-template-amazon-performance-plan",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "目标与活动计划",
+      "use_when": "要把月度目标拆成父子体销量、广告预算和阶段计划。"
+    },
+    {
+      "id": "doubao-ecommerce-proposal",
+      "name_zh": "电商活动完整策划方案",
+      "function": "围绕节点、目标、人群、货品、促销、流量、预算和履约，组织可执行活动计划。",
+      "inputs": "平台、品类、活动节点、目标、预算、库存、价格权限、历史资料与品牌素材。",
+      "outputs": "包含正文、表格与视觉落位的HTML活动方案及执行/复盘安排。",
+      "example": "为黑五做一份Amazon站内外联动活动方案，按货品、优惠、预算和库存拆解。",
+      "boundary": "适合完整活动策划；只改Listing、做一张图片或算单个广告出价时不用它。",
+      "category": "planning",
+      "category_zh": "经营计划、库存与合规",
+      "preferred_path": "skills/amazon-ecommerce/doubao-ecommerce-proposal",
+      "original_path": "skills/amazon-ecommerce/doubao-ecommerce-proposal",
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "目标与活动计划",
+      "use_when": "要围绕大促或节点制作完整活动执行方案。"
     },
     {
       "id": "amazon-clearance-jp-us",
@@ -423,57 +735,13 @@
       "example": "比较这批日本和美国库存提前弃置、按原速卖和增投清完，给出每个SKU的亏损与操作上限。",
       "boundary": "适合带截止日、仓储和弃置成本的完整测算；费用需核对当期规则，计算不等于执行弃置。",
       "category": "planning",
-      "category_zh": "业绩计划与库存清货",
+      "category_zh": "经营计划、库存与合规",
       "preferred_path": "skills/amazon-ecommerce/amazon-clearance-jp-us",
       "original_path": "skills/amazon-ecommerce/amazon-clearance-jp-us",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
-    },
-    {
-      "id": "amazon-listing-monitor",
-      "name_zh": "Listing即时巡检与持续变化比较",
-      "function": "立即检查前台健康状态，或按站点、配送上下文和确认身份进行SQLite快照比较。",
-      "inputs": "ASIN、站点、可选卖家与关键词；持续比较另需含真实身份/时间/配送上下文的快照。",
-      "outputs": "巡检报告、当前可见状态、基线与变化JSON、采集和身份异常。",
-      "example": "检查这些ASIN的购物车和配送；再用确认身份的快照与本地基线比较。",
-      "boundary": "立即巡检无需飞书；比较器不自动采集、调度或通知。离线9项通过，网站/飞书/部署未验证。",
-      "category": "monitoring",
-      "category_zh": "页面巡检、变化监控与CVR预警",
-      "preferred_path": "skills/amazon-ecommerce/amazon-listing-monitor",
-      "original_path": "skills/amazon-ecommerce/amazon-listing-monitor",
-      "dependency_review": false,
-      "origin_type": "maintained-consolidation",
-      "installed_in_codex": true
-    },
-    {
-      "id": "doubao-ecommerce-proposal",
-      "name_zh": "电商活动完整策划方案",
-      "function": "围绕节点、目标、人群、货品、促销、流量、预算和履约，组织可执行活动计划。",
-      "inputs": "平台、品类、活动节点、目标、预算、库存、价格权限、历史资料与品牌素材。",
-      "outputs": "包含正文、表格与视觉落位的HTML活动方案及执行/复盘安排。",
-      "example": "为黑五做一份Amazon站内外联动活动方案，按货品、优惠、预算和库存拆解。",
-      "boundary": "适合完整活动策划；只改Listing、做一张图片或算单个广告出价时不用它。",
-      "category": "support",
-      "category_zh": "活动、站外内容与跨境配套",
-      "preferred_path": "skills/amazon-ecommerce/doubao-ecommerce-proposal",
-      "original_path": "skills/amazon-ecommerce/doubao-ecommerce-proposal",
-      "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
-    },
-    {
-      "id": "doubao-cross-border-growth-content",
-      "name_zh": "跨境短视频与达人内容运营",
-      "function": "基于已确认产品证据制作短视频、直播、UGC、达人Brief、本地化内容与创意测试安排。",
-      "inputs": "目标市场/渠道、真实规格卖点、可用素材、授权/优惠信息与内容目标。",
-      "outputs": "脚本、Hook矩阵、达人Brief、多语字幕、内容日历或测试方案，按任务选择。",
-      "example": "给美国站这款产品做3条UGC脚本和达人Brief，所有性能说法都要有资料支持。",
-      "boundary": "主责内容生产；纯预算、竞价、扩量和停投决策只做证据检查，详细广告动作使用广告技能。",
-      "category": "support",
-      "category_zh": "活动、站外内容与跨境配套",
-      "preferred_path": "skills/amazon-ecommerce/doubao-cross-border-growth-content",
-      "original_path": "skills/amazon-ecommerce/doubao-cross-border-growth-content",
-      "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "库存与跨境风险",
+      "use_when": "要比较清货、增投和弃置，确定逐SKU处理方案。"
     },
     {
       "id": "doubao-ecommerce-compliance-tax-logistics",
@@ -483,108 +751,68 @@
       "outputs": "风险与资料缺口清单、核验路径、单证建议或有来源的成本测算文件。",
       "example": "检查这批五金配件发往美国FBA需要哪些合规和清关资料，并复核报价与落地成本。",
       "boundary": "属于跨境配套；税务、法规与费用需核对当前权威资料，不把方法建议当最终法律认定。",
-      "category": "support",
-      "category_zh": "活动、站外内容与跨境配套",
+      "category": "planning",
+      "category_zh": "经营计划、库存与合规",
       "preferred_path": "skills/amazon-ecommerce/doubao-ecommerce-compliance-tax-logistics",
       "original_path": "skills/amazon-ecommerce/doubao-ecommerce-compliance-tax-logistics",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "existing-local-or-project-skill",
+      "task_group": "库存与跨境风险",
+      "use_when": "要梳理商品准入、标签、税务、知识产权或清关物流风险。"
     },
     {
-      "id": "zach-product-research",
-      "name_zh": "Sorftime选品调研与完整报告",
-      "function": "市场与Top100分析、产品属性交叉表、Go/No-Go建议、Markdown/HTML/看板/Excel。",
-      "inputs": "品类关键词、目标站点、预算与成本假设；Sorftime账号及MCP接口。",
-      "outputs": "市场与Top100分析、产品属性交叉表、Go/No-Go建议、Markdown/HTML/看板/Excel。",
-      "example": "用zach-product-research调研美国站便携风扇，先确认Sorftime数据与成本参数。",
-      "boundary": "已通过作者示例渲染校验；当前会话无Sorftime工具，在线采集尚待连接。",
-      "category": "selection",
-      "category_zh": "选品、竞品与产品开发",
-      "preferred_path": "skills/amazon-ecommerce/zach-product-research",
-      "original_path": "skills/amazon-ecommerce/zach-product-research",
-      "dependency_review": true,
-      "origin_type": "upstream-github-original",
-      "installed_in_codex": true
-    },
-    {
-      "id": "zach-feature-demand-validator",
-      "name_zh": "评论、搜索与社区交叉验证功能需求",
-      "function": "需求判断报告和五份来源CSV，含支持、反对、信号强弱与数据缺口。",
-      "inputs": "品类或ASIN、待验证功能、站点；Sorftime数据或可追溯评论证据包及公开搜索资料。",
-      "outputs": "需求判断报告和五份来源CSV，含支持、反对、信号强弱与数据缺口。",
-      "example": "用zach-feature-demand-validator验证便携风扇可换电池功能的需求。",
-      "boundary": "评论证据包解析已运行；三路真实采集和整份需求判断未执行。",
-      "category": "selection",
-      "category_zh": "选品、竞品与产品开发",
-      "preferred_path": "skills/amazon-ecommerce/zach-feature-demand-validator",
-      "original_path": "skills/amazon-ecommerce/zach-feature-demand-validator",
-      "dependency_review": true,
-      "origin_type": "upstream-github-original",
-      "installed_in_codex": true
-    },
-    {
-      "id": "zach-search-term-analyzer",
-      "name_zh": "BA热门搜索词与自家ASIN份额分析",
-      "function": "场景A/B路由、品牌/词频/市场结构/成交系数/趋势七类分析与图表。",
-      "inputs": "Brand Analytics Top Search Terms原始CSV、自家ASIN；可选品类词表与阈值。",
-      "outputs": "场景A/B路由、品牌/词频/市场结构/成交系数/趋势七类分析与图表。",
-      "example": "用zach-search-term-analyzer分析这份BA周报，自家ASIN为B012345678。",
-      "boundary": "本地脚本和合成BA报表验证；BA份额系数不等于实际CVR，阈值为作者默认。",
-      "category": "search",
-      "category_zh": "关键词资产与搜索表现",
-      "preferred_path": "skills/amazon-ecommerce/zach-search-term-analyzer",
-      "original_path": "skills/amazon-ecommerce/zach-search-term-analyzer",
-      "dependency_review": false,
-      "origin_type": "upstream-github-original",
-      "installed_in_codex": true
-    },
-    {
-      "id": "zach-search-term-report-analyzer",
-      "name_zh": "广告搜索词分析、否词审计与测试止损",
-      "function": "清洗SP/SB/SD报表、语义分类、逐词否定审计，按目标CPA预警/暂停，区分归因、样本与经济止损。",
-      "inputs": "搜索词报表或轻量词/ASIN表；商品事实、品牌/ASIN、站点币种、目标ACoS、客单价/CPA与归因状态。",
-      "outputs": "六类报告、否词/否ASIN候选、独立暂停清单、预算与证据明细。",
-      "example": "分析这份搜索词报告，客单价30美元、目标ACoS20%，默认6美元预警、12美元暂停；先确认归因。",
-      "boundary": "逐词有证据才否定；词根不继承效果结论；测试暂停不等于否词；聚合建议须定位投放ID。离线90项通过，真实投放未验证。",
-      "category": "ads",
-      "category_zh": "亚马逊广告投放与优化",
-      "preferred_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
-      "original_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
+      "id": "amazon-listing-monitor",
+      "name_zh": "页面即时巡检与持续变化比较",
+      "function": "立即检查前台健康状态，或按站点、配送上下文和确认身份进行SQLite快照比较。",
+      "inputs": "ASIN、站点、可选卖家与关键词；持续比较另需含真实身份/时间/配送上下文的快照。",
+      "outputs": "巡检报告、当前可见状态、基线与变化JSON、采集和身份异常。",
+      "example": "检查这些ASIN的购物车和配送；再用确认身份的快照与本地基线比较。",
+      "boundary": "立即巡检无需飞书；比较器不自动采集、调度或通知。离线9项通过，网站/飞书/部署未验证。",
+      "category": "monitoring",
+      "category_zh": "页面巡检与转化排名预警",
+      "preferred_path": "skills/amazon-ecommerce/amazon-listing-monitor",
+      "original_path": "skills/amazon-ecommerce/amazon-listing-monitor",
       "dependency_review": false,
       "origin_type": "maintained-consolidation",
-      "installed_in_codex": true
+      "installed_in_codex": true,
+      "task_group": "前台页面状态与变化",
+      "use_when": "要查当前购物车、卖家和配送，或持续比较页面变化。"
     },
     {
       "id": "zach-sif-cvr-threshold-analyzer",
-      "name_zh": "业务日报与SIF排名联合测算预警阈值",
-      "function": "候选CVR阈值、预警指标、排名事件及CSV/HTML分析报告。",
+      "name_zh": "业务CVR与SIF自然排名预警",
+      "function": "对齐日业务转化和SIF关键词自然排名，回测哪些转化区间更常伴随排名波动，并给出候选观察线。",
       "inputs": "单ASIN日级业务报表、SIF日级关键词缓存；核心词、起投日可选。",
       "outputs": "候选CVR阈值、预警指标、排名事件及CSV/HTML分析报告。",
       "example": "用zach-sif-cvr-threshold-analyzer分析这份业务日报与SIF缓存。",
       "boundary": "作者5项本地测试通过，含样例端到端；真实分析仍需SIF缓存和业务报表。",
       "category": "monitoring",
-      "category_zh": "页面巡检、变化监控与CVR预警",
+      "category_zh": "页面巡检与转化排名预警",
       "preferred_path": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer",
       "original_path": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer",
       "dependency_review": false,
       "origin_type": "upstream-github-original",
-      "installed_in_codex": true
+      "installed_in_codex": true,
+      "task_group": "转化与自然排名预警",
+      "use_when": "有业务日报和SIF排名缓存，要回测站外放量期间的转化预警。"
     },
     {
       "id": "zach-seller-skill-creator",
-      "name_zh": "把卖家工作流程编成可复用Skill",
-      "function": "Skill文件与支持资源、评测任务、结果对照和打包材料，按所选阶段推进。",
+      "name_zh": "把运营流程做成可调用Skill",
+      "function": "梳理运营目标、步骤、方法、调用方式和输出，编写Skill及支持资源，并按所选阶段评估和迭代。",
       "inputs": "重复性运营流程、业务目标、步骤、方法、触发方式、输出要求与样例。",
       "outputs": "Skill文件与支持资源、评测任务、结果对照和打包材料，按所选阶段推进。",
       "example": "用zach-seller-skill-creator把我的每周广告复盘流程写成Skill。",
       "boundary": "UTF-8模式自校验通过；六问引导可用，Claude/API描述优化链尚未实测。",
-      "category": "support",
-      "category_zh": "活动、站外内容与跨境配套",
+      "category": "tooling",
+      "category_zh": "运营流程沉淀工具",
       "preferred_path": "skills/amazon-ecommerce/zach-seller-skill-creator",
       "original_path": "skills/amazon-ecommerce/zach-seller-skill-creator",
       "dependency_review": true,
       "origin_type": "upstream-github-original",
-      "installed_in_codex": true
+      "installed_in_codex": true,
+      "task_group": "Skill编写与迭代",
+      "use_when": "某个重复流程已明确，想把它做成以后可调用的Skill。"
     }
   ],
   "retired_skill_ids": [
@@ -611,6 +839,31 @@
       "negative-keyword-optimizer": "zach-search-term-report-analyzer",
       "amazon-listing-intent-auditor": "amazon-ai-listing-auditor",
       "zach-listing-health-checker": "amazon-listing-monitor"
+    }
+  },
+  "classification": {
+    "date": "2026-11-13",
+    "report": "reports/amazon-skill-classification-2026-11-13.md",
+    "basis": "主要使用任务；每项只有一个主分类，跨场景通过用途和对比表导航。",
+    "business_categories": 8,
+    "tool_categories": 1,
+    "previous_category_count": 10,
+    "category_moves": {
+      "listing": [
+        "amazon-ai-listing-auditor"
+      ],
+      "creative": [
+        "amazon-bundle-image-composer",
+        "amazon-bundle-automation",
+        "doubao-cross-border-growth-content"
+      ],
+      "planning": [
+        "doubao-ecommerce-proposal",
+        "doubao-ecommerce-compliance-tax-logistics"
+      ],
+      "tooling": [
+        "zach-seller-skill-creator"
+      ]
     }
   }
 }

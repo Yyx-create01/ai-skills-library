@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-13",
+  "total": 34,
+  "business_categories": 8,
+  "tool_categories": 1,
+  "categories": [
+    {
+      "id": "selection",
+      "name_zh": "选品与产品开发",
+      "count": 5,
+      "summary": "决定做什么产品、怎么切入，以及哪些功能值得开发。",
+      "kind": "business"
+    },
+    {
+      "id": "voc",
+      "name_zh": "评论分析与买家洞察",
+      "count": 4,
+      "summary": "翻译和统计评论、追踪痛点，或把证据转成内容方案。",
+      "kind": "business"
+    },
+    {
+      "id": "search",
+      "name_zh": "关键词资产与搜索数据",
+      "count": 3,
+      "summary": "维护关键词资产，分别分析BA热门搜索词和SQP品牌搜索漏斗。",
+      "kind": "business"
+    },
+    {
+      "id": "listing",
+      "name_zh": "Listing制作、审计与本地化",
+      "count": 4,
+      "summary": "从零规划内容、优化现有页面、检查问答和搜索意图，或跨市场改写。",
+      "kind": "business"
+    },
+    {
+      "id": "ads",
+      "name_zh": "广告投放与优化",
+      "count": 8,
+      "summary": "按广告运营环节选入口，区分报表处理、成本诊断、测试与扩量。",
+      "kind": "business"
+    },
+    {
+      "id": "creative",
+      "name_zh": "商品图片、Bundle与站外内容",
+      "count": 3,
+      "summary": "将确定的产品与卖点制作成组合主图、组套文案、视频或达人素材。",
+      "kind": "business"
+    },
+    {
+      "id": "planning",
+      "name_zh": "经营计划、库存与合规",
+      "count": 4,
+      "summary": "安排业绩和活动、比较库存清退方案，并梳理跨境准入与履约风险。",
+      "kind": "business"
+    },
+    {
+      "id": "monitoring",
+      "name_zh": "页面巡检与转化排名预警",
+      "count": 2,
+      "summary": "检查页面现在是否正常、与过去有何变化，或回测转化与自然排名风险。",
+      "kind": "business"
+    },
+    {
+      "id": "tooling",
+      "name_zh": "运营流程沉淀工具",
+      "count": 1,
+      "summary": "把已经明确的工作流程编成可复用Skill。",
+      "kind": "tool"
+    }
+  ],
+  "report": "reports/amazon-skill-classification-2026-11-13.md"
+}
