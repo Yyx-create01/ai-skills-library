@@ -1,0 +1,121 @@
+{
+  "date": "2026-11-13",
+  "probes": [
+    {
+      "entity": "knowledge/hanna",
+      "grep": "ACoS诊断",
+      "passed": true,
+      "matched": [
+        {
+          "fact_id": "66",
+          "title": "[KBINDEX20261113 hanna hanna-acos-diagnosis] 知识条目《ACoS诊断与花费结构优化》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-acos-diagnosis.md"
+        }
+      ]
+    },
+    {
+      "entity": "knowledge/hanna",
+      "grep": "RES到PER",
+      "passed": true,
+      "matched": [
+        {
+          "fact_id": "79",
+          "title": "[KBINDEX20261113 hanna hanna-res-per-migration] 知识条目《亚马逊广告RES到PER迁移与核心保护》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-res-per-migration.md"
+        }
+      ]
+    },
+    {
+      "entity": "knowledge/hanna",
+      "grep": "词根",
+      "passed": true,
+      "matched": [
+        {
+          "fact_id": "75",
+          "title": "[KBINDEX20261113 hanna hanna-negative-audit] 知识条目《否词范围与误伤检查》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-negative-audit.md"
+        },
+        {
+          "fact_id": "72",
+          "title": "[KBINDEX20261113 hanna hanna-keyword-research] 知识条目《亚马逊广告词库与词根测试池》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-keyword-research.md"
+        }
+      ]
+    },
+    {
+      "entity": "knowledge/hanna",
+      "grep": "断货",
+      "passed": true,
+      "matched": [
+        {
+          "fact_id": "82",
+          "title": "[KBINDEX20261113 hanna hanna-scenario-triage] 知识条目《库存促销与转化异常处置》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-scenario-triage.md"
+        }
+      ]
+    },
+    {
+      "entity": "knowledge/zach-wechat",
+      "grep": "功能需求",
+      "passed": true,
+      "matched": [
+        {
+          "fact_id": "46",
+          "title": "[KBINDEX20261113 zach-wechat three-signal-feature-check] 知识条目《功能需求三信号交叉核查》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-05-feature-demand-triangulation/references/capabilities/three-signal-feature-check.md"
+        },
+        {
+          "fact_id": "45",
+          "title": "[KBINDEX20261113 zach-wechat feature-evidence-provenance] 知识条目《功能需求证据包回查检查》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-05-feature-demand-triangulation/references/capabilities/feature-evidence-provenance.md"
+        }
+      ]
+    },
+    {
+      "entity": "knowledge/zach-wechat",
+      "grep": "参考价",
+      "passed": true,
+      "matched": [
+        {
+          "fact_id": "81",
+          "title": "[KBINDEX20261113 zach-wechat price-evidence-audit] 知识条目《促销前价格证据审计》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-reference-price-audit/references/capabilities/price-evidence-audit.md"
+        }
+      ]
+    },
+    {
+      "entity": "knowledge/zach-wechat",
+      "grep": "归因",
+      "passed": true,
+      "matched": [
+        {
+          "fact_id": "62",
+          "title": "[KBINDEX20261113 zach-wechat attribution-evidence-audit] 知识条目《联盟归因规则与增量证据审计》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-affiliate-cost-attribution/references/capabilities/attribution-evidence-audit.md"
+        },
+        {
+          "fact_id": "40",
+          "title": "[KB20261113 zach-wechat ba-share-ratio boundary-01] BA转化份额与点击份额比值",
+          "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md"
+        },
+        {
+          "fact_id": "16",
+          "title": "[KB20261113 zach-wechat ba-share-ratio boundary-01] BA转化份额与点击份额比值",
+          "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md"
+        }
+      ]
+    },
+    {
+      "entity": "knowledge/zach-wechat",
+      "grep": "术语",
+      "passed": true,
+      "matched": [
+        {
+          "fact_id": "65",
+          "title": "[KBINDEX20261113 zach-wechat terminology-preflight] 知识条目《任务前的专业术语准备》的核心摘要",
+          "provenance": "用户授权知识检索索引 2026-11-13；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-terminology-framework-brief/references/capabilities/terminology-preflight.md"
+        }
+      ]
+    }
+  ]
+}

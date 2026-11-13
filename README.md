@@ -8,6 +8,7 @@
 
 - [作者原版Skill：8项安装、功能与验证情况](reports/zach-original-skills-20261113.md)
 - [公众号知识库：11项方法参考](knowledge/README.md)
+- [Hanna课程知识精华](knowledge/hanna/README.md) · [GBrain知识检索与核验记录](knowledge/gbrain/README.md)
 
 - [亚马逊技能中文分类导航：37项功能与调用示例](skills/amazon-ecommerce/README.md)
 - [已收录Skill目录](INDEX.md)
