@@ -1,8 +1,8 @@
 # 当前技能文件包总表
 
-新增交付：[Zach公众号与配套资料的16个Skill草稿](reports/zach-cangjie-20261113.md)（36张能力卡，单列草稿，不计入现有714项正式统计）。
+新增交付：[Zach公众号与配套资料的16个Skill草稿](reports/zach-cangjie-20261113.md)（36张能力卡，单列草稿，不计入现有709项正式统计）。
 
-正式工作入口 **714 项**；仓库共保留 **1,303 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
+正式工作入口 **709 项**；仓库共保留 **1,298 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
@@ -522,7 +522,6 @@
 | [general-computer-use](<skills/general/general-computer-use/SKILL.md>) | 首选 | Operate macOS apps using the exact tool name general_computer_use, with persistent Python, accessibility observations and screenshots. |
 | [generate-run-commands](<skills/general/generate-run-commands/SKILL.md>) | 首选 | Generate or modify run commands for the current session. Use when the user wants to set up or update run commands that appear in the session's Run button. |
 | [generate-snapshot](<skills/general/generate-snapshot/SKILL.md>) | 首选 | Generate a codebase health snapshot for technical debt tracking and planning. Analyzes git history, code complexity, debt markers, and dependencies to identify  |
-| [geo-listing-auditor](<skills/amazon-ecommerce/geo-listing-auditor/SKILL.md>) | 首选 | analyze a rufus answer report against an amazon listing title and bullets, then generate a structured geo and listing optimization report. use when chatgpt is g |
 | [geospatial-and-cartographic-visualization](<skills/general/geospatial-and-cartographic-visualization/SKILL.md>) | 首选 | Design geospatial and cartographic visualizations. Use when the user needs help deciding whether to use a map, choosing projections or basemaps, building chorop |
 | [get-context](<skills/general/get-context/SKILL.md>) | 首选 | Mandatory design-brief gate for clarifying the product and outcome. Use before ideation, image-to-code builds, redesigns, or product UI work to clarify missing  |
 | [get-search-view-results](<skills/general/get-search-view-results/SKILL.md>) | 首选 | Get the current search results from the Search view in VS Code |
@@ -702,7 +701,6 @@
 | [linear](<skills/apps-integrations/linear/SKILL.md>) | 首选 | Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear. |
 | [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | 首选 | TRIGGER IMMEDIATELY when the user: - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bullets/bullet  |
 | [listing-optimizer](<variants/listing-optimizer/9a7c19c89d1a/SKILL.md>) | 其他保留版本 | TRIGGER IMMEDIATELY when the user: - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bullets/bullet  |
-| [listing-rufus-auditor](<skills/amazon-ecommerce/listing-rufus-auditor/SKILL.md>) | 首选 | audit and improve amazon marketplace listing pages for rufus-style ai shopping retrieval. use when reviewing amazon product detail pages, listings, titles, bull |
 | [long-vs-short-copy](<skills/marketing-copywriting/long-vs-short-copy/SKILL.md>) | 首选 | 当用户纠结文案该写长还是写短时调用。适用于：规划广告/邮件/着陆页篇幅、 别人说"没人看长文案"时需要决策依据、产品复杂不知道该写多少。 核心信号：用户在问"文案写多长合适""会不会太长了"。 不适用于：已有明确篇幅要求、纯社交媒体短文案。  |
 | [lowball](<skills/marketing-copywriting/lowball/SKILL.md>) | 首选 | 当优惠条件在交易即将完成时被悄悄撤回，或用户发现最初做决定的理由已不存在却仍想继续时激活。用于识别"承诺自生长"机制并做出理性重评估。 不适用于: 正常的价格调整、交易条款的透明变更、无承诺情境下的条件变化。  |
 | [magicpath](<skills/general/magicpath/SKILL.md>) | 首选 | Use when the user mentions MagicPath, designs, UI components, themes, canvas selections, or repo-to-canvas UI work; run magicpath-ai to search, inspect, install |
@@ -998,9 +996,6 @@
 | [review-analyzer-v3](<variants/review-analyzer-v3/360b009ee397/SKILL.md>) | 其他保留版本 | Amazon VOC deep analysis skill. Produces a 19-chapter (〇~十八) interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competito |
 | [revision-quality](<skills/general/revision-quality/SKILL.md>) | 首选 | Doubao Book Writer 的质检与修订方法论。负责句、段、章、篇四个层级的质量检查、跨章节一致性、全书级一致性、去 AI 味和终稿清洁。用户说"质量检查、去 AI 味、质检、定稿检查"时参考此方法论。 |
 | [routing-middleware](<skills/general/routing-middleware/SKILL.md>) | 首选 | Vercel Routing Middleware guidance — request interception before cache, rewrites, redirects, personalization. Works with any framework. Supports Edge, Node.js,  |
-| [rufus-listing-answer-auditor](<skills/amazon-ecommerce/rufus-listing-answer-auditor/SKILL.md>) | 首选 | audit and improve amazon listing pages using a patent-aligned rufus answer-recommendation framework. use when reviewing amazon titles, bullets, descriptions, a+ |
-| [rufus-listing-probe](<skills/amazon-ecommerce/rufus-listing-probe/SKILL.md>) | 首选 | generate up to 10 high-value rufus questions for amazon listing optimization from search terms, title, bullets, and optional category, brand, or competitor cont |
-| [rufus-research](<skills/amazon-ecommerce/rufus-research/SKILL.md>) | 首选 | 通过 Chrome 浏览器自动化与 Amazon Rufus AI 对话，收集品类用户痛点和需求，生成 Listing 优化 + Rufus GEO 调研报告。 触发条件： - 用户要求"调研 Rufus"、"用 Rufus 分析"、"Rufus + [品类]"、"收集 Rufus 回答"、"调研 [品类] 用户关心什 |
 | [rule-of-100](<skills/marketing-copywriting/rule-of-100/SKILL.md>) | 首选 | 当用户在纠结"折扣应该用百分比还是绝对金额来呈现"时调用此 skill。核心信号：用户在设计促销文案、纠结"写省20%还是省50元更有吸引力"。不适用于：B2B大额复杂定价（涉及多方审批、长期合同）、非价格类促销（赠品、增值服务）、品牌溢价定价策略。关键触发：涉及"打折怎么写""折扣怎么显示""促销文案"的决策场景。  |
 | [run-e2e-tests](<skills/development-automation/run-e2e-tests/SKILL.md>) | 首选 | Run E2E tests to verify complete user workflows like environment discovery, creation, and selection. Use this before releases or after major changes. |
 | [run-integration-tests](<skills/development-automation/run-integration-tests/SKILL.md>) | 首选 | Run integration tests to verify that extension components work together correctly. Use this after modifying component interactions or event handling. |

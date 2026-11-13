@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "updated": "2026-11-13",
-  "total": 40,
+  "total": 35,
   "scope": "正式索引中的amazon-ecommerce入口；路径保持不变，分类用于中文导航。",
   "validation_scope": "功能说明与源技能核对、覆盖和链接检查；未逐项执行业务任务。",
   "path_base": "repository_root",
@@ -32,9 +32,9 @@
     },
     {
       "id": "ai-shopping",
-      "name_zh": "Rufus与AI购物问答审计",
-      "count": 7,
-      "summary": "设计问题、采集Rufus回答，检查搜索意图、可回答性与页面信息结构。"
+      "name_zh": "Alexa for Shopping与AI购物内容审计",
+      "count": 2,
+      "summary": "检查页面能否支持AI购物问答，以及六类搜索意图和购买路径。"
     },
     {
       "id": "ads",
@@ -279,57 +279,15 @@
       "dependency_review": false
     },
     {
-      "id": "rufus-listing-probe",
-      "name_zh": "设计Rufus调研问题",
-      "function": "从搜索词、标题、五点和品类背景设计能发现买家决策信息的问题。",
-      "inputs": "当前Listing、搜索词；品类、品牌与竞品背景可选。",
-      "outputs": "最多10个高价值Rufus问题、问题优先级与提问目的。",
-      "example": "根据这份Listing和搜索词，设计10个Rufus问题，重点查兼容边界和替代品。",
-      "boundary": "只设计问题，不自动登录Rufus或收集回答。",
-      "category": "ai-shopping",
-      "category_zh": "Rufus与AI购物问答审计",
-      "preferred_path": "skills/amazon-ecommerce/rufus-listing-probe",
-      "original_path": "skills/amazon-ecommerce/rufus-listing-probe",
-      "dependency_review": false
-    },
-    {
-      "id": "rufus-research",
-      "name_zh": "与Rufus对话并收集调研证据",
-      "function": "通过已有Chrome浏览器环境向Amazon Rufus提问，整理品类需求和页面优化线索。",
-      "inputs": "问题清单或品类、可用Chrome与Amazon/Rufus会话；需要原浏览器自动化能力。",
-      "outputs": "Rufus回答记录、Listing优化与GEO调研报告。",
-      "example": "用这些问题和Rufus对话，保存回答并总结买家关注点。",
-      "boundary": "负责收集真实回答；浏览器或Rufus不可用时不能用模型自答替代采集。",
-      "category": "ai-shopping",
-      "category_zh": "Rufus与AI购物问答审计",
-      "preferred_path": "skills/amazon-ecommerce/rufus-research",
-      "original_path": "skills/amazon-ecommerce/rufus-research",
-      "dependency_review": false
-    },
-    {
-      "id": "geo-listing-auditor",
-      "name_zh": "用Rufus回答检查页面覆盖缺口",
-      "function": "把已有Rufus报告转成场景、人群、决策点和表达要求，对照当前标题和五点评分。",
-      "inputs": "Rufus报告/回答记录、当前标题和五点。",
-      "outputs": "六维评分、缺失/薄弱点与修改优先级。",
-      "example": "用这份Rufus调研记录，核对我们的标题和五点漏掉了哪些决策信息。",
-      "boundary": "需要已有Rufus报告；不是单凭常识评分，也不默认重写整份Listing。",
-      "category": "ai-shopping",
-      "category_zh": "Rufus与AI购物问答审计",
-      "preferred_path": "skills/amazon-ecommerce/geo-listing-auditor",
-      "original_path": "skills/amazon-ecommerce/geo-listing-auditor",
-      "dependency_review": false
-    },
-    {
       "id": "amazon-ai-listing-auditor",
       "name_zh": "Listing通用AI购物可读性体检",
       "function": "兼顾SEO、转化和AI问答，检查购物助手是否能准确理解、概括和比较产品。",
       "inputs": "Amazon链接、截图或Listing文本；产品事实与图片、问答等资料按可用范围提供。",
       "outputs": "页面评分卡、问题诊断、修改建议及FAQ/Q&A内容，按任务可重写文案。",
       "example": "检查这份页面是否能让AI购物助手说清产品规格、适用对象和购买理由。",
-      "boundary": "适合没有Rufus实测报告时先查内容；评分不证明实际推荐率提升。",
+      "boundary": "适合直接依据页面内容检查AI购物问答准备度；评分不证明实际推荐率提升。",
       "category": "ai-shopping",
-      "category_zh": "Rufus与AI购物问答审计",
+      "category_zh": "Alexa for Shopping与AI购物内容审计",
       "preferred_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
       "original_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
       "dependency_review": false
@@ -343,37 +301,9 @@
       "example": "检查这个Listing是否覆盖规格词、替代品和配件需求，画出买家的搜索路径。",
       "boundary": "偏搜索意图路径；正式入口位于curated/overrides，目录名为3.检查listing搜索意图-意图打分的是保留包。",
       "category": "ai-shopping",
-      "category_zh": "Rufus与AI购物问答审计",
+      "category_zh": "Alexa for Shopping与AI购物内容审计",
       "preferred_path": "curated/overrides/amazon-listing-intent-auditor",
       "original_path": "skills/amazon-ecommerce/3.检查listing搜索意图-意图打分",
-      "dependency_review": false
-    },
-    {
-      "id": "listing-rufus-auditor",
-      "name_zh": "Rufus检索与页面结构审计",
-      "function": "以专利模式为参考，检查检索准备、属性、图片/A+、变体、评论问答及可售等页面结构。",
-      "inputs": "Listing各模块、结构化属性、图片、问答、变体和可售资料。",
-      "outputs": "评分卡、意图图、P0/P1/P2修复清单及页面模块建议。",
-      "example": "检查这个产品的属性、变体、图片和A+是否妨碍AI理解，给修复顺序。",
-      "boundary": "偏完整页面的检索与信息结构；专利推导不等于Amazon已公开确认的当前排序算法。",
-      "category": "ai-shopping",
-      "category_zh": "Rufus与AI购物问答审计",
-      "preferred_path": "skills/amazon-ecommerce/listing-rufus-auditor",
-      "original_path": "skills/amazon-ecommerce/listing-rufus-auditor",
-      "dependency_review": false
-    },
-    {
-      "id": "rufus-listing-answer-auditor",
-      "name_zh": "买家问题到推荐答案审计",
-      "function": "围绕买家问题、可回答内容、名词短语和语义关联，检查内容是否支持答案与推荐。",
-      "inputs": "Listing文本、产品事实、目标买家问题；竞品、搜索词和问答可补充。",
-      "outputs": "买家问题地图、答案准备度评分、模块诊断、改写建议及行动计划。",
-      "example": "逐个检查买家会问的兼容、规格和使用问题，补出Listing可直接回答的内容。",
-      "boundary": "偏问题到答案链，与检索结构审计分工不同；需区分专利支持与卖家侧推断。",
-      "category": "ai-shopping",
-      "category_zh": "Rufus与AI购物问答审计",
-      "preferred_path": "skills/amazon-ecommerce/rufus-listing-answer-auditor",
-      "original_path": "skills/amazon-ecommerce/rufus-listing-answer-auditor",
       "dependency_review": false
     },
     {
@@ -628,5 +558,13 @@
       "original_path": "skills/amazon-ecommerce/doubao-ecommerce-compliance-tax-logistics",
       "dependency_review": false
     }
-  ]
+  ],
+  "retired_skill_ids": [
+    "geo-listing-auditor",
+    "listing-rufus-auditor",
+    "rufus-listing-answer-auditor",
+    "rufus-listing-probe",
+    "rufus-research"
+  ],
+  "retirement_report": "reports/rufus-skill-retirement-2026-11-13.md"
 }

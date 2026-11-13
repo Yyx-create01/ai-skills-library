@@ -1,10 +1,10 @@
 # 当前工作技能目录
 
-新增交付：[Zach公众号与配套资料的16个Skill草稿](reports/zach-cangjie-20261113.md)（36张能力卡，单列草稿，不计入现有714项正式统计）。
+新增交付：[Zach公众号与配套资料的16个Skill草稿](reports/zach-cangjie-20261113.md)（36张能力卡，单列草稿，不计入现有709项正式统计）。
 
-[亚马逊技能中文分类导航：按10个场景查找40项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
+[亚马逊技能中文分类导航：按10个场景查找35项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
 
-**当前保留 714 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
+**当前保留 709 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
 
 [中文领域与工具说明](reports/domain-guide-zh.md) · [完整用途CSV](reports/domain-catalog.csv) · [本轮删除记录](reports/specialized-purge.md)
 
@@ -31,7 +31,6 @@
 | [doubao-listing-localization](<skills/amazon-ecommerce/doubao-listing-localization/SKILL.md>) | amazon-ecommerce | Cross-border ecommerce Listing and Product Optimization for Amazon, TEMU, Walmart Marketplace, TikTok Shop, Shopify, AliExpress, Etsy, Google Shopping |
 | [doubao-product-selection](<skills/amazon-ecommerce/doubao-product-selection/SKILL.md>) | amazon-ecommerce | 电商选品与品类机会分析技能。根据商家的预算、目标平台、货源优势，按"市场需求×竞争度×利润空间×季节性×复购率"五维打分，输出3-5个候选品类及切入建议。适用于新手不知道卖什么、老商家想拓新品类、想判断某个品值不值得进货的场景。 |
 | [ecommerce-related-traffic-optimizer](<skills/amazon-ecommerce/ecommerce-related-traffic-optimizer/SKILL.md>) | amazon-ecommerce | amazon marketplace listing and traffic optimization workflow for products identified by amazon product links or asins. supports single-ASIN deep-dive  |
-| [geo-listing-auditor](<skills/amazon-ecommerce/geo-listing-auditor/SKILL.md>) | amazon-ecommerce | analyze a rufus answer report against an amazon listing title and bullets, then generate a structured geo and listing optimization report. use when ch |
 | [hanna-acos-diagnosis](<skills/amazon-ecommerce/hanna-acos-diagnosis/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告ACoS升高、花费无单、成本结构失衡与高贡献流量保护。按CPC/CVR/AOV和花费订单贡献诊断，区分样本不足与经济停损；输出优先级动作。具体否词范围交否词审计，具体bid/预算配置交实验。 |
 | [hanna-amazon-ads](<skills/amazon-ecommerce/hanna-amazon-ads/SKILL.md>) | amazon-ecommerce | Hanna亚马逊广告运营总入口。用于未明确子任务的跨环节诊断、课程概览与术语，以及广告目标、流量结构、报表口径、否词检查、竞价预算实验、预算测算、自然单实验、广告相关Listing改进和广告类型选择。若需求已明确为建词库、新品测试、RES→PER迁移、ACoS诊断、老品增量或库存 |
 | [hanna-growth-plan](<skills/amazon-ecommerce/hanna-growth-plan/SKILL.md>) | amazon-ecommerce | 用于亚马逊老品已有稳定贡献后要拓量、扩中长尾/ASIN、寻找低成本替代流量，或把SP胜出候选扩到SBV/SD时，制定保护核心与限制探索的预算及复测计划。触发：老品增量、单量瓶颈、scale、alternative traffic。纯ACoS降费、新品首轮架构、单个bid/广告位试 |
@@ -41,13 +40,9 @@
 | [hanna-scenario-triage](<skills/amazon-ecommerce/hanna-scenario-triage/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告遇断货/补货、大促/过季、CVR暴跌或ACoS暴涨、竞品促销、新品有投却不动等事件时，先核可售、归因和漏斗，再给分支处置、停损与恢复计划。触发：stockout recovery、conversion shock、promotion、launch troublesh |
 | [keyword-asset-library](<skills/amazon-ecommerce/keyword-asset-library/SKILL.md>) | amazon-ecommerce | Build a complete 13-sheet keyword asset library for any Amazon product line. Use when the user asks to build a keyword library, keyword asset library, |
 | [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | amazon-ecommerce | TRIGGER IMMEDIATELY when the user: - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bulle |
-| [listing-rufus-auditor](<skills/amazon-ecommerce/listing-rufus-auditor/SKILL.md>) | amazon-ecommerce | audit and improve amazon marketplace listing pages for rufus-style ai shopping retrieval. use when reviewing amazon product detail pages, listings, ti |
 | [negative-keyword-optimizer](<skills/amazon-ecommerce/negative-keyword-optimizer/SKILL.md>) | amazon-ecommerce | TRIGGER IMMEDIATELY when the user: - Says anything about 否词, 否定关键词, 否定投放, negative keyword, negative targeting - Mentions search term report analysis, |
 | [notable-arrivals-checker](<skills/amazon-ecommerce/notable-arrivals-checker/SKILL.md>) | amazon-ecommerce | audit amazon new products for new arrival or notable arrival badge readiness using amazon's official badge logic: time-bound new selection, forecasted |
 | [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | amazon-ecommerce | Amazon VOC deep analysis skill. Produces an 18-chapter interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), compe |
-| [rufus-listing-answer-auditor](<skills/amazon-ecommerce/rufus-listing-answer-auditor/SKILL.md>) | amazon-ecommerce | audit and improve amazon listing pages using a patent-aligned rufus answer-recommendation framework. use when reviewing amazon titles, bullets, descri |
-| [rufus-listing-probe](<skills/amazon-ecommerce/rufus-listing-probe/SKILL.md>) | amazon-ecommerce | generate up to 10 high-value rufus questions for amazon listing optimization from search terms, title, bullets, and optional category, brand, or compe |
-| [rufus-research](<skills/amazon-ecommerce/rufus-research/SKILL.md>) | amazon-ecommerce | 通过 Chrome 浏览器自动化与 Amazon Rufus AI 对话，收集品类用户痛点和需求，生成 Listing 优化 + Rufus GEO 调研报告。 触发条件： - 用户要求"调研 Rufus"、"用 Rufus 分析"、"Rufus + [品类]"、"收集 Rufus 回答"、"调研  |
 | [sqp-brand-analysis](<skills/amazon-ecommerce/sqp-brand-analysis/SKILL.md>) | amazon-ecommerce | Generates a full Amazon SQP (Search Query Performance) brand analysis from weekly CSV exports. Produces CSV files, a PNG trend chart, and a complete M |
 | [voc-comment-analysis](<skills/amazon-ecommerce/voc-comment-analysis/SKILL.md>) | amazon-ecommerce | 分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。 |
 | [voc-insight](<skills/amazon-ecommerce/voc-insight/SKILL.md>) | amazon-ecommerce | Use when the user provides reviews, Q&A, image reviews, listing evidence, upstream alignment cards, or PM hypothesis cards and asks to run VOC insight |

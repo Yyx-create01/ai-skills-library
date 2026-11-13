@@ -1,10 +1,10 @@
 # 亚马逊与电商技能：中文分类导航
 
-新增Zach草稿另见[16个Skill功能说明](../../reports/zach-skill-functions-zh.md)，包含11个亚马逊Skill及5个通用Skill，单列于下述40项之外。
+新增Zach草稿另见[16个Skill功能说明](../../reports/zach-skill-functions-zh.md)，包含11个亚马逊Skill及5个通用Skill，单列于下述35项之外。
 
-这里共有 **40 个 Skill，按 10 个运营场景分类**。先按要完成的任务找中文名称，再打开技能。所有条目均有功能、输入资料、交付物和调用示例。
+这里共有 **35 个正式 Skill，按 10 个运营场景分类**。先按要完成的任务找中文名称，再打开技能。所有条目均有功能、输入资料、交付物和调用示例。
 
-[逐项使用说明：40个技能的输入、输出与示例](USE-CASES.md) · [结构化中文目录](catalog.zh-CN.json) · [全库正式索引](../../INDEX.md)
+[逐项使用说明：35个技能的输入、输出与示例](USE-CASES.md) · [结构化中文目录](catalog.zh-CN.json) · [全库正式索引](../../INDEX.md)
 
 分类用于导航；现有文件夹与技能ID保留，已有安装和引用路径不变。两项维护版位于 `curated/overrides/`，下表链接遵循正式索引。中文名称是阅读标签，实际调用仍用原Skill ID。
 
@@ -16,7 +16,7 @@
 | [评论分析与用户洞察（VOC）](#voc) | 4 | 逐条评论打标、统计场景任务、深挖痛点与疑虑，或进一步形成运营物料方案。 |
 | [关键词资产与搜索表现](#search) | 3 | 沉淀产品线词库、分析SQP搜索表现，梳理流量路径与多ASIN分工。 |
 | [Listing文案与本地化](#listing) | 5 | 从零生成内容、优化已有页面、只改标题，或跨站点/跨平台本地化。 |
-| [Rufus与AI购物问答审计](#ai-shopping) | 7 | 设计问题、采集Rufus回答，检查搜索意图、可回答性与页面信息结构。 |
+| [Alexa for Shopping与AI购物内容审计](#ai-shopping) | 2 | 检查页面能否支持AI购物问答，以及六类搜索意图和购买路径。 |
 | [亚马逊广告投放与优化](#ads) | 8 | 处理广告选词、新品测试、赢家迁移、ACoS诊断、老品扩量、异常与否词。 |
 | [Bundle组套内容与主图](#bundle) | 2 | 将已确定的组套方案落成白底组合图，或联动飞书完成主图与文案。 |
 | [业绩计划与库存清货](#planning) | 3 | 拆月度业绩与广告预算，比较清货渠道、库存持有和弃置的经济结果。 |
@@ -33,7 +33,6 @@
 | 评论用来决定做什么产品或套装 | `voc-product-strategist`。 |
 | 不知道广告问题在哪 | `hanna-amazon-ads`，明确任务后选对应子技能。 |
 | 建长期词库 / 首轮广告选词 / 分析SQP变化 | 分别选 `keyword-asset-library` / `hanna-keyword-research` / `sqp-brand-analysis`。 |
-| Rufus问题设计 → 实际提问采集 → 用回答审页面 | `rufus-listing-probe` → `rufus-research` → `geo-listing-auditor`。 |
 | 月度目标预算 / 截止日前清库存 | 分别选 `artifact-template-amazon-performance-plan` / `amazon-clearance-jp-us`。 |
 | 只拼Bundle图 / 飞书驱动图文并回写 | 分别选 `amazon-bundle-image-composer` / `amazon-bundle-automation`。 |
 
@@ -84,17 +83,12 @@
 
 <a id="ai-shopping"></a>
 
-## Rufus与AI购物问答审计（7）
+## Alexa for Shopping与AI购物内容审计（2）
 
 | 中文用途 | 技能ID与入口 | 做什么 | 主要交付 |
 |---|---|---|---|
-| [设计Rufus调研问题](USE-CASES.md#rufus-listing-probe) | [rufus-listing-probe](<rufus-listing-probe/SKILL.md>) | 从搜索词、标题、五点和品类背景设计能发现买家决策信息的问题。 | 最多10个高价值Rufus问题、问题优先级与提问目的。 |
-| [与Rufus对话并收集调研证据](USE-CASES.md#rufus-research) | [rufus-research](<rufus-research/SKILL.md>) | 通过已有Chrome浏览器环境向Amazon Rufus提问，整理品类需求和页面优化线索。 | Rufus回答记录、Listing优化与GEO调研报告。 |
-| [用Rufus回答检查页面覆盖缺口](USE-CASES.md#geo-listing-auditor) | [geo-listing-auditor](<geo-listing-auditor/SKILL.md>) | 把已有Rufus报告转成场景、人群、决策点和表达要求，对照当前标题和五点评分。 | 六维评分、缺失/薄弱点与修改优先级。 |
 | [Listing通用AI购物可读性体检](USE-CASES.md#amazon-ai-listing-auditor) | [amazon-ai-listing-auditor](<amazon-ai-listing-auditor/SKILL.md>) | 兼顾SEO、转化和AI问答，检查购物助手是否能准确理解、概括和比较产品。 | 页面评分卡、问题诊断、修改建议及FAQ/Q&A内容，按任务可重写文案。 |
 | [六类搜索意图与购买路径审计](USE-CASES.md#amazon-listing-intent-auditor) | [amazon-listing-intent-auditor](<../../curated/overrides/amazon-listing-intent-auditor/SKILL.md>) | 检查规格细化、泛化、等同、替代、互补和无关六类搜索转换，定位页面与流量错位。 | 搜索路径图、意图覆盖诊断、评分与优化路线。 |
-| [Rufus检索与页面结构审计](USE-CASES.md#listing-rufus-auditor) | [listing-rufus-auditor](<listing-rufus-auditor/SKILL.md>) | 以专利模式为参考，检查检索准备、属性、图片/A+、变体、评论问答及可售等页面结构。 | 评分卡、意图图、P0/P1/P2修复清单及页面模块建议。 |
-| [买家问题到推荐答案审计](USE-CASES.md#rufus-listing-answer-auditor) | [rufus-listing-answer-auditor](<rufus-listing-answer-auditor/SKILL.md>) | 围绕买家问题、可回答内容、名词短语和语义关联，检查内容是否支持答案与推荐。 | 买家问题地图、答案准备度评分、模块诊断、改写建议及行动计划。 |
 
 <a id="ads"></a>
 
@@ -153,7 +147,7 @@
 
 - 本页按任务分类，每项只计一次；可通过浏览器查找中文名称或技能ID。后续新增/实质更新技能时，同步更新本页、使用说明与中文JSON目录。
 - 跨境、多平台、税务物流等是亚马逊业务的配套技能，适用范围不限于Amazon。
-- 本次只整理导航和用途，未合并、删除或改写技能逻辑，也未逐项执行40项技能。源技能中固定阈值、费用、政策、算法与专利推导须按本次业务核实。
+- 当前导航按用户要求移除5项Rufus专用技能，保留35项正式入口；未改写保留技能逻辑，也未逐项执行35项技能。源技能中固定阈值、费用、政策、算法与专利推导须按本次业务核实。
 - `amazon-listing-generator`在正式索引中标记了依赖待核。其他条目未标记不代表运行资源已齐全；两项正式维护入口详见表格链接。
 - Hanna来源与测试范围见[说明](../../reports/hanna-amazon-ads-2026-11-13.md)。
 
@@ -162,4 +156,8 @@
 
 ## 新增来源范围草稿（2026-11-13）
 
-另收录11个Zach亚马逊相关Skill草稿，均在本目录，入口见[16篇顺序与配套资料交付](../../reports/zach-cangjie-20261113.md)。其余5个通用方法按既有分类放置。草稿未计入上方40项正式导航，未作为真实业务验收版本。
+另收录11个Zach亚马逊相关Skill草稿，均在本目录，入口见[16篇顺序与配套资料交付](../../reports/zach-cangjie-20261113.md)。其余5个通用方法按既有分类放置。草稿未计入上方35项正式导航，未作为真实业务验收版本。
+
+## 已停用的Rufus专用流程
+
+旧版Rufus问题设计、浏览器采集、回答对标审计及两项专用审计已从当前分支删除。Alexa for Shopping的页面内容与问答检查可用 `amazon-ai-listing-auditor`；该技能不提供已验证的Alexa浏览器自动采集能力。[清理说明](../../reports/rufus-skill-retirement-2026-11-13.md)。

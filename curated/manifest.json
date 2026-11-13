@@ -4,7 +4,7 @@
     "scope": "保留电商、办公、设计、数据与通用开发；移出六类非工作用途275项，并清理专用开发工具67项。",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 714,
+    "curated_entries": 709,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
@@ -12,7 +12,7 @@
     "historical_bundles_retained": 586,
     "dependency_review_entries": 76,
     "categories": {
-      "amazon-ecommerce": 40,
+      "amazon-ecommerce": 35,
       "apps-integrations": 91,
       "development-automation": 123,
       "documents-data": 38,
@@ -324,21 +324,6 @@
       ]
     },
     {
-      "name": "geo-listing-auditor",
-      "description": "analyze a rufus answer report against an amazon listing title and bullets, then generate a structured geo and listing optimization report. use when chatgpt is given a rufus response summary, current listing copy, or both, and needs to identify which geo or ai-recommendation points should be present, score the current listing against those points, diagnose missing or weak coverage, and recommend how to improve the listing. best for ecommerce, amazon listing audits, geo readiness reviews, and ai-search optimization reports.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/geo-listing-auditor",
-      "original_archive_path": "skills/amazon-ecommerce/geo-listing-auditor",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
       "name": "keyword-asset-library",
       "description": "Build a complete 13-sheet keyword asset library for any Amazon product line. Use when the user asks to build a keyword library, keyword asset library, or keyword database for a product line; when they have advertising reports (promoted products report, search term report), listing data, and Seller Sprite MCP access; when they need structured keyword assets for SEO, advertising, new product expansion, and product matrix decisions. Integrates product info, listing data, ad reports, search term reports, and Seller Sprite MCP data into a single decision-grade Excel workbook.",
       "category": "amazon-ecommerce",
@@ -359,21 +344,6 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/listing-optimizer",
       "original_archive_path": "skills/amazon-ecommerce/listing-optimizer",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "listing-rufus-auditor",
-      "description": "audit and improve amazon marketplace listing pages for rufus-style ai shopping retrieval. use when reviewing amazon product detail pages, listings, titles, bullets, attributes, images, a+ content, reviews, q&a, variation structure, inventory readiness, launch hygiene, or ai-shopping discoverability. produces intent-aware checks, scoring, issue diagnosis, and seller action plans grounded in retrieval-first, query-planner, placeholder, streaming, and metadata-injection principles from amazon's generative ai product-page patent patterns.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/listing-rufus-auditor",
-      "original_archive_path": "skills/amazon-ecommerce/listing-rufus-auditor",
       "selection": "original-preferred",
       "static_frontmatter_valid": true,
       "runtime_verified": false,
@@ -426,51 +396,6 @@
       "unresolved_explicit_links": [],
       "source_classes": [
         "claude-installed"
-      ]
-    },
-    {
-      "name": "rufus-listing-answer-auditor",
-      "description": "audit and improve amazon listing pages using a patent-aligned rufus answer-recommendation framework. use when reviewing amazon titles, bullets, descriptions, a+ content, q&a, image copy, backend keywords, advertising keyword groups, or competitor positioning for sellers who want a rufus-ready diagnosis. focus on the chain: shopper question, generated or associated answer, noun phrases and n-grams, semantic ranking, product association, and click-training feedback. produce practical listing rewrites while clearly distinguishing patent-supported mechanisms from seller-side inferences.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/rufus-listing-answer-auditor",
-      "original_archive_path": "skills/amazon-ecommerce/rufus-listing-answer-auditor",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "rufus-listing-probe",
-      "description": "generate up to 10 high-value rufus questions for amazon listing optimization from search terms, title, bullets, and optional category, brand, or competitor context. use when the user wants to probe rufus, reverse-engineer amazon's recommendation logic, improve listings, extract shopper intent, design question sets, or build a reusable question-generation workflow or skill for amazon products.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/rufus-listing-probe",
-      "original_archive_path": "skills/amazon-ecommerce/rufus-listing-probe",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "rufus-research",
-      "description": "通过 Chrome 浏览器自动化与 Amazon Rufus AI 对话，收集品类用户痛点和需求，生成 Listing 优化 + Rufus GEO 调研报告。\n\n触发条件：\n- 用户要求\"调研 Rufus\"、\"用 Rufus 分析\"、\"Rufus + [品类]\"、\"收集 Rufus 回答\"、\"调研 [品类] 用户关心什么\"\n- 用户提供多个问题要求与 Rufus 对话并出报告\n- 用户要求\"帮我设计问题\"然后\"和 Rufus 聊\"\n- 任何需要抓取 Rufus AI 回答的 Amazon 相关调研任务",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/rufus-research",
-      "original_archive_path": "skills/amazon-ecommerce/rufus-research",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
       ]
     },
     {
@@ -16552,5 +16477,17 @@
     "report": "reports/hanna-amazon-ads-2026-11-13.md",
     "capabilities": 15,
     "scope": "新增七个亚马逊广告运营入口，原有技能和历史清理结论不变。"
+  },
+  "rufus_retirement": {
+    "date": "2026-11-13",
+    "names": [
+      "geo-listing-auditor",
+      "listing-rufus-auditor",
+      "rufus-listing-answer-auditor",
+      "rufus-listing-probe",
+      "rufus-research"
+    ],
+    "report": "reports/rufus-skill-retirement-2026-11-13.md",
+    "remaining_amazon_formal_entries": 35
   }
 }

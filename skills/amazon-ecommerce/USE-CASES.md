@@ -1,4 +1,4 @@
-# 40个技能：功能、资料与调用示例
+# 35个技能：功能、资料与调用示例
 
 [返回分类导航](README.md) · [结构化目录](catalog.zh-CN.json)
 
@@ -14,7 +14,7 @@
 |---|---|
 | Listing全案、优化和写作 | generator从研究到全套模块；optimizer围绕现有页面分阶段诊断重写；writer提供围绕买家问题的写作方法；title只处理标题；localization侧重语言、平台与商品设置。 |
 | 四种VOC分析 | amazon-voc-analysis侧重飞书评论库与痛点溯源；voc-comment-analysis侧重逐条打标和Excel；voc-insight侧重任务失败与买前疑虑的证据判断；review-analyzer-v3进一步覆盖Listing、图片和A+。产品定位与组套开发交voc-product-strategist。 |
-| 多种AI购物审计 | amazon-ai-listing-auditor做通用内容体检；intent-auditor看六类搜索路径；listing-rufus-auditor看检索与完整页面结构；answer-auditor看买家问题到答案链；geo-listing-auditor必须以已有Rufus报告对照当前页面。 |
+| AI购物内容与搜索意图 | amazon-ai-listing-auditor做Alexa for Shopping等AI购物场景的通用内容体检；amazon-listing-intent-auditor看六类搜索路径。旧版Rufus采集和专用审计已停用。 |
 | Hanna总入口与六个子技能 | 总入口处理综合判断和内部能力；六个子技能分别处理选词、新品、迁移、ACoS、老品增量、事件异常。明确子任务时直接选子技能。 |
 | ACoS诊断与否词 | 先用hanna-acos-diagnosis判断问题来源；明确要生成否词清单再用negative-keyword-optimizer。高ACoS本身不证明应否词。不同规则冲突时按本次目标、证据与经济条件复核。 |
 | 两种清货 | clearance-sales-boost侧重渠道快速对比，含原项目假设；amazon-clearance-jp-us侧重JP/US逐SKU、截止日、仓储/超龄、广告与弃置的完整经济比较。 |
@@ -24,7 +24,7 @@
 
 - **VOC**：用户声音，通常来自评论、问答和使用证据。
 - **SQP**：Amazon搜索查询表现报表；与广告搜索词报表ST不同。
-- **Rufus / AI购物**：购物助手问答与推荐场景；**GEO**在本目录指为生成式搜索/回答改善信息表达。
+- **Alexa for Shopping / AI购物**：购物助手问答与推荐场景；**GEO**在本目录指为生成式搜索/回答改善信息表达。
 - **ACoS / CPC / CVR**：广告花费占广告销售额比例 / 单次点击成本 / 转化率。
 - **RES / PER**：Research探索 / Performance精细管理；**SP / SB / SD**：商品推广 / 品牌推广 / 展示型推广；SBV为品牌视频。
 - **Bundle / A+**：组合商品 / 品牌增强型页面内容。
@@ -219,43 +219,7 @@
 - **调用示例**：用 `$doubao-listing-localization`：把这份中文商品资料转成日本站表达，并检查属性、变体和页面可售问题。
 - **何时选它 / 边界**：适合跨站点或跨平台迁移；平台规则应查官方资料，不能套用统一的美国站文案规范。
 
-### Rufus与AI购物问答审计
-
-<a id="rufus-listing-probe"></a>
-
-#### 设计Rufus调研问题
-
-技能入口：[rufus-listing-probe](<rufus-listing-probe/SKILL.md>)
-
-- **功能**：从搜索词、标题、五点和品类背景设计能发现买家决策信息的问题。
-- **准备资料**：当前Listing、搜索词；品类、品牌与竞品背景可选。
-- **交付内容**：最多10个高价值Rufus问题、问题优先级与提问目的。
-- **调用示例**：用 `$rufus-listing-probe`：根据这份Listing和搜索词，设计10个Rufus问题，重点查兼容边界和替代品。
-- **何时选它 / 边界**：只设计问题，不自动登录Rufus或收集回答。
-
-<a id="rufus-research"></a>
-
-#### 与Rufus对话并收集调研证据
-
-技能入口：[rufus-research](<rufus-research/SKILL.md>)
-
-- **功能**：通过已有Chrome浏览器环境向Amazon Rufus提问，整理品类需求和页面优化线索。
-- **准备资料**：问题清单或品类、可用Chrome与Amazon/Rufus会话；需要原浏览器自动化能力。
-- **交付内容**：Rufus回答记录、Listing优化与GEO调研报告。
-- **调用示例**：用 `$rufus-research`：用这些问题和Rufus对话，保存回答并总结买家关注点。
-- **何时选它 / 边界**：负责收集真实回答；浏览器或Rufus不可用时不能用模型自答替代采集。
-
-<a id="geo-listing-auditor"></a>
-
-#### 用Rufus回答检查页面覆盖缺口
-
-技能入口：[geo-listing-auditor](<geo-listing-auditor/SKILL.md>)
-
-- **功能**：把已有Rufus报告转成场景、人群、决策点和表达要求，对照当前标题和五点评分。
-- **准备资料**：Rufus报告/回答记录、当前标题和五点。
-- **交付内容**：六维评分、缺失/薄弱点与修改优先级。
-- **调用示例**：用 `$geo-listing-auditor`：用这份Rufus调研记录，核对我们的标题和五点漏掉了哪些决策信息。
-- **何时选它 / 边界**：需要已有Rufus报告；不是单凭常识评分，也不默认重写整份Listing。
+### Alexa for Shopping与AI购物内容审计
 
 <a id="amazon-ai-listing-auditor"></a>
 
@@ -267,7 +231,7 @@
 - **准备资料**：Amazon链接、截图或Listing文本；产品事实与图片、问答等资料按可用范围提供。
 - **交付内容**：页面评分卡、问题诊断、修改建议及FAQ/Q&A内容，按任务可重写文案。
 - **调用示例**：用 `$amazon-ai-listing-auditor`：检查这份页面是否能让AI购物助手说清产品规格、适用对象和购买理由。
-- **何时选它 / 边界**：适合没有Rufus实测报告时先查内容；评分不证明实际推荐率提升。
+- **何时选它 / 边界**：适合直接依据页面内容检查AI购物问答准备度；评分不证明实际推荐率提升。
 
 <a id="amazon-listing-intent-auditor"></a>
 
@@ -280,30 +244,6 @@
 - **交付内容**：搜索路径图、意图覆盖诊断、评分与优化路线。
 - **调用示例**：用 `$amazon-listing-intent-auditor`：检查这个Listing是否覆盖规格词、替代品和配件需求，画出买家的搜索路径。
 - **何时选它 / 边界**：偏搜索意图路径；正式入口位于curated/overrides，目录名为3.检查listing搜索意图-意图打分的是保留包。
-
-<a id="listing-rufus-auditor"></a>
-
-#### Rufus检索与页面结构审计
-
-技能入口：[listing-rufus-auditor](<listing-rufus-auditor/SKILL.md>)
-
-- **功能**：以专利模式为参考，检查检索准备、属性、图片/A+、变体、评论问答及可售等页面结构。
-- **准备资料**：Listing各模块、结构化属性、图片、问答、变体和可售资料。
-- **交付内容**：评分卡、意图图、P0/P1/P2修复清单及页面模块建议。
-- **调用示例**：用 `$listing-rufus-auditor`：检查这个产品的属性、变体、图片和A+是否妨碍AI理解，给修复顺序。
-- **何时选它 / 边界**：偏完整页面的检索与信息结构；专利推导不等于Amazon已公开确认的当前排序算法。
-
-<a id="rufus-listing-answer-auditor"></a>
-
-#### 买家问题到推荐答案审计
-
-技能入口：[rufus-listing-answer-auditor](<rufus-listing-answer-auditor/SKILL.md>)
-
-- **功能**：围绕买家问题、可回答内容、名词短语和语义关联，检查内容是否支持答案与推荐。
-- **准备资料**：Listing文本、产品事实、目标买家问题；竞品、搜索词和问答可补充。
-- **交付内容**：买家问题地图、答案准备度评分、模块诊断、改写建议及行动计划。
-- **调用示例**：用 `$rufus-listing-answer-auditor`：逐个检查买家会问的兼容、规格和使用问题，补出Listing可直接回答的内容。
-- **何时选它 / 边界**：偏问题到答案链，与检索结构审计分工不同；需区分专利支持与卖家侧推断。
 
 ### 亚马逊广告投放与优化
 
