@@ -1,0 +1,36 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\cvr-candidate-score.md": "7537f0b8fe0be1133df5192bcfb42cf4756cf7fd8dbc3a4879d5e8ea958b0db4",
+    "references\\capabilities\\cvr-input-audit.md": "c1a9d63ee08d88396a50a2e94737a02f3c6d81678b5920b3e4eec55524181ec8",
+    "references\\capabilities\\cvr-warning-interpretation.md": "974384d2ae79796d030cec164a5427fba4d43e1df4806439326a7a8fb874c1dd",
+    "references\\capability-index.md": "57eb782cbbe857b112b227ca6cdc96e3412271837221968156cf81b6a2ebb9df",
+    "references\\cheatsheet.md": "d447e10399b1afcfb2deb60abc3f178f98af692c836a855bb18dc06052bfbdba",
+    "references\\glossary.md": "5230e31144eb93745ec69b5520d2d1492840f454a79e652465bd44e7533f02e5",
+    "references\\overview.md": "d042d976e94eb038e11c154201be50e1d32f2310056e3f55c805b6d3a518ad0b",
+    "resources\\NOTICE.md": "57387e13c98074348c03ccdda16c13fb8e236a6892f0a5a78e02b92c94adb275",
+    "resources\\repository-supplement.md": "2f47bb28f3b4e3affbc1d8b2d12c303eb010912cd5daa19e1e74083a70a648f3",
+    "resources\\UPSTREAM-LICENSE.txt": "40eb3d729582c1ffe1db253db725e935c35c75af7cc8d0834bd4fdeec6b47181",
+    "SKILL.md": "e02a07b0086b2953a6bba960d56cf20938c1f622f093a41bc6b4342e48066065"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.zach-cvr-warning-audit",
+  "bundle_sha256": "5005b8c9a1fdccd7fd4039df8a03c655b4be33043b2c674e4a29da0a4d5ea4ab",
+  "variant": "single",
+  "run_id": "run-20261113-105845-4e7c4e",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 3,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\constraint-design.md": "3f62642e9c57303c9dcb9ff61306905f6c658a1cd64f30727bf20253127c69e5",
+    "references\\capabilities\\diagnostic-framework.md": "f5cb76107b67f79f8b74e24072ea10aa440c8946639ae30e783291263d81a63e",
+    "references\\capabilities\\gotcha-loop.md": "15d5fabe30a1a87f16f1b4d9023c7a15d397d2f1bb86a2c8c6833af2a24e082b",
+    "references\\capability-index.md": "667e727b3fd33eefb1b5125708305d4999bb4c5a5ed4a8a1320c4b86f84861b4",
+    "references\\cheatsheet.md": "dba51a7ed5c6a8fa7aeabe72f2ad064dd448a47cbf0a9058e1791a1bf22f8811",
+    "references\\glossary.md": "79078bc1ace2cdb9d22d458f6680f28aa71f4516b7d8c3c7a95d7977c61729e7",
+    "references\\overview.md": "e7b54451c42ac30cefd9188014546e8d5e91c848dc156d8851c54046566ac578",
+    "SKILL.md": "6735551906d5d065382101a06756d900f69e07e74288725b0c608ede41f233c8"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.zach-skill-constraint-spectrum",
+  "bundle_sha256": "5c85e50cba5f17e5e20b92995982d40e8ed61cf7a175a10aa4e6d49c33733c28",
+  "variant": "single",
+  "run_id": "run-20261113-101308-05c02e",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 3,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

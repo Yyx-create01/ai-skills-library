@@ -1,0 +1,32 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\confirmed-deal-cap.md": "f7a5979879895c3b3a62e3cde2b9a675783d27d1ee218ee518930770485d7404",
+    "references\\capabilities\\price-evidence-audit.md": "7f1be6b4c43b0616c7cc1073edcf10004a20000a5ca0c31d34168f1d5f1c0f8f",
+    "references\\capability-index.md": "a7245954d08aed328016a0753c874857b4eda19d0360f33c33e5d6c724ac6a8f",
+    "references\\cheatsheet.md": "fd5265694cf9ffd67539b2301839ff6975ed722d8b264bcfae3c0ea89c5e69a9",
+    "references\\glossary.md": "94aa6650edfd7fd502e921264a8a461c6e85494d526618ee31dad43b39ec9c7d",
+    "references\\overview.md": "21f4e3d2175ac9169b731108ef15f8651fbb02d993a12ded27b8748a5f385d07",
+    "SKILL.md": "a4b68a714df1ee727cdaf7d1f4f5740e4de8c53447dc6749ef9e66df1dc6314f"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.zach-reference-price-audit",
+  "bundle_sha256": "f8d494ad0ac6778efb140f54cdba44cda829b37702aa3ed6467ec90f8a8c2bf2",
+  "variant": "single",
+  "run_id": "run-20261113-102718-21824a",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 2,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

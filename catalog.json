@@ -1,13 +1,13 @@
 {
   "summary": {
     "scan_date": "2026-11-11",
-    "current_bundles": 1287,
-    "bundles": 1287,
+    "current_bundles": 1303,
+    "bundles": 1303,
     "current_formal_entries": 714,
-    "distinct_skill_names": 715,
+    "distinct_skill_names": 731,
     "preferred": 715,
     "variants": 572,
-    "packaged_bytes": 260356503,
+    "packaged_bytes": 260676592,
     "archive_packages_deleted": 385,
     "scope_removed_entries": 342,
     "categories": {
@@ -20,7 +20,10 @@
       "apps-integrations": 91
     },
     "note": "当前内容统计；原始扫描快照另存original_scan_snapshot，已删除包不在skills数组中。",
-    "last_updated": "2026-11-13"
+    "last_updated": "2026-11-13",
+    "draft_bundles": 16,
+    "draft_catalog": "curated/zach-cangjie-drafts.json",
+    "draft_note": "新增16个来源范围草稿，现有714项正式入口保持原口径，草稿不晋级正式索引。"
   },
   "skills": [
     {
@@ -28460,6 +28463,386 @@
         }
       ],
       "frontmatter_warning": null
+    },
+    {
+      "name": "zach-01-amazon-algorithm-notebook",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "给我一个小时 就能回答你所有亚马逊算法的问题",
+      "runtime_verified": false,
+      "bundle_sha256": "d76c8307e23ac36315686c21203e35bfa262cd81fd365733a068a316b6dcac30",
+      "entry_sha256": "5aad729b15971559fa37737939a65044b14b0207f90f16b598cfe3405f8e1722",
+      "file_count": 9,
+      "bytes": 17704,
+      "sources": [
+        {
+          "path": "https://mp.weixin.qq.com/s/t1bOrJt8zkXLbYvWjT3QMA",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://my.feishu.cn/docx/AXbpdylICoqKi6x2dWqc59zPnG7",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-02-after-sales-workflow",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "跟售后邮件说再见 我用AI自动化解决啦",
+      "runtime_verified": false,
+      "bundle_sha256": "d354b3d83aa6c63e7877c1e0d140fbf597830a8fe2257f2b545f2488ed182187",
+      "entry_sha256": "7ee440a01102fadea82750f04e34341c91da8090e655c2fc379e96e67f4b4ee3",
+      "file_count": 9,
+      "bytes": 17348,
+      "sources": [
+        {
+          "path": "https://mp.weixin.qq.com/s/KmtUrvAvEpYE2oF0Wf7F5A",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-03-report-skill-iteration",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "Skill：新的一年亚马逊运营最应该掌握的AI技能",
+      "runtime_verified": false,
+      "bundle_sha256": "7ebb1c26cca57a57b8ea19069634299aa6351cccda2bbcda9f515ef339485416",
+      "entry_sha256": "b64a091192ca541e98d4b0abced3240b8a85919ab59a34fe15c57d3fdfb244a8",
+      "file_count": 12,
+      "bytes": 23807,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://mp.weixin.qq.com/s/EqqZctX41ipcaFeNkRkBtw",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-04-product-research-evidence-audit",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "我决定把烧掉了1000美金Token的选品Skill开源给大家用",
+      "runtime_verified": false,
+      "bundle_sha256": "e712e867ca92074638048672cb15ba46f3162c4a51e788472ce924ebcabf1e15",
+      "entry_sha256": "97a7cd7821c3750fd89d153cda9cc005da4378065b5fcb761c22c6dd32988ec8",
+      "file_count": 9,
+      "bytes": 23271,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills/blob/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-product-research/SKILL.md",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://mp.weixin.qq.com/s/leSsW4_o-Imi-3YEtc_HOw",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-05-feature-demand-triangulation",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "继续开源Skill——验证你的选品想法是真需求还是自嗨",
+      "runtime_verified": false,
+      "bundle_sha256": "cafb56a20c678f09595386767d8f42e02c26b4e0762eb05b3b40514e03dc8643",
+      "entry_sha256": "079b490385af712a2fe4eb846801842951c04b4c56078fc41769a7044ba53237",
+      "file_count": 9,
+      "bytes": 23602,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills/blob/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-feature-demand-validator/SKILL.md",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://mp.weixin.qq.com/s/LEX-gwKM8RE5AkLaKWjZrA",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-skill-constraint-spectrum",
+      "category": "development-automation",
+      "path": "skills/development-automation/zach-skill-constraint-spectrum",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "Claude Code 官方的 Skill 分类不适合亚马逊卖家，我重新搞了一套",
+      "runtime_verified": false,
+      "bundle_sha256": "2934c5da592a32f2e130961cbadf82418eba297eb7172ba7408900536ffe7b89",
+      "entry_sha256": "6735551906d5d065382101a06756d900f69e07e74288725b0c608ede41f233c8",
+      "file_count": 10,
+      "bytes": 17761,
+      "sources": [
+        {
+          "path": "https://mp.weixin.qq.com/s/mlIS8_H0GC01GhStIh6_Lw",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-company-ai-foundations",
+      "category": "development-automation",
+      "path": "skills/development-automation/zach-company-ai-foundations",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "别折腾 N8N 了，电商公司落地 AI 只要两件小事",
+      "runtime_verified": false,
+      "bundle_sha256": "20b6a134883301b29ca365f4ef34f7da32ea3a6b2cff4a6cdc0d9735b93cf284",
+      "entry_sha256": "bc922190bc94a9da7029be4c8b3a0f06102ba5e6281be184e89a0aa10b518632",
+      "file_count": 9,
+      "bytes": 13073,
+      "sources": [
+        {
+          "path": "https://mp.weixin.qq.com/s/Y5kBlMqvKoT3fVSRNyyW2w",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-seller-skill-six-questions",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "不会写 Skill？我开源了一个能帮你写的 Skill",
+      "runtime_verified": false,
+      "bundle_sha256": "13d38b4d9733506783db1d20572184dbe7b7b4883e6652ccfadf7df908c39248",
+      "entry_sha256": "174d48082ddf46b43f4070fccd189969850d031987259a917eab49b9646298d6",
+      "file_count": 11,
+      "bytes": 14616,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://mp.weixin.qq.com/s/TwSce2A-mReW8rEFHjFzAg",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-search-term-evidence-review",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "广告花出去的钱买回了什么？开源一个搜索词报告分析 Skill",
+      "runtime_verified": false,
+      "bundle_sha256": "7bb91ff1475a2e048d834413e8ad7dd826410acbff9b62e7ee88990600938cb1",
+      "entry_sha256": "a5a0440f260b293fee6b6f82d8f4627b32a261ac808bb3a0934e411fd4747b00",
+      "file_count": 12,
+      "bytes": 20103,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://mp.weixin.qq.com/s/a8fo9CPgdnLInXimAFJloA",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-business-context-memory-audit",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "全网第一本GBrain实战手册：打造跨境卖家的第二大脑（76页PDF全部开源）",
+      "runtime_verified": false,
+      "bundle_sha256": "9a12167a90bd91fc053c1ab9a5b4ee57ac3fd655cbc65a37a26e329d5ea52f14",
+      "entry_sha256": "82f3f67c9a85cf9b921dac57ff67c777e1b872cee398261ceb071e1a8c3fb27b",
+      "file_count": 12,
+      "bytes": 20787,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/seller-second-brain",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://mp.weixin.qq.com/s/PAqtjXMjE0CRWi0gBQHYNw",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-cvr-warning-audit",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "影响自然排名的CVR到底是多少？用 SIF + 业务报告做成开源 Skill 告诉你！",
+      "runtime_verified": false,
+      "bundle_sha256": "64ad90f7a1204f837a276aedf2a4111d7e909e3e275ffdbdfbdf2ccb20573f31",
+      "entry_sha256": "e02a07b0086b2953a6bba960d56cf20938c1f622f093a41bc6b4342e48066065",
+      "file_count": 13,
+      "bytes": 23004,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/amazon-skills",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://mp.weixin.qq.com/s/mnrQHWLVkMEcpk0Yxot2vA",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-reference-price-audit",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "怎么在会员日之前搞定你的 List Price？一口气给你拆清楚亚马逊的混乱的价格体系",
+      "runtime_verified": false,
+      "bundle_sha256": "8cffd567be4294bd660d7115f9d7b298cdcaebe90149eac70fa2a179e91e17fc",
+      "entry_sha256": "a4b68a714df1ee727cdaf7d1f4f5740e4de8c53447dc6749ef9e66df1dc6314f",
+      "file_count": 9,
+      "bytes": 14709,
+      "sources": [
+        {
+          "path": "https://mp.weixin.qq.com/s/ml-I9fwPdQSAfHCuRpGjzQ",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-affiliate-cost-attribution",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "亚马逊联盟营销：归因逻辑、三方博弈和真实成本（写给卖家的全景版）",
+      "runtime_verified": false,
+      "bundle_sha256": "3aed422a93d4b1431575c33ccb4c84fffaabd8b03b580e05bfa4190d675c49b9",
+      "entry_sha256": "198fda9a4f34e7fae3f973745b1ab602608bba9e4f6705e46a03e8920621f160",
+      "file_count": 9,
+      "bytes": 15079,
+      "sources": [
+        {
+          "path": "https://mp.weixin.qq.com/s/fmd8P_nT0DpEoY0XWmkfsg",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-strength-first-ai",
+      "category": "learning-life",
+      "path": "skills/learning-life/zach-strength-first-ai",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "别急着用 AI 补短板，先把你的 90 分放大",
+      "runtime_verified": false,
+      "bundle_sha256": "17f6d64e9db567b0f41b733c48dd0caa5d647a431745de2de58af28456c8f701",
+      "entry_sha256": "90da95f48724fd8b37deac9e74f6466a5894107c5e311ad24a3c0ba38b81b0a5",
+      "file_count": 9,
+      "bytes": 13619,
+      "sources": [
+        {
+          "path": "https://mp.weixin.qq.com/s/LzWu-DCnSQ_svboEypvImg",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-terminology-framework-brief",
+      "category": "development-automation",
+      "path": "skills/development-automation/zach-terminology-framework-brief",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "跟 AI 协作的一个心得：用专业术语说话，比大白话准得多（附开源 Skill ）",
+      "runtime_verified": false,
+      "bundle_sha256": "d74aa51c644db2eaa7c2a403962cbe7abd22b8343d010cdbacae5da28dec0950",
+      "entry_sha256": "51e59c972ddb3c126424bdea57ae3edaaf095018d7fd0a7ff25ee03969cdb1ec",
+      "file_count": 13,
+      "bytes": 29462,
+      "sources": [
+        {
+          "path": "https://github.com/zach22-1999/generic-skills",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://mp.weixin.qq.com/s/w0xih8VW469P0Qmwez2vkQ",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
+    },
+    {
+      "name": "zach-16-skill-github-collaboration",
+      "category": "development-automation",
+      "path": "skills/development-automation/zach-16-skill-github-collaboration",
+      "preferred": false,
+      "status": "source-scoped-draft",
+      "description": "Skill 从一个人用到团队一起用：亚马逊运营的 GitHub 六项能力",
+      "runtime_verified": false,
+      "bundle_sha256": "52de966e6b2a8352c7c9c0f02b691d39d10e23c727eadac5e020350d82e8dc84",
+      "entry_sha256": "559fb9d1e9a4d4004dd560567faf7b9dc9c3fff81ccc059c5e819ee9f00a442c",
+      "file_count": 12,
+      "bytes": 32144,
+      "sources": [
+        {
+          "path": "https://mp.weixin.qq.com/s/z_ntt7ulV9WnJvwLKlH3SA",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        },
+        {
+          "path": "https://my.feishu.cn/docx/B6Uad27yson4KpxjJBecdEEtnRb",
+          "class": "cangjie-distillation-source",
+          "origin": "Zach"
+        }
+      ]
     }
   ],
   "original_scan_snapshot": {

@@ -1,0 +1,987 @@
+{
+  "date": "2026-11-13",
+  "entries": [
+    {
+      "number": 1,
+      "name": "zach-01-amazon-algorithm-notebook",
+      "title": "给我一个小时 就能回答你所有亚马逊算法的问题",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook",
+      "capabilities": 1,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://mp.weixin.qq.com/s/t1bOrJt8zkXLbYvWjT3QMA",
+        "https://my.feishu.cn/docx/AXbpdylICoqKi6x2dWqc59zPnG7"
+      ]
+    },
+    {
+      "number": 2,
+      "name": "zach-02-after-sales-workflow",
+      "title": "跟售后邮件说再见 我用AI自动化解决啦",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow",
+      "capabilities": 2,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://mp.weixin.qq.com/s/KmtUrvAvEpYE2oF0Wf7F5A"
+      ]
+    },
+    {
+      "number": 3,
+      "name": "zach-03-report-skill-iteration",
+      "title": "Skill：新的一年亚马逊运营最应该掌握的AI技能",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration",
+      "capabilities": 2,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://mp.weixin.qq.com/s/EqqZctX41ipcaFeNkRkBtw"
+      ]
+    },
+    {
+      "number": 4,
+      "name": "zach-04-product-research-evidence-audit",
+      "title": "我决定把烧掉了1000美金Token的选品Skill开源给大家用",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit",
+      "capabilities": 2,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://github.com/zach22-1999/amazon-skills/blob/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-product-research/SKILL.md",
+        "https://mp.weixin.qq.com/s/leSsW4_o-Imi-3YEtc_HOw"
+      ]
+    },
+    {
+      "number": 5,
+      "name": "zach-05-feature-demand-triangulation",
+      "title": "继续开源Skill——验证你的选品想法是真需求还是自嗨",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation",
+      "capabilities": 2,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://github.com/zach22-1999/amazon-skills/blob/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-feature-demand-validator/SKILL.md",
+        "https://mp.weixin.qq.com/s/LEX-gwKM8RE5AkLaKWjZrA"
+      ]
+    },
+    {
+      "number": 6,
+      "name": "zach-skill-constraint-spectrum",
+      "title": "Claude Code 官方的 Skill 分类不适合亚马逊卖家，我重新搞了一套",
+      "category": "development-automation",
+      "path": "skills/development-automation/zach-skill-constraint-spectrum",
+      "capabilities": 3,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://mp.weixin.qq.com/s/mlIS8_H0GC01GhStIh6_Lw"
+      ]
+    },
+    {
+      "number": 7,
+      "name": "zach-company-ai-foundations",
+      "title": "别折腾 N8N 了，电商公司落地 AI 只要两件小事",
+      "category": "development-automation",
+      "path": "skills/development-automation/zach-company-ai-foundations",
+      "capabilities": 2,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://mp.weixin.qq.com/s/Y5kBlMqvKoT3fVSRNyyW2w"
+      ]
+    },
+    {
+      "number": 8,
+      "name": "zach-seller-skill-six-questions",
+      "title": "不会写 Skill？我开源了一个能帮你写的 Skill",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions",
+      "capabilities": 1,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://mp.weixin.qq.com/s/TwSce2A-mReW8rEFHjFzAg"
+      ]
+    },
+    {
+      "number": 9,
+      "name": "zach-search-term-evidence-review",
+      "title": "广告花出去的钱买回了什么？开源一个搜索词报告分析 Skill",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review",
+      "capabilities": 2,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://mp.weixin.qq.com/s/a8fo9CPgdnLInXimAFJloA"
+      ]
+    },
+    {
+      "number": 10,
+      "name": "zach-business-context-memory-audit",
+      "title": "全网第一本GBrain实战手册：打造跨境卖家的第二大脑（76页PDF全部开源）",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit",
+      "capabilities": 3,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://github.com/zach22-1999/seller-second-brain",
+        "https://mp.weixin.qq.com/s/PAqtjXMjE0CRWi0gBQHYNw"
+      ]
+    },
+    {
+      "number": 11,
+      "name": "zach-cvr-warning-audit",
+      "title": "影响自然排名的CVR到底是多少？用 SIF + 业务报告做成开源 Skill 告诉你！",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit",
+      "capabilities": 3,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://mp.weixin.qq.com/s/mnrQHWLVkMEcpk0Yxot2vA"
+      ]
+    },
+    {
+      "number": 12,
+      "name": "zach-reference-price-audit",
+      "title": "怎么在会员日之前搞定你的 List Price？一口气给你拆清楚亚马逊的混乱的价格体系",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit",
+      "capabilities": 2,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://mp.weixin.qq.com/s/ml-I9fwPdQSAfHCuRpGjzQ"
+      ]
+    },
+    {
+      "number": 13,
+      "name": "zach-affiliate-cost-attribution",
+      "title": "亚马逊联盟营销：归因逻辑、三方博弈和真实成本（写给卖家的全景版）",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution",
+      "capabilities": 2,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://mp.weixin.qq.com/s/fmd8P_nT0DpEoY0XWmkfsg"
+      ]
+    },
+    {
+      "number": 14,
+      "name": "zach-strength-first-ai",
+      "title": "别急着用 AI 补短板，先把你的 90 分放大",
+      "category": "learning-life",
+      "path": "skills/learning-life/zach-strength-first-ai",
+      "capabilities": 2,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://mp.weixin.qq.com/s/LzWu-DCnSQ_svboEypvImg"
+      ]
+    },
+    {
+      "number": 15,
+      "name": "zach-terminology-framework-brief",
+      "title": "跟 AI 协作的一个心得：用专业术语说话，比大白话准得多（附开源 Skill ）",
+      "category": "development-automation",
+      "path": "skills/development-automation/zach-terminology-framework-brief",
+      "capabilities": 3,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://github.com/zach22-1999/generic-skills",
+        "https://mp.weixin.qq.com/s/w0xih8VW469P0Qmwez2vkQ"
+      ]
+    },
+    {
+      "number": 16,
+      "name": "zach-16-skill-github-collaboration",
+      "title": "Skill 从一个人用到团队一起用：亚马逊运营的 GitHub 六项能力",
+      "category": "development-automation",
+      "path": "skills/development-automation/zach-16-skill-github-collaboration",
+      "capabilities": 4,
+      "status": "source-scoped-draft",
+      "runtime_verified": false,
+      "sources": [
+        "https://mp.weixin.qq.com/s/z_ntt7ulV9WnJvwLKlH3SA",
+        "https://my.feishu.cn/docx/B6Uad27yson4KpxjJBecdEEtnRb"
+      ]
+    }
+  ],
+  "entry_count": 16,
+  "capabilities": 36,
+  "installed": false,
+  "status": "source-scoped-drafts",
+  "formal_catalog_promotion": false,
+  "files": [
+    {
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/BUILD_MANIFEST.json",
+      "sha256": "d752257012d039c97b651ef2aabb1543c4791f1c524758ebde4d37d627225c2b",
+      "bytes": 1625
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/capabilities/paper-notebook-question-plan.md",
+      "sha256": "71ca0438bb196354682abc4b9d626a412a24637a778c5187b7c9b1f19fcd3ab4",
+      "bytes": 4644
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/capability-index.md",
+      "sha256": "c412b501cf780d7b79a096b60b6a38b8ec9774d399a53871a326e5a337eeb592",
+      "bytes": 501
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/cheatsheet.md",
+      "sha256": "3c31059c591e74afa98f439e89843abbbf626dabefbf2843f056093499932362",
+      "bytes": 355
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/glossary.md",
+      "sha256": "520265913a223bfddf7dbe794abf61cf5adc9cc0c69266f5e8536ec8e2b169b8",
+      "bytes": 768
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/overview.md",
+      "sha256": "29f0648d88ec4959d32a22b15923cf508538875be11b91c02bd21c6e9c501774",
+      "bytes": 6117
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/resources/paper-research-brief.md",
+      "sha256": "54292aa9e6e109fb9b6107d9155084d3dce773255751c5cd9b325be239474105",
+      "bytes": 907
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/SKILL.md",
+      "sha256": "5aad729b15971559fa37737939a65044b14b0207f90f16b598cfe3405f8e1722",
+      "bytes": 2438
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/BUILD_MANIFEST.json",
+      "sha256": "140d292141e12aa9e00e05d560a8b410a7f26a2b69c97dce2d40f709bd87b9e1",
+      "bytes": 1618
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/capabilities/approval-mail-flow.md",
+      "sha256": "79a9297582b993d56904f94c2c83801e04961cc0655ad6cae5258c00ae0d165b",
+      "bytes": 3339
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/capabilities/node-io-check.md",
+      "sha256": "dceeb8b22cc00fec1e625fa98dda2d58938a1ee41925026ea2df54832986fcf0",
+      "bytes": 2993
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/capability-index.md",
+      "sha256": "ba831a930fb5c5c573c2c1f5ba53df9c41f581537e04cd544d64f3004fa49e92",
+      "bytes": 687
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/cheatsheet.md",
+      "sha256": "ecfe8fe2d318b5c5935fb88292b04cf526572b2062a242e2b17fd676cdf4b831",
+      "bytes": 449
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/glossary.md",
+      "sha256": "e7b69c1e97733720ae9fc18a68ab08e1be636eeb5e289a8e6ed0b86af440d03f",
+      "bytes": 563
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/overview.md",
+      "sha256": "abf5ba23fb1fadf6117f2234dfde48f7a47462c1cd29fd665891297fc20e4e16",
+      "bytes": 4864
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/SKILL.md",
+      "sha256": "7ee440a01102fadea82750f04e34341c91da8090e655c2fc379e96e67f4b4ee3",
+      "bytes": 2542
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/BUILD_MANIFEST.json",
+      "sha256": "c7e9cca562582e253142afb21c892fcd7094f6e30a162b64190f5ec51cba28f0",
+      "bytes": 1945
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "sha256": "9338c661043fbaac5cf2a898bc02f88b1249d33210dd56cfdd3435ef41580f45",
+      "bytes": 5721
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "sha256": "9af7f4962a8f1baa3a80716196b92ff6a5b8ac7a244c65ca52346f796e89d618",
+      "bytes": 3444
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/references/capability-index.md",
+      "sha256": "94a2c77c0a0e8f3549d740f6414b01de003f2566c9ae9832bc52155de47ae08a",
+      "bytes": 670
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/references/cheatsheet.md",
+      "sha256": "83ee913d933d2e3517eaef53f0b899514725b1aa7aef003fa98c05b9e9197e49",
+      "bytes": 482
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/references/glossary.md",
+      "sha256": "6b51d742d2d7b15827da9b90b600be4630af619d8de80868f2c3b80f4f5d902f",
+      "bytes": 1143
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/references/overview.md",
+      "sha256": "024a5c1bcaff2e66930265f6ee2d566432fdf1125864e70015aa0ac903ce266c",
+      "bytes": 5154
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/resources/ba-ratio-contract.md",
+      "sha256": "1aaee2d0b039fed4e3442a00f63738c52c92fdcd4e838fab409c2c1faf3c0daf",
+      "bytes": 1021
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/resources/ba-ratio-input.csv",
+      "sha256": "1081994985200de423640a6a4311707a6dc6f6c138f58864cb4a6a95e92c2d27",
+      "bytes": 244
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/resources/upstream-license.txt",
+      "sha256": "40eb3d729582c1ffe1db253db725e935c35c75af7cc8d0834bd4fdeec6b47181",
+      "bytes": 1082
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/SKILL.md",
+      "sha256": "b64a091192ca541e98d4b0abced3240b8a85919ab59a34fe15c57d3fdfb244a8",
+      "bytes": 2561
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit/BUILD_MANIFEST.json",
+      "sha256": "209dde91ebd4fe063176c3375974af42de137b30f77eb0c007cdf142f69c909d",
+      "bytes": 1643
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit/references/capabilities/research-delivery-audit.md",
+      "sha256": "29415993f568df0d0bc735f868f5b44b8fbe5dd608c535bf8c054c55a6f855a3",
+      "bytes": 5566
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit/references/capabilities/top100-attribute-audit.md",
+      "sha256": "48e0775d41499d26b5029f4fcf50874b70e1ad8e25044e652426563e925740cc",
+      "bytes": 4583
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit/references/capability-index.md",
+      "sha256": "333c2d542cce8acd49e483468d9e18d1da8ff98ce19b2a3ea47171f9606fdc28",
+      "bytes": 740
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit/references/cheatsheet.md",
+      "sha256": "045286e37ddbfe234116a3860b24ded39abfa356bf4b021d1c37b51bf9bca3af",
+      "bytes": 531
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit/references/glossary.md",
+      "sha256": "6709155e875935b8e55e0ad2ae392ef83c844b6009428b413205cedfd16df4b1",
+      "bytes": 1253
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit/references/overview.md",
+      "sha256": "bc3304b3ae0398128316971e8b486362dbbfa6d583725a73ac5d3b94d12c4b05",
+      "bytes": 5746
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-04-product-research-evidence-audit/SKILL.md",
+      "sha256": "97a7cd7821c3750fd89d153cda9cc005da4378065b5fcb761c22c6dd32988ec8",
+      "bytes": 2738
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation/BUILD_MANIFEST.json",
+      "sha256": "e9a3bdca75f711438206fdb134183e201180435bd0a7eeb4a47b9f2215e257a2",
+      "bytes": 1648
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation/references/capabilities/feature-evidence-provenance.md",
+      "sha256": "aafa7b6a459f379a65d4d6a87ed72a9864dd7346cadf2e1712292007af0be134",
+      "bytes": 4565
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation/references/capabilities/three-signal-feature-check.md",
+      "sha256": "adb2494d791561a208bbb3dc531d3ce86de05e23c2e0087315a763f183ea5ff9",
+      "bytes": 6206
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation/references/capability-index.md",
+      "sha256": "abdb96a9d3eef47bf79e10c257d192996529164604530bcb825c7f1df6eba659",
+      "bytes": 737
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation/references/cheatsheet.md",
+      "sha256": "fb4016aca5d77fb759cddf1bf99e8d0048c6cd28a7c2968febd3de4d1a068fdb",
+      "bytes": 543
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation/references/glossary.md",
+      "sha256": "8f207faf8dbef67e496baefcc11432422e93c38e6534d2439350a4abc579b674",
+      "bytes": 1229
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation/references/overview.md",
+      "sha256": "ad8f47a9f1997427fd06bed43d61e3700a2e73fd03833710dc8678f1c7724c99",
+      "bytes": 5505
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-05-feature-demand-triangulation/SKILL.md",
+      "sha256": "079b490385af712a2fe4eb846801842951c04b4c56078fc41769a7044ba53237",
+      "bytes": 2690
+    },
+    {
+      "path": "skills/development-automation/zach-skill-constraint-spectrum/BUILD_MANIFEST.json",
+      "sha256": "a98854a220e461e0428c1098e91ea1068a6229ccb18c246cc353d6d0f5c628d8",
+      "bytes": 1748
+    },
+    {
+      "path": "skills/development-automation/zach-skill-constraint-spectrum/references/capabilities/constraint-design.md",
+      "sha256": "3f62642e9c57303c9dcb9ff61306905f6c658a1cd64f30727bf20253127c69e5",
+      "bytes": 2535
+    },
+    {
+      "path": "skills/development-automation/zach-skill-constraint-spectrum/references/capabilities/diagnostic-framework.md",
+      "sha256": "f5cb76107b67f79f8b74e24072ea10aa440c8946639ae30e783291263d81a63e",
+      "bytes": 2436
+    },
+    {
+      "path": "skills/development-automation/zach-skill-constraint-spectrum/references/capabilities/gotcha-loop.md",
+      "sha256": "15d5fabe30a1a87f16f1b4d9023c7a15d397d2f1bb86a2c8c6833af2a24e082b",
+      "bytes": 2461
+    },
+    {
+      "path": "skills/development-automation/zach-skill-constraint-spectrum/references/capability-index.md",
+      "sha256": "667e727b3fd33eefb1b5125708305d4999bb4c5a5ed4a8a1320c4b86f84861b4",
+      "bytes": 922
+    },
+    {
+      "path": "skills/development-automation/zach-skill-constraint-spectrum/references/cheatsheet.md",
+      "sha256": "dba51a7ed5c6a8fa7aeabe72f2ad064dd448a47cbf0a9058e1791a1bf22f8811",
+      "bytes": 619
+    },
+    {
+      "path": "skills/development-automation/zach-skill-constraint-spectrum/references/glossary.md",
+      "sha256": "79078bc1ace2cdb9d22d458f6680f28aa71f4516b7d8c3c7a95d7977c61729e7",
+      "bytes": 512
+    },
+    {
+      "path": "skills/development-automation/zach-skill-constraint-spectrum/references/overview.md",
+      "sha256": "e7b54451c42ac30cefd9188014546e8d5e91c848dc156d8851c54046566ac578",
+      "bytes": 3625
+    },
+    {
+      "path": "skills/development-automation/zach-skill-constraint-spectrum/SKILL.md",
+      "sha256": "6735551906d5d065382101a06756d900f69e07e74288725b0c608ede41f233c8",
+      "bytes": 2610
+    },
+    {
+      "path": "skills/development-automation/zach-company-ai-foundations/BUILD_MANIFEST.json",
+      "sha256": "f4dcd770c040a6d75834fa1a87c92d1882d43183fd6f65fd2934e24aa71ac2e4",
+      "bytes": 1620
+    },
+    {
+      "path": "skills/development-automation/zach-company-ai-foundations/references/capabilities/adoption-audit.md",
+      "sha256": "c8c7ff5e3f96dcd65ba81a1dc61706e61135283a8dfde1aa2cfef182d9cb2561",
+      "bytes": 1964
+    },
+    {
+      "path": "skills/development-automation/zach-company-ai-foundations/references/capabilities/dual-track-plan.md",
+      "sha256": "c4ecc52c0e155cf832294b3134390fe4fa2eda7f1e7d50f29933ef433d725a41",
+      "bytes": 2254
+    },
+    {
+      "path": "skills/development-automation/zach-company-ai-foundations/references/capability-index.md",
+      "sha256": "70705495137f4832400e3addbaad2ec1e2422783a9a0f09459dee89590cce33c",
+      "bytes": 635
+    },
+    {
+      "path": "skills/development-automation/zach-company-ai-foundations/references/cheatsheet.md",
+      "sha256": "f8c839e1bfaf621a2ff4e275a4799691f9f250e3559d11c625c4fe994571eb37",
+      "bytes": 475
+    },
+    {
+      "path": "skills/development-automation/zach-company-ai-foundations/references/glossary.md",
+      "sha256": "ba198951ebe91a61630a07cc1e548783a59bfd9db1923b2765f4743978f0d7fd",
+      "bytes": 372
+    },
+    {
+      "path": "skills/development-automation/zach-company-ai-foundations/references/overview.md",
+      "sha256": "4172892e8831190e2bf258f35b728f23307c9cc3ddb614070a1e748b0b335150",
+      "bytes": 2965
+    },
+    {
+      "path": "skills/development-automation/zach-company-ai-foundations/SKILL.md",
+      "sha256": "bc922190bc94a9da7029be4c8b3a0f06102ba5e6281be184e89a0aa10b518632",
+      "bytes": 2495
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/BUILD_MANIFEST.json",
+      "sha256": "231bc123b644d37f69fc17769055895864a62634683ddf39c377f879588a6cf0",
+      "bytes": 1824
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/references/capabilities/six-question-brief.md",
+      "sha256": "531774cba0eb3fee45ef4094f82d2ebd096241e6dd76cfe2e5a630f36e56ca89",
+      "bytes": 3596
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/references/capability-index.md",
+      "sha256": "34f774dcb8d727a304fc67388d251173cbee4e1fe85c151a8379032a6cb5d312",
+      "bytes": 406
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/references/cheatsheet.md",
+      "sha256": "ac134b332287027bf24b63d0fc876e86118efdcafe8cbec564b086f28660021e",
+      "bytes": 361
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/references/glossary.md",
+      "sha256": "106fd382f0ff389163fca3176aafb729cac5846b7f0b4f9f1473569b0cd90ec8",
+      "bytes": 684
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/references/overview.md",
+      "sha256": "127b9090a6182320d3afdc8575a46dac01621d33eec19c9824af02b504cb2e3d",
+      "bytes": 2231
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/resources/NOTICE.md",
+      "sha256": "57387e13c98074348c03ccdda16c13fb8e236a6892f0a5a78e02b92c94adb275",
+      "bytes": 578
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/resources/repository-supplement.md",
+      "sha256": "d32b39d648b57e1c2aee708f3b4cba05904f7e3f5cdbcf3da2a60369ce6dbdfc",
+      "bytes": 1144
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/resources/UPSTREAM-LICENSE.txt",
+      "sha256": "40eb3d729582c1ffe1db253db725e935c35c75af7cc8d0834bd4fdeec6b47181",
+      "bytes": 1082
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/SKILL.md",
+      "sha256": "174d48082ddf46b43f4070fccd189969850d031987259a917eab49b9646298d6",
+      "bytes": 2370
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/BUILD_MANIFEST.json",
+      "sha256": "a075e4309e80d849c0e55e0ccc605bd2fb4347c337c09eee05f1976130661a14",
+      "bytes": 1953
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/references/capabilities/listing-language-gap.md",
+      "sha256": "827050c60e50593be9e548770da6da4b8467146e61312de86aad78aa407bc579",
+      "bytes": 3422
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/references/capabilities/search-term-evidence.md",
+      "sha256": "e13c6e8fa53356ec7e43299fdbf0759b910c81a880b3eda2ab562f9817d54ded",
+      "bytes": 4348
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/references/capability-index.md",
+      "sha256": "24c102ab888ce4b005294c88a5507ca01275638656c837533b8b6260dee0a635",
+      "bytes": 742
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/references/cheatsheet.md",
+      "sha256": "f6316b15fdfa1a0613ee804991426d8da5bb24b0a2d89b72b576945ebde9cb5d",
+      "bytes": 513
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/references/glossary.md",
+      "sha256": "d088403698ebf2cf54f934997464da09caca502d99ef2901af80fc74c05c2996",
+      "bytes": 863
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/references/overview.md",
+      "sha256": "086c9e320ee24bfa24cd768110440d4a4d656f04b40b473d80350309bdac5fc9",
+      "bytes": 2487
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/resources/NOTICE.md",
+      "sha256": "57387e13c98074348c03ccdda16c13fb8e236a6892f0a5a78e02b92c94adb275",
+      "bytes": 578
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/resources/repository-supplement.md",
+      "sha256": "32c7ec4cacbaf3816bb0d67a26d725db69a0d6663f7b47e5c0fb79e469f46738",
+      "bytes": 1269
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/resources/UPSTREAM-LICENSE.txt",
+      "sha256": "40eb3d729582c1ffe1db253db725e935c35c75af7cc8d0834bd4fdeec6b47181",
+      "bytes": 1082
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-search-term-evidence-review/SKILL.md",
+      "sha256": "a5a0440f260b293fee6b6f82d8f4627b32a261ac808bb3a0934e411fd4747b00",
+      "bytes": 2506
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/BUILD_MANIFEST.json",
+      "sha256": "999357831fa8b89c5514ece08e2fcd5ef26c249f026d89ad39289818bcf88ffc",
+      "bytes": 1965
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/references/capabilities/context-gap-audit.md",
+      "sha256": "c8c4de32af39fb76296cab5cbb86ba6873329436868ded46dbd6b773ec03c47d",
+      "bytes": 3382
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/references/capabilities/formal-page-draft.md",
+      "sha256": "604ab4720092a542c71e2595d15e726c8216f932048d7f46949f4bf3348c7044",
+      "bytes": 2661
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/references/capabilities/recall-eval-design.md",
+      "sha256": "12062c1b3dab4b965d55a40905942a154cefb6ff1136dbe6dd86b6515f1ee26c",
+      "bytes": 2342
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/references/capability-index.md",
+      "sha256": "5eaed64b23e505c925c2e5801bd79badaf55e7361b2c6097b782d5ce5535892f",
+      "bytes": 982
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/references/cheatsheet.md",
+      "sha256": "ff3d2ec36d64a72ffe6035a948199eb845bdb08186d6c7fe81aa7e66d2231017",
+      "bytes": 642
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/references/glossary.md",
+      "sha256": "f90acc30573d00715a2cf4b885def216aea5fe4e43e9b8387368cf0ee1812c14",
+      "bytes": 799
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/references/overview.md",
+      "sha256": "c9db08c0ef98e850ccdf07d9e0cabbc982b3785a0cffb5baf2af11bedb6be160",
+      "bytes": 2459
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/resources/NOTICE.md",
+      "sha256": "920542e1b86e4a42143597d98adef5a8abe0f2cae4f9185e5236980702990319",
+      "bytes": 936
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/resources/repository-supplement.md",
+      "sha256": "02202156c26e6c06c443dc245d2762098a07a31ed04956860495ea5d6e57bce9",
+      "bytes": 1285
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-business-context-memory-audit/SKILL.md",
+      "sha256": "82f3f67c9a85cf9b921dac57ff67c777e1b872cee398261ceb071e1a8c3fb27b",
+      "bytes": 2988
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/BUILD_MANIFEST.json",
+      "sha256": "67918493787c67c1de31bef17a3be93b72706d57fc77a3cc1291518e1753d3c4",
+      "bytes": 2069
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/references/capabilities/cvr-candidate-score.md",
+      "sha256": "7537f0b8fe0be1133df5192bcfb42cf4756cf7fd8dbc3a4879d5e8ea958b0db4",
+      "bytes": 3064
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/references/capabilities/cvr-input-audit.md",
+      "sha256": "c1a9d63ee08d88396a50a2e94737a02f3c6d81678b5920b3e4eec55524181ec8",
+      "bytes": 3756
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/references/capabilities/cvr-warning-interpretation.md",
+      "sha256": "974384d2ae79796d030cec164a5427fba4d43e1df4806439326a7a8fb874c1dd",
+      "bytes": 3317
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/references/capability-index.md",
+      "sha256": "57eb782cbbe857b112b227ca6cdc96e3412271837221968156cf81b6a2ebb9df",
+      "bytes": 1012
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/references/cheatsheet.md",
+      "sha256": "d447e10399b1afcfb2deb60abc3f178f98af692c836a855bb18dc06052bfbdba",
+      "bytes": 651
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/references/glossary.md",
+      "sha256": "5230e31144eb93745ec69b5520d2d1492840f454a79e652465bd44e7533f02e5",
+      "bytes": 626
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/references/overview.md",
+      "sha256": "d042d976e94eb038e11c154201be50e1d32f2310056e3f55c805b6d3a518ad0b",
+      "bytes": 2307
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/resources/NOTICE.md",
+      "sha256": "57387e13c98074348c03ccdda16c13fb8e236a6892f0a5a78e02b92c94adb275",
+      "bytes": 578
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/resources/repository-supplement.md",
+      "sha256": "2f47bb28f3b4e3affbc1d8b2d12c303eb010912cd5daa19e1e74083a70a648f3",
+      "bytes": 1263
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/resources/UPSTREAM-LICENSE.txt",
+      "sha256": "40eb3d729582c1ffe1db253db725e935c35c75af7cc8d0834bd4fdeec6b47181",
+      "bytes": 1082
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-cvr-warning-audit/SKILL.md",
+      "sha256": "e02a07b0086b2953a6bba960d56cf20938c1f622f093a41bc6b4342e48066065",
+      "bytes": 2939
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit/BUILD_MANIFEST.json",
+      "sha256": "e8c880004705dc137f8d190087c83bda2b01c1ce9bceab5381285e70610f96be",
+      "bytes": 1628
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit/references/capabilities/confirmed-deal-cap.md",
+      "sha256": "f7a5979879895c3b3a62e3cde2b9a675783d27d1ee218ee518930770485d7404",
+      "bytes": 2538
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit/references/capabilities/price-evidence-audit.md",
+      "sha256": "7f1be6b4c43b0616c7cc1073edcf10004a20000a5ca0c31d34168f1d5f1c0f8f",
+      "bytes": 2583
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit/references/capability-index.md",
+      "sha256": "a7245954d08aed328016a0753c874857b4eda19d0360f33c33e5d6c724ac6a8f",
+      "bytes": 705
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit/references/cheatsheet.md",
+      "sha256": "fd5265694cf9ffd67539b2301839ff6975ed722d8b264bcfae3c0ea89c5e69a9",
+      "bytes": 545
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit/references/glossary.md",
+      "sha256": "94aa6650edfd7fd502e921264a8a461c6e85494d526618ee31dad43b39ec9c7d",
+      "bytes": 571
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit/references/overview.md",
+      "sha256": "21f4e3d2175ac9169b731108ef15f8651fbb02d993a12ded27b8748a5f385d07",
+      "bytes": 3073
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-reference-price-audit/SKILL.md",
+      "sha256": "a4b68a714df1ee727cdaf7d1f4f5740e4de8c53447dc6749ef9e66df1dc6314f",
+      "bytes": 2773
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution/BUILD_MANIFEST.json",
+      "sha256": "a161dff75a948159fe10c76b93420c373d907214ff34e69e6b1e5372e1ea542b",
+      "bytes": 1642
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution/references/capabilities/affiliate-cost-ledger.md",
+      "sha256": "83f4435d60af378732533a12682d75248d06718076ea9d61a85560d8ec3c3de2",
+      "bytes": 2790
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution/references/capabilities/attribution-evidence-audit.md",
+      "sha256": "fa365580686b6f949eb26d8083578478580167934306877ea480001ec478dbc0",
+      "bytes": 2645
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution/references/capability-index.md",
+      "sha256": "c80f12743c8f1a3dfafcde8551ce849aea6fe0fcc50589fb79d0048df9ef449d",
+      "bytes": 802
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution/references/cheatsheet.md",
+      "sha256": "f7b3c8e7cc70cff33968468ca3ef2505e71cb564cd2a37f09996fc6e97f5476e",
+      "bytes": 563
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution/references/glossary.md",
+      "sha256": "efdbe75e33c19f4f8593aa695544ae27fcbf354d4c630777b6b0bbe188f91a15",
+      "bytes": 536
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution/references/overview.md",
+      "sha256": "3316990180bb23ba1f2ca3e0dc6137cddb7d18fd815c5b13eb1addbbaa55029f",
+      "bytes": 3005
+    },
+    {
+      "path": "skills/amazon-ecommerce/zach-affiliate-cost-attribution/SKILL.md",
+      "sha256": "198fda9a4f34e7fae3f973745b1ab602608bba9e4f6705e46a03e8920621f160",
+      "bytes": 2803
+    },
+    {
+      "path": "skills/learning-life/zach-strength-first-ai/BUILD_MANIFEST.json",
+      "sha256": "08fd08603082d27990d6b97a0800ccac7160dddca26116749ee464dda6385ab6",
+      "bytes": 1639
+    },
+    {
+      "path": "skills/learning-life/zach-strength-first-ai/references/capabilities/expert-acceptance-loop.md",
+      "sha256": "12052b66136d06efa346c37c161dd469d3527109a8489d3751fc8ffd3ae5fd8a",
+      "bytes": 2385
+    },
+    {
+      "path": "skills/learning-life/zach-strength-first-ai/references/capabilities/strength-frequency-intersection.md",
+      "sha256": "bd502961f83b9873eaa1cfcb611e5cfc3d80e81fa64dff4a488c5727b0001e4e",
+      "bytes": 2340
+    },
+    {
+      "path": "skills/learning-life/zach-strength-first-ai/references/capability-index.md",
+      "sha256": "43edc1ef2901e048dcedbeabdc02420959a8c26bcd5b1ae3bb0cde39e53e2dbc",
+      "bytes": 790
+    },
+    {
+      "path": "skills/learning-life/zach-strength-first-ai/references/cheatsheet.md",
+      "sha256": "2c68a12786347f2bc14e7a7380d8fb04e91414d4acc5f79be764cf51ca02d336",
+      "bytes": 490
+    },
+    {
+      "path": "skills/learning-life/zach-strength-first-ai/references/glossary.md",
+      "sha256": "27d5ce3cc2f653580d325cf7cee23b22efa7b1d9327eab648f6dca9b97c3076d",
+      "bytes": 361
+    },
+    {
+      "path": "skills/learning-life/zach-strength-first-ai/references/overview.md",
+      "sha256": "9878b27c3893b5979ba1a930a23fe53eb097e984968ba53c3ce30a1eeb04bd31",
+      "bytes": 2634
+    },
+    {
+      "path": "skills/learning-life/zach-strength-first-ai/SKILL.md",
+      "sha256": "90da95f48724fd8b37deac9e74f6466a5894107c5e311ad24a3c0ba38b81b0a5",
+      "bytes": 2687
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/BUILD_MANIFEST.json",
+      "sha256": "0af426e9b836d813e54c6965ed562efe69ce958d1c736b1130594b5bc1527681",
+      "bytes": 2094
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/references/capabilities/fabe-listing-draft.md",
+      "sha256": "add8a1cd575834d64feb6503b5f2120ca2d8e15b0a139085c5611efa8fdd91fd",
+      "bytes": 2409
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/references/capabilities/jtbd-review-evidence.md",
+      "sha256": "c440a7cd5311804af82365de2f1da030a341d0df73b8cd79bd5fdd36fa960133",
+      "bytes": 2373
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/references/capabilities/terminology-preflight.md",
+      "sha256": "f163d523c0cff512738ae1b31c3820fa3155c0ad0b68d61b33a1af4156846452",
+      "bytes": 5837
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/references/capability-index.md",
+      "sha256": "ad37863ddb6e0171777262031bf7c826f54ecf49847ea35affc12cc9368efba8",
+      "bytes": 993
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/references/cheatsheet.md",
+      "sha256": "127e1f9f9672cbe79448dadb50155e5e78cc9ab21d53097298636b7fb449066a",
+      "bytes": 686
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/references/glossary.md",
+      "sha256": "c753310da7bfb8ec517afc3754aea578c2c14589531caeac41bde19891ce450c",
+      "bytes": 995
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/references/overview.md",
+      "sha256": "43e040071a123111c935581f11c5f444a0c9af7d277ab3438556b1d4bea20966",
+      "bytes": 3465
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/resources/term-pack-contract.md",
+      "sha256": "9bcf19aeda042a245a26b974ca47b7b59e9ea75302095ef46b6a906a450fea01",
+      "bytes": 1061
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/resources/term-prompt-pack.schema.json",
+      "sha256": "ba219c9136149b94ce0f475d770d7b151da1b6bedfdda125a7c8ffdb8a7f297b",
+      "bytes": 5002
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/resources/upstream-license.txt",
+      "sha256": "40eb3d729582c1ffe1db253db725e935c35c75af7cc8d0834bd4fdeec6b47181",
+      "bytes": 1082
+    },
+    {
+      "path": "skills/development-automation/zach-terminology-framework-brief/SKILL.md",
+      "sha256": "51e59c972ddb3c126424bdea57ae3edaaf095018d7fd0a7ff25ee03969cdb1ec",
+      "bytes": 3124
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/BUILD_MANIFEST.json",
+      "sha256": "5c99502ceef6d46235a88350309301f39984097b591ee8c9cf72f5550967b5c9",
+      "bytes": 1995
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capabilities/branch-pr-review.md",
+      "sha256": "124af655ec48a459134b9936ceda115e5ee37c8ccb2a1e9732d547155ce06579",
+      "bytes": 3676
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capabilities/clone-pull-install-plan.md",
+      "sha256": "e9d0a1b7a0cff5d8858ca2654ea0d4efaf7ba4ecc0e41b7d24960a78afc2f11e",
+      "bytes": 3643
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capabilities/commit-push-check.md",
+      "sha256": "84a9a70c5babe3000af43044b628be329b60297af1d8aa1a9995637c848c67c9",
+      "bytes": 3670
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capabilities/sensitive-history-check.md",
+      "sha256": "e8fe85e464fafb33eb43466ca4e68ad84f6f5223b55e6b79df6b934cbc64e1d9",
+      "bytes": 3780
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capability-index.md",
+      "sha256": "594c034d1a1a657805627e216be7bb29b897d19ce51ee19e4041a073fdb5c64a",
+      "bytes": 1187
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/cheatsheet.md",
+      "sha256": "2638214b1432add538ae0690b7108171a0821976b083b05645e06f166f01e9cd",
+      "bytes": 763
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/glossary.md",
+      "sha256": "774db6215b8b941b5e8ee81deee882dea862a12ce211d031dc1a448f2196a064",
+      "bytes": 1033
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/overview.md",
+      "sha256": "1d6848dd1decc3eaf297c7f9efdb5f31ef06f570bee130a331088df56c62710f",
+      "bytes": 7476
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/resources/github-setup-handoff.md",
+      "sha256": "1927af6a1be3fcfd1fb04709ae95723a76ce36a1b34fa74101f118417a6d7470",
+      "bytes": 1170
+    },
+    {
+      "path": "skills/development-automation/zach-16-skill-github-collaboration/SKILL.md",
+      "sha256": "559fb9d1e9a4d4004dd560567faf7b9dc9c3fff81ccc059c5e819ee9f00a442c",
+      "bytes": 3402
+    }
+  ]
+}

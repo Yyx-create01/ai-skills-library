@@ -1,0 +1,32 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\affiliate-cost-ledger.md": "83f4435d60af378732533a12682d75248d06718076ea9d61a85560d8ec3c3de2",
+    "references\\capabilities\\attribution-evidence-audit.md": "fa365580686b6f949eb26d8083578478580167934306877ea480001ec478dbc0",
+    "references\\capability-index.md": "c80f12743c8f1a3dfafcde8551ce849aea6fe0fcc50589fb79d0048df9ef449d",
+    "references\\cheatsheet.md": "f7b3c8e7cc70cff33968468ca3ef2505e71cb564cd2a37f09996fc6e97f5476e",
+    "references\\glossary.md": "efdbe75e33c19f4f8593aa695544ae27fcbf354d4c630777b6b0bbe188f91a15",
+    "references\\overview.md": "3316990180bb23ba1f2ca3e0dc6137cddb7d18fd815c5b13eb1addbbaa55029f",
+    "SKILL.md": "198fda9a4f34e7fae3f973745b1ab602608bba9e4f6705e46a03e8920621f160"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.zach-affiliate-cost-attribution",
+  "bundle_sha256": "0858712d86980b5f3fb38b81856fbc75e47cdd1e3d6c1e7f39f0a8674e11c3b1",
+  "variant": "single",
+  "run_id": "run-20261113-102719-bec75a",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 2,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

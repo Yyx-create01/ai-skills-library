@@ -1,0 +1,36 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\fabe-listing-draft.md": "add8a1cd575834d64feb6503b5f2120ca2d8e15b0a139085c5611efa8fdd91fd",
+    "references\\capabilities\\jtbd-review-evidence.md": "c440a7cd5311804af82365de2f1da030a341d0df73b8cd79bd5fdd36fa960133",
+    "references\\capabilities\\terminology-preflight.md": "f163d523c0cff512738ae1b31c3820fa3155c0ad0b68d61b33a1af4156846452",
+    "references\\capability-index.md": "ad37863ddb6e0171777262031bf7c826f54ecf49847ea35affc12cc9368efba8",
+    "references\\cheatsheet.md": "127e1f9f9672cbe79448dadb50155e5e78cc9ab21d53097298636b7fb449066a",
+    "references\\glossary.md": "c753310da7bfb8ec517afc3754aea578c2c14589531caeac41bde19891ce450c",
+    "references\\overview.md": "43e040071a123111c935581f11c5f444a0c9af7d277ab3438556b1d4bea20966",
+    "resources\\term-pack-contract.md": "9bcf19aeda042a245a26b974ca47b7b59e9ea75302095ef46b6a906a450fea01",
+    "resources\\term-prompt-pack.schema.json": "ba219c9136149b94ce0f475d770d7b151da1b6bedfdda125a7c8ffdb8a7f297b",
+    "resources\\upstream-license.txt": "40eb3d729582c1ffe1db253db725e935c35c75af7cc8d0834bd4fdeec6b47181",
+    "SKILL.md": "51e59c972ddb3c126424bdea57ae3edaaf095018d7fd0a7ff25ee03969cdb1ec"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.zach-terminology-framework-brief",
+  "bundle_sha256": "1f7cccfac2aee8317c6e2f3b9e5f277e4cd7af5c0d8c6b7746c04a8218208461",
+  "variant": "single",
+  "run_id": "run-20261113-105626-42c0a3",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 3,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

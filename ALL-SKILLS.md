@@ -1,6 +1,8 @@
 # 当前技能文件包总表
 
-正式工作入口 **714 项**；仓库共保留 **1,287 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
+新增交付：[Zach公众号与配套资料的16个Skill草稿](reports/zach-cangjie-20261113.md)（36张能力卡，单列草稿，不计入现有714项正式统计）。
+
+正式工作入口 **714 项**；仓库共保留 **1,303 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
@@ -1293,3 +1295,24 @@
 | [宫格图生成](<skills/general/宫格图生成/SKILL.md>) | 首选 | 根据剧情或参考图生成宫格图，支持剧情推演和多机位呈现。 触发条件（符合任一项即使用）： 1. 用户提到“剧情推演”“剧情宫格”“分镜宫格”，希望将剧情、事件发展或连续动作表现为一组画面。 2. 用户提到“宫格”“宫格图”“四宫格”“九宫格”等，要求根据文字、剧情或参考图生成宫格画面。 3. 用户提到“多机位”“多视角” |
 | [智能剪口播](<skills/general/智能剪口播/SKILL.md>) | 首选 | 原声口播剪辑：Clean Cut 去水词、停顿、重复、卡词和失败重录并保持原顺序；主题 Cut 按主题选段、整理口播稿、提炼重点或调整结构，先清理再按原声编排。支持单条／多条原始视频；已有纯主轨草稿只支持 Clean Cut。成功落稿后默认必须追加红白双语字幕后处理；未指定发布平台时固定询问抖音 9:16、B站 16: |
 | [通用包装风格](<skills/general/通用包装风格/SKILL.md>) | 首选 | 新增、调整或保留包装时读取；宽泛任务允许主动选择未排除组件，局部任务不扩项。 |
+
+## 本次新增来源范围草稿
+
+| 名称 | 状态 | 说明 |
+|---|---|---|
+| [zach-01-amazon-algorithm-notebook](<skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/SKILL.md>) | 草稿 | 给我一个小时 就能回答你所有亚马逊算法的问题；未做真实业务验收 |
+| [zach-02-after-sales-workflow](<skills/amazon-ecommerce/zach-02-after-sales-workflow/SKILL.md>) | 草稿 | 跟售后邮件说再见 我用AI自动化解决啦；未做真实业务验收 |
+| [zach-03-report-skill-iteration](<skills/amazon-ecommerce/zach-03-report-skill-iteration/SKILL.md>) | 草稿 | Skill：新的一年亚马逊运营最应该掌握的AI技能；未做真实业务验收 |
+| [zach-04-product-research-evidence-audit](<skills/amazon-ecommerce/zach-04-product-research-evidence-audit/SKILL.md>) | 草稿 | 我决定把烧掉了1000美金Token的选品Skill开源给大家用；未做真实业务验收 |
+| [zach-05-feature-demand-triangulation](<skills/amazon-ecommerce/zach-05-feature-demand-triangulation/SKILL.md>) | 草稿 | 继续开源Skill——验证你的选品想法是真需求还是自嗨；未做真实业务验收 |
+| [zach-skill-constraint-spectrum](<skills/development-automation/zach-skill-constraint-spectrum/SKILL.md>) | 草稿 | Claude Code 官方的 Skill 分类不适合亚马逊卖家，我重新搞了一套；未做真实业务验收 |
+| [zach-company-ai-foundations](<skills/development-automation/zach-company-ai-foundations/SKILL.md>) | 草稿 | 别折腾 N8N 了，电商公司落地 AI 只要两件小事；未做真实业务验收 |
+| [zach-seller-skill-six-questions](<skills/amazon-ecommerce/zach-seller-skill-six-questions/SKILL.md>) | 草稿 | 不会写 Skill？我开源了一个能帮你写的 Skill；未做真实业务验收 |
+| [zach-search-term-evidence-review](<skills/amazon-ecommerce/zach-search-term-evidence-review/SKILL.md>) | 草稿 | 广告花出去的钱买回了什么？开源一个搜索词报告分析 Skill；未做真实业务验收 |
+| [zach-business-context-memory-audit](<skills/amazon-ecommerce/zach-business-context-memory-audit/SKILL.md>) | 草稿 | 全网第一本GBrain实战手册：打造跨境卖家的第二大脑（76页PDF全部开源）；未做真实业务验收 |
+| [zach-cvr-warning-audit](<skills/amazon-ecommerce/zach-cvr-warning-audit/SKILL.md>) | 草稿 | 影响自然排名的CVR到底是多少？用 SIF + 业务报告做成开源 Skill 告诉你！；未做真实业务验收 |
+| [zach-reference-price-audit](<skills/amazon-ecommerce/zach-reference-price-audit/SKILL.md>) | 草稿 | 怎么在会员日之前搞定你的 List Price？一口气给你拆清楚亚马逊的混乱的价格体系；未做真实业务验收 |
+| [zach-affiliate-cost-attribution](<skills/amazon-ecommerce/zach-affiliate-cost-attribution/SKILL.md>) | 草稿 | 亚马逊联盟营销：归因逻辑、三方博弈和真实成本（写给卖家的全景版）；未做真实业务验收 |
+| [zach-strength-first-ai](<skills/learning-life/zach-strength-first-ai/SKILL.md>) | 草稿 | 别急着用 AI 补短板，先把你的 90 分放大；未做真实业务验收 |
+| [zach-terminology-framework-brief](<skills/development-automation/zach-terminology-framework-brief/SKILL.md>) | 草稿 | 跟 AI 协作的一个心得：用专业术语说话，比大白话准得多（附开源 Skill ）；未做真实业务验收 |
+| [zach-16-skill-github-collaboration](<skills/development-automation/zach-16-skill-github-collaboration/SKILL.md>) | 草稿 | Skill 从一个人用到团队一起用：亚马逊运营的 GitHub 六项能力；未做真实业务验收 |

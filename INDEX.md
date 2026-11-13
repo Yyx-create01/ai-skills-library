@@ -1,5 +1,7 @@
 # 当前工作技能目录
 
+新增交付：[Zach公众号与配套资料的16个Skill草稿](reports/zach-cangjie-20261113.md)（36张能力卡，单列草稿，不计入现有714项正式统计）。
+
 [亚马逊技能中文分类导航：按10个场景查找40项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
 
 **当前保留 714 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。

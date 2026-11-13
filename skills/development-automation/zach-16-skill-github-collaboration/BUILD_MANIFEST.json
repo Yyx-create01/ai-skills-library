@@ -1,0 +1,35 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\branch-pr-review.md": "124af655ec48a459134b9936ceda115e5ee37c8ccb2a1e9732d547155ce06579",
+    "references\\capabilities\\clone-pull-install-plan.md": "e9d0a1b7a0cff5d8858ca2654ea0d4efaf7ba4ecc0e41b7d24960a78afc2f11e",
+    "references\\capabilities\\commit-push-check.md": "84a9a70c5babe3000af43044b628be329b60297af1d8aa1a9995637c848c67c9",
+    "references\\capabilities\\sensitive-history-check.md": "e8fe85e464fafb33eb43466ca4e68ad84f6f5223b55e6b79df6b934cbc64e1d9",
+    "references\\capability-index.md": "594c034d1a1a657805627e216be7bb29b897d19ce51ee19e4041a073fdb5c64a",
+    "references\\cheatsheet.md": "2638214b1432add538ae0690b7108171a0821976b083b05645e06f166f01e9cd",
+    "references\\glossary.md": "774db6215b8b941b5e8ee81deee882dea862a12ce211d031dc1a448f2196a064",
+    "references\\overview.md": "1d6848dd1decc3eaf297c7f9efdb5f31ef06f570bee130a331088df56c62710f",
+    "resources\\github-setup-handoff.md": "1927af6a1be3fcfd1fb04709ae95723a76ce36a1b34fa74101f118417a6d7470",
+    "SKILL.md": "559fb9d1e9a4d4004dd560567faf7b9dc9c3fff81ccc059c5e819ee9f00a442c"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.16-skill-github-collaboration",
+  "bundle_sha256": "1cfb6ed9a3d9c9d30f13905323b02242f6bb9edff3b18151262d279384584ff6",
+  "variant": "single",
+  "run_id": "run-20261113-110236-8864fd",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 4,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

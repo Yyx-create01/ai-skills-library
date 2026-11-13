@@ -1,0 +1,32 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\feature-evidence-provenance.md": "aafa7b6a459f379a65d4d6a87ed72a9864dd7346cadf2e1712292007af0be134",
+    "references\\capabilities\\three-signal-feature-check.md": "adb2494d791561a208bbb3dc531d3ce86de05e23c2e0087315a763f183ea5ff9",
+    "references\\capability-index.md": "abdb96a9d3eef47bf79e10c257d192996529164604530bcb825c7f1df6eba659",
+    "references\\cheatsheet.md": "fb4016aca5d77fb759cddf1bf99e8d0048c6cd28a7c2968febd3de4d1a068fdb",
+    "references\\glossary.md": "8f207faf8dbef67e496baefcc11432422e93c38e6534d2439350a4abc579b674",
+    "references\\overview.md": "ad8f47a9f1997427fd06bed43d61e3700a2e73fd03833710dc8678f1c7724c99",
+    "SKILL.md": "079b490385af712a2fe4eb846801842951c04b4c56078fc41769a7044ba53237"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.05-feature-demand-triangulation",
+  "bundle_sha256": "872781d63b2125924cc5e2be8556c4d6456c58d7e770c8d5b52fbb75e67e5c87",
+  "variant": "single",
+  "run_id": "run-20261113-110029-62b554",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 2,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

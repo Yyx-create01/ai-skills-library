@@ -1,0 +1,32 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\approval-mail-flow.md": "79a9297582b993d56904f94c2c83801e04961cc0655ad6cae5258c00ae0d165b",
+    "references\\capabilities\\node-io-check.md": "dceeb8b22cc00fec1e625fa98dda2d58938a1ee41925026ea2df54832986fcf0",
+    "references\\capability-index.md": "ba831a930fb5c5c573c2c1f5ba53df9c41f581537e04cd544d64f3004fa49e92",
+    "references\\cheatsheet.md": "ecfe8fe2d318b5c5935fb88292b04cf526572b2062a242e2b17fd676cdf4b831",
+    "references\\glossary.md": "e7b69c1e97733720ae9fc18a68ab08e1be636eeb5e289a8e6ed0b86af440d03f",
+    "references\\overview.md": "abf5ba23fb1fadf6117f2234dfde48f7a47462c1cd29fd665891297fc20e4e16",
+    "SKILL.md": "7ee440a01102fadea82750f04e34341c91da8090e655c2fc379e96e67f4b4ee3"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.02-after-sales-workflow",
+  "bundle_sha256": "ad00933c3e1d6a94e76117e24e14cda13fc09cc5e09f92426623eb91ef3ac4a7",
+  "variant": "single",
+  "run_id": "run-20261113-103002-a9a949",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 2,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}

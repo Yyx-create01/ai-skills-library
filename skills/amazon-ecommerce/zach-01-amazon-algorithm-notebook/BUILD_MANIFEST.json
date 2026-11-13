@@ -1,0 +1,32 @@
+{
+  "tool": "cangjie-tools v2.5.0",
+  "published_hashes": {
+    "references\\capabilities\\paper-notebook-question-plan.md": "71ca0438bb196354682abc4b9d626a412a24637a778c5187b7c9b1f19fcd3ab4",
+    "references\\capability-index.md": "c412b501cf780d7b79a096b60b6a38b8ec9774d399a53871a326e5a337eeb592",
+    "references\\cheatsheet.md": "3c31059c591e74afa98f439e89843abbbf626dabefbf2843f056093499932362",
+    "references\\glossary.md": "520265913a223bfddf7dbe794abf61cf5adc9cc0c69266f5e8536ec8e2b169b8",
+    "references\\overview.md": "29f0648d88ec4959d32a22b15923cf508538875be11b91c02bd21c6e9c501774",
+    "resources\\paper-research-brief.md": "54292aa9e6e109fb9b6107d9155084d3dce773255751c5cd9b325be239474105",
+    "SKILL.md": "5aad729b15971559fa37737939a65044b14b0207f90f16b598cfe3405f8e1722"
+  },
+  "note": "update/重编译前比对 published_hashes；检测到本地手改不得静默覆盖",
+  "bundle_id": "bundle.01-amazon-algorithm-notebook",
+  "bundle_sha256": "ac2c03d6ee596c86a380e1c117bf8c87831c89bd0cfa1f80173785c1ff3d45d2",
+  "variant": "single",
+  "run_id": "run-20261113-110236-555785",
+  "decision": {
+    "schema_version": 1,
+    "requested": "single",
+    "selected": "single",
+    "decision_policy": "single-first-v1",
+    "skill_budget": 8,
+    "promoted_count": 0,
+    "capability_count": 1,
+    "reasons": [
+      "用户显式选择 single，auto 决策器不覆盖用户选择"
+    ],
+    "alternative": "compact pack（1 个来源路由入口 + 0 个晋级 Skill，共 1 个可发现入口）",
+    "user_confirmed": true,
+    "preserve_strategy_on_update": true
+  }
+}
