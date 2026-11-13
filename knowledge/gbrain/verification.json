@@ -1,0 +1,366 @@
+{
+  "date": "2026-11-13",
+  "method": "MCP recall entity+grep; exact content and provenance round-trip",
+  "checks": [
+    {
+      "key": "zach-wechat/ba-share-ratio",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat ba-share-ratio]",
+      "passed": true,
+      "fact_id": "41",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/report-sop-iteration",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat report-sop-iteration]",
+      "passed": true,
+      "fact_id": "42",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/research-delivery-audit",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat research-delivery-audit]",
+      "passed": true,
+      "fact_id": "43",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/top100-attribute-audit",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat top100-attribute-audit]",
+      "passed": true,
+      "fact_id": "44",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/feature-evidence-provenance",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat feature-evidence-provenance]",
+      "passed": true,
+      "fact_id": "45",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/three-signal-feature-check",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat three-signal-feature-check]",
+      "passed": true,
+      "fact_id": "46",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/constraint-design",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat constraint-design]",
+      "passed": true,
+      "fact_id": "47",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/diagnostic-framework",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat diagnostic-framework]",
+      "passed": true,
+      "fact_id": "48",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/gotcha-loop",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat gotcha-loop]",
+      "passed": true,
+      "fact_id": "49",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/six-question-brief",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat six-question-brief]",
+      "passed": true,
+      "fact_id": "50",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/listing-language-gap",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat listing-language-gap]",
+      "passed": true,
+      "fact_id": "51",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/search-term-evidence",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat search-term-evidence]",
+      "passed": true,
+      "fact_id": "52",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/context-gap-audit",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat context-gap-audit]",
+      "passed": true,
+      "fact_id": "53",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/formal-page-draft",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat formal-page-draft]",
+      "passed": true,
+      "fact_id": "54",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/recall-eval-design",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat recall-eval-design]",
+      "passed": true,
+      "fact_id": "55",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/cvr-candidate-score",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat cvr-candidate-score]",
+      "passed": true,
+      "fact_id": "56",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/cvr-input-audit",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat cvr-input-audit]",
+      "passed": true,
+      "fact_id": "57",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/cvr-warning-interpretation",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat cvr-warning-interpretation]",
+      "passed": true,
+      "fact_id": "58",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/confirmed-deal-cap",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat confirmed-deal-cap]",
+      "passed": true,
+      "fact_id": "59",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/price-evidence-audit",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat price-evidence-audit]",
+      "passed": true,
+      "fact_id": "81",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/affiliate-cost-ledger",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat affiliate-cost-ledger]",
+      "passed": true,
+      "fact_id": "61",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/attribution-evidence-audit",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat attribution-evidence-audit]",
+      "passed": true,
+      "fact_id": "62",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/fabe-listing-draft",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat fabe-listing-draft]",
+      "passed": true,
+      "fact_id": "63",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/jtbd-review-evidence",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat jtbd-review-evidence]",
+      "passed": true,
+      "fact_id": "64",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "zach-wechat/terminology-preflight",
+      "entity": "knowledge/zach-wechat",
+      "grep": "[KBINDEX20261113 zach-wechat terminology-preflight]",
+      "passed": true,
+      "fact_id": "65",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-acos-diagnosis",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-acos-diagnosis]",
+      "passed": true,
+      "fact_id": "66",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-ad-type-targeting",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-ad-type-targeting]",
+      "passed": true,
+      "fact_id": "67",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-bid-budget-test",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-bid-budget-test]",
+      "passed": true,
+      "fact_id": "68",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-budget-scenario",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-budget-scenario]",
+      "passed": true,
+      "fact_id": "69",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-goal-setting",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-goal-setting]",
+      "passed": true,
+      "fact_id": "70",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-growth-plan",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-growth-plan]",
+      "passed": true,
+      "fact_id": "71",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-keyword-research",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-keyword-research]",
+      "passed": true,
+      "fact_id": "72",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-listing-improve",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-listing-improve]",
+      "passed": true,
+      "fact_id": "73",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-market-structure",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-market-structure]",
+      "passed": true,
+      "fact_id": "74",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-negative-audit",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-negative-audit]",
+      "passed": true,
+      "fact_id": "75",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-new-product-launch",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-new-product-launch]",
+      "passed": true,
+      "fact_id": "76",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-organic-test",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-organic-test]",
+      "passed": true,
+      "fact_id": "77",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-report-audit",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-report-audit]",
+      "passed": true,
+      "fact_id": "78",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-res-per-migration",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-res-per-migration]",
+      "passed": true,
+      "fact_id": "79",
+      "active": true,
+      "active_matches": 1
+    },
+    {
+      "key": "hanna/hanna-scenario-triage",
+      "entity": "knowledge/hanna",
+      "grep": "[KBINDEX20261113 hanna hanna-scenario-triage]",
+      "passed": true,
+      "fact_id": "82",
+      "active": true,
+      "active_matches": 1
+    }
+  ]
+}

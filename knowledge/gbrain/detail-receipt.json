@@ -1,0 +1,247 @@
+{
+  "scope": "knowledge/zach-wechat",
+  "kind": "supplementary-detailed-facts",
+  "count": 40,
+  "records": [
+    {
+      "fact_id": "40",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio boundary-01] BA转化份额与点击份额比值：比值不是普通CVR、ROAS或需求规模；代数上可解释相对效率的前提是购买/点击归因与全集一致，仓库对归因窗口未给官方精确定义。点击可流向一个商品、购买到另一个商品，不能断言逐用户漏斗因果。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "39",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-05] BA转化份额与点击份额比值：多期先输出逐期结果。若用户需要GitHub口径的跨期均值之比，在同一词、同一可比期间集合内先平均每期点击/转化合计，再相除；单ASIN同理。另算逐期比值均值时明确换了统计量。缺失使两边样本不一致则暂停汇总；不把跨词等权份额均值称词级CVR。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "38",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-03] BA转化份额与点击份额比值：先判断缺失/全零/脱敏标记。缺字段或集合中任一成员缺份额，标数据不全，不把NaN当0。TOP3转化整组全0按来源谨慎标“转化分散/脱敏待核”，不作差转化或无需求结论。分母0不可计算，不填0/无穷大。已确认真实零的单行可列原始比值0但仍写明范围，不外推商品无转化。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "37",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-04] BA转化份额与点击份额比值：数据完整且点击>0：单ASIN ratio=该ASIN转化份额/点击份额；同一期TOP3点击集中度=点击份额和、转化集中度=转化份额和，头部满足度=二者之比。保留原精度，显示2位小数（本稿约定）。只给市场相对量，不反推绝对CVR或订单数。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "36",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-01] BA转化份额与点击份额比值：检查报告身份与同口径：BA不是PPC；两份额同站点、同词、同期、同对象。只给SFR或广告ACOS不够。自家未在点击TOP3不能反推自家份额；未给清单则显著写“仅市场视角”。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "35",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-09] BA转化份额与点击份额比值：本卡只核对比值口径与数据充分性；完整引擎、Coze旧版本与广告结果未验收。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "34",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-08] BA转化份额与点击份额比值：当前GitHub说明已补全场景框架，但其经验阈值不是官方标准，也不是广告执行许可。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "33",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-07] BA转化份额与点击份额比值：跨期比值要声明是“均值之比”还是“逐期比值均值”；两者通常不同。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "32",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-06] BA转化份额与点击份额比值：部分转化份额缺失、整组全零或单位不明，应先输出数据状态，不能fillna为0硬算。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "31",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-05] BA转化份额与点击份额比值：搜索频率排名是相对排名，不能填作搜索量或把比值叫真实CVR。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "30",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-04] BA转化份额与点击份额比值：给自家诊断前要知道自家ASIN是否在表内；未提供时只谈市场视角。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "29",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-03] BA转化份额与点击份额比值：TOP3是点击排名，不是转化排名，也不等于自家产品或整个市场。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "28",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-02] BA转化份额与点击份额比值：单个ASIN的份额比与点击TOP3集合的合计比是两种对象，不能混名。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "27",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-01] BA转化份额与点击份额比值：份额比是相对量：同一对象转化份额30%、点击份额20%，比值1.50，无百分比单位。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "26",
+      "fact": "[KB20261113 zach-wechat report-sop-iteration procedure-02] 把熟悉报告步骤迭代成Skill：把步骤写成自然语言规则，必要时补一个可以判断对错的例子。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "active": true
+    },
+    {
+      "fact_id": "25",
+      "fact": "[KB20261113 zach-wechat report-sop-iteration procedure-01] 把熟悉报告步骤迭代成Skill：选择一份自己熟悉、能人工判断结果的报告，记录输入与希望输出的分析角度。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "active": true
+    },
+    {
+      "fact_id": "24",
+      "fact": "[KB20261113 zach-wechat report-sop-iteration interpretation-07] 把熟悉报告步骤迭代成Skill：迭代次数是过程记录，按既定规则完成任务才是结果标准。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "active": true
+    },
+    {
+      "fact_id": "23",
+      "fact": "[KB20261113 zach-wechat report-sop-iteration interpretation-06] 把熟悉报告步骤迭代成Skill：复用现成实现时先锁定来源版本和口径，不因脚本有输出就把缺失处理当正确。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "active": true
+    },
+    {
+      "fact_id": "22",
+      "fact": "[KB20261113 zach-wechat report-sop-iteration interpretation-05] 把熟悉报告步骤迭代成Skill：每轮记录补了什么、删了什么及用哪个样本复查。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "active": true
+    },
+    {
+      "fact_id": "21",
+      "fact": "[KB20261113 zach-wechat report-sop-iteration interpretation-04] 把熟悉报告步骤迭代成Skill：试跑要保存真实输出，再把差异转为下一版规则。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "active": true
+    },
+    {
+      "fact_id": "20",
+      "fact": "[KB20261113 zach-wechat report-sop-iteration interpretation-03] 把熟悉报告步骤迭代成Skill：未定义的类别与边界保持待定，避免模型替用户发明经验。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "active": true
+    },
+    {
+      "fact_id": "19",
+      "fact": "[KB20261113 zach-wechat report-sop-iteration interpretation-02] 把熟悉报告步骤迭代成Skill：把隐含判断写成具体条件，例如命中哪些词才给某标签。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "active": true
+    },
+    {
+      "fact_id": "18",
+      "fact": "[KB20261113 zach-wechat report-sop-iteration interpretation-01] 把熟悉报告步骤迭代成Skill：先选自己能判断结果的报告，才知道AI哪里理解错。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "active": true
+    },
+    {
+      "fact_id": "17",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio boundary-02] BA转化份额与点击份额比值：GitHub当前v3的1.0/4pt/50%/70%等是作者可校准默认规则，不补写成二月文章公开阈值或现行官方标准。代码仅去百分号，不自动识别小数；部分缺失求和、跨期可用样本不匹配、零点击后分类和跨词均值等有静态审查风险，未运行证实。由这些代码生成的标签不能自动认为可信。Coze当时实现未获，当前代码不冒充旧版复现。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "16",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio boundary-01] BA转化份额与点击份额比值：比值不是普通CVR、ROAS或需求规模；代数上可解释相对效率的前提是购买/点击归因与全集一致，仓库对归因窗口未给官方精确定义。点击可流向一个商品、购买到另一个商品，不能断言逐用户漏斗因果。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "15",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-06] BA转化份额与点击份额比值：输出每行：报告/词/站点/期/对象及自家可见性、原份额/尺度、ratio_kind、状态、比值及缺口。所有标签与业务动作另需用户确认的阈值和SQP/PPC/属性证据；本卡不借GitHub经验阈值直接改广告。完成是每行可复算或明确为何不可算。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "14",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-05] BA转化份额与点击份额比值：多期先输出逐期结果。若用户需要GitHub口径的跨期均值之比，在同一词、同一可比期间集合内先平均每期点击/转化合计，再相除；单ASIN同理。另算逐期比值均值时明确换了统计量。缺失使两边样本不一致则暂停汇总；不把跨词等权份额均值称词级CVR。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "13",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-04] BA转化份额与点击份额比值：数据完整且点击>0：单ASIN ratio=该ASIN转化份额/点击份额；同一期TOP3点击集中度=点击份额和、转化集中度=转化份额和，头部满足度=二者之比。保留原精度，显示2位小数（本稿约定）。只给市场相对量，不反推绝对CVR或订单数。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "12",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-03] BA转化份额与点击份额比值：先判断缺失/全零/脱敏标记。缺字段或集合中任一成员缺份额，标数据不全，不把NaN当0。TOP3转化整组全0按来源谨慎标“转化分散/脱敏待核”，不作差转化或无需求结论。分母0不可计算，不填0/无穷大。已确认真实零的单行可列原始比值0但仍写明范围，不外推商品无转化。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "11",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-02] BA转化份额与点击份额比值：明确单位后归一为同一尺度，不从数值小于1猜单位；检查范围0–100%与同集合合计不超100%。保留原字段及源行。按词+期查重复，冲突行单列，不静默取第一行；不同站点不可因词+期相同去重。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "10",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio procedure-01] BA转化份额与点击份额比值：检查报告身份与同口径：BA不是PPC；两份额同站点、同词、同期、同对象。只给SFR或广告ACOS不够。自家未在点击TOP3不能反推自家份额；未给清单则显著写“仅市场视角”。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "9",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-09] BA转化份额与点击份额比值：本卡只核对比值口径与数据充分性；完整引擎、Coze旧版本与广告结果未验收。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "8",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-08] BA转化份额与点击份额比值：当前GitHub说明已补全场景框架，但其经验阈值不是官方标准，也不是广告执行许可。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "7",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-07] BA转化份额与点击份额比值：跨期比值要声明是“均值之比”还是“逐期比值均值”；两者通常不同。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "6",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-06] BA转化份额与点击份额比值：部分转化份额缺失、整组全零或单位不明，应先输出数据状态，不能fillna为0硬算。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "5",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-05] BA转化份额与点击份额比值：搜索频率排名是相对排名，不能填作搜索量或把比值叫真实CVR。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "4",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-04] BA转化份额与点击份额比值：给自家诊断前要知道自家ASIN是否在表内；未提供时只谈市场视角。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "3",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-03] BA转化份额与点击份额比值：TOP3是点击排名，不是转化排名，也不等于自家产品或整个市场。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "2",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-02] BA转化份额与点击份额比值：单个ASIN的份额比与点击TOP3集合的合计比是两种对象，不能混名。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    },
+    {
+      "fact_id": "1",
+      "fact": "[KB20261113 zach-wechat ba-share-ratio interpretation-01] BA转化份额与点击份额比值：份额比是相对量：同一对象转化份额30%、点击份额20%，比值1.50，无百分比单位。",
+      "provenance": "用户授权知识入库 2026-11-13；蒸馏方法非业务实绩；https://github.com/Yyx-create01/ai-skills-library/blob/main/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "active": true
+    }
+  ]
+}

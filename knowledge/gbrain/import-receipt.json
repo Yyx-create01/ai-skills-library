@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-13",
+  "source_id": "default",
+  "method": "Published GBrain MCP remember/recall",
+  "indexed_methods": 40,
+  "verified_methods": 40,
+  "supplementary_detail_facts": 40,
+  "total_active_records": 80,
+  "index_records": [
+    {
+      "key": "zach-wechat/ba-share-ratio",
+      "id": "41",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/report-sop-iteration",
+      "id": "42",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/research-delivery-audit",
+      "id": "43",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/top100-attribute-audit",
+      "id": "44",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/feature-evidence-provenance",
+      "id": "45",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/three-signal-feature-check",
+      "id": "46",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/constraint-design",
+      "id": "47",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/diagnostic-framework",
+      "id": "48",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/gotcha-loop",
+      "id": "49",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/six-question-brief",
+      "id": "50",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/listing-language-gap",
+      "id": "51",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/search-term-evidence",
+      "id": "52",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/context-gap-audit",
+      "id": "53",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/formal-page-draft",
+      "id": "54",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/recall-eval-design",
+      "id": "55",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/cvr-candidate-score",
+      "id": "56",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/cvr-input-audit",
+      "id": "57",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/cvr-warning-interpretation",
+      "id": "58",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/confirmed-deal-cap",
+      "id": "59",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/price-evidence-audit",
+      "id": "81",
+      "status": "inserted",
+      "replaces_expired_id": "60"
+    },
+    {
+      "key": "zach-wechat/affiliate-cost-ledger",
+      "id": "61",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/attribution-evidence-audit",
+      "id": "62",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/fabe-listing-draft",
+      "id": "63",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/jtbd-review-evidence",
+      "id": "64",
+      "status": "inserted"
+    },
+    {
+      "key": "zach-wechat/terminology-preflight",
+      "id": "65",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-acos-diagnosis",
+      "id": "66",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-ad-type-targeting",
+      "id": "67",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-bid-budget-test",
+      "id": "68",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-budget-scenario",
+      "id": "69",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-goal-setting",
+      "id": "70",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-growth-plan",
+      "id": "71",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-keyword-research",
+      "id": "72",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-listing-improve",
+      "id": "73",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-market-structure",
+      "id": "74",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-negative-audit",
+      "id": "75",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-new-product-launch",
+      "id": "76",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-organic-test",
+      "id": "77",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-report-audit",
+      "id": "78",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-res-per-migration",
+      "id": "79",
+      "status": "inserted"
+    },
+    {
+      "key": "hanna/hanna-scenario-triage",
+      "id": "82",
+      "status": "inserted",
+      "replaces_expired_id": "80"
+    }
+  ],
+  "embedding_configured": false,
+  "full_page_import": false,
+  "alias_corrections": {
+    "reference_price": "参考价",
+    "stockout": "断货",
+    "old_records_expired": true
+  }
+}

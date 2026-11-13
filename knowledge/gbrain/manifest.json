@@ -1,0 +1,317 @@
+{
+  "date": "2026-11-13",
+  "kind": "knowledge-memory-import",
+  "repository": "https://github.com/Yyx-create01/ai-skills-library",
+  "source_id": "default",
+  "collections": {
+    "zach-wechat": {
+      "articles": 11,
+      "capabilities": 25,
+      "excluded_articles": [
+        1,
+        2,
+        7,
+        14,
+        16
+      ]
+    },
+    "hanna": {
+      "lessons": 44,
+      "capabilities": 15
+    }
+  },
+  "documents": [
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+      "title": "BA转化份额与点击份额比值",
+      "facts": 17,
+      "sha256": "9338c661043fbaac5cf2a898bc02f88b1249d33210dd56cfdd3435ef41580f45"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+      "title": "把熟悉报告步骤迭代成Skill",
+      "facts": 18,
+      "sha256": "9af7f4962a8f1baa3a80716196b92ff6a5b8ac7a244c65ca52346f796e89d618"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-04-product-research-evidence-audit/references/capabilities/research-delivery-audit.md",
+      "title": "选品研究交付与证据链验收",
+      "facts": 20,
+      "sha256": "29415993f568df0d0bc735f868f5b44b8fbe5dd608c535bf8c054c55a6f855a3"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-04-product-research-evidence-audit/references/capabilities/top100-attribute-audit.md",
+      "title": "Top100属性证据完整性核查",
+      "facts": 17,
+      "sha256": "48e0775d41499d26b5029f4fcf50874b70e1ad8e25044e652426563e925740cc"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-05-feature-demand-triangulation/references/capabilities/feature-evidence-provenance.md",
+      "title": "功能需求证据包回查检查",
+      "facts": 18,
+      "sha256": "aafa7b6a459f379a65d4d6a87ed72a9864dd7346cadf2e1712292007af0be134"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-05-feature-demand-triangulation/references/capabilities/three-signal-feature-check.md",
+      "title": "功能需求三信号交叉核查",
+      "facts": 20,
+      "sha256": "adb2494d791561a208bbb3dc531d3ce86de05e23c2e0087315a763f183ea5ff9"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-skill-constraint-spectrum/references/capabilities/constraint-design.md",
+      "title": "按阶段设计 Skill 约束",
+      "facts": 11,
+      "sha256": "3f62642e9c57303c9dcb9ff61306905f6c658a1cd64f30727bf20253127c69e5"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-skill-constraint-spectrum/references/capabilities/diagnostic-framework.md",
+      "title": "设计证据驱动的销量异常诊断",
+      "facts": 11,
+      "sha256": "f5cb76107b67f79f8b74e24072ea10aa440c8946639ae30e783291263d81a63e"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-skill-constraint-spectrum/references/capabilities/gotcha-loop.md",
+      "title": "把真实失败沉淀为 Gotcha",
+      "facts": 11,
+      "sha256": "15d5fabe30a1a87f16f1b4d9023c7a15d397d2f1bb86a2c8c6833af2a24e082b"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-seller-skill-six-questions/references/capabilities/six-question-brief.md",
+      "title": "用六问把业务经验变成 Skill 需求",
+      "facts": 13,
+      "sha256": "531774cba0eb3fee45ef4094f82d2ebd096241e6dd76cfe2e5a630f36e56ca89"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-search-term-evidence-review/references/capabilities/listing-language-gap.md",
+      "title": "把属性场景搜索词转成 Listing 内容反馈",
+      "facts": 12,
+      "sha256": "827050c60e50593be9e548770da6da4b8467146e61312de86aad78aa407bc579"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-search-term-evidence-review/references/capabilities/search-term-evidence.md",
+      "title": "审查搜索词判断的证据与保守分流",
+      "facts": 12,
+      "sha256": "e13c6e8fa53356ec7e43299fdbf0759b910c81a880b3eda2ab562f9817d54ded"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-business-context-memory-audit/references/capabilities/context-gap-audit.md",
+      "title": "审计经营决策的业务上下文缺口",
+      "facts": 12,
+      "sha256": "c8c4de32af39fb76296cab5cbb86ba6873329436868ded46dbd6b773ec03c47d"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-business-context-memory-audit/references/capabilities/formal-page-draft.md",
+      "title": "把来源证据编成可追溯业务页面草案",
+      "facts": 13,
+      "sha256": "604ab4720092a542c71e2595d15e726c8216f932048d7f46949f4bf3348c7044"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-business-context-memory-audit/references/capabilities/recall-eval-design.md",
+      "title": "设计固定问题并审查记忆召回结果",
+      "facts": 13,
+      "sha256": "12062c1b3dab4b965d55a40905942a154cefb6ff1136dbe6dd86b6515f1ee26c"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-cvr-warning-audit/references/capabilities/cvr-candidate-score.md",
+      "title": "复算CVR候选阈值的预警统计并核对选线",
+      "facts": 12,
+      "sha256": "7537f0b8fe0be1133df5192bcfb42cf4756cf7fd8dbc3a4879d5e8ea958b0db4"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-cvr-warning-audit/references/capabilities/cvr-input-audit.md",
+      "title": "CVR与排名交叉分析的输入审计",
+      "facts": 12,
+      "sha256": "c1a9d63ee08d88396a50a2e94737a02f3c6d81678b5920b3e4eec55524181ec8"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-cvr-warning-audit/references/capabilities/cvr-warning-interpretation.md",
+      "title": "三条CVR预警线的分工解读",
+      "facts": 12,
+      "sha256": "974384d2ae79796d030cec164a5427fba4d43e1df4806439326a7a8fb874c1dd"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-reference-price-audit/references/capabilities/confirmed-deal-cap.md",
+      "title": "已确认价格约束的上限计算",
+      "facts": 11,
+      "sha256": "f7a5979879895c3b3a62e3cde2b9a675783d27d1ee218ee518930770485d7404"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-reference-price-audit/references/capabilities/price-evidence-audit.md",
+      "title": "促销前价格证据审计",
+      "facts": 11,
+      "sha256": "7f1be6b4c43b0616c7cc1073edcf10004a20000a5ca0c31d34168f1d5f1c0f8f"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-affiliate-cost-attribution/references/capabilities/affiliate-cost-ledger.md",
+      "title": "联盟渠道增量成本与到账时点核算",
+      "facts": 11,
+      "sha256": "83f4435d60af378732533a12682d75248d06718076ea9d61a85560d8ec3c3de2"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-affiliate-cost-attribution/references/capabilities/attribution-evidence-audit.md",
+      "title": "联盟归因规则与增量证据审计",
+      "facts": 11,
+      "sha256": "fa365580686b6f949eb26d8083578478580167934306877ea480001ec478dbc0"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-terminology-framework-brief/references/capabilities/fabe-listing-draft.md",
+      "title": "带证据约束的FABE五点草稿",
+      "facts": 11,
+      "sha256": "add8a1cd575834d64feb6503b5f2120ca2d8e15b0a139085c5611efa8fdd91fd"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-terminology-framework-brief/references/capabilities/jtbd-review-evidence.md",
+      "title": "带原文证据的JTBD评论分析",
+      "facts": 11,
+      "sha256": "c440a7cd5311804af82365de2f1da030a341d0df73b8cd79bd5fdd36fa960133"
+    },
+    {
+      "collection": "zach-wechat",
+      "path": "knowledge/zach-wechat/zach-terminology-framework-brief/references/capabilities/terminology-preflight.md",
+      "title": "任务前的专业术语准备",
+      "facts": 16,
+      "sha256": "f163d523c0cff512738ae1b31c3820fa3155c0ad0b68d61b33a1af4156846452"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-acos-diagnosis.md",
+      "title": "ACoS诊断与花费结构优化",
+      "facts": 9,
+      "sha256": "e1c358f69a08fafd36e45e9eb6ead05e9c00a8b1947dac284d692848b6f170a8"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-ad-type-targeting.md",
+      "title": "广告类型与商品定向选择",
+      "facts": 16,
+      "sha256": "6396b65da87f16f279ac23a6ca96182a8f2de77c3cdc164d12230a9352aca8d3"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-bid-budget-test.md",
+      "title": "竞价广告位与预算实验",
+      "facts": 10,
+      "sha256": "2dd2b524ae7f10bafb7911b14ba4595d4a5bc9ed689141177a1684ecec0931de"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-budget-scenario.md",
+      "title": "预算与成本目标情景测算",
+      "facts": 10,
+      "sha256": "75dce9f80fa16df3e8107baa4a5c3677708e3ae0abe59e53dcf512cf85287fef"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-goal-setting.md",
+      "title": "亚马逊广告经营目标与管理节奏",
+      "facts": 18,
+      "sha256": "718888f5e920bba31c7817287e22921bc43d180e79a0a25697bf192a1068f51f"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-growth-plan.md",
+      "title": "老品增量与替代流量测试",
+      "facts": 16,
+      "sha256": "86da0d9f1f39669b696fab5629a1409eaf75afdfe14165af1164efc64317e3c7"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-keyword-research.md",
+      "title": "亚马逊广告词库与词根测试池",
+      "facts": 19,
+      "sha256": "cc274ecf352116b5380bdc3cbf97ea66ea889e896d5c9430829e4eb721edf095"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-listing-improve.md",
+      "title": "基于事实的广告转化 Listing 改进",
+      "facts": 16,
+      "sha256": "f7dbd575776f0be3afe24f2e292e84b5661ea42326feabaeee981ad323929327"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-market-structure.md",
+      "title": "亚马逊广告流量结构与属性空间判断",
+      "facts": 18,
+      "sha256": "237132dd1fbe6c0220956e7f8e84d2b413c7b3a2281ee9dd95abde976e23abdc"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-negative-audit.md",
+      "title": "否词范围与误伤检查",
+      "facts": 9,
+      "sha256": "333fea1becd0dbedfd4f8bdb5d7ab5ffcfe8b303b7727c94cbc89839404dada5"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-new-product-launch.md",
+      "title": "亚马逊广告新品测试架构与进度自查",
+      "facts": 18,
+      "sha256": "db2e9e37b770f31c6f75589a06833ee2365408b3588d361e9c396a01fcb52e00"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-organic-test.md",
+      "title": "自然单目标的关键词实验",
+      "facts": 15,
+      "sha256": "7d1325a5c1d76a99dbfb80067e59242ce0e37f009da9d1bc52f36f805dc490ee"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-report-audit.md",
+      "title": "报表口径与加权指标",
+      "facts": 9,
+      "sha256": "f5759ccdaeb41857f6298a117ae4cc4b8cf734dea8f850f456e5c5dc1c335f22"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-res-per-migration.md",
+      "title": "亚马逊广告RES到PER迁移与核心保护",
+      "facts": 19,
+      "sha256": "640fbeca72b9625f051fd60e9c0b2d98af890904ddbf4c78d729ed1c07c595cd"
+    },
+    {
+      "collection": "hanna",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-scenario-triage.md",
+      "title": "库存促销与转化异常处置",
+      "facts": 16,
+      "sha256": "b8303ac2c96aa7e270e73f3c23ecc854e78ff00bf7045072492c6ef6811af080"
+    }
+  ],
+  "prepared_claim_count": 638,
+  "index_record_count": 40,
+  "facts_sha256": "8811713f7b49b1a915926c652605a6bd0a586118e57326e9c4eeb18454ce6708",
+  "ingestion": "Published MCP remember; 40 topic abstracts with entity and provenance. Prepared claims corpus is not a full-page/vector import.",
+  "retrieval": "MCP recall with entity and grep; query-only targets pages, not imported fact text.",
+  "raw_media_included": false,
+  "skill_count_changed": false,
+  "imported_index_count": 40,
+  "verified_index_count": 40,
+  "imported_detail_count": 40,
+  "imported_total": 80,
+  "prepared_claims_fully_imported": false
+}
