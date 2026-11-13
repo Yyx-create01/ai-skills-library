@@ -1,0 +1,52 @@
+{
+  "author": "Zach",
+  "repository": "https://github.com/zach22-1999/amazon-skills",
+  "commit": "db1f7d108eb8c43b6de36c6a3e230ebff107e227",
+  "source_path": "skills/zach-sif-cvr-threshold-analyzer",
+  "license": "MIT",
+  "original_files": [
+    {
+      "path": "examples/business-report-sample.csv",
+      "sha256": "8ee9c8a278760dd053fa5848f312059c37b591b1a60cd0c6345d994a9b6ac395",
+      "bytes": 832
+    },
+    {
+      "path": "examples/sif-daily-keyword-sample.json",
+      "sha256": "c93a7a1012dc765c8c3cda254caaaf05a002b1f897f7d4c60a319d8affef6dbe",
+      "bytes": 6471
+    },
+    {
+      "path": "README.md",
+      "sha256": "8a675cd331ee177a1e127d015a0f973b8cd12533f1d18266bb06fd9dff5fcc73",
+      "bytes": 4479
+    },
+    {
+      "path": "references/input_schema.md",
+      "sha256": "a397357b61ace61ffbb51fa8190f728353e4af2410c39202b1a82e4614baff00",
+      "bytes": 3109
+    },
+    {
+      "path": "references/threshold_method.md",
+      "sha256": "0e23150840cc54e04186dde45a61527b77b74508d958ae037fd0173d2d84348d",
+      "bytes": 3427
+    },
+    {
+      "path": "scripts/analyze_cvr_rank_threshold.py",
+      "sha256": "2f9ef84018b671c8635d0f83f5db5e814401fae684eae093434b2ca3b2f60ae7",
+      "bytes": 47976
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "80ded70cdd8521e4a711e59f52a2d5c288450ba274b9a30bba76d89ad408f510",
+      "bytes": 6556
+    },
+    {
+      "path": "tests/test_analyze_cvr_rank_threshold.py",
+      "sha256": "57d506701c360e658e388c0be3ec34f60580923e8ba3f833fd6ed460c227d831",
+      "bytes": 6330
+    }
+  ],
+  "original_bytes_unchanged": true,
+  "installed_in_codex": true,
+  "verification_scope": "作者5项本地测试通过，含样例端到端；真实分析仍需SIF缓存和业务报表。"
+}

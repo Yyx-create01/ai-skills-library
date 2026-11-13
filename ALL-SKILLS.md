@@ -1,8 +1,8 @@
 # 当前技能文件包总表
 
-新增交付：[Zach公众号与配套资料的11个Skill草稿](reports/zach-cangjie-20261113.md)（25张能力卡，单列草稿，不计入现有704项正式统计）。
+本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-正式工作入口 **704 项**；仓库共保留 **1,288 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
+已收录入口 **712 项**；仓库共保留 **1,285 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
@@ -1286,18 +1286,18 @@
 | [智能剪口播](<skills/general/智能剪口播/SKILL.md>) | 首选 | 原声口播剪辑：Clean Cut 去水词、停顿、重复、卡词和失败重录并保持原顺序；主题 Cut 按主题选段、整理口播稿、提炼重点或调整结构，先清理再按原声编排。支持单条／多条原始视频；已有纯主轨草稿只支持 Clean Cut。成功落稿后默认必须追加红白双语字幕后处理；未指定发布平台时固定询问抖音 9:16、B站 16: |
 | [通用包装风格](<skills/general/通用包装风格/SKILL.md>) | 首选 | 新增、调整或保留包装时读取；宽泛任务允许主动选择未排除组件，局部任务不扩项。 |
 
-## 本次新增来源范围草稿
 
-| 名称 | 状态 | 说明 |
-|---|---|---|
-| [zach-03-report-skill-iteration](<skills/amazon-ecommerce/zach-03-report-skill-iteration/SKILL.md>) | 草稿 | Skill：新的一年亚马逊运营最应该掌握的AI技能；未做真实业务验收 |
-| [zach-04-product-research-evidence-audit](<skills/amazon-ecommerce/zach-04-product-research-evidence-audit/SKILL.md>) | 草稿 | 我决定把烧掉了1000美金Token的选品Skill开源给大家用；未做真实业务验收 |
-| [zach-05-feature-demand-triangulation](<skills/amazon-ecommerce/zach-05-feature-demand-triangulation/SKILL.md>) | 草稿 | 继续开源Skill——验证你的选品想法是真需求还是自嗨；未做真实业务验收 |
-| [zach-skill-constraint-spectrum](<skills/development-automation/zach-skill-constraint-spectrum/SKILL.md>) | 草稿 | Claude Code 官方的 Skill 分类不适合亚马逊卖家，我重新搞了一套；未做真实业务验收 |
-| [zach-seller-skill-six-questions](<skills/amazon-ecommerce/zach-seller-skill-six-questions/SKILL.md>) | 草稿 | 不会写 Skill？我开源了一个能帮你写的 Skill；未做真实业务验收 |
-| [zach-search-term-evidence-review](<skills/amazon-ecommerce/zach-search-term-evidence-review/SKILL.md>) | 草稿 | 广告花出去的钱买回了什么？开源一个搜索词报告分析 Skill；未做真实业务验收 |
-| [zach-business-context-memory-audit](<skills/amazon-ecommerce/zach-business-context-memory-audit/SKILL.md>) | 草稿 | 全网第一本GBrain实战手册：打造跨境卖家的第二大脑（76页PDF全部开源）；未做真实业务验收 |
-| [zach-cvr-warning-audit](<skills/amazon-ecommerce/zach-cvr-warning-audit/SKILL.md>) | 草稿 | 影响自然排名的CVR到底是多少？用 SIF + 业务报告做成开源 Skill 告诉你！；未做真实业务验收 |
-| [zach-reference-price-audit](<skills/amazon-ecommerce/zach-reference-price-audit/SKILL.md>) | 草稿 | 怎么在会员日之前搞定你的 List Price？一口气给你拆清楚亚马逊的混乱的价格体系；未做真实业务验收 |
-| [zach-affiliate-cost-attribution](<skills/amazon-ecommerce/zach-affiliate-cost-attribution/SKILL.md>) | 草稿 | 亚马逊联盟营销：归因逻辑、三方博弈和真实成本（写给卖家的全景版）；未做真实业务验收 |
-| [zach-terminology-framework-brief](<skills/development-automation/zach-terminology-framework-brief/SKILL.md>) | 草稿 | 跟 AI 协作的一个心得：用专业术语说话，比大白话准得多（附开源 Skill ）；未做真实业务验收 |
+## Zach作者原版Skill
+
+| 中文功能 | Skill入口 |
+|---|---|
+| Sorftime选品调研与完整报告 | [zach-product-research](<skills/amazon-ecommerce/zach-product-research/SKILL.md>) |
+| 评论、搜索与社区交叉验证功能需求 | [zach-feature-demand-validator](<skills/amazon-ecommerce/zach-feature-demand-validator/SKILL.md>) |
+| BA热门搜索词与自家ASIN份额分析 | [zach-search-term-analyzer](<skills/amazon-ecommerce/zach-search-term-analyzer/SKILL.md>) |
+| 广告搜索词清洗、分类与决策报告 | [zach-search-term-report-analyzer](<skills/amazon-ecommerce/zach-search-term-report-analyzer/SKILL.md>) |
+| Listing前台巡检与搜索可见性检查 | [zach-listing-health-checker](<skills/amazon-ecommerce/zach-listing-health-checker/SKILL.md>) |
+| 业务日报与SIF排名联合测算预警阈值 | [zach-sif-cvr-threshold-analyzer](<skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer/SKILL.md>) |
+| 把卖家工作流程编成可复用Skill | [zach-seller-skill-creator](<skills/amazon-ecommerce/zach-seller-skill-creator/SKILL.md>) |
+| 专业术语核验与提示词改写 | [zach-term-miner](<skills/development-automation/zach-term-miner/SKILL.md>) |
+
+本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill37项、全库已收录712项、物理包1,285个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。

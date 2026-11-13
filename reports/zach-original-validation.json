@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-13",
+  "installed_originals": 8,
+  "git_blob_hashes_verified": 127,
+  "source_files_unchanged": true,
+  "offline_test_counts": {
+    "ppc": 107,
+    "cvr": 5,
+    "term_miner": 29
+  },
+  "dependency_versions": {
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "bs4": "4.12.3",
+    "openpyxl": "3.1.5",
+    "yaml": "6.0.3",
+    "anthropic": "2.8.0"
+  },
+  "local_smokes": [
+    {
+      "name": "ba-synthetic",
+      "exit_code": 0,
+      "log": "ba-synthetic.log"
+    },
+    {
+      "name": "seller-validate-utf8",
+      "exit_code": 0,
+      "log": "seller-validate-utf8.log"
+    },
+    {
+      "name": "health-offline-html-parser",
+      "exit_code": 0,
+      "note": "synthetic HTML only; no live Amazon connection"
+    }
+  ],
+  "live_business_verified": false,
+  "host_discovery_next_turn": true,
+  "original_commits": [
+    "59d5974184cebb4663210009d1c132ab034965d5",
+    "db1f7d108eb8c43b6de36c6a3e230ebff107e227"
+  ],
+  "ppc_exit": 0,
+  "cvr_exit": 0,
+  "terms_exit": 0
+}

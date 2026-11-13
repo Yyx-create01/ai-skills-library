@@ -1,0 +1,167 @@
+{
+  "author": "Zach",
+  "repository": "https://github.com/zach22-1999/amazon-skills",
+  "commit": "db1f7d108eb8c43b6de36c6a3e230ebff107e227",
+  "source_path": "skills/zach-search-term-report-analyzer",
+  "license": "MIT",
+  "original_files": [
+    {
+      "path": "assets/console_template.html",
+      "sha256": "b3d2c19c65d7fbc0f82963f3ee07de24a148b7dfd7f1883e5e79985ecfa30d9d",
+      "bytes": 32215
+    },
+    {
+      "path": "assets/report_template.html",
+      "sha256": "2ce74239915eb04edd42ddb835a57b4ad5a6cd003e40a5ac12c28be1e66e9a48",
+      "bytes": 24553
+    },
+    {
+      "path": "examples/listing-context-sample.md",
+      "sha256": "b7197849824970a1d29e8b873a4e13c94221d48514c04e7928f4d480575d53ba",
+      "bytes": 439
+    },
+    {
+      "path": "examples/root-classifications-sample.json",
+      "sha256": "a327ea6c6a58d9506cb4647575b5455214998d6d1528438cfc12a5cd7ca2a334",
+      "bytes": 973
+    },
+    {
+      "path": "examples/search-term-report-sample.csv",
+      "sha256": "5263ccd73dfd213cf1575e350181f2e9620ede3429b57b6a87e3300fe7a1471a",
+      "bytes": 1079
+    },
+    {
+      "path": "README.md",
+      "sha256": "f59d4d256c27ab0fc96a13a90b9f7bcc5af06e460cc221cd3d0a1df15417ac8a",
+      "bytes": 5220
+    },
+    {
+      "path": "references/architecture.md",
+      "sha256": "305443dacff28445567f22f52b35fa1fe0bef10148a926284e7a35cebadcfecc",
+      "bytes": 19566
+    },
+    {
+      "path": "references/decision_rules.md",
+      "sha256": "500705131b483a407c56ec25517011946c01e5e125fcd05d4831863e1cf2eee0",
+      "bytes": 11398
+    },
+    {
+      "path": "references/field_mapping.md",
+      "sha256": "362aa2455023fd06fa0afa98d1702c68f83b64c97f608597c7aa6b2f4dbbd6fb",
+      "bytes": 4096
+    },
+    {
+      "path": "references/output_template.md",
+      "sha256": "749678f799a5e7246a763e8c7d0ce4e7b9650a71abd350bfca66dfeffabd773d",
+      "bytes": 5740
+    },
+    {
+      "path": "references/term_classification.md",
+      "sha256": "5a84e28bafb23d58b3ca4b8b7f9a4efeae69ec90a184fc72650b8bd7df3bdc28",
+      "bytes": 7447
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "76089af65757ba400f2664cfe098b15983ac6a89cc3540c8a448b2408898236a",
+      "bytes": 47
+    },
+    {
+      "path": "scripts/analyze_search_term_decisions.py",
+      "sha256": "8a3d5706de6bc43e830f26592c7b103b9264b87913fe1b501296beda29719acf",
+      "bytes": 43548
+    },
+    {
+      "path": "scripts/browser_utils.py",
+      "sha256": "91efbbb9171d9d5c186c8b4cc14b6e55dbe1bfbceef7fa3ecdccfc3f21ab03b4",
+      "bytes": 3830
+    },
+    {
+      "path": "scripts/clean_search_term_report.py",
+      "sha256": "fc6c9891b813ea3f22ad39cef5fb111d14812f181e5ed59beed2879954a55ad7",
+      "bytes": 13357
+    },
+    {
+      "path": "scripts/fetch_listing_context.py",
+      "sha256": "9a199678d4d2ef39f33aebe5bade35e6216ec6abced6f48002d9d393c745fd24",
+      "bytes": 7214
+    },
+    {
+      "path": "scripts/finalize_search_term_report.py",
+      "sha256": "83a19fbb43f0bc5c815537cd676643efbe81de3892c8c8556aa25e2d7b4eb42a",
+      "bytes": 51477
+    },
+    {
+      "path": "scripts/prepare_search_term_analysis.py",
+      "sha256": "e493025457a12da0651dca19f11dad664d2db336203be6241c0b0969c12d9757",
+      "bytes": 32488
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "e127e699e1572f312c447c1c5fab66504d5685b99df28849217149eb91a58ecc",
+      "bytes": 7230
+    },
+    {
+      "path": "tests/fixtures/finalize_classifications.json",
+      "sha256": "1071c143f73accc8b07b2c7b827af0b0e38f7e24251306214f3a25f57dacc9cd",
+      "bytes": 2175
+    },
+    {
+      "path": "tests/fixtures/finalize_classifications_no_orders.json",
+      "sha256": "56b7835a163f94e022c301b9d6588fb200c239ff96198b1a88f813a834dc8198",
+      "bytes": 305
+    },
+    {
+      "path": "tests/fixtures/finalize_stub_template.html",
+      "sha256": "2944b251cc84e58f13a8fd97d022c9f02671b282d725816fa967574fe8368b3c",
+      "bytes": 532
+    },
+    {
+      "path": "tests/fixtures/finalize_workbook.json",
+      "sha256": "0d5d8ef2c6c6ab842734dfbcdca7942fa6b0b08e1d20966e77ae06cd2c528952",
+      "bytes": 47820
+    },
+    {
+      "path": "tests/fixtures/finalize_workbook_no_orders.json",
+      "sha256": "ad9a9d2c06034197e0044361fcd75587328ae83e8d33fb18199faf8c3a162d66",
+      "bytes": 4540
+    },
+    {
+      "path": "tests/fixtures/prepare_no_orders.csv",
+      "sha256": "cdcbe68e9ef7749b58148109406827be25673a09328369b1fdf79918aad96499",
+      "bytes": 332
+    },
+    {
+      "path": "tests/fixtures/prepare_small_report.csv",
+      "sha256": "77a5ad332ec0e8597cfb4875e67552f7abb02dc74d8f7d2655bb62d0e9312605",
+      "bytes": 1422
+    },
+    {
+      "path": "tests/fixtures/sample_payload.json",
+      "sha256": "7ba23b03ff611fec8e1459812e992bd52865fa9dcc834ab640f8911d469ebfbf",
+      "bytes": 57423
+    },
+    {
+      "path": "tests/test_decision_logic.py",
+      "sha256": "8cc8374f2a3efc68c2f5a2aa83e7095b26be7b27221289a03bd83d1945c52d00",
+      "bytes": 5887
+    },
+    {
+      "path": "tests/test_decisions.py",
+      "sha256": "80d124d7a2324a93e58577322e792ea3d39be149825ef536cfc5e9c8cc5e8fb5",
+      "bytes": 28024
+    },
+    {
+      "path": "tests/test_listing_context_fetch.py",
+      "sha256": "8762c620c12555f32db260be09a30d9edd4c1a51e326ae1ef0513a6d29805a72",
+      "bytes": 2321
+    },
+    {
+      "path": "tests/test_prepare.py",
+      "sha256": "53df7862bf5b05126043a960b233631f817439e945e982ea64dfcbc3a784ca9c",
+      "bytes": 19616
+    }
+  ],
+  "original_bytes_unchanged": true,
+  "installed_in_codex": true,
+  "verification_scope": "作者107项本地测试通过；语义分类需AI或人工完成，输出候选不直接改广告。"
+}

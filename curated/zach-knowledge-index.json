@@ -1,0 +1,169 @@
+{
+  "date": "2026-11-13",
+  "kind": "knowledge",
+  "entries": [
+    {
+      "number": 3,
+      "name": "zach-03-report-skill-iteration",
+      "title": "Skill：新的一年亚马逊运营最应该掌握的AI技能",
+      "path": "knowledge/zach-wechat/zach-03-report-skill-iteration",
+      "capabilities": 2,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://mp.weixin.qq.com/s/EqqZctX41ipcaFeNkRkBtw"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 4,
+      "name": "zach-04-product-research-evidence-audit",
+      "title": "我决定把烧掉了1000美金Token的选品Skill开源给大家用",
+      "path": "knowledge/zach-wechat/zach-04-product-research-evidence-audit",
+      "capabilities": 2,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://github.com/zach22-1999/amazon-skills/blob/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-product-research/SKILL.md",
+        "https://mp.weixin.qq.com/s/leSsW4_o-Imi-3YEtc_HOw"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 5,
+      "name": "zach-05-feature-demand-triangulation",
+      "title": "继续开源Skill——验证你的选品想法是真需求还是自嗨",
+      "path": "knowledge/zach-wechat/zach-05-feature-demand-triangulation",
+      "capabilities": 2,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://github.com/zach22-1999/amazon-skills/blob/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-feature-demand-validator/SKILL.md",
+        "https://mp.weixin.qq.com/s/LEX-gwKM8RE5AkLaKWjZrA"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 6,
+      "name": "zach-skill-constraint-spectrum",
+      "title": "Claude Code 官方的 Skill 分类不适合亚马逊卖家，我重新搞了一套",
+      "path": "knowledge/zach-wechat/zach-skill-constraint-spectrum",
+      "capabilities": 3,
+      "sources": [
+        "https://mp.weixin.qq.com/s/mlIS8_H0GC01GhStIh6_Lw"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 8,
+      "name": "zach-seller-skill-six-questions",
+      "title": "不会写 Skill？我开源了一个能帮你写的 Skill",
+      "path": "knowledge/zach-wechat/zach-seller-skill-six-questions",
+      "capabilities": 1,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://mp.weixin.qq.com/s/TwSce2A-mReW8rEFHjFzAg"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 9,
+      "name": "zach-search-term-evidence-review",
+      "title": "广告花出去的钱买回了什么？开源一个搜索词报告分析 Skill",
+      "path": "knowledge/zach-wechat/zach-search-term-evidence-review",
+      "capabilities": 2,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://mp.weixin.qq.com/s/a8fo9CPgdnLInXimAFJloA"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 10,
+      "name": "zach-business-context-memory-audit",
+      "title": "全网第一本GBrain实战手册：打造跨境卖家的第二大脑（76页PDF全部开源）",
+      "path": "knowledge/zach-wechat/zach-business-context-memory-audit",
+      "capabilities": 3,
+      "sources": [
+        "https://github.com/zach22-1999/seller-second-brain",
+        "https://mp.weixin.qq.com/s/PAqtjXMjE0CRWi0gBQHYNw"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 11,
+      "name": "zach-cvr-warning-audit",
+      "title": "影响自然排名的CVR到底是多少？用 SIF + 业务报告做成开源 Skill 告诉你！",
+      "path": "knowledge/zach-wechat/zach-cvr-warning-audit",
+      "capabilities": 3,
+      "sources": [
+        "https://github.com/zach22-1999/amazon-skills",
+        "https://mp.weixin.qq.com/s/mnrQHWLVkMEcpk0Yxot2vA"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 12,
+      "name": "zach-reference-price-audit",
+      "title": "怎么在会员日之前搞定你的 List Price？一口气给你拆清楚亚马逊的混乱的价格体系",
+      "path": "knowledge/zach-wechat/zach-reference-price-audit",
+      "capabilities": 2,
+      "sources": [
+        "https://mp.weixin.qq.com/s/ml-I9fwPdQSAfHCuRpGjzQ"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 13,
+      "name": "zach-affiliate-cost-attribution",
+      "title": "亚马逊联盟营销：归因逻辑、三方博弈和真实成本（写给卖家的全景版）",
+      "path": "knowledge/zach-wechat/zach-affiliate-cost-attribution",
+      "capabilities": 2,
+      "sources": [
+        "https://mp.weixin.qq.com/s/fmd8P_nT0DpEoY0XWmkfsg"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    },
+    {
+      "number": 15,
+      "name": "zach-terminology-framework-brief",
+      "title": "跟 AI 协作的一个心得：用专业术语说话，比大白话准得多（附开源 Skill ）",
+      "path": "knowledge/zach-wechat/zach-terminology-framework-brief",
+      "capabilities": 3,
+      "sources": [
+        "https://github.com/zach22-1999/generic-skills",
+        "https://mp.weixin.qq.com/s/w0xih8VW469P0Qmwez2vkQ"
+      ],
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "method": "METHOD.md"
+    }
+  ],
+  "entry_count": 11,
+  "capabilities": 25,
+  "installable": false,
+  "original_removed_numbers": [
+    1,
+    2,
+    7,
+    14,
+    16
+  ]
+}

@@ -1,27 +1,23 @@
-# Zach公众号与配套资料蒸馏交付
+# Zach公众号蒸馏知识库
 
-2026-11-13；11个Skill草稿、25张能力卡。保留原文章编号。
+保留11项知识、25张能力卡，沿用原文章编号。已按用户要求与作者原版Skill分开，不进入Skill主目录、安装列表或数量统计。
 
-已有709项正式目录的统计保持原口径；本批11项单列为来源范围草稿，已编译和核对实际合成任务输出，未安装或宣称真实业务验收。
+[逐项知识用途](zach-skill-functions-zh.md) · [作者原版Skill与安装情况](zach-original-skills-20261113.md)
 
-[逐个查看：功能、所需资料、交付物与调用示例](zach-skill-functions-zh.md)
+| 原编号 | 知识资料 |
+|---|---|
+| 03 | [Skill：新的一年亚马逊运营最应该掌握的AI技能](../knowledge/zach-wechat/zach-03-report-skill-iteration/README.md) |
+| 04 | [我决定把烧掉了1000美金Token的选品Skill开源给大家用](../knowledge/zach-wechat/zach-04-product-research-evidence-audit/README.md) |
+| 05 | [继续开源Skill——验证你的选品想法是真需求还是自嗨](../knowledge/zach-wechat/zach-05-feature-demand-triangulation/README.md) |
+| 06 | [Claude Code 官方的 Skill 分类不适合亚马逊卖家，我重新搞了一套](../knowledge/zach-wechat/zach-skill-constraint-spectrum/README.md) |
+| 08 | [不会写 Skill？我开源了一个能帮你写的 Skill](../knowledge/zach-wechat/zach-seller-skill-six-questions/README.md) |
+| 09 | [广告花出去的钱买回了什么？开源一个搜索词报告分析 Skill](../knowledge/zach-wechat/zach-search-term-evidence-review/README.md) |
+| 10 | [全网第一本GBrain实战手册：打造跨境卖家的第二大脑（76页PDF全部开源）](../knowledge/zach-wechat/zach-business-context-memory-audit/README.md) |
+| 11 | [影响自然排名的CVR到底是多少？用 SIF + 业务报告做成开源 Skill 告诉你！](../knowledge/zach-wechat/zach-cvr-warning-audit/README.md) |
+| 12 | [怎么在会员日之前搞定你的 List Price？一口气给你拆清楚亚马逊的混乱的价格体系](../knowledge/zach-wechat/zach-reference-price-audit/README.md) |
+| 13 | [亚马逊联盟营销：归因逻辑、三方博弈和真实成本（写给卖家的全景版）](../knowledge/zach-wechat/zach-affiliate-cost-attribution/README.md) |
+| 15 | [跟 AI 协作的一个心得：用专业术语说话，比大白话准得多（附开源 Skill ）](../knowledge/zach-wechat/zach-terminology-framework-brief/README.md) |
 
-| 顺序 | 中文功能与入口 | 主要交付 | 能力卡 |
-|---|---|---|---:|
-| 03 | [报告分析流程变Skill、BA份额比复核](../skills/amazon-ecommerce/zach-03-report-skill-iteration/SKILL.md) | Skill需求草稿、分析规则、样本差异与迭代记录；或可复算的BA份额比表及数据缺口。 | 2 |
-| 04 | [选品数据与报告验收](../skills/amazon-ecommerce/zach-04-product-research-evidence-audit/SKILL.md) | 产品×属性证据表、缺失与冲突清单、评分复算结果、交付验收矩阵和返工事项。 | 2 |
-| 05 | [产品新功能需求验证](../skills/amazon-ecommerce/zach-05-feature-demand-triangulation/SKILL.md) | 三类证据对照表、附条件的需求判断、可信度与缺口清单；还能检查报告和CSV能否追溯到原始记录。 | 2 |
-| 06 | [Skill规则设计与失败修正](../skills/development-automation/zach-skill-constraint-spectrum/SKILL.md) | 各步骤约束设计表、防错规则、回归检查方案，或销量异常诊断的证据清单。 | 3 |
-| 08 | [六问梳理Skill需求](../skills/amazon-ecommerce/zach-seller-skill-six-questions/SKILL.md) | 六问需求表、明确的规则与交付约定、仍需补充的信息。 | 1 |
-| 09 | [广告搜索词分析复核与页面内容反馈](../skills/amazon-ecommerce/zach-search-term-evidence-review/SKILL.md) | 有证据说明的操作候选、样本不足与数据缺口、页面内容缺口及表达建议。 | 2 |
-| 10 | [经营知识整理与AI记忆核查](../skills/amazon-ecommerce/zach-business-context-memory-audit/SKILL.md) | 上下文缺口表、Markdown业务知识页草稿、记忆核查题集和错误分析。 | 3 |
-| 11 | [转化率与排名预警复核](../skills/amazon-ecommerce/zach-cvr-warning-audit/SKILL.md) | 数据可用性审查、候选阈值复算与选择表、预警核查事项和待验证假设。 | 3 |
-| 12 | [促销价格证据检查与折扣上限计算](../skills/amazon-ecommerce/zach-reference-price-audit/SKILL.md) | 价格证据和缺口表、各约束计算过程、可允许的活动价格上限及限制来源。 | 2 |
-| 13 | [联盟营销成本与归因复核](../skills/amazon-ecommerce/zach-affiliate-cost-attribution/SKILL.md) | 渠道成本与现金流对比、归因证据及缺口、小规模验证计划。 | 2 |
-| 15 | [专业术语准备、评论洞察与卖点草稿](../skills/development-automation/zach-terminology-framework-brief/SKILL.md) | 术语指南、来源状态、提示词对照与JSON/HTML草稿；或评论任务证据表、五点卖点草稿。 | 3 |
+来源与许可沿用各条声明；第10篇手册派生内容保留CC BY-NC-SA 4.0。原始公众号全文与整本手册未上传。
 
-配套资料：三个GitHub仓库、两份飞书提示词已读取。扣子分享只显示官网；未读图中文字及真实平台运行仍缺。当前仓库与文章版本差异及代码静态风险已写入相应能力卡，不将代码输出当然视为事实。
-
-许可：第10篇手册派生增量保留CC BY-NC-SA 4.0归属/相同方式共享/非商业限制；MIT资源保留原许可，详见各包资源声明。来源完整归档没有上传。
-
-[机器可读草稿清单](../curated/zach-cangjie-drafts.json)
+[机器可读知识目录](../curated/zach-knowledge-index.json)

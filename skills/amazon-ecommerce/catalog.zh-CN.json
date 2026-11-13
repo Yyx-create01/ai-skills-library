@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "updated": "2026-11-13",
-  "total": 30,
-  "scope": "正式索引中的amazon-ecommerce入口；路径保持不变，分类用于中文导航。",
-  "validation_scope": "30项功能卡与入口覆盖；本轮6项改动技能通过元数据校验，两套恢复项目有离线合成测试，不代表全量业务验证。",
+  "total": 37,
+  "scope": "37个已收录亚马逊Skill：23个既有项目/工具、7个Hanna课程定制、7个Zach原版。11项公众号知识另列。",
+  "validation_scope": "保留Zach原版来源与验证状态；本轮恢复与合并相关技能通过离线校验，不代表37项全量真实业务验证。",
   "path_base": "repository_root",
   "categories": [
     {
       "id": "selection",
       "name_zh": "选品、竞品与产品开发",
-      "count": 3,
+      "count": 5,
       "summary": "筛选赛道、对比竞品，并把评论证据转成产品与组套开发候选。"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": "search",
       "name_zh": "关键词资产与搜索表现",
-      "count": 2,
+      "count": 3,
       "summary": "沉淀产品线词库、分析SQP搜索表现，梳理流量路径与多ASIN分工。"
     },
     {
@@ -39,7 +39,7 @@
     {
       "id": "ads",
       "name_zh": "亚马逊广告投放与优化",
-      "count": 8,
+      "count": 9,
       "summary": "处理广告选词、新品测试、赢家迁移、ACoS诊断、老品扩量、异常与否词。"
     },
     {
@@ -56,14 +56,14 @@
     },
     {
       "id": "monitoring",
-      "name_zh": "页面变化监控",
-      "count": 1,
-      "summary": "搭建ASIN页面变化监控，记录页面、可售与变体变化。"
+      "name_zh": "页面监控与新品准备度",
+      "count": 3,
+      "summary": "搭建ASIN页面变化监控，或评估新品展示机会的准备缺口。"
     },
     {
       "id": "support",
       "name_zh": "活动、站外内容与跨境配套",
-      "count": 3,
+      "count": 4,
       "summary": "制作活动方案、短视频/达人内容，并梳理跨境合规、税务与物流事项。"
     }
   ],
@@ -80,7 +80,8 @@
       "category_zh": "选品、竞品与产品开发",
       "preferred_path": "skills/amazon-ecommerce/doubao-product-selection",
       "original_path": "skills/amazon-ecommerce/doubao-product-selection",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "competitive-analysis",
@@ -94,7 +95,8 @@
       "category_zh": "选品、竞品与产品开发",
       "preferred_path": "skills/amazon-ecommerce/competitive-analysis",
       "original_path": "skills/amazon-ecommerce/competitive-analysis",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "voc-product-strategist",
@@ -108,7 +110,8 @@
       "category_zh": "选品、竞品与产品开发",
       "preferred_path": "skills/amazon-ecommerce/voc-product-strategist",
       "original_path": "skills/amazon-ecommerce/voc-product-strategist",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "amazon-voc-analysis",
@@ -122,7 +125,8 @@
       "category_zh": "评论分析与用户洞察（VOC）",
       "preferred_path": "skills/amazon-ecommerce/amazon-voc-analysis",
       "original_path": "skills/amazon-ecommerce/amazon-voc-analysis",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "voc-comment-analysis",
@@ -136,7 +140,8 @@
       "category_zh": "评论分析与用户洞察（VOC）",
       "preferred_path": "skills/amazon-ecommerce/voc-comment-analysis",
       "original_path": "skills/amazon-ecommerce/voc-comment-analysis",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "voc-insight",
@@ -150,7 +155,8 @@
       "category_zh": "评论分析与用户洞察（VOC）",
       "preferred_path": "skills/amazon-ecommerce/voc-insight",
       "original_path": "skills/amazon-ecommerce/voc-insight",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "review-analyzer-v3",
@@ -164,7 +170,8 @@
       "category_zh": "评论分析与用户洞察（VOC）",
       "preferred_path": "skills/amazon-ecommerce/review-analyzer-v3",
       "original_path": "skills/amazon-ecommerce/review-analyzer-v3",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "keyword-asset-library",
@@ -178,7 +185,8 @@
       "category_zh": "关键词资产与搜索表现",
       "preferred_path": "skills/amazon-ecommerce/keyword-asset-library",
       "original_path": "skills/amazon-ecommerce/keyword-asset-library",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "sqp-brand-analysis",
@@ -192,7 +200,8 @@
       "category_zh": "关键词资产与搜索表现",
       "preferred_path": "skills/amazon-ecommerce/sqp-brand-analysis",
       "original_path": "skills/amazon-ecommerce/sqp-brand-analysis",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "amazon-listing-generator",
@@ -206,7 +215,8 @@
       "category_zh": "Listing文案与本地化",
       "preferred_path": "skills/amazon-ecommerce/amazon-listing-generator",
       "original_path": "skills/amazon-ecommerce/amazon-listing-generator",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "listing-optimizer",
@@ -220,7 +230,8 @@
       "category_zh": "Listing文案与本地化",
       "preferred_path": "skills/amazon-ecommerce/listing-optimizer",
       "original_path": "skills/amazon-ecommerce/listing-optimizer",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "doubao-listing-localization",
@@ -234,7 +245,8 @@
       "category_zh": "Listing文案与本地化",
       "preferred_path": "skills/amazon-ecommerce/doubao-listing-localization",
       "original_path": "skills/amazon-ecommerce/doubao-listing-localization",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "amazon-ai-listing-auditor",
@@ -248,7 +260,8 @@
       "category_zh": "Alexa for Shopping与AI购物内容审计",
       "preferred_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
       "original_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "amazon-listing-intent-auditor",
@@ -262,7 +275,8 @@
       "category_zh": "Alexa for Shopping与AI购物内容审计",
       "preferred_path": "curated/overrides/amazon-listing-intent-auditor",
       "original_path": "skills/amazon-ecommerce/3.检查listing搜索意图-意图打分",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "hanna-amazon-ads",
@@ -276,7 +290,8 @@
       "category_zh": "亚马逊广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-amazon-ads",
       "original_path": "skills/amazon-ecommerce/hanna-amazon-ads",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "course-derived-custom-skill"
     },
     {
       "id": "hanna-keyword-research",
@@ -290,7 +305,8 @@
       "category_zh": "亚马逊广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-keyword-research",
       "original_path": "skills/amazon-ecommerce/hanna-keyword-research",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "course-derived-custom-skill"
     },
     {
       "id": "hanna-new-product-launch",
@@ -304,7 +320,8 @@
       "category_zh": "亚马逊广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-new-product-launch",
       "original_path": "skills/amazon-ecommerce/hanna-new-product-launch",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "course-derived-custom-skill"
     },
     {
       "id": "hanna-res-per-migration",
@@ -318,7 +335,8 @@
       "category_zh": "亚马逊广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-res-per-migration",
       "original_path": "skills/amazon-ecommerce/hanna-res-per-migration",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "course-derived-custom-skill"
     },
     {
       "id": "hanna-acos-diagnosis",
@@ -332,7 +350,8 @@
       "category_zh": "亚马逊广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-acos-diagnosis",
       "original_path": "skills/amazon-ecommerce/hanna-acos-diagnosis",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "course-derived-custom-skill"
     },
     {
       "id": "hanna-growth-plan",
@@ -346,7 +365,8 @@
       "category_zh": "亚马逊广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-growth-plan",
       "original_path": "skills/amazon-ecommerce/hanna-growth-plan",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "course-derived-custom-skill"
     },
     {
       "id": "hanna-scenario-triage",
@@ -360,7 +380,8 @@
       "category_zh": "亚马逊广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/hanna-scenario-triage",
       "original_path": "skills/amazon-ecommerce/hanna-scenario-triage",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "course-derived-custom-skill"
     },
     {
       "id": "negative-keyword-optimizer",
@@ -374,7 +395,8 @@
       "category_zh": "亚马逊广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/negative-keyword-optimizer",
       "original_path": "skills/amazon-ecommerce/negative-keyword-optimizer",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "amazon-bundle-image-composer",
@@ -388,7 +410,8 @@
       "category_zh": "Bundle组套内容与主图",
       "preferred_path": "skills/amazon-ecommerce/amazon-bundle-image-composer",
       "original_path": "skills/amazon-ecommerce/amazon-bundle-image-composer",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "amazon-bundle-automation",
@@ -402,7 +425,8 @@
       "category_zh": "Bundle组套内容与主图",
       "preferred_path": "skills/amazon-ecommerce/amazon-bundle-automation",
       "original_path": "skills/amazon-ecommerce/amazon-bundle-automation",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "artifact-template-amazon-performance-plan",
@@ -416,7 +440,8 @@
       "category_zh": "业绩计划与库存清货",
       "preferred_path": "skills/amazon-ecommerce/artifact-template-amazon-performance-plan",
       "original_path": "skills/amazon-ecommerce/artifact-template-amazon-performance-plan",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "amazon-clearance-jp-us",
@@ -430,7 +455,8 @@
       "category_zh": "业绩计划与库存清货",
       "preferred_path": "skills/amazon-ecommerce/amazon-clearance-jp-us",
       "original_path": "skills/amazon-ecommerce/amazon-clearance-jp-us",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "amazon-listing-monitor",
@@ -441,10 +467,11 @@
       "example": "给这批ASIN搭一个每天检查标题、价格和可售变化的监控，并配置飞书提醒。",
       "boundary": "这是建设监控系统的技能，不表示监控已启用；正式入口在curated/overrides，实际提醒需明确配置与授权。",
       "category": "monitoring",
-      "category_zh": "页面变化监控",
+      "category_zh": "页面监控与新品准备度",
       "preferred_path": "curated/overrides/amazon-listing-monitor",
       "original_path": "skills/amazon-ecommerce/amazon-listing-monitor",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "doubao-ecommerce-proposal",
@@ -458,7 +485,8 @@
       "category_zh": "活动、站外内容与跨境配套",
       "preferred_path": "skills/amazon-ecommerce/doubao-ecommerce-proposal",
       "original_path": "skills/amazon-ecommerce/doubao-ecommerce-proposal",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "doubao-cross-border-growth-content",
@@ -472,7 +500,8 @@
       "category_zh": "活动、站外内容与跨境配套",
       "preferred_path": "skills/amazon-ecommerce/doubao-cross-border-growth-content",
       "original_path": "skills/amazon-ecommerce/doubao-cross-border-growth-content",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
     },
     {
       "id": "doubao-ecommerce-compliance-tax-logistics",
@@ -486,7 +515,120 @@
       "category_zh": "活动、站外内容与跨境配套",
       "preferred_path": "skills/amazon-ecommerce/doubao-ecommerce-compliance-tax-logistics",
       "original_path": "skills/amazon-ecommerce/doubao-ecommerce-compliance-tax-logistics",
-      "dependency_review": false
+      "dependency_review": false,
+      "origin_type": "existing-local-or-project-skill"
+    },
+    {
+      "id": "zach-product-research",
+      "name_zh": "Sorftime选品调研与完整报告",
+      "function": "市场与Top100分析、产品属性交叉表、Go/No-Go建议、Markdown/HTML/看板/Excel。",
+      "inputs": "品类关键词、目标站点、预算与成本假设；Sorftime账号及MCP接口。",
+      "outputs": "市场与Top100分析、产品属性交叉表、Go/No-Go建议、Markdown/HTML/看板/Excel。",
+      "example": "用zach-product-research调研美国站便携风扇，先确认Sorftime数据与成本参数。",
+      "boundary": "已通过作者示例渲染校验；当前会话无Sorftime工具，在线采集尚待连接。",
+      "category": "selection",
+      "category_zh": "选品、竞品与产品开发",
+      "preferred_path": "skills/amazon-ecommerce/zach-product-research",
+      "original_path": "skills/amazon-ecommerce/zach-product-research",
+      "dependency_review": true,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true
+    },
+    {
+      "id": "zach-feature-demand-validator",
+      "name_zh": "评论、搜索与社区交叉验证功能需求",
+      "function": "需求判断报告和五份来源CSV，含支持、反对、信号强弱与数据缺口。",
+      "inputs": "品类或ASIN、待验证功能、站点；Sorftime数据或可追溯评论证据包及公开搜索资料。",
+      "outputs": "需求判断报告和五份来源CSV，含支持、反对、信号强弱与数据缺口。",
+      "example": "用zach-feature-demand-validator验证便携风扇可换电池功能的需求。",
+      "boundary": "评论证据包解析已运行；三路真实采集和整份需求判断未执行。",
+      "category": "selection",
+      "category_zh": "选品、竞品与产品开发",
+      "preferred_path": "skills/amazon-ecommerce/zach-feature-demand-validator",
+      "original_path": "skills/amazon-ecommerce/zach-feature-demand-validator",
+      "dependency_review": true,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true
+    },
+    {
+      "id": "zach-search-term-analyzer",
+      "name_zh": "BA热门搜索词与自家ASIN份额分析",
+      "function": "场景A/B路由、品牌/词频/市场结构/成交系数/趋势七类分析与图表。",
+      "inputs": "Brand Analytics Top Search Terms原始CSV、自家ASIN；可选品类词表与阈值。",
+      "outputs": "场景A/B路由、品牌/词频/市场结构/成交系数/趋势七类分析与图表。",
+      "example": "用zach-search-term-analyzer分析这份BA周报，自家ASIN为B012345678。",
+      "boundary": "本地脚本和合成BA报表验证；BA份额系数不等于实际CVR，阈值为作者默认。",
+      "category": "search",
+      "category_zh": "关键词资产与搜索表现",
+      "preferred_path": "skills/amazon-ecommerce/zach-search-term-analyzer",
+      "original_path": "skills/amazon-ecommerce/zach-search-term-analyzer",
+      "dependency_review": false,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true
+    },
+    {
+      "id": "zach-search-term-report-analyzer",
+      "name_zh": "广告搜索词清洗、分类与决策报告",
+      "function": "词根分类工作簿、明细CSV、否词候选、报告、HTML操作台与运行JSON。",
+      "inputs": "SP/SB/SD搜索词CSV或Excel、单个ASIN、品牌、目标ACoS；Listing快照可选。",
+      "outputs": "词根分类工作簿、明细CSV、否词候选、报告、HTML操作台与运行JSON。",
+      "example": "用zach-search-term-report-analyzer分析搜索词报告，品牌Example，目标ACoS20%。",
+      "boundary": "作者107项本地测试通过；语义分类需AI或人工完成，输出候选不直接改广告。",
+      "category": "ads",
+      "category_zh": "亚马逊广告投放与优化",
+      "preferred_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
+      "original_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
+      "dependency_review": false,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true
+    },
+    {
+      "id": "zach-listing-health-checker",
+      "name_zh": "Listing前台巡检与搜索可见性检查",
+      "function": "前台价格、购物车、卖家、配送、排名等检查结果及关键词可见性报告。",
+      "inputs": "ASIN列表、站点；期望卖家、关键词与输出目录可选。",
+      "outputs": "前台价格、购物车、卖家、配送、排名等检查结果及关键词可见性报告。",
+      "example": "用zach-listing-health-checker检查这些ASIN的购物车和配送状态。",
+      "boundary": "CLI与离线解析检查；真实Amazon访问可能受地区、验证码和页面结构影响，未宣称在线巡检跑通。",
+      "category": "monitoring",
+      "category_zh": "页面监控与新品准备度",
+      "preferred_path": "skills/amazon-ecommerce/zach-listing-health-checker",
+      "original_path": "skills/amazon-ecommerce/zach-listing-health-checker",
+      "dependency_review": false,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true
+    },
+    {
+      "id": "zach-sif-cvr-threshold-analyzer",
+      "name_zh": "业务日报与SIF排名联合测算预警阈值",
+      "function": "候选CVR阈值、预警指标、排名事件及CSV/HTML分析报告。",
+      "inputs": "单ASIN日级业务报表、SIF日级关键词缓存；核心词、起投日可选。",
+      "outputs": "候选CVR阈值、预警指标、排名事件及CSV/HTML分析报告。",
+      "example": "用zach-sif-cvr-threshold-analyzer分析这份业务日报与SIF缓存。",
+      "boundary": "作者5项本地测试通过，含样例端到端；真实分析仍需SIF缓存和业务报表。",
+      "category": "monitoring",
+      "category_zh": "页面监控与新品准备度",
+      "preferred_path": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer",
+      "original_path": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer",
+      "dependency_review": false,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true
+    },
+    {
+      "id": "zach-seller-skill-creator",
+      "name_zh": "把卖家工作流程编成可复用Skill",
+      "function": "Skill文件与支持资源、评测任务、结果对照和打包材料，按所选阶段推进。",
+      "inputs": "重复性运营流程、业务目标、步骤、方法、触发方式、输出要求与样例。",
+      "outputs": "Skill文件与支持资源、评测任务、结果对照和打包材料，按所选阶段推进。",
+      "example": "用zach-seller-skill-creator把我的每周广告复盘流程写成Skill。",
+      "boundary": "UTF-8模式自校验通过；六问引导可用，Claude/API描述优化链尚未实测。",
+      "category": "support",
+      "category_zh": "活动、站外内容与跨境配套",
+      "preferred_path": "skills/amazon-ecommerce/zach-seller-skill-creator",
+      "original_path": "skills/amazon-ecommerce/zach-seller-skill-creator",
+      "dependency_review": true,
+      "origin_type": "upstream-github-original",
+      "installed_in_codex": true
     }
   ],
   "retired_skill_ids": [

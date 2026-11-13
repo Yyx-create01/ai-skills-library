@@ -1,10 +1,10 @@
 # 当前工作技能目录
 
-新增交付：[Zach公众号与配套资料的11个Skill草稿](reports/zach-cangjie-20261113.md)（25张能力卡，单列草稿，不计入现有704项正式统计）。
+本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-[亚马逊技能中文分类导航：按10个场景查找30项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
+[亚马逊技能中文分类导航：按10个场景查找37项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
 
-**当前保留 704 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能；本次再合并5项重复入口；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
+**当前保留 712 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
 
 [中文领域与工具说明](reports/domain-guide-zh.md) · [完整用途CSV](reports/domain-catalog.csv) · [本轮删除记录](reports/specialized-purge.md)
 
@@ -716,3 +716,18 @@
 | [usp-extraction](<skills/marketing-copywriting/usp-extraction/SKILL.md>) | marketing-copywriting | 当用户需要找出产品/服务的独特竞争优势来写定位文案或广告主轴时调用。 适用于：产品同质化严重不知怎么差异化、新产品定位、重新审视现有产品的竞争优势。 核心信号：用户在问"我的产品和别人有什么不同""怎么让客户选我而不是对手"。 不适用于：已有明确USP只需要执行、不需要竞争分析的产品（如垄断市场）。 |
 | [visibility-design](<skills/marketing-copywriting/visibility-design/SKILL.md>) | marketing-copywriting | 当用户在想"怎么让别人看到我的产品""怎么让用户使用产品的行为被更多人注意到""产品是私密的怎么推广"时激活此 skill。 典型触发信号：用户的产品是私下使用的（如软件、药品、内衣），或在问"为什么好产品没人知道"。 不适用于：纯广告投放策略、内容营销、或与"可见性"无关的品牌问题。 核心判断：用 |
 | [wom-diagnosis](<skills/marketing-copywriting/wom-diagnosis/SKILL.md>) | marketing-copywriting | 当用户说"我的活动一开始很火但后来没人提了""为什么口碑很快就消失了""怎么区分临时口碑和持续口碑""我的产品发布获得大量关注但两周后销量断崖"时激活此skill。 典型触发信号：用户提到"口碑衰减""热度消退""昙花一现""一开始很火后来不行""持续讨论""口碑持续性"等。 不适用于：纯内容创作问 |
+
+## Zach作者原版Skill
+
+| 中文功能 | Skill入口 |
+|---|---|
+| Sorftime选品调研与完整报告 | [zach-product-research](<skills/amazon-ecommerce/zach-product-research/SKILL.md>) |
+| 评论、搜索与社区交叉验证功能需求 | [zach-feature-demand-validator](<skills/amazon-ecommerce/zach-feature-demand-validator/SKILL.md>) |
+| BA热门搜索词与自家ASIN份额分析 | [zach-search-term-analyzer](<skills/amazon-ecommerce/zach-search-term-analyzer/SKILL.md>) |
+| 广告搜索词清洗、分类与决策报告 | [zach-search-term-report-analyzer](<skills/amazon-ecommerce/zach-search-term-report-analyzer/SKILL.md>) |
+| Listing前台巡检与搜索可见性检查 | [zach-listing-health-checker](<skills/amazon-ecommerce/zach-listing-health-checker/SKILL.md>) |
+| 业务日报与SIF排名联合测算预警阈值 | [zach-sif-cvr-threshold-analyzer](<skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer/SKILL.md>) |
+| 把卖家工作流程编成可复用Skill | [zach-seller-skill-creator](<skills/amazon-ecommerce/zach-seller-skill-creator/SKILL.md>) |
+| 专业术语核验与提示词改写 | [zach-term-miner](<skills/development-automation/zach-term-miner/SKILL.md>) |
+
+本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill37项、全库已收录712项、物理包1,285个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。

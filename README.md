@@ -1,17 +1,19 @@
 # AI Skills Library
 
-新增交付：[Zach公众号与配套资料的11个Skill草稿](reports/zach-cangjie-20261113.md)（25张能力卡，单列草稿，不计入现有704项正式统计）。
+本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-面向个人亚马逊业务与相关工作的私有技能库。当前正式入口 **704 项**，保留电商、办公、设计、数据分析及通用开发。
+面向个人亚马逊业务与相关工作的私有技能库。当前已收录入口 **712 项**，保留电商、办公、设计、数据分析及通用开发。
 
 ## 从这里开始
 
-- [新增11个Zach Skill：中文功能、输入输出与调用示例](reports/zach-skill-functions-zh.md)
-- [亚马逊技能中文分类导航：30项功能与调用示例](skills/amazon-ecommerce/README.md)
-- [正式技能目录](INDEX.md)
+- [作者原版Skill：8项安装、功能与验证情况](reports/zach-original-skills-20261113.md)
+- [公众号知识库：11项方法参考](knowledge/README.md)
+
+- [亚马逊技能中文分类导航：37项功能与调用示例](skills/amazon-ecommerce/README.md)
+- [已收录Skill目录](INDEX.md)
 - [中文领域和工具用途](reports/domain-guide-zh.md)
-- [全部704项用途清单CSV](reports/domain-catalog.csv)
-- [机器可读正式索引](curated/manifest.json)
+- [全部712项用途清单CSV](reports/domain-catalog.csv)
+- [机器可读收录索引](curated/manifest.json)
 - [本轮清理记录](reports/specialized-purge.md)
 
 ## 新增亚马逊广告运营技能（2026-11-13）
@@ -24,7 +26,7 @@
 
 同时删除上一轮275项的原始归档及不同版本，以及此前排除的测试/示例包；当前分支共删除385个文件包、3,410个文件，不再只隐藏索引。保留的知识库与产品设计同名实现不受影响，8处旧归档链接已修正。
 
-仓库当前还保留 **1,288 个文件包**，包含保留技能的不同版本。日常安装使用704项正式索引指向的路径；[总表](ALL-SKILLS.md)和[catalog.json](catalog.json)用于查找保留版本。
+仓库当前还保留 **1,285 个文件包**，包含保留技能的不同版本。日常安装使用712项正式索引指向的路径；[总表](ALL-SKILLS.md)和[catalog.json](catalog.json)用于查找保留版本。
 
 ## 使用条件
 
@@ -42,8 +44,6 @@
 
 ## Rufus专用流程清理（2026-11-13）
 
-按用户当前以Alexa for Shopping为主的用法，删除5个Rufus专用技能文件包及正式入口，亚马逊正式技能由40项调整为35项；保留11个另列的Zach草稿。保留通用AI购物审计与其他业务技能。[删除范围与核验说明](reports/rufus-skill-retirement-2026-11-13.md)。
+按用户当前以Alexa for Shopping为主的用法，删除5个Rufus专用技能文件包及已收录入口，当时亚马逊收录技能由40项调整为35项。本次另新增7个Zach原版，现为42项；11项公众号资料已移入知识库。保留通用AI购物审计与其他业务技能。[删除范围与核验说明](reports/rufus-skill-retirement-2026-11-13.md)。
 
-## 亚马逊Skill精简与资源恢复（2026-11-13）
-
-5个重复入口已并入4个保留技能，正式亚马逊入口35→30；两套完整项目的可复用运行资源已恢复。当前全库正式入口704项、物理包1,288个，另列11个Zach草稿（其中亚马逊9个）。[合并映射、测试与运行边界](reports/amazon-skill-consolidation-2026-11-13.md)。
+本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill37项、全库已收录712项、物理包1,285个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。

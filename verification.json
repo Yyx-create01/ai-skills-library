@@ -1,7 +1,7 @@
 {
   "valid": true,
-  "bundles_verified": 1277,
-  "formal_work_entries": 704,
+  "bundles_verified": 1285,
+  "formal_work_entries": 712,
   "archive_packages_deleted": 385,
   "errors": [],
   "details": "curated/specialized-purge-validation.json",
@@ -30,7 +30,7 @@
     "removed_files": 51,
     "resource_recovery_packages": 2,
     "report": "reports/amazon-skill-consolidation-2026-11-13.md",
-    "current_packaged_bundles": 1288,
-    "scope": "本轮变更包与索引核验，保留此前证据；未重跑全库业务，11个草稿不晋级。"
+    "current_packaged_bundles": 1285,
+    "scope": "本轮变更包、索引与并发更新一致性核验；保留原Zach安装验证报告，11项公众号资料已移入knowledge，不计入Skill。"
   }
 }
