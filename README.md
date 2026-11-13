@@ -6,6 +6,7 @@
 
 ## 从这里开始
 
+- [新增16个Zach Skill：中文功能、输入输出与调用示例](reports/zach-skill-functions-zh.md)
 - [亚马逊技能中文分类导航：40项功能与调用示例](skills/amazon-ecommerce/README.md)
 - [正式技能目录](INDEX.md)
 - [中文领域和工具用途](reports/domain-guide-zh.md)
