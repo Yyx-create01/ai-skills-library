@@ -4,7 +4,7 @@
     "scope": "保留电商、办公、设计、数据与通用开发；移出六类非工作用途275项，并清理专用开发工具67项。",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 712,
+    "curated_entries": 709,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
@@ -12,7 +12,7 @@
     "historical_bundles_retained": 573,
     "dependency_review_entries": 78,
     "categories": {
-      "amazon-ecommerce": 37,
+      "amazon-ecommerce": 34,
       "apps-integrations": 91,
       "development-automation": 124,
       "documents-data": 38,
@@ -32,18 +32,23 @@
   "entries": [
     {
       "name": "amazon-ai-listing-auditor",
-      "description": "审查亚马逊页面对Alexa for Shopping等AI购物问答的事实可读性、搜索表达与购买决策信息。适用于Listing体检、问答知识库和新品页面准备检查，输出证据缺口与改进建议；不预测Notable Arrivals获标概率，不代表已验证购物助手自动采集。",
+      "description": "审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
       "original_archive_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
-      "selection": "original-preferred",
+      "selection": "maintained-consolidation",
       "static_frontmatter_valid": true,
       "runtime_verified": false,
       "dependency_review": false,
       "unresolved_explicit_links": [],
       "source_classes": [
         "project-or-source"
-      ]
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
+        "scope": "搜索词90项、快照9项离线测试；三入口元数据与资源校验，未做真实业务验证。"
+      }
     },
     {
       "name": "amazon-bundle-automation",
@@ -112,34 +117,25 @@
       }
     },
     {
-      "name": "amazon-listing-intent-auditor",
-      "description": "audit and improve amazon marketplace listing pages through intent-aware search path analysis. use when reviewing amazon listings, product detail pages, seo copy, titles, bullet points, backend keywords, a+ content, images, variation strategy, cross-sell opportunities, or advertising keyword structure using six query intent types: specification, generalization, equivalence, substitution, complement, and irrelevant. useful for sellers who want a checklist, scoring report, optimization roadmap, or search path map for a product listing.",
-      "category": "amazon-ecommerce",
-      "path": "curated/overrides/amazon-listing-intent-auditor",
-      "original_archive_path": "skills/amazon-ecommerce/3.检查listing搜索意图-意图打分",
-      "selection": "repaired-yaml",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
       "name": "amazon-listing-monitor",
-      "description": "Use when building an Amazon product page monitoring system with daily checks, Feishu notifications, and GitHub Actions deployment. Triggers: \"Amazon monitoring\", \"listing change detection\", \"product page checker\", \"ASIN monitoring with Feishu\", \"亚马逊监控\".",
+      "description": "检查亚马逊前台页面当前健康状态或持续比较页面变化，覆盖价格、Buy Box、卖家、配送、搜索可见性及本地SQLite快照。适用于上架验收、页面异常排查和持续监控；内容问答与搜索意图审计用amazon-ai-listing-auditor。",
       "category": "amazon-ecommerce",
-      "path": "curated/overrides/amazon-listing-monitor",
+      "path": "skills/amazon-ecommerce/amazon-listing-monitor",
       "original_archive_path": "skills/amazon-ecommerce/amazon-listing-monitor",
-      "selection": "repaired-yaml",
+      "selection": "maintained-consolidation",
       "static_frontmatter_valid": true,
       "runtime_verified": false,
       "dependency_review": false,
       "unresolved_explicit_links": [],
       "source_classes": [
+        "upstream-github-derived",
         "project-or-source"
-      ]
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
+        "scope": "搜索词90项、快照9项离线测试；三入口元数据与资源校验，未做真实业务验证。"
+      }
     },
     {
       "name": "amazon-voc-analysis",
@@ -290,21 +286,6 @@
       "unresolved_explicit_links": [],
       "source_classes": [
         "project-or-source"
-      ]
-    },
-    {
-      "name": "negative-keyword-optimizer",
-      "description": "TRIGGER IMMEDIATELY when the user: - Says anything about 否词, 否定关键词, 否定投放, negative keyword, negative targeting - Mentions search term report analysis, ST报告, 搜索词报告, \"帮我筛一下哪些词该否\" - Talks about 广告ACOS高, 点击浪费, 广告费浪费, 无效流量 - Mentions 前置否定, 后置否定, 阶段性否定, 不否定策略 - Pastes Amazon search term report data (CSV/XLSX content, tables, or keyword lists) - Says \"分析下我的广告搜索词\", \"哪些词需要否定\", \"优化广告ACOS\" This skill does structured 3-phase analysis (strategy → screening → report) for Amazon SP negative keyword and negative product targeting optimization. Supports 4 negation strategies: no-negation, post-negation, pre-negation, and phased negation. Output: graded negative keyword/ASIN recommendations in Chinese with quantified rationale.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/negative-keyword-optimizer",
-      "original_archive_path": "skills/amazon-ecommerce/negative-keyword-optimizer",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "claude-installed"
       ]
     },
     {
@@ -12279,11 +12260,11 @@
     },
     {
       "name": "zach-search-term-report-analyzer",
-      "description": "分析 Amazon Ads SP / SB / SD 搜索词报告。确定性脚本负责清洗、时间窗聚合、词根聚类和决策计算，AI 助手或人工负责词根级语义分类；通过词根继承减少长尾词的待判定比例，输出 Markdown、CSV、HTML 和 JSON 六类结果。\n使用时机：判断搜索词是否应该否定、控成本、继续测试或放量，分析 7/14/30 天 CVR 与 ACOS 变化，或者提炼可反馈给 Listing 的属性词和场景词。\n触发词：/zach-search-term-report-analyzer",
+      "description": "分析亚马逊SP/SB/SD广告搜索词与ASIN报告，清洗聚合、词根分类、受限测试、目标CPA预警与暂停、逐词否定范围审计，输出CSV、Markdown和HTML。适用于搜索词分析、否词和商品否定；BA热门搜索词、SQP和纯ACoS来源诊断分别使用对应技能。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
       "original_archive_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
-      "selection": "upstream-github-original",
+      "selection": "maintained-consolidation",
       "static_frontmatter_valid": true,
       "runtime_verified": false,
       "dependency_review": false,
@@ -12293,28 +12274,8 @@
       ],
       "offline_task_validation": {
         "date": "2026-11-13",
-        "report": "reports/zach-original-skills-20261113.md",
-        "scope": "作者107项本地测试通过；语义分类需AI或人工完成，输出候选不直接改广告。"
-      }
-    },
-    {
-      "name": "zach-listing-health-checker",
-      "description": "以真实消费者视角检查亚马逊Listing健康状态。通过网页抓取模拟消费者浏览体验，\n检查页面可见性、价格、卖家信息、购物车、配送、类目节点、排名、差评等关键指标，\n并验证关键词搜索可见性。使用时机：新品上架后验收、日常巡检、排查Listing异常。\n触发词：/zach-listing-health-checker",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-listing-health-checker",
-      "original_archive_path": "skills/amazon-ecommerce/zach-listing-health-checker",
-      "selection": "upstream-github-original",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "upstream-github-original"
-      ],
-      "offline_task_validation": {
-        "date": "2026-11-13",
-        "report": "reports/zach-original-skills-20261113.md",
-        "scope": "CLI与离线解析检查；真实Amazon访问可能受地区、验证码和页面结构影响，未宣称在线巡检跑通。"
+        "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
+        "scope": "搜索词90项、快照9项离线测试；三入口元数据与资源校验，未做真实业务验证。"
       }
     },
     {
@@ -12597,7 +12558,10 @@
           "sha256": "0e4a2f194e6bbeb3d5f08aacc4aa86844f8ec572b7d860cf89231c16714327bb",
           "bytes": 8160
         }
-      ]
+      ],
+      "historical": true,
+      "current_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
+      "superseded_by": "reports/amazon-skill-consolidation-round2-2026-11-13.md"
     },
     {
       "original_name": "amazon-listing-monitor",
@@ -12611,7 +12575,10 @@
           "sha256": "9bad641ba75ec5f01bd12a5fb0933e700b5d51ea48d5b8703ebb93ce11e3bc1a",
           "bytes": 13041
         }
-      ]
+      ],
+      "historical": true,
+      "current_path": "skills/amazon-ecommerce/amazon-listing-monitor",
+      "superseded_by": "reports/amazon-skill-consolidation-round2-2026-11-13.md"
     }
   ],
   "cangjie_update": {
@@ -16596,5 +16563,15 @@
     ],
     "report": "reports/amazon-skill-consolidation-2026-11-13.md",
     "amazon_formal_entries": 37
+  },
+  "amazon_consolidation_round2": {
+    "date": "2026-11-13",
+    "mapping": {
+      "negative-keyword-optimizer": "zach-search-term-report-analyzer",
+      "amazon-listing-intent-auditor": "amazon-ai-listing-auditor",
+      "zach-listing-health-checker": "amazon-listing-monitor"
+    },
+    "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
+    "amazon_formal_entries": 34
   }
 }

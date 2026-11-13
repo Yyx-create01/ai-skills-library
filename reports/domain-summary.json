@@ -1,11 +1,11 @@
 {
   "date": "2026-11-13",
-  "total": 712,
+  "total": 709,
   "domains": [
     {
       "key": "commerce",
       "name": "电商运营与店铺开发",
-      "count": 70,
+      "count": 67,
       "purpose": "选品、Listing、评论/VOC、广告、清库存、在线客服，以及 Shopify 店铺与扩展开发。"
     },
     {
@@ -132,7 +132,7 @@
     {
       "key": "personal-amazon",
       "name": "个人亚马逊运营技能",
-      "count": 18,
+      "count": 16,
       "purpose": "完成 Listing/AI购物内容审核、评论分析、关键词广告优化、组合商品素材和库存清理。",
       "dependency": "依任务需要商品/评论/广告/库存数据，部分依赖飞书、浏览器或具体项目脚本。"
     },
@@ -537,10 +537,10 @@
     },
     {
       "key": "zach-upstream",
-      "name": "Zach原版公开技能",
-      "count": 8,
+      "name": "Zach公开技能及维护衍生版",
+      "count": 7,
       "purpose": "选品、需求验证、BA/PPC分析、Listing巡检、CVR预警、Skill编写和术语准备。",
-      "dependency": "本次已安装；数据采集、来源核验与模型优化仍分别需要MCP、网络或API。"
+      "dependency": "搜索词已维护合并；巡检并入amazon-listing-monitor。真实数据与工具依本次任务。"
     }
   ],
   "rufus_retirement": {
@@ -555,5 +555,15 @@
   "amazon_consolidation": {
     "removed_entries": 5,
     "report": "reports/amazon-skill-consolidation-2026-11-13.md"
+  },
+  "amazon_consolidation_round2": {
+    "date": "2026-11-13",
+    "mapping": {
+      "negative-keyword-optimizer": "zach-search-term-report-analyzer",
+      "amazon-listing-intent-auditor": "amazon-ai-listing-auditor",
+      "zach-listing-health-checker": "amazon-listing-monitor"
+    },
+    "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
+    "amazon_formal_entries": 34
   }
 }

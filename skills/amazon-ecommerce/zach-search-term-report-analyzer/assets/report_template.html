@@ -232,10 +232,11 @@
   }
   document.getElementById('app').hidden = false;
 
-  var DEC_ORDER = ['negative_candidate', 'reduce_bid', 'scale_up', 'hold_test',
+  var DEC_ORDER = ['pause_test', 'negative_candidate', 'reduce_bid', 'scale_up', 'hold_test',
                    'listing_feedback', 'manual_review', 'observe'];
   var DEC = {
     scale_up:           { label: '放量',        cls: 'd-scale',   bg: 'bg-scale' },
+    pause_test:         { label: '暂停测试', cls: 'd-neg', bg: 'bg-neg' },
     hold_test:          { label: '保持测试',    cls: 'd-hold',    bg: 'bg-hold' },
     reduce_bid:         { label: '降Bid',       cls: 'd-reduce',  bg: 'bg-reduce' },
     negative_candidate: { label: '否词',        cls: 'd-neg',     bg: 'bg-neg' },
@@ -248,9 +249,7 @@
     attribute_term: '属性词', scenario_term: '场景词', irrelevant_term: '无关词',
     asin_term: 'ASIN词'
   };
-  var CUR_MAP = { US: '$', CA: 'CA$', MX: 'MX$', UK: '£', GB: '£', DE: '€', FR: '€',
-                  IT: '€', ES: '€', NL: '€', JP: '¥' };
-  var CUR = CUR_MAP[String(P.meta.site || 'US').toUpperCase()] || '$';
+  var CUR = ((P.meta.decision_policy || {}).currency || '币种未提供') + ' ';
 
   function esc(s) {
     return String(s === null || s === undefined ? '' : s)
@@ -303,7 +302,7 @@
       '涉及花费 ' + fmtMoney(dsp.negative_candidate), 'warn');
   kpi('放量机会', fmtInt(dc.scale_up) + ' 词', '当前花费 ' + fmtMoney(dsp.scale_up), 'good');
   kpi('待判定占比', fmtPct(sm.pending_ratio_terms),
-      '花费占比 ' + fmtPct(sm.pending_ratio_spend) + '（目标 ≤10%）',
+      '花费占比 ' + fmtPct(sm.pending_ratio_spend) + '（如实披露）',
       (sm.pending_ratio_terms > 0.10 || sm.pending_ratio_spend > 0.10) ? 'warn' : 'good');
   kpi('低量池', fmtInt((sm.pool || {}).terms) + ' 词',
       '花费 ' + fmtMoney((sm.pool || {}).spend) + ' · 汇总监控不逐词决策', 'dim');
@@ -453,7 +452,7 @@
       (mixed.length > 3 ? ' 等 ' + mixed.length + ' 词' : '') +
       '。<span class="tag infer" style="margin-left:6px">💡</span>放量判定已按规则降级为保持测试，先稳一周。');
   }
-  pts.push('<span class="tag fact">📊</span>样本不足 ' + insuff.length + ' 词：按词根继承决策或进入低量池（' +
+  pts.push('<span class="tag fact">📊</span>样本不足 ' + insuff.length + ' 词：不继承词根效果结论，受预算约束继续观察或进入复核（' +
     fmtInt((sm.pool || {}).terms) + ' 词 / ' + fmtMoney((sm.pool || {}).spend) + '）汇总监控。');
   document.getElementById('trendPoints').innerHTML =
     pts.map(function (p) { return '<li>' + p + '</li>'; }).join('');
@@ -461,15 +460,8 @@
   // ---------- 方法论脚注 ----------
   var th = meta.thresholds || {};
   var mB = '';
-  mB += '<p><b>词根继承机制：</b>长尾词按词根聚合，AI 助手只对词根做语义分类；点击不足的长尾词继承词根级决策' +
-        '（词根聚合后样本量足够下结论）；词根样本也不足的进入低量池，汇总监控、明确不逐词决策——低量池是决策，不是未决。</p>';
-  mB += '<p><b>分工：</b>数值清洗 / 聚合 / 决策规则由确定性脚本完成（可复现）；词根级语义分类与相关性判断由 AI 助手结合 Listing 上下文完成。</p>';
-  mB += '<p><b>判定门槛：</b>词级样本 ≥' + fmtInt(th.min_clicks_for_judgement) +
-        ' 点击、词根级 ≥' + fmtInt(th.root_min_clicks_for_judgement) +
-        ' 点击；放量需 ≥' + fmtInt(th.min_clicks_for_scale_up) + ' 点击且 ACOS ≤ 目标 ×' +
-        (isNil(th.max_target_acos_multiple_for_scale_up) ? '—' : th.max_target_acos_multiple_for_scale_up) +
-        '；无关词否定门槛：点击 ≥' + fmtInt(th.negative_min_clicks) + ' 或花费 ≥' +
-        fmtMoney(th.negative_min_spend) + '。</p>';
+  mB += '<p><b>统一规则：</b>8/12次点击仅用于筛查；词根表现不继承为单词否定或放量证据。预算、归因和词自身样本分别判断。1个目标CPA预警，2个暂停，可独立配置；缺币种或预算不套固定金额。</p>';
+  mB += '<p><b>否定依据：</b>逐词核实规格、兼容性或购买任务不匹配；词组否定还需完整范围复核。高ACoS和触及花费上限不自动证明无效。</p>';
   mB += '<p><b>数据来源：</b>' + esc(meta.source_file || '—') + '（' + esc(dr[0]) + ' ~ ' + esc(dr[1]) +
         '，窗口 ' + esc((meta.windows || []).join('/')) + ' 天）；派生指标一律由脚本复算，不使用报表原值。</p>';
   if ((meta.unused_fields || []).length) {
@@ -478,8 +470,15 @@
   document.getElementById('methodBox').innerHTML = mB;
 
   document.getElementById('foot').textContent =
-    'zach-search-term-report-analyzer v2 · 生成于 ' + (meta.run_at || meta.generated_at || '') +
+    'zach-search-term-report-analyzer unified · 生成于 ' + (meta.run_at || meta.generated_at || '') +
     ' · 本页零外部依赖，可离线打开 / 打印';
+
+  var policyPanel = document.createElement('section');
+  policyPanel.className = 'panel';
+  policyPanel.innerHTML = '<h2>测试预算与归因状态</h2><p>1个目标CPA预警、2个目标CPA暂停；支持独立上限。暂停不等于否词。金额按本次币种；汇总词需定位投放ID后执行。</p>' +
+    '<table><thead><tr><th>搜索词</th><th>币种</th><th>预警 / 暂停</th><th>预算状态</th><th>归因</th><th>证据状态</th></tr></thead><tbody>' +
+    P.terms.map(function(t) { var b=t.budget||{}; return '<tr><td>'+esc(t.term)+'</td><td>'+esc(b.currency||'未提供')+'</td><td>'+esc(String(b.warning_spend==null?'未配置':b.warning_spend))+' / '+esc(String(b.stop_spend==null?'未配置':b.stop_spend))+'</td><td>'+esc(t.budget_state||'')+'</td><td>'+esc(t.attribution_state||'')+'</td><td>'+esc(t.sample_state||'')+'</td></tr>'; }).join('') + '</tbody></table>';
+  document.body.appendChild(policyPanel);
 })();
 </script>
 </body>

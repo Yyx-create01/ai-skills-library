@@ -57,24 +57,28 @@
       "inputs": "SP/SB/SD搜索词CSV或Excel、单个ASIN、品牌、目标ACoS；Listing快照可选。",
       "outputs": "词根分类工作簿、明细CSV、否词候选、报告、HTML操作台与运行JSON。",
       "example": "用zach-search-term-report-analyzer分析搜索词报告，品牌Example，目标ACoS20%。",
-      "validation": "作者107项本地测试通过；语义分类需AI或人工完成，输出候选不直接改广告。",
+      "validation": "已维护统一规则并合并否词策略；90项离线测试，原107项结果仅是导入历史。",
       "original_files": 31,
-      "installed": true
+      "installed": true,
+      "status": "derived-consolidation"
     },
     {
       "id": "zach-listing-health-checker",
       "name_zh": "Listing前台巡检与搜索可见性检查",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-listing-health-checker",
+      "path": "skills/amazon-ecommerce/amazon-listing-monitor",
       "source_url": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-listing-health-checker",
       "commit": "db1f7d108eb8c43b6de36c6a3e230ebff107e227",
       "group": "monitoring",
       "inputs": "ASIN列表、站点；期望卖家、关键词与输出目录可选。",
       "outputs": "前台价格、购物车、卖家、配送、排名等检查结果及关键词可见性报告。",
       "example": "用zach-listing-health-checker检查这些ASIN的购物车和配送状态。",
-      "validation": "CLI与离线解析检查；真实Amazon访问可能受地区、验证码和页面结构影响，未宣称在线巡检跑通。",
+      "validation": "巡检脚本原字节保留；新增快照比较9项离线测试，非真实网站验收。",
       "original_files": 6,
-      "installed": true
+      "installed": false,
+      "status": "merged",
+      "current_entry": "amazon-listing-monitor",
+      "current_entry_installed": true
     },
     {
       "id": "zach-sif-cvr-threshold-analyzer",
@@ -123,8 +127,10 @@
     }
   ],
   "count": 8,
-  "upstream_originals": true,
-  "code_modified": false,
-  "host_installed": true,
-  "live_business_verified": false
+  "upstream_originals": false,
+  "code_modified": true,
+  "host_installed": false,
+  "live_business_verified": false,
+  "current_status_note": "来源清单保留原8项导入历史；搜索词衍生版和监控合并版已安装，本轮状态见合并说明。",
+  "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md"
 }

@@ -1,9 +1,9 @@
 {
   "schema_version": 1,
   "updated": "2026-11-13",
-  "total": 37,
-  "scope": "37个已收录亚马逊Skill：23个既有项目/工具、7个Hanna课程定制、7个Zach原版。11项公众号知识另列。",
-  "validation_scope": "保留Zach原版来源与验证状态；本轮恢复与合并相关技能通过离线校验，不代表37项全量真实业务验证。",
+  "total": 34,
+  "scope": "34个已收录亚马逊Skill；本轮37→34，三组统一入口，Bundle两项独立。",
+  "validation_scope": "本轮维护合并版离线校验；其他技能沿用此前验证状态，不代表全量业务验收。",
   "path_base": "repository_root",
   "categories": [
     {
@@ -33,13 +33,13 @@
     {
       "id": "ai-shopping",
       "name_zh": "Alexa for Shopping与AI购物内容审计",
-      "count": 2,
+      "count": 1,
       "summary": "检查页面能否支持AI购物问答，以及六类搜索意图和购买路径。"
     },
     {
       "id": "ads",
       "name_zh": "亚马逊广告投放与优化",
-      "count": 9,
+      "count": 8,
       "summary": "处理广告选词、新品测试、赢家迁移、ACoS诊断、老品扩量、异常与否词。"
     },
     {
@@ -56,9 +56,9 @@
     },
     {
       "id": "monitoring",
-      "name_zh": "页面监控与新品准备度",
-      "count": 3,
-      "summary": "搭建ASIN页面变化监控，或评估新品展示机会的准备缺口。"
+      "name_zh": "页面巡检、变化监控与CVR预警",
+      "count": 2,
+      "summary": "检查前台当前状态、比较确认身份快照，或回测CVR与排名预警。"
     },
     {
       "id": "support",
@@ -250,33 +250,19 @@
     },
     {
       "id": "amazon-ai-listing-auditor",
-      "name_zh": "Listing通用AI购物可读性体检",
-      "function": "兼顾SEO、转化和AI问答，检查购物助手是否能准确理解、概括和比较产品。 包含新品页面准备检查，不预测获标资格或概率。",
-      "inputs": "Amazon链接、截图或Listing文本；产品事实与图片、问答等资料按可用范围提供。",
-      "outputs": "页面评分卡、问题诊断、修改建议及FAQ/Q&A内容，按任务可重写文案。",
-      "example": "检查这份页面是否能让AI购物助手说清产品规格、适用对象和购买理由。",
-      "boundary": "适合直接依据页面内容检查AI购物问答准备度；评分不证明实际推荐率提升。",
+      "name_zh": "AI购物问答与六类搜索意图审计",
+      "function": "统一检查页面问答证据、六类搜索意图和新品准备缺口，输出一个证据台账。",
+      "inputs": "站点、ASIN/URL、页面文字/截图与真实规格，可选评论、Q&A和搜索词。",
+      "outputs": "证据台账、搜索路径、FAQ缺口、页面模块修改及优先级；按需改文案。",
+      "example": "审查这条Listing，结合AI购物问答和六类搜索意图，指出缺失证据。",
+      "boundary": "内容审计不代表实际Alexa采集、推荐或官方获标验证；缺资料标未知。",
       "category": "ai-shopping",
       "category_zh": "Alexa for Shopping与AI购物内容审计",
       "preferred_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
       "original_path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
-    },
-    {
-      "id": "amazon-listing-intent-auditor",
-      "name_zh": "六类搜索意图与购买路径审计",
-      "function": "检查规格细化、泛化、等同、替代、互补和无关六类搜索转换，定位页面与流量错位。",
-      "inputs": "Listing、站点、品类、产品事实与关键词；竞品和广告结构可补充。",
-      "outputs": "搜索路径图、意图覆盖诊断、评分与优化路线。",
-      "example": "检查这个Listing是否覆盖规格词、替代品和配件需求，画出买家的搜索路径。",
-      "boundary": "偏搜索意图路径；正式入口位于curated/overrides，目录名为3.检查listing搜索意图-意图打分的是保留包。",
-      "category": "ai-shopping",
-      "category_zh": "Alexa for Shopping与AI购物内容审计",
-      "preferred_path": "curated/overrides/amazon-listing-intent-auditor",
-      "original_path": "skills/amazon-ecommerce/3.检查listing搜索意图-意图打分",
-      "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "maintained-consolidation",
+      "installed_in_codex": true
     },
     {
       "id": "hanna-amazon-ads",
@@ -384,21 +370,6 @@
       "origin_type": "course-derived-custom-skill"
     },
     {
-      "id": "negative-keyword-optimizer",
-      "name_zh": "搜索词与ASIN否定建议",
-      "function": "结合产品相关性、利润和投放阶段分析ST报表，分级筛选否定词与否定商品，做词根复核。",
-      "inputs": "搜索词报告或候选清单、产品规格、售价/毛利、投放目标及自有品牌ASIN信息。",
-      "outputs": "分级否词/否ASIN建议、理由、否定类型与层级及保护项。",
-      "example": "分析这份SP搜索词报告，列出应否、观察和保留的词，并解释经济依据。",
-      "boundary": "适合明确要做否词清单；与Hanna的否词审计有重叠，应校准本次条件，不能机械叠加不同技能阈值。",
-      "category": "ads",
-      "category_zh": "亚马逊广告投放与优化",
-      "preferred_path": "skills/amazon-ecommerce/negative-keyword-optimizer",
-      "original_path": "skills/amazon-ecommerce/negative-keyword-optimizer",
-      "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
-    },
-    {
       "id": "amazon-bundle-image-composer",
       "name_zh": "白底产品图拼成Bundle主图",
       "function": "用确定性合成把分组产品照片排成白底组合图，保留包装文字和真实外观。",
@@ -460,18 +431,19 @@
     },
     {
       "id": "amazon-listing-monitor",
-      "name_zh": "ASIN页面变化监控系统",
-      "function": "搭建定时采集与基线对比流程，监控标题、价格、五点、可售、卖家、类目、变体等变化。",
-      "inputs": "ASIN清单、飞书配置、GitHub Actions及外部定时触发环境。",
-      "outputs": "监控脚本/部署配置、变化记录与飞书提醒机制。",
-      "example": "给这批ASIN搭一个每天检查标题、价格和可售变化的监控，并配置飞书提醒。",
-      "boundary": "这是建设监控系统的技能，不表示监控已启用；正式入口在curated/overrides，实际提醒需明确配置与授权。",
+      "name_zh": "Listing即时巡检与持续变化比较",
+      "function": "立即检查前台健康状态，或按站点、配送上下文和确认身份进行SQLite快照比较。",
+      "inputs": "ASIN、站点、可选卖家与关键词；持续比较另需含真实身份/时间/配送上下文的快照。",
+      "outputs": "巡检报告、当前可见状态、基线与变化JSON、采集和身份异常。",
+      "example": "检查这些ASIN的购物车和配送；再用确认身份的快照与本地基线比较。",
+      "boundary": "立即巡检无需飞书；比较器不自动采集、调度或通知。离线9项通过，网站/飞书/部署未验证。",
       "category": "monitoring",
-      "category_zh": "页面监控与新品准备度",
-      "preferred_path": "curated/overrides/amazon-listing-monitor",
+      "category_zh": "页面巡检、变化监控与CVR预警",
+      "preferred_path": "skills/amazon-ecommerce/amazon-listing-monitor",
       "original_path": "skills/amazon-ecommerce/amazon-listing-monitor",
       "dependency_review": false,
-      "origin_type": "existing-local-or-project-skill"
+      "origin_type": "maintained-consolidation",
+      "installed_in_codex": true
     },
     {
       "id": "doubao-ecommerce-proposal",
@@ -568,34 +540,18 @@
     },
     {
       "id": "zach-search-term-report-analyzer",
-      "name_zh": "广告搜索词清洗、分类与决策报告",
-      "function": "词根分类工作簿、明细CSV、否词候选、报告、HTML操作台与运行JSON。",
-      "inputs": "SP/SB/SD搜索词CSV或Excel、单个ASIN、品牌、目标ACoS；Listing快照可选。",
-      "outputs": "词根分类工作簿、明细CSV、否词候选、报告、HTML操作台与运行JSON。",
-      "example": "用zach-search-term-report-analyzer分析搜索词报告，品牌Example，目标ACoS20%。",
-      "boundary": "作者107项本地测试通过；语义分类需AI或人工完成，输出候选不直接改广告。",
+      "name_zh": "广告搜索词分析、否词审计与测试止损",
+      "function": "清洗SP/SB/SD报表、语义分类、逐词否定审计，按目标CPA预警/暂停，区分归因、样本与经济止损。",
+      "inputs": "搜索词报表或轻量词/ASIN表；商品事实、品牌/ASIN、站点币种、目标ACoS、客单价/CPA与归因状态。",
+      "outputs": "六类报告、否词/否ASIN候选、独立暂停清单、预算与证据明细。",
+      "example": "分析这份搜索词报告，客单价30美元、目标ACoS20%，默认6美元预警、12美元暂停；先确认归因。",
+      "boundary": "逐词有证据才否定；词根不继承效果结论；测试暂停不等于否词；聚合建议须定位投放ID。离线90项通过，真实投放未验证。",
       "category": "ads",
       "category_zh": "亚马逊广告投放与优化",
       "preferred_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
       "original_path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
       "dependency_review": false,
-      "origin_type": "upstream-github-original",
-      "installed_in_codex": true
-    },
-    {
-      "id": "zach-listing-health-checker",
-      "name_zh": "Listing前台巡检与搜索可见性检查",
-      "function": "前台价格、购物车、卖家、配送、排名等检查结果及关键词可见性报告。",
-      "inputs": "ASIN列表、站点；期望卖家、关键词与输出目录可选。",
-      "outputs": "前台价格、购物车、卖家、配送、排名等检查结果及关键词可见性报告。",
-      "example": "用zach-listing-health-checker检查这些ASIN的购物车和配送状态。",
-      "boundary": "CLI与离线解析检查；真实Amazon访问可能受地区、验证码和页面结构影响，未宣称在线巡检跑通。",
-      "category": "monitoring",
-      "category_zh": "页面监控与新品准备度",
-      "preferred_path": "skills/amazon-ecommerce/zach-listing-health-checker",
-      "original_path": "skills/amazon-ecommerce/zach-listing-health-checker",
-      "dependency_review": false,
-      "origin_type": "upstream-github-original",
+      "origin_type": "maintained-consolidation",
       "installed_in_codex": true
     },
     {
@@ -607,7 +563,7 @@
       "example": "用zach-sif-cvr-threshold-analyzer分析这份业务日报与SIF缓存。",
       "boundary": "作者5项本地测试通过，含样例端到端；真实分析仍需SIF缓存和业务报表。",
       "category": "monitoring",
-      "category_zh": "页面监控与新品准备度",
+      "category_zh": "页面巡检、变化监控与CVR预警",
       "preferred_path": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer",
       "original_path": "skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer",
       "dependency_review": false,
@@ -647,6 +603,14 @@
       "amz-title-optimize": "listing-optimizer",
       "ecommerce-related-traffic-optimizer": "keyword-asset-library",
       "notable-arrivals-checker": "amazon-ai-listing-auditor"
+    }
+  },
+  "consolidation_round2": {
+    "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
+    "mapping": {
+      "negative-keyword-optimizer": "zach-search-term-report-analyzer",
+      "amazon-listing-intent-auditor": "amazon-ai-listing-auditor",
+      "zach-listing-health-checker": "amazon-listing-monitor"
     }
   }
 }

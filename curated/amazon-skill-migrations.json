@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-13",
+  "mapping": {
+    "negative-keyword-optimizer": "zach-search-term-report-analyzer",
+    "amazon-listing-intent-auditor": "amazon-ai-listing-auditor",
+    "zach-listing-health-checker": "amazon-listing-monitor"
+  },
+  "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
+  "scope": "Formal entrypoints retired; archived variants are historical, not active routing."
+}

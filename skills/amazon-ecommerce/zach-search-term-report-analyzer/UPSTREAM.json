@@ -161,7 +161,14 @@
       "bytes": 19616
     }
   ],
-  "original_bytes_unchanged": true,
+  "original_bytes_unchanged": false,
   "installed_in_codex": true,
-  "verification_scope": "作者107项本地测试通过；语义分类需AI或人工完成，输出候选不直接改广告。"
+  "verification_scope": "统一规则、报告渲染与清洗离线测试；真实广告、在线采集未验证。",
+  "status": "derived-consolidation",
+  "modifications": [
+    "并入否词范围与四策略",
+    "1CPA预警/2CPA暂停，可独立配置",
+    "禁止词根继承否词和身份自动高相关",
+    "停用旧决策入口，更新测试与报告"
+  ]
 }

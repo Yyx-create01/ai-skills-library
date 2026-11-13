@@ -2,9 +2,9 @@
 
 本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-[亚马逊技能中文分类导航：按10个场景查找37项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
+[亚马逊技能中文分类导航：按10个场景查找34项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
 
-**当前保留 712 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
+**当前保留 709 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
 
 [中文领域与工具说明](reports/domain-guide-zh.md) · [完整用途CSV](reports/domain-catalog.csv) · [本轮删除记录](reports/specialized-purge.md)
 
@@ -12,13 +12,12 @@
 
 | 名称 | 分类 | 说明 |
 |---|---|---|
-| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | amazon-ecommerce | 审查亚马逊页面对Alexa for Shopping等AI购物问答的事实可读性、搜索表达与购买决策信息。适用于Listing体检、问答知识库和新品页面准备检查，输出证据缺口与改进建议；不预测Notable Arrivals获标概率，不代表已验证购物助手自动采集。 |
+| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | amazon-ecommerce | 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。 |
 | [amazon-bundle-automation](<skills/amazon-ecommerce/amazon-bundle-automation/SKILL.md>) | amazon-ecommerce | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-image-composer](<skills/amazon-ecommerce/amazon-bundle-image-composer/SKILL.md>) | amazon-ecommerce | Batch-compose Amazon Bundle main images from grouped white-background product photos. Trigger for requests such as 生成bundle图片、Bundle主图、组合产品图、端子加工具合成，o |
 | [amazon-clearance-jp-us](<skills/amazon-ecommerce/amazon-clearance-jp-us/SKILL.md>) | amazon-ecommerce | 为亚马逊日本/美国站制定逐SKU清货方案，比较提前弃置、原速销售、增投以及具备资格的Outlet/Coupon/FBA清货等渠道的未来净回收与总亏损。核算采购头程、广告、仓储、超龄及移除费用，输出预算上限、截止余货与决策条件。适用于清库存和渠道比较，不替代正常补货或全店业绩计划。 |
 | [amazon-listing-generator](<skills/amazon-ecommerce/amazon-listing-generator/SKILL.md>) | amazon-ecommerce | 为亚马逊从关键词、商品属性或ASIN组织完整Listing方案：市场与竞品分析、产品锚点、买家决策路径、关键词分层、评论证据增强、生成契约、文案及图片/A+脚本。适用于从零规划上架全案；只改标题或已有页面时选listing-optimizer。模型负责研究与内容生成，随包工具负责评论清洗、契约构建、增量处理和结构校验。 |
-| [amazon-listing-intent-auditor](<curated/overrides/amazon-listing-intent-auditor/SKILL.md>) | amazon-ecommerce | audit and improve amazon marketplace listing pages through intent-aware search path analysis. use when reviewing amazon listings, product detail pages |
-| [amazon-listing-monitor](<curated/overrides/amazon-listing-monitor/SKILL.md>) | amazon-ecommerce | Use when building an Amazon product page monitoring system with daily checks, Feishu notifications, and GitHub Actions deployment. Triggers: "Amazon m |
+| [amazon-listing-monitor](<skills/amazon-ecommerce/amazon-listing-monitor/SKILL.md>) | amazon-ecommerce | 检查亚马逊前台页面当前健康状态或持续比较页面变化，覆盖价格、Buy Box、卖家、配送、搜索可见性及本地SQLite快照。适用于上架验收、页面异常排查和持续监控；内容问答与搜索意图审计用amazon-ai-listing-auditor。 |
 | [amazon-voc-analysis](<skills/amazon-ecommerce/amazon-voc-analysis/SKILL.md>) | amazon-ecommerce | Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, brand/ASIN  |
 | [artifact-template-amazon-performance-plan](<skills/amazon-ecommerce/artifact-template-amazon-performance-plan/SKILL.md>) | amazon-ecommerce | 为亚马逊老品制定可执行的月度业绩与广告增量计划，按父体/子体目标反推点击、预算、订单毛利润、分阶段日均和B端/C端SP/SB活动增投。适用于复用这份业绩计划、销量/市占/排名达成路径及更新同类计划表。 |
 | [competitive-analysis](<skills/amazon-ecommerce/competitive-analysis/SKILL.md>) | amazon-ecommerce | Amazon 竞品调研报告生成。当用户提供竞品数据 Excel (.xlsx)、要求生成竞品调研报告、或说"竞品分析"/"竞品调研"/"竞品报告"时触发。一键全流程：数据解析 → 关键词拉取 → 评论摘要 → HTML + Excel 双格式报告。 |
@@ -36,7 +35,6 @@
 | [hanna-scenario-triage](<skills/amazon-ecommerce/hanna-scenario-triage/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告遇断货/补货、大促/过季、CVR暴跌或ACoS暴涨、竞品促销、新品有投却不动等事件时，先核可售、归因和漏斗，再给分支处置、停损与恢复计划。触发：stockout recovery、conversion shock、promotion、launch troublesh |
 | [keyword-asset-library](<skills/amazon-ecommerce/keyword-asset-library/SKILL.md>) | amazon-ecommerce | 为亚马逊产品线构建关键词资产库，融合产品、Listing、广告、搜索词与卖家精灵数据，做分类分级和机会分析。也用于多ASIN词群领地、覆盖重叠、互补流量与主承接分工，可单独交付矩阵；完整词库模式输出13-Sheet工作簿。 |
 | [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | amazon-ecommerce | 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有UR |
-| [negative-keyword-optimizer](<skills/amazon-ecommerce/negative-keyword-optimizer/SKILL.md>) | amazon-ecommerce | TRIGGER IMMEDIATELY when the user: - Says anything about 否词, 否定关键词, 否定投放, negative keyword, negative targeting - Mentions search term report analysis, |
 | [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | amazon-ecommerce | 将亚马逊评论、Listing、问答与竞品视觉资料整理为可追溯VOC诊断，并按任务生成交互HTML、图片策略、A+计划与Listing文案；支持老链接优化、新品开发或分开交付两者。适用于评论到运营物料的完整方案；只要逐条Excel时用voc-comment-analysis，只做买前疑虑洞察时用voc-insight。 |
 | [sqp-brand-analysis](<skills/amazon-ecommerce/sqp-brand-analysis/SKILL.md>) | amazon-ecommerce | Generates a full Amazon SQP (Search Query Performance) brand analysis from weekly CSV exports. Produces CSV files, a PNG trend chart, and a complete M |
 | [voc-comment-analysis](<skills/amazon-ecommerce/voc-comment-analysis/SKILL.md>) | amazon-ecommerce | 分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。 |
@@ -725,9 +723,10 @@
 | 评论、搜索与社区交叉验证功能需求 | [zach-feature-demand-validator](<skills/amazon-ecommerce/zach-feature-demand-validator/SKILL.md>) |
 | BA热门搜索词与自家ASIN份额分析 | [zach-search-term-analyzer](<skills/amazon-ecommerce/zach-search-term-analyzer/SKILL.md>) |
 | 广告搜索词清洗、分类与决策报告 | [zach-search-term-report-analyzer](<skills/amazon-ecommerce/zach-search-term-report-analyzer/SKILL.md>) |
-| Listing前台巡检与搜索可见性检查 | [zach-listing-health-checker](<skills/amazon-ecommerce/zach-listing-health-checker/SKILL.md>) |
 | 业务日报与SIF排名联合测算预警阈值 | [zach-sif-cvr-threshold-analyzer](<skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer/SKILL.md>) |
 | 把卖家工作流程编成可复用Skill | [zach-seller-skill-creator](<skills/amazon-ecommerce/zach-seller-skill-creator/SKILL.md>) |
 | 专业术语核验与提示词改写 | [zach-term-miner](<skills/development-automation/zach-term-miner/SKILL.md>) |
 
-本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill37项、全库已收录712项、物理包1,285个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。
+本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill34项、全库已收录709项、物理包1,282个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。
+
+本轮三组亚马逊Skill合并后，当前亚马逊34项、全库709个正式入口、1,282个物理包；Bundle两项保持独立。搜索词采用用户确认的统一CPA预算和逐词证据规则。[合并与验证](reports/amazon-skill-consolidation-round2-2026-11-13.md)。

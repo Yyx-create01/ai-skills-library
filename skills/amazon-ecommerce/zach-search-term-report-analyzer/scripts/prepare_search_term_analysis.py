@@ -50,16 +50,12 @@ THRESHOLDS = {
     "root_min_clicks_for_judgement": 12,
     "min_clicks_for_priority": 15,
     "min_clicks_for_scale_up": 12,
-    "min_spend_for_attention": 10.0,
-    "high_spend_without_orders": 15.0,
     "near_avg_cvr_band": 0.15,
     "high_cvr_band": 0.20,
     "low_cvr_band": 0.20,
     "trend_change_band": 0.20,
     "max_target_acos_multiple_for_scale_up": 1.15,
     "very_high_target_acos_multiple": 1.50,
-    "negative_min_clicks": 2,
-    "negative_min_spend": 1.0,
     "brand_similarity_threshold": 0.85,
 }
 
@@ -588,7 +584,7 @@ def build_workbook(args: argparse.Namespace) -> "tuple[dict[str, Any], list[str]
         root["root_id"] for root in roots_payload if root["needs_classification"]
     ]
     top_terms_for_override = [
-        term for term in terms_sorted if hard_tags[term] is None
+        term for term in terms_sorted
     ][:TOP_TERMS_FOR_OVERRIDE]
 
     workbook = {
@@ -604,6 +600,7 @@ def build_workbook(args: argparse.Namespace) -> "tuple[dict[str, Any], list[str]
             "windows": windows,
             "baseline": baseline,
             "has_orders_data": has_orders,
+            "has_sales_data": has_sales,
             "listing_context": listing_context,
             "thresholds": THRESHOLDS,
             "unused_fields": compute_unused_fields(df, clean_meta.get("mapped_columns") or {}),
@@ -677,7 +674,7 @@ def render_roots_for_review(workbook: "dict[str, Any]") -> str:
     lines.append(f"- `category` 枚举（7 选 1）：{' / '.join(CATEGORY_ENUM)}")
     lines.append("- `relevance`：high（本 ASIN 能直接承接该需求）/ medium（部分承接或边缘变体）/ low（基本不承接）")
     lines.append("- `note`：一句话依据")
-    lines.append("- **禁止 uncertain**：必须给出 category + relevance；真拿不准的用 `needs_listing_check: true` 标记（应极少，>5% 即算分类失职）")
+    lines.append("- 必须填写 category + relevance；缺证据时标 `needs_listing_check: true`，不为降低待判定比例强行下结论；品牌/ASIN身份不自动代表高相关。")
     lines.append("- 下表每个词根**必须**有条目——Stage C 严格校验覆盖率，缺项即报错退出")
     lines.append("- 个别成员词与词根语义明显不一致时，可在 `term_overrides` 中点名覆盖（可选）")
     lines.append("- 完整 schema 见 `references/term_classification.md`")

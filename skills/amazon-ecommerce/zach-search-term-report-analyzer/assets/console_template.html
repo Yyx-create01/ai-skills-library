@@ -223,6 +223,7 @@
   // ---------- 字典与格式化 ----------
   var DEC = {
     scale_up:           { label: '放量',        cls: 'd-scale' },
+    pause_test:         { label: '暂停测试', cls: 'd-neg', bg: 'bg-neg' },
     hold_test:          { label: '保持测试',    cls: 'd-hold' },
     reduce_bid:         { label: '降Bid',       cls: 'd-reduce' },
     negative_candidate: { label: '否词',        cls: 'd-neg' },
@@ -249,9 +250,7 @@
     insufficient_data: { label: '数据不足', cls: 't-na' }
   };
   var REL = { high: '高', medium: '中', low: '低' };
-  var CUR_MAP = { US: '$', CA: 'CA$', MX: 'MX$', UK: '£', GB: '£', DE: '€', FR: '€',
-                  IT: '€', ES: '€', NL: '€', JP: '¥' };
-  var CUR = CUR_MAP[String(P.meta.site || 'US').toUpperCase()] || '$';
+  var CUR = ((P.meta.decision_policy || {}).currency || '币种未提供') + ' ';
 
   function esc(s) {
     return String(s === null || s === undefined ? '' : s)
@@ -312,7 +311,7 @@
   card('放量机会', fmtInt(dc.scale_up) + ' 词', '花费 ' + fmtMoney(ds.scale_up), 'good');
   card('降Bid', fmtInt(dc.reduce_bid) + ' 词', '花费 ' + fmtMoney(ds.reduce_bid));
   card('待判定占比', fmtPct(sm.pending_ratio_terms),
-       '花费占比 ' + fmtPct(sm.pending_ratio_spend) + '（目标 ≤10%）',
+       '花费占比 ' + fmtPct(sm.pending_ratio_spend) + '（如实披露）',
        (sm.pending_ratio_terms > 0.10 || sm.pending_ratio_spend > 0.10) ? 'warn' : 'good');
   card('低量池', fmtInt((sm.pool || {}).terms) + ' 词',
        '点击 ' + fmtInt((sm.pool || {}).clicks) + ' · 花费 ' + fmtMoney((sm.pool || {}).spend), 'dim');
@@ -332,6 +331,7 @@
 
   var TABS = [
     { id: 'all',        label: '全部',        fn: function (t) { return !isPool(t); } },
+    { id: 'pause', label: '暂停测试', fn: function(t) { return t.decision === 'pause_test'; } },
     { id: 'negative',   label: '否词',        fn: function (t) { return t.decision === 'negative_candidate'; } },
     { id: 'scale',      label: '放量',        fn: function (t) { return t.decision === 'scale_up'; } },
     { id: 'reduce',     label: '降Bid',       fn: function (t) { return t.decision === 'reduce_bid'; } },
@@ -671,9 +671,16 @@
 
   document.getElementById('foot').textContent =
     '生成于 ' + (meta.run_at || meta.generated_at || '') + ' · 数据源 ' + (meta.source_file || '') +
-    ' · zach-search-term-report-analyzer v2 · 本页零外部依赖，可离线打开';
+    ' · zach-search-term-report-analyzer unified · 本页零外部依赖，可离线打开';
 
   render();
+
+  var policyPanel = document.createElement('section');
+  policyPanel.className = 'panel';
+  policyPanel.innerHTML = '<h2>测试预算与归因状态</h2><p>1个目标CPA预警、2个目标CPA暂停；支持独立上限。暂停不等于否词。金额按本次币种；汇总词需定位投放ID后执行。</p>' +
+    '<table><thead><tr><th>搜索词</th><th>币种</th><th>预警 / 暂停</th><th>预算状态</th><th>归因</th><th>证据状态</th></tr></thead><tbody>' +
+    P.terms.map(function(t) { var b=t.budget||{}; return '<tr><td>'+esc(t.term)+'</td><td>'+esc(b.currency||'未提供')+'</td><td>'+esc(String(b.warning_spend==null?'未配置':b.warning_spend))+' / '+esc(String(b.stop_spend==null?'未配置':b.stop_spend))+'</td><td>'+esc(t.budget_state||'')+'</td><td>'+esc(t.attribution_state||'')+'</td><td>'+esc(t.sample_state||'')+'</td></tr>'; }).join('') + '</tbody></table>';
+  document.body.appendChild(policyPanel);
 })();
 </script>
 </body>

@@ -219,8 +219,8 @@ class PipelineTest(unittest.TestCase):
             self.workbook["classification_request"]["roots_to_classify"],
             ["karaoke machine", "speaker", "guitar pedal"],  # 按花费降序，硬标签词根除外
         )
-        for term in self.workbook["classification_request"]["top_terms_for_override"]:
-            self.assertIsNone(self.terms[term]["hard_tag"])
+        for term in ["examplebrand", "b0abcd1234 case"]:
+            self.assertIn(term,self.workbook["classification_request"]["top_terms_for_override"])
 
     def test_trend_flags(self):
         # w7 点击 15 ≥ 8，CVR/ACOS 变化都在 ±20% 带内 → stable
@@ -266,7 +266,7 @@ class PipelineTest(unittest.TestCase):
         self.assertIn("root_classifications.json", content)
         self.assertIn("分类任务说明", content)
         self.assertIn("| 1 | karaoke machine |", content)  # 花费最高排第一
-        self.assertNotIn("| examplebrand |", content)  # 硬标签词根不进待分类表
+        self.assertIn("| examplebrand |", content)  # identity-tagged terms are also reviewed
 
 
 class NoOrdersToleranceTest(unittest.TestCase):

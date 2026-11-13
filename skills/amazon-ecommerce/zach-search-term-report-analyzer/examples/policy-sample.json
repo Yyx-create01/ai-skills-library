@@ -1,0 +1,9 @@
+{
+  "currency": "USD",
+  "average_order_value": 30,
+  "attribution_mature": false,
+  "baseline_reliable": false,
+  "scope": "ASIN/search-term aggregate; resolve campaign/group/target IDs before execution",
+  "test_episode": "EXAMPLE-current-test",
+  "per_term": {}
+}

@@ -2,13 +2,12 @@
 
 本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-已收录入口 **712 项**；仓库共保留 **1,285 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
+已收录入口 **709 项**；仓库共保留 **1,282 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
 | 名称 | 版本 | 说明 |
 |---|---|---|
-| [3.检查listing搜索意图-意图打分](<skills/amazon-ecommerce/3.检查listing搜索意图-意图打分/SKILL.md>) | 首选 |  |
 | [academic-verify](<skills/general/academic-verify/SKILL.md>) | 首选 | Verify a research claim or academic citation by tracing it through publication → methodology → raw data → independent replication. Routes through perplexity-res |
 | [accessibility-and-inclusive-visualization](<skills/general/accessibility-and-inclusive-visualization/SKILL.md>) | 首选 | Make data visualizations accessible and inclusive. Use when the user needs chart or diagram accessibility guidance, text alternatives for complex visuals, color |
 | [act-on-feedback](<skills/general/act-on-feedback/SKILL.md>) | 首选 | Act on user feedback attached to the current session. Use when the user submits feedback on the session's changes via the Submit Feedback button. |
@@ -34,7 +33,7 @@
 | [airtable-cli](<skills/development-automation/airtable-cli/SKILL.md>) | 首选 | Lists bases, reads and writes records, manages tables and fields, filters and searches data in Airtable via the `airtable-mcp` CLI. Use when the task involves A |
 | [airtable-filters](<skills/general/airtable-filters/SKILL.md>) | 首选 | Use this skill when the user wants to find, filter, or narrow down Airtable records by field values, even when they don't explicitly say "filter." |
 | [airtable-overview](<skills/general/airtable-overview/SKILL.md>) | 首选 | Explains what Airtable is and how data is structured — bases, tables, fields, records, views, automations, and interfaces. Use when you need context about the A |
-| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | 首选 | 审查亚马逊页面对Alexa for Shopping等AI购物问答的事实可读性、搜索表达与购买决策信息。适用于Listing体检、问答知识库和新品页面准备检查，输出证据缺口与改进建议；不预测Notable Arrivals获标概率，不代表已验证购物助手自动采集。 |
+| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | 首选 | 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。 |
 | [amazon-bundle-automation](<skills/amazon-ecommerce/amazon-bundle-automation/SKILL.md>) | 首选 | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-automation](<variants/amazon-bundle-automation/5926c5e1d726/SKILL.md>) | 其他保留版本 | Read two-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-automation](<variants/amazon-bundle-automation/f146438287c3/SKILL.md>) | 其他保留版本 | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
@@ -44,7 +43,7 @@
 | [amazon-listing-generator](<variants/amazon-listing-generator/d9f3901fefdc/SKILL.md>) | 其他保留版本 | TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about  |
 | [amazon-listing-generator](<variants/amazon-listing-generator/e7df14e1f30d/SKILL.md>) | 其他保留版本 | TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about  |
 | [amazon-listing-generator](<variants/amazon-listing-generator/f8d8822b7d5e/SKILL.md>) | 其他保留版本 | TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about  |
-| [amazon-listing-monitor](<skills/amazon-ecommerce/amazon-listing-monitor/SKILL.md>) | 首选 |  |
+| [amazon-listing-monitor](<skills/amazon-ecommerce/amazon-listing-monitor/SKILL.md>) | 首选 | 检查亚马逊前台页面当前健康状态或持续比较页面变化，覆盖价格、Buy Box、卖家、配送、搜索可见性及本地SQLite快照。适用于上架验收、页面异常排查和持续监控；内容问答与搜索意图审计用amazon-ai-listing-auditor。 |
 | [amazon-voc-analysis](<skills/amazon-ecommerce/amazon-voc-analysis/SKILL.md>) | 首选 | Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, brand/ASIN weakness — |
 | [analyze-data-quality](<skills/general/analyze-data-quality/SKILL.md>) | 首选 | Assess whether structured data, query results, dashboards, or analytical evidence are trustworthy enough to use. Use when the task is to check data quality, rec |
 | [analyze-prompt](<skills/general/analyze-prompt/SKILL.md>) | 首选 | Runs Chat Customizations Evaluations analysis for the active customization file and summarizes the findings from the Problems panel. |
@@ -736,7 +735,6 @@
 | [motivation-crowding](<skills/marketing-copywriting/motivation-crowding/SKILL.md>) | 首选 | 当用户在设计推荐计划、分销体系、用户激励方案时，需要警惕金钱激励排挤用户自发分享动机时调用此 skill。核心信号：用户在讨论"推荐奖励""推荐返现""分销佣金""激励用户分享"。不适用于：完全不依赖口碑传播的获客模式（如纯SEM/SEO流量）、员工激励（非用户口碑场景）、B2B渠道返利（商业行为而非社交分享）。关键触 |
 | [narrator](<skills/general/narrator/SKILL.md>) | 首选 | Activate when the user explicitly names the narrator skill or requests production-ready narration in either case: (1) numbered takes fitted to fixed video windo |
 | [ncc](<skills/general/ncc/SKILL.md>) | 首选 | Expert guidance for @vercel/ncc — a simple CLI for compiling Node.js modules into a single file with all dependencies included. Use when bundling serverless fun |
-| [negative-keyword-optimizer](<skills/amazon-ecommerce/negative-keyword-optimizer/SKILL.md>) | 首选 | TRIGGER IMMEDIATELY when the user: - Says anything about 否词, 否定关键词, 否定投放, negative keyword, negative targeting - Mentions search term report analysis, ST报告, 搜索词 |
 | [negative-keyword-optimizer](<variants/negative-keyword-optimizer/a16cc20c57c7/SKILL.md>) | 其他保留版本 | TRIGGER IMMEDIATELY when the user: - Says anything about 否词, 否定关键词, 否定投放, negative keyword, negative targeting - Mentions search term report analysis, ST报告, 搜索词 |
 | [negative-keyword-optimizer](<variants/negative-keyword-optimizer/fdaa6c39c357/SKILL.md>) | 其他保留版本 | TRIGGER IMMEDIATELY when the user: - Says anything about 否词, 否定关键词, 否定投放, negative keyword, negative targeting - Mentions search term report analysis, ST报告, 搜索词 |
 | [netlify-deploy](<skills/development-automation/netlify-deploy/SKILL.md>) | 首选 | Deploy web projects to Netlify using the Netlify CLI (`npx netlify`). Use when the user asks to deploy, host, publish, or link a site/repo on Netlify, including |
@@ -1295,9 +1293,10 @@
 | 评论、搜索与社区交叉验证功能需求 | [zach-feature-demand-validator](<skills/amazon-ecommerce/zach-feature-demand-validator/SKILL.md>) |
 | BA热门搜索词与自家ASIN份额分析 | [zach-search-term-analyzer](<skills/amazon-ecommerce/zach-search-term-analyzer/SKILL.md>) |
 | 广告搜索词清洗、分类与决策报告 | [zach-search-term-report-analyzer](<skills/amazon-ecommerce/zach-search-term-report-analyzer/SKILL.md>) |
-| Listing前台巡检与搜索可见性检查 | [zach-listing-health-checker](<skills/amazon-ecommerce/zach-listing-health-checker/SKILL.md>) |
 | 业务日报与SIF排名联合测算预警阈值 | [zach-sif-cvr-threshold-analyzer](<skills/amazon-ecommerce/zach-sif-cvr-threshold-analyzer/SKILL.md>) |
 | 把卖家工作流程编成可复用Skill | [zach-seller-skill-creator](<skills/amazon-ecommerce/zach-seller-skill-creator/SKILL.md>) |
 | 专业术语核验与提示词改写 | [zach-term-miner](<skills/development-automation/zach-term-miner/SKILL.md>) |
 
-本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill37项、全库已收录712项、物理包1,285个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。
+本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill34项、全库已收录709项、物理包1,282个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。
+
+本轮三组亚马逊Skill合并后，当前亚马逊34项、全库709个正式入口、1,282个物理包；Bundle两项保持独立。搜索词采用用户确认的统一CPA预算和逐词证据规则。[合并与验证](reports/amazon-skill-consolidation-round2-2026-11-13.md)。

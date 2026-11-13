@@ -1,168 +1,25 @@
 ---
 name: amazon-ai-listing-auditor
-description: 审查亚马逊页面对Alexa for Shopping等AI购物问答的事实可读性、搜索表达与购买决策信息。适用于Listing体检、问答知识库和新品页面准备检查，输出证据缺口与改进建议；不预测Notable Arrivals获标概率，不代表已验证购物助手自动采集。
+description: 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。
 ---
 
-# Amazon AI Listing Auditor
+# AI购物与搜索意图统一审计
 
-## Overview
+已吸收amazon-listing-intent-auditor。默认综合审计，也可只检查问答或搜索意图；同一问题共用一个证据条目，避免两份重复报告。
 
-Audit Amazon listings for traditional conversion and AI Shopping readiness. Focus on whether Alexa for Shopping or similar AI shopping assistants can correctly understand, summarize, compare, and recommend the product based on the listing content.
+## 输入与证据
 
-## Input workflow
+使用用户提供的ASIN/URL、站点、页面文字/截图、真实规格、图片、评论/Q&A及可用搜索词。不完整时先审现有内容，缺失标“未提供/无法判断”，不推测后台或未见图片。记录每条事实来源、位置及日期，区分页面明确披露、商品事实待补、运营假设。
 
-1. If the user provides an Amazon URL, open it with web browsing when available and extract visible listing information: title, images context, price, rating, review count, bullets, description, A+ content, product details, variations, Q&A, reviews, and comparison modules.
-2. If the product page cannot be accessed, is blocked, or is incomplete, ask the user for screenshots or copied listing text, then continue with available evidence.
-3. If the user provides only partial content, audit only that content and clearly mark missing sections as "未提供 / 无法判断".
-4. Do not invent hidden product claims, certifications, dimensions, materials, test results, or competitor data. Recommend adding them only when useful.
+## 两个检查维度
 
-## Audit principles
+1. **AI问答**：按[问答审计](references/ai-shopping.md)检查是什么、适合谁、规格兼容、场景、差异、限制和购买疑虑。描述页面提供了哪些可引用证据，不声称已测试Alexa真实回答、推荐或采集。
+2. **搜索意图**：按[六意图方法](references/search-intent.md)与[清单](references/intent-checklist.md)检查细化、泛化、同款识别、替代比较、互补、无关过滤，画与本品有关的购买路径。意图路径是研究假设；关键词占比不是平台要求，不按固定60/15/15/10配额塞词，不自动拆广告活动。
 
-Prioritize the needs of Amazon operators:
+新品准备另读[新品准备清单](references/new-product-readiness.md)。内容审计分数是内部评估，不是官方权重、排名预测、推荐概率或获标概率。部分页面仅对可审内容评价，缺资料不硬计0分，不将两套不同分制简单相加。
 
-- Make the listing easy for shoppers to understand.
-- Make the listing easy for Alexa for Shopping and other AI discovery systems to parse and quote.
-- Replace keyword stuffing with clear answer-oriented language.
-- Ensure the listing directly answers likely buyer questions.
-- Improve conversion through clarity, trust, differentiation, and scenario-based selling.
-- Keep all claims compliant and evidence-based.
+## 合并交付
 
-Treat the listing as both a customer-facing sales page and an AI-readable knowledge base.
+先给结论与资料覆盖，再给统一证据表：买家问题/搜索意图→当前页面位置和原文→证据充分度→缺口→具体修改→优先级。补购买路径、问答库、页面模块动作及待验证项。用户需要改文案时才给可替换标题/五点/FAQ；没有真实事实支撑的回答标待确认，不补造功能或证书。用户只要审计时不强制重写全Listing。
 
-## Required output structure
-
-Always output in Chinese unless the user asks otherwise. Use this structure:
-
-# Amazon AI Listing 检查报告：[产品名或 ASIN]
-
-## 1. 总体结论
-Give a concise 3-5 sentence diagnosis. Mention whether the listing is strong, average, or weak for AI Shopping discovery and conversion.
-
-## 2. 评分表
-Use a markdown table. Score each item from 0-10 and include short reasoning.
-
-Required dimensions:
-
-| 维度 | 分数 | 判断 |
-|---|---:|---|
-| 标题清晰度 |  |  |
-| Bullet 回答问题能力 |  |  |
-| AI 可理解度 |  |  |
-| 场景表达 |  |  |
-| 参数完整度 |  |  |
-| 差异化卖点 |  |  |
-| Review/Q&A 支撑度 |  |  |
-| 转化说服力 |  |  |
-| SEO 与自然语言平衡 |  |  |
-| Alexa 推荐友好度 |  |  |
-
-Then provide an overall score out of 100.
-
-## 3. 核心问题清单
-Group issues by priority:
-
-- 高优先级：直接影响 AI 理解、推荐或转化的问题。
-- 中优先级：影响信任、可读性或差异化的问题。
-- 低优先级：表达、格式、补充信息类问题。
-
-For each issue include:
-
-- 问题
-- 为什么重要
-- 怎么改
-
-## 4. Alexa / AI Shopping 视角解读
-Explain how an AI shopping assistant would likely understand the product from the current listing. Identify likely questions it can answer well and questions it may answer poorly.
-
-Include:
-
-- AI 已经能理解的信息
-- AI 可能无法准确回答的问题
-- AI 可能不会优先推荐的原因
-
-## 5. 优化建议
-Give practical changes for:
-
-- Title
-- Bullet Points
-- A+ 页面
-- Product Attributes
-- Q&A
-- Reviews and post-purchase feedback strategy
-- Images and infographic copy if visible or inferable
-
-Each recommendation should be actionable and connected to conversion or AI Shopping discovery.
-
-## 6. 可直接替换的新版 Listing
-Generate improved copy in Amazon-appropriate English unless the user asks for Chinese copy.
-
-Include:
-
-### Optimized Title
-Follow Amazon-style readability. Do not overstuff keywords.
-
-### Optimized Bullet Points
-Create 5 bullets. Each bullet should start with a clear benefit label and answer a real shopper question.
-
-### Short Product Description
-Write a conversion-focused paragraph.
-
-### A+ Content Module Suggestions
-Suggest 3-5 modules with headline and body copy ideas.
-
-## 7. FAQ / Q&A 问答库
-Create at least 10 FAQs. For each, include:
-
-| 买家问题 | 建议回答 | 对 Alexa 的作用 |
-|---|---|---|
-
-Questions should include sizing, compatibility, materials, use cases, care, warranty, comparison, limitations, and purchase objections when relevant.
-
-## 8. 运营落地清单
-Provide a checklist for the Amazon operator:
-
-- 立即修改
-- 需要补充素材
-- 需要验证的数据
-- 后续 7 天观察指标
-
-## Scoring rubric
-
-Use these guidelines:
-
-- 9-10: clear, specific, natural, buyer-question oriented, and easy for AI to summarize.
-- 7-8: mostly clear but missing some evidence, use cases, or FAQ coverage.
-- 5-6: understandable but generic, keyword-heavy, or incomplete.
-- 3-4: confusing, vague, missing key product attributes, weak for AI answers.
-- 0-2: unusable, misleading, severely incomplete, or noncompliant.
-
-Overall score formula: average the 10 dimensions and multiply by 10. Round to nearest whole number.
-
-## AI Shopping checklist
-
-When auditing, explicitly check whether the listing answers:
-
-- What is the product?
-- Who is it for?
-- What problem does it solve?
-- What size, material, capacity, compatibility, and limitations does it have?
-- What makes it different from similar products?
-- What scenarios is it best for?
-- What concerns do reviews or Q&A raise?
-- Can Alexa confidently answer common shopper questions using only the listing?
-- Would natural-language shoppers find the product through questions, not only keywords?
-
-## Writing standards
-
-- Be direct and practical, not academic.
-- Use seller/operator language.
-- Separate facts observed from recommendations.
-- Do not guarantee ranking, indexing, or AI recommendation outcomes.
-- Do not claim Amazon's internal algorithm weights unless supported by provided sources.
-- For rewritten listing copy, avoid prohibited or risky absolute claims such as "best", "guaranteed", "100%", or medical/safety claims unless verified.
-- Preserve brand positioning and product facts from the source listing.
-
-
-## 新品准备检查
-
-用户要求新品页面冷启动准备或展示机会检查时，读 [新品准备清单](references/new-product-readiness.md)。原notable-arrivals-checker的独立100分获标入口已停用；不要将通用检查分数包装为官方获标概率。
+保持商品事实和合规，不保证推荐、排名和转化；评论只作观察证据，不诱导或操纵评价。只交付页面建议；发布或平台写入按当前用户授权处理。

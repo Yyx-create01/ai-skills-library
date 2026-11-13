@@ -1,17 +1,17 @@
 {
   "summary": {
     "scan_date": "2026-11-11",
-    "current_bundles": 1285,
-    "bundles": 1285,
-    "current_formal_entries": 712,
-    "distinct_skill_names": 713,
-    "preferred": 713,
+    "current_bundles": 1282,
+    "bundles": 1282,
+    "current_formal_entries": 709,
+    "distinct_skill_names": 711,
+    "preferred": 710,
     "variants": 574,
-    "packaged_bytes": 263325105,
+    "packaged_bytes": 257555320,
     "archive_packages_deleted": 385,
     "scope_removed_entries": 342,
     "categories": {
-      "amazon-ecommerce": 37,
+      "amazon-ecommerce": 34,
       "general": 363,
       "development-automation": 123,
       "documents-data": 38,
@@ -33,28 +33,19 @@
       "removed_entrypoints": 5,
       "restored_resource_packages": 2,
       "report": "reports/amazon-skill-consolidation-2026-11-13.md"
+    },
+    "amazon_consolidation_round2": {
+      "date": "2026-11-13",
+      "mapping": {
+        "negative-keyword-optimizer": "zach-search-term-report-analyzer",
+        "amazon-listing-intent-auditor": "amazon-ai-listing-auditor",
+        "zach-listing-health-checker": "amazon-listing-monitor"
+      },
+      "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
+      "amazon_formal_entries": 34
     }
   },
   "skills": [
-    {
-      "name": "3.检查listing搜索意图-意图打分",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/3.检查listing搜索意图-意图打分",
-      "preferred": true,
-      "description": "",
-      "bundle_sha256": "7c478946a4c29e219c93f0a205932b726b792793955aba506687c78315536055",
-      "entry_sha256": "62accd7d492e4b69ca3215ce01ce57ae30e16a8a40468393f3a2e38e52c1b647",
-      "file_count": 3,
-      "bytes": 10301,
-      "sources": [
-        {
-          "path": "D:\\DesktopStorage\\项目文件\\Listing质量评分\\Rufus\\3.检查listing搜索意图-意图打分\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": "invalid-yaml-frontmatter"
-    },
     {
       "name": "academic-verify",
       "category": "general",
@@ -670,11 +661,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-ai-listing-auditor",
       "preferred": true,
-      "description": "审查亚马逊页面对Alexa for Shopping等AI购物问答的事实可读性、搜索表达与购买决策信息。适用于Listing体检、问答知识库和新品页面准备检查，输出证据缺口与改进建议；不预测Notable Arrivals获标概率，不代表已验证购物助手自动采集。",
-      "bundle_sha256": "ec4a7ce871dda042c7a9215bda72bee2f6d404cf04a33df116486964602b6f65",
-      "entry_sha256": "1f970c9d8f07dc8494954667e26d0de16836e7b8fd2782ff35a59e66a37f6c75",
-      "file_count": 3,
-      "bytes": 7503,
+      "description": "审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。",
+      "bundle_sha256": "d682a31de703a033e1c320f19aac25bb10428da8169a6f16af2f5576d5d7c82e",
+      "entry_sha256": "076ca385fe8f0021ec33bddbc2f5d25d5f8241a11b1ab2a5b6ff27c61e3058c1",
+      "file_count": 6,
+      "bytes": 13785,
       "sources": [
         {
           "path": "D:\\DesktopStorage\\项目文件\\Listing质量评分\\Alexa\\SKILL.md",
@@ -683,7 +674,9 @@
         }
       ],
       "frontmatter_warning": null,
-      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)"
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "status": "maintained-consolidation",
+      "runtime_verified": false
     },
     {
       "name": "amazon-bundle-automation",
@@ -879,11 +872,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/amazon-listing-monitor",
       "preferred": true,
-      "description": "",
-      "bundle_sha256": "2673be06f20bb229071b3f63100373bc5bae24e4684f73cc43bab91aba0836d6",
-      "entry_sha256": "8fe6e849a2d652bca3241f6e66cd33527624151b47bab58690ea80050b144a35",
-      "file_count": 1,
-      "bytes": 12852,
+      "description": "检查亚马逊前台页面当前健康状态或持续比较页面变化，覆盖价格、Buy Box、卖家、配送、搜索可见性及本地SQLite快照。适用于上架验收、页面异常排查和持续监控；内容问答与搜索意图审计用amazon-ai-listing-auditor。",
+      "bundle_sha256": "51b2bd9ecf874d8330bcb5d4e4378cd19d06ad6a6fd75ec67a35f35b5a893e09",
+      "entry_sha256": "3b0f036ae786f3a335dc4fb99dbc9ec7dce251e153bea064adefcfc3a1dbba51",
+      "file_count": 13,
+      "bytes": 89927,
       "sources": [
         {
           "path": "C:\\Users\\Administrator\\amazon-monitor\\skills\\amazon-listing-monitor\\SKILL.md",
@@ -891,7 +884,11 @@
           "origin": "https://github.com/Yyx-create01/amazon-monitor.git"
         }
       ],
-      "frontmatter_warning": "invalid-yaml-frontmatter"
+      "frontmatter_warning": null,
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "status": "maintained-consolidation",
+      "runtime_verified": false,
+      "provenance_file": "skills/amazon-ecommerce/amazon-listing-monitor/UPSTREAM.json"
     },
     {
       "name": "amazon-voc-analysis",
@@ -16109,25 +16106,6 @@
     {
       "name": "negative-keyword-optimizer",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/negative-keyword-optimizer",
-      "preferred": true,
-      "description": "TRIGGER IMMEDIATELY when the user: - Says anything about 否词, 否定关键词, 否定投放, negative keyword, negative targeting - Mentions search term report analysis, ST报告, 搜索词报告, \"帮我筛一下哪些词该否\" - Talks about 广告ACOS高, 点击浪费, 广告费浪费, 无效流量 - Mentions 前置否定, 后置否定, 阶段性否定, 不否定策略 - Pastes Amazon search term report data (CSV/XLSX content, tables, or keyword lists) - Says \"分析下我的广告搜索词\", \"哪些词需要否定\", \"优化广告ACOS\" This skill does structured 3-phase analysis (strategy → screening → report) for Amazon SP negative keyword and negative product targeting optimization. Supports 4 negation strategies: no-negation, post-negation, pre-negation, and phased negation. Output: graded negative keyword/ASIN recommendations in Chinese with quantified rationale.\n",
-      "bundle_sha256": "b4f75f408c01f0c91c286d3654d7794b099a61a623eb80b4137bf0822b4b35e0",
-      "entry_sha256": "d16358e32cbf2bb69b95c3af2c9cb5311b534c0a5484e6638cc4bfdc6bac12b6",
-      "file_count": 56,
-      "bytes": 5673001,
-      "sources": [
-        {
-          "path": "D:\\DesktopStorage\\项目文件\\.claude\\skills\\negative-keyword-optimizer\\SKILL.md",
-          "class": "claude-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "negative-keyword-optimizer",
-      "category": "amazon-ecommerce",
       "path": "variants/negative-keyword-optimizer/a16cc20c57c7",
       "preferred": false,
       "description": "TRIGGER IMMEDIATELY when the user: - Says anything about 否词, 否定关键词, 否定投放, negative keyword, negative targeting - Mentions search term report analysis, ST报告, 搜索词报告, \"帮我筛一下哪些词该否\" - Talks about 广告ACOS高, 点击浪费, 广告费浪费, 无效流量 - Mentions 前置否定, 后置否定, 阶段性否定, 不否定策略 - Pastes Amazon search term report data (CSV/XLSX content, tables, or keyword lists) - Says \"分析下我的广告搜索词\", \"哪些词需要否定\", \"优化广告ACOS\" This skill does structured 3-phase analysis (strategy → screening → report) for Amazon SP negative keyword and negative product targeting optimization. Supports 4 negation strategies: no-negation, post-negation, pre-negation, and phased negation. Output: graded negative keyword/ASIN recommendations in Chinese with quantified rationale.\n",
@@ -28369,13 +28347,13 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/zach-search-term-report-analyzer",
       "preferred": true,
-      "status": "upstream-original",
-      "description": "分析 Amazon Ads SP / SB / SD 搜索词报告。确定性脚本负责清洗、时间窗聚合、词根聚类和决策计算，AI 助手或人工负责词根级语义分类；通过词根继承减少长尾词的待判定比例，输出 Markdown、CSV、HTML 和 JSON 六类结果。\n使用时机：判断搜索词是否应该否定、控成本、继续测试或放量，分析 7/14/30 天 CVR 与 ACOS 变化，或者提炼可反馈给 Listing 的属性词和场景词。\n触发词：/zach-search-term-report-analyzer",
+      "status": "maintained-consolidation",
+      "description": "分析亚马逊SP/SB/SD广告搜索词与ASIN报告，清洗聚合、词根分类、受限测试、目标CPA预警与暂停、逐词否定范围审计，输出CSV、Markdown和HTML。适用于搜索词分析、否词和商品否定；BA热门搜索词、SQP和纯ACoS来源诊断分别使用对应技能。",
       "runtime_verified": false,
-      "bundle_sha256": "9a90be26b5c487eb0109fd1a98215bf95ecb2d65c6fd7022560226332fd45ced",
-      "entry_sha256": "e127e699e1572f312c447c1c5fab66504d5685b99df28849217149eb91a58ecc",
-      "file_count": 34,
-      "bytes": 450113,
+      "bundle_sha256": "123dd4ba8a1e1dd0bd8a1239ded99554498083073eb2bff5dc1d8214903c7e80",
+      "entry_sha256": "9eea3549ed33cf4264771f7dadf9a6df0c66c53e143f87da79d34c24bef6410b",
+      "file_count": 37,
+      "bytes": 352838,
       "sources": [
         {
           "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-search-term-report-analyzer",
@@ -28383,28 +28361,9 @@
           "origin": "https://github.com/zach22-1999/amazon-skills"
         }
       ],
-      "provenance_file": "skills/amazon-ecommerce/zach-search-term-report-analyzer/UPSTREAM.json"
-    },
-    {
-      "name": "zach-listing-health-checker",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-listing-health-checker",
-      "preferred": true,
-      "status": "upstream-original",
-      "description": "以真实消费者视角检查亚马逊Listing健康状态。通过网页抓取模拟消费者浏览体验，\n检查页面可见性、价格、卖家信息、购物车、配送、类目节点、排名、差评等关键指标，\n并验证关键词搜索可见性。使用时机：新品上架后验收、日常巡检、排查Listing异常。\n触发词：/zach-listing-health-checker",
-      "runtime_verified": false,
-      "bundle_sha256": "f3731b4742496712c617603e329ac7b5e3d1aa43f9fce823c0ae3e98183b1393",
-      "entry_sha256": "efba0d36b01e24738d0d3e0c14cf2f546a9e111be5ecc7ad47289ff1976a1ab9",
-      "file_count": 9,
-      "bytes": 72565,
-      "sources": [
-        {
-          "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-listing-health-checker",
-          "class": "upstream-github-original",
-          "origin": "https://github.com/zach22-1999/amazon-skills"
-        }
-      ],
-      "provenance_file": "skills/amazon-ecommerce/zach-listing-health-checker/UPSTREAM.json"
+      "provenance_file": "skills/amazon-ecommerce/zach-search-term-report-analyzer/UPSTREAM.json",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "frontmatter_warning": null
     },
     {
       "name": "zach-sif-cvr-threshold-analyzer",

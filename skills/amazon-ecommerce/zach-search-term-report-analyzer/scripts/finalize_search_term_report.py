@@ -2,7 +2,7 @@
 """Stage C — 搜索词报告决策与渲染（架构契约 §5/§6 实现）。
 
 读取 Stage A 的 workbook.json 与 Stage B 的 root_classifications.json，
-执行有序决策规则（词根继承 + 低量池治理），产出六件输出：
+执行有序决策规则（逐词证据 + 预算控制），产出六件输出：
 主报告 md / 明细 csv / 否词清单 csv / 操作台 html / 汇报 html / run_summary.json。
 
 用法：
@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import decision_policy as policy
 import json
 import sys
 from datetime import datetime
@@ -32,20 +33,16 @@ PAYLOAD_PLACEHOLDER = "__PAYLOAD_JSON__"
 # 阈值（契约 §5，集中常量，禁散写）
 # ---------------------------------------------------------------------------
 THRESHOLDS = {
-    "min_clicks_for_judgement": 8,        # term 级样本门槛
-    "root_min_clicks_for_judgement": 12,  # root 级样本门槛
+    "min_clicks_for_judgement": 8,        # 词级筛查线，非成熟证明
+    "root_min_clicks_for_judgement": 12,  # 词根筛查线，非成熟证明
     "min_clicks_for_priority": 15,
     "min_clicks_for_scale_up": 12,
-    "min_spend_for_attention": 10.0,
-    "high_spend_without_orders": 15.0,
     "near_avg_cvr_band": 0.15,
     "high_cvr_band": 0.20,
     "low_cvr_band": 0.20,
     "trend_change_band": 0.20,
     "max_target_acos_multiple_for_scale_up": 1.15,
     "very_high_target_acos_multiple": 1.50,
-    "negative_min_clicks": 2,             # 无关词进否词的最低点击
-    "negative_min_spend": 1.0,            # 或最低花费
 }
 
 VALID_CATEGORIES = {
@@ -60,6 +57,7 @@ VALID_CATEGORIES = {
 VALID_RELEVANCE = {"high", "medium", "low"}
 ATTR_SCENARIO_CATEGORIES = {"attribute_term", "scenario_term"}
 DECISION_KEYS = [
+    "pause_test",
     "scale_up",
     "hold_test",
     "reduce_bid",
@@ -213,52 +211,12 @@ def validate_classifications(workbook: dict, classifications: dict) -> None:
 # effective_category / sample_basis（契约 §5）
 # ---------------------------------------------------------------------------
 
-def effective_classification(term: dict, root: Optional[dict], classifications: dict) -> dict:
-    """hard_tag ➜ term_override ➜ root.category；brand/asin 视为 relevance=high。"""
-    hard_tag = term.get("hard_tag")
-    if hard_tag:
-        return {
-            "category": hard_tag,
-            "relevance": "high",
-            "needs_listing_check": False,
-            "source": "hard_tag",
-            "note": "",
-        }
-    overrides = classifications.get("term_overrides") or {}
-    override = overrides.get(term.get("search_term"))
-    if override:
-        return {
-            "category": override["category"],
-            "relevance": override["relevance"],
-            "needs_listing_check": bool(override.get("needs_listing_check", False)),
-            "source": "term_override",
-            "note": override.get("note") or "",
-        }
-    root_id = term.get("root_id")
-    cls_roots = classifications.get("roots") or {}
-    entry = cls_roots.get(root_id)
-    if entry:
-        return {
-            "category": entry["category"],
-            "relevance": entry["relevance"],
-            "needs_listing_check": bool(entry.get("needs_listing_check", False)),
-            "source": "root",
-            "note": entry.get("note") or "",
-        }
-    if root is not None and root.get("hard_tag"):
-        return {
-            "category": root["hard_tag"],
-            "relevance": "high",
-            "needs_listing_check": False,
-            "source": "root_hard_tag",
-            "note": "",
-        }
-    # 启动校验已保证不可达；防御性兜底
-    raise ValueError(f"词 {term.get('search_term')} 无法解析类别（词根 {root_id}）")
+def effective_classification(term, root, classifications):
+    return policy.classification(term, root, classifications)
 
 
 def sample_basis(term: dict, root: Optional[dict]) -> tuple:
-    """返回 (basis, m)：term ≥8 点击用 term.total；否则 root ≥12 点击用 root.total；否则 pool。"""
+    """返回 (basis, m)：仅按8/12次点击进行筛查分层；不代表统计成熟或允许继承决策。"""
     term_total = (term.get("metrics") or {}).get("total") or {}
     if num(term_total.get("clicks")) >= THRESHOLDS["min_clicks_for_judgement"]:
         return "term", term_total
@@ -266,14 +224,6 @@ def sample_basis(term: dict, root: Optional[dict]) -> tuple:
     if num(root_total.get("clicks")) >= THRESHOLDS["root_min_clicks_for_judgement"]:
         return "root", root_total
     return "pool", term_total
-
-
-def compute_confidence(basis: str, term_clicks: float, root_clicks: float) -> str:
-    if basis == "term" and term_clicks >= 15:
-        return "high"
-    if basis == "term" or root_clicks >= 20:
-        return "medium"
-    return "low"
 
 
 # ---------------------------------------------------------------------------
@@ -337,220 +287,14 @@ def w7_clicks_rising(term: dict, span_days: Optional[int]) -> bool:
 # 决策算法（契约 §5，有序规则，禁止兜底 observe）
 # ---------------------------------------------------------------------------
 
-def decide_term(term: dict, root: Optional[dict], cls: dict, meta: dict) -> dict:
-    t = THRESHOLDS
-    term_total = (term.get("metrics") or {}).get("total") or {}
-    term_clicks = num(term_total.get("clicks"))
-    term_spend = num(term_total.get("spend"))
-    term_orders = num(term_total.get("orders"))
-    root_total = ((root or {}).get("metrics") or {}).get("total") or {}
-    root_clicks = num(root_total.get("clicks"))
-
-    basis, m = sample_basis(term, root)
-    confidence = compute_confidence(basis, term_clicks, root_clicks)
-
-    category = cls["category"]
-    relevance = cls["relevance"]
-    baseline = meta.get("baseline") or {}
-    baseline_cvr = baseline.get("cvr")
-    target_acos = meta.get("target_acos")
-    has_orders_data = bool(meta.get("has_orders_data", True))
-    listing_context = meta.get("listing_context")
-
-    m_clicks = num(m.get("clicks"))
-    m_spend = num(m.get("spend"))
-    m_orders = num(m.get("orders"))
-    m_cvr = m.get("cvr")
-    m_acos = m.get("acos")
-
-    decision = None
-    reason = ""
-    bucket = None
-    neg_suggestion = None
-
-    # 1. ASIN 串号词
-    if category == "asin_term":
-        decision, reason = "manual_review", "ASIN 串号词，人工判断承接来源"
-
-    # 2. 分类层标记需查 Listing
-    elif cls.get("needs_listing_check"):
-        decision, reason = "manual_review", "分类时标记 needs_listing_check，需人工结合 Listing 复核"
-
-    # 3. 品牌词
-    elif category == "brand_term":
-        bucket = "brand"
-        if term_orders <= 0 and term_spend >= t["high_spend_without_orders"]:
-            decision, reason = "manual_review", "品牌词高耗0单，查承接页"
-        else:
-            decision, reason = "hold_test", "品牌承接/防守，保持"
-
-    # 4. 竞品词
-    elif category == "competitor_term":
-        bucket = "competitor"
-        low_line = None
-        # baseline_cvr == 0（窗口内全 0 单）时 low_line=0：契约公式 cvr<=baseline*(1-band)
-        # 字面成立，0 转化竞品词同样应控 bid，不得因基准为 0 而全部放行 hold_test
-        if baseline_cvr is not None:
-            low_line = baseline_cvr * (1 - t["low_cvr_band"])
-        if term_orders <= 0 and term_spend >= t["high_spend_without_orders"]:
-            decision, reason = "reduce_bid", "竞品词高耗无单，先控"
-        elif basis != "pool" and m_cvr is not None and low_line is not None and m_cvr <= low_line:
-            if baseline_cvr > 0:
-                decision, reason = "reduce_bid", "竞品词转化明显低于本 ASIN 基准，先控 bid"
-            else:
-                decision, reason = "reduce_bid", "窗口内全店 0 单背景下竞品词持续消耗无转化，先控 bid"
-        else:
-            decision, reason = "hold_test", "竞品词表现尚可，加码属策略决策"
-
-    # 5. 无关词
-    elif category == "irrelevant_term":
-        if term_clicks >= t["negative_min_clicks"] or term_spend >= t["negative_min_spend"]:
-            decision, reason = "negative_candidate", "无关词已产生点击/花费，建议 negative exact 止损"
-            neg_suggestion = "negative exact"
-        else:
-            decision, reason = "observe", "无关碎词，点击花费极低，进低量池汇总监控"
-            basis = "pool"
-
-    # 6. 相关类低量池
-    elif basis == "pool":
-        decision, reason = "observe", "term 与 root 样本均不足，进低量池汇总监控（不逐词决策）"
-
-    # 7. 用 m（term 或 root 指标）判
-    else:
-        # 7a. 无订单数据报表（SB/SD）：只做浪费检测
-        if not has_orders_data:
-            if m_spend >= t["high_spend_without_orders"]:
-                decision, reason = "reduce_bid", "报表无订单字段，仅做浪费检测：花费偏高，先控 bid"
-            else:
-                decision, reason = "hold_test", "报表无订单字段，仅做浪费检测：花费尚可，保持观测"
-        elif baseline_cvr is not None and baseline_cvr > 0 and m_cvr is not None:
-            high_line = baseline_cvr * (1 + t["high_cvr_band"])
-            near_low = baseline_cvr * (1 - t["near_avg_cvr_band"])
-            near_high = baseline_cvr * (1 + t["near_avg_cvr_band"])
-            low_line = baseline_cvr * (1 - t["low_cvr_band"])
-            # "acos 超标" 取放量容忍线（target * max_scale_mult）：与 scale_up 门一致，
-            # 避免 1.0~1.15 倍目标区间既不给放量也被降 bid 的自相矛盾。
-            acos_over_scale_line = (
-                target_acos is not None and m_acos is not None
-                and m_acos > target_acos * t["max_target_acos_multiple_for_scale_up"]
-            )
-            acos_over_target = (
-                target_acos is not None and m_acos is not None and m_acos > target_acos
-            )
-            acos_very_high = (
-                target_acos is not None and m_acos is not None
-                and m_acos > target_acos * t["very_high_target_acos_multiple"]
-            )
-            acos_ok_for_scale = (
-                target_acos is not None and m_acos is not None
-                and m_acos <= target_acos * t["max_target_acos_multiple_for_scale_up"]
-            )
-
-            # 7b. 高效
-            if m_cvr >= high_line:
-                if basis == "term" and m_clicks >= t["min_clicks_for_scale_up"] and acos_ok_for_scale:
-                    decision, reason = "scale_up", "CVR 显著高于基准且 ACOS 在放量容忍线内，可放量"
-                elif acos_over_scale_line:
-                    decision, reason = "reduce_bid", "高转化但成本超标，压 bid 等 CPC 回落"
-                elif basis == "root":
-                    decision, reason = "hold_test", "词根整体高效，小步提 bid 测试"
-                else:
-                    # basis=term 但点击未达放量门槛或 ACOS 不可判：结论仍是 hold_test，
-                    # 但理由必须如实描述"高于基准"，不能落到 7e 的"介于判定带之间"
-                    decision, reason = "hold_test", "CVR 高于基准，但点击未达放量门槛或 ACOS 不可判，保持测试积累样本"
-            # 7c. 近基准
-            if decision is None and near_low <= m_cvr <= near_high:
-                if acos_over_target:
-                    decision, reason = "reduce_bid", "CVR 接近基准但 ACOS 高于目标，先控 bid"
-                else:
-                    decision, reason = "hold_test", "CVR 接近基准且成本可控，保持测试"
-            # 7d. 低效
-            if decision is None and m_cvr <= low_line:
-                zero_order_heavy = m_orders <= 0 and (
-                    m_spend >= t["high_spend_without_orders"] or m_clicks >= t["min_clicks_for_priority"]
-                )
-                if zero_order_heavy:
-                    covered = listing_covered(term.get("search_term") or "", listing_context)
-                    if (
-                        relevance == "high"
-                        and category in ATTR_SCENARIO_CATEGORIES
-                        and covered is False
-                    ):
-                        decision = "listing_feedback"
-                        reason = "高相关属性/场景需求且 Listing 未覆盖，反馈 Listing（广告侧同时控 bid）"
-                    elif relevance == "high":
-                        decision, reason = "reduce_bid", "相关但转化不达标，控成本+查承接"
-                    else:
-                        decision, reason = "negative_candidate", "低相关低效，止损"
-                        neg_suggestion = "negative exact"
-                elif acos_very_high:
-                    decision, reason = "reduce_bid", "ACOS 超过目标的 1.5 倍，先控 bid"
-                elif relevance == "low":
-                    decision, reason = "negative_candidate", "转化低于基准且相关度低，建议否词止损"
-                    neg_suggestion = "negative exact"
-                else:
-                    decision, reason = "reduce_bid", "低于基准，先小步降 bid"
-            # 7e. 介于带间
-            if decision is None:
-                decision, reason = "hold_test", "CVR 介于判定带之间，保持测试"
-        else:
-            # baseline CVR 不可用或为 0（报表含订单字段但窗口内全 0 单——新品/挣扎期常见）：
-            # 判定带无法计算，退化为契约 7d 精神的浪费检测。0 单高耗词必须给出止损动作
-            # （reduce_bid / negative_candidate / listing_feedback），不允许整份报表一律 hold_test。
-            # 注：契约 §5 公式在 baseline=0 时 7b/7c 全部退化为恒真，字面执行同样得不到止损
-            # 动作，此分支是显式偏离修复（已在交付 deviations 记录）。
-            zero_order_heavy = m_orders <= 0 and (
-                m_spend >= t["high_spend_without_orders"] or m_clicks >= t["min_clicks_for_priority"]
-            )
-            if zero_order_heavy:
-                covered = listing_covered(term.get("search_term") or "", listing_context)
-                if (
-                    relevance == "high"
-                    and category in ATTR_SCENARIO_CATEGORIES
-                    and covered is False
-                ):
-                    decision = "listing_feedback"
-                    reason = "基准 CVR 不可用（窗口内 0 单）；高相关属性/场景需求且 Listing 未覆盖，反馈 Listing（广告侧同时控 bid）"
-                elif relevance == "high":
-                    decision, reason = "reduce_bid", "基准 CVR 不可用（窗口内 0 单）；相关词 0 单高耗，控成本+查承接"
-                else:
-                    decision, reason = "negative_candidate", "基准 CVR 不可用（窗口内 0 单）；低相关 0 单高耗，止损"
-                    neg_suggestion = "negative exact"
-            else:
-                decision, reason = "hold_test", "基准 CVR 不可用（窗口内 0 单或指标缺失），未达止损线，保持测试"
-
-    # 8. 兜底（理论不可达；禁止兜底 observe）
-    if decision is None:
-        decision, reason = "hold_test", "未命中任何规则（兜底），保持测试"
-
-    # 降级规则：窗口信号打架
-    if decision == "scale_up" and term.get("trend_flag") == "mixed":
-        decision, reason = "hold_test", "窗口信号打架，先稳"
-
-    # listing_feedback 附加位（独立 flag，不占主 decision，除 7d 命中外）
-    listing_flag = decision == "listing_feedback"
-    if not listing_flag and category in ATTR_SCENARIO_CATEGORIES:
-        covered = listing_covered(term.get("search_term") or "", listing_context)
+def decide_term(term, root, cls, meta):
+    basis, _ = sample_basis(term, root)  # screening context only
+    rec = policy.decide(term, root, cls, meta, basis)
+    if cls['category'] in ATTR_SCENARIO_CATEGORIES:
+        covered = listing_covered(term.get('search_term') or '', meta.get('listing_context'))
         if covered is False and w7_clicks_rising(term, report_span_days(meta)):
-            listing_flag = True
-
-    return {
-        "term": term.get("search_term"),
-        "root": term.get("root_id"),
-        "category": category,
-        "relevance": relevance,
-        "classification_source": cls.get("source"),
-        "decision": decision,
-        "basis": basis,
-        "confidence": confidence,
-        "reason": reason,
-        "bucket": bucket,
-        "listing_flag": listing_flag,
-        "negative_match_suggestion": neg_suggestion,
-        "trend": term.get("trend_flag"),
-        "match_types": list(term.get("match_types") or []),
-        "metrics": term.get("metrics") or {},
-    }
+            rec['listing_flag'] = True
+    return rec
 
 
 def decide_all(workbook: dict, classifications: dict) -> list:
@@ -568,35 +312,8 @@ def decide_all(workbook: dict, classifications: dict) -> list:
 # root 级 negative phrase 建议（整词根 irrelevant 且 term_count>=3）
 # ---------------------------------------------------------------------------
 
-def build_root_negatives(workbook: dict, classifications: dict, records: list) -> list:
-    roots_index = {r.get("root_id"): r for r in workbook.get("roots") or []}
-    by_root = {}
-    for rec in records:
-        by_root.setdefault(rec["root"], []).append(rec)
-    out = []
-    for root_id, recs in by_root.items():
-        root = roots_index.get(root_id)
-        if root is None:
-            continue
-        if int(root.get("term_count") or len(recs)) < 3:
-            continue
-        if not recs or any(rec["category"] != "irrelevant_term" for rec in recs):
-            continue
-        # 契约规则 5：root 级建议嵌在阈值命中分支内——成员全部落低量池（observe(pool)）
-        # 时不基于碎点击建议整根拦截
-        if not any(rec["decision"] == "negative_candidate" for rec in recs):
-            continue
-        root_total = (root.get("metrics") or {}).get("total") or {}
-        out.append({
-            "root": root_id,
-            "match_type": "negative phrase",
-            "reason": "整词根语义无关（全部成员 irrelevant），建议 negative phrase 整根拦截",
-            "term_count": int(root.get("term_count") or len(recs)),
-            "spend": round(num(root_total.get("spend")), 2),
-            "clicks": int(num(root_total.get("clicks"))),
-        })
-    out.sort(key=lambda item: -item["spend"])
-    return out
+def build_root_negatives(workbook, classifications, records):
+    return policy.phrase_candidates(workbook, classifications, records)
 
 
 # ---------------------------------------------------------------------------
@@ -706,8 +423,8 @@ def build_payload(workbook: dict, classifications: dict, records: list,
             "match_types": rec["match_types"],
             "clicks": int(num(total.get("clicks"))),
             "spend": round(num(total.get("spend")), 2),
-            "orders": int(num(total.get("orders"))),
-            "sales": round(num(total.get("sales")), 2),
+            "orders": int(num(total.get("orders"))) if meta.get("has_orders_data", True) else None,
+            "sales": round(num(total.get("sales")), 2) if meta.get("has_sales_data", total.get("sales") is not None) else None,
             "cvr": total.get("cvr"),
             "acos": total.get("acos"),
             "cpc": total.get("cpc"),
@@ -718,6 +435,9 @@ def build_payload(workbook: dict, classifications: dict, records: list,
             "trend": rec["trend"],
             "listing_flag": bool(rec["listing_flag"]),
             "negative_match_suggestion": rec["negative_match_suggestion"],
+            **{k: rec.get(k) for k in ['budget_state','budget','attribution_state','sample_state',
+                                      'zero_order_probability','cumulative_spend','cumulative_orders',
+                                      'classification_evidence','core_protected']},
         })
 
     cls_roots = classifications.get("roots") or {}
@@ -727,7 +447,7 @@ def build_payload(workbook: dict, classifications: dict, records: list,
         entry = cls_roots.get(root_id) or {}
         hard_tag = root.get("hard_tag")
         category = entry.get("category") or hard_tag or ""
-        relevance = entry.get("relevance") or ("high" if hard_tag else "")
+        relevance = entry.get("relevance") or ("unverified" if hard_tag else "")
         total = (root.get("metrics") or {}).get("total") or {}
         roots_payload.append({
             "root": root_id,
@@ -736,7 +456,7 @@ def build_payload(workbook: dict, classifications: dict, records: list,
             "term_count": int(root.get("term_count") or 0),
             "clicks": int(num(total.get("clicks"))),
             "spend": round(num(total.get("spend")), 2),
-            "orders": int(num(total.get("orders"))),
+            "orders": int(num(total.get("orders"))) if meta.get("has_orders_data", True) else None,
             "cvr": total.get("cvr"),
             "acos": total.get("acos"),
             "sample_terms": list(root.get("sample_terms") or []),
@@ -749,7 +469,7 @@ def build_payload(workbook: dict, classifications: dict, records: list,
     negatives = [
         {
             "term": rec["term"],
-            "match_type": "negative exact",
+            "match_type": rec["negative_match_suggestion"],
             "reason": rec["reason"],
             "spend": round(num(rec_total(rec).get("spend")), 2),
             "clicks": int(num(rec_total(rec).get("clicks"))),
@@ -815,6 +535,7 @@ def build_payload(workbook: dict, classifications: dict, records: list,
             ],
             "scale_ups": scale_ups,
             "reduce_bids": reduce_bids,
+            "pause_tests": [{"term": r['term'], "reason": r['reason'], "budget": r.get('budget')} for r in records if r['decision']=='pause_test'],
             "listing_feedback": listing_feedback,
             "manual_review": manual_review,
         },
@@ -867,7 +588,7 @@ def render_markdown(payload: dict, status: str, warnings: list) -> str:
         f"status: {yaml_scalar(status)}",
         "---",
         "",
-        "# 亚马逊搜索词报告分析（v2 词根继承版）",
+        "# 亚马逊搜索词分析与否词审计（统一规则版）",
         "",
         "## 分析对象",
         "",
@@ -880,9 +601,9 @@ def render_markdown(payload: dict, status: str, warnings: list) -> str:
         "📊 **数据事实**",
         "",
         f"- 唯一搜索词 {len(payload['terms'])} 个，总花费 {fmt_money(sum(t['spend'] for t in payload['terms']))}",
-        f"- 决策分布：放量 {dc['scale_up']} / 保持 {dc['hold_test']} / 降bid {dc['reduce_bid']} / 否词 {dc['negative_candidate']} / Listing反馈 {dc['listing_feedback']} / 低量池 {dc['observe']} / 人工复核 {dc['manual_review']}",
+        f"- 决策分布：暂停测试 {dc['pause_test']} / 放量 {dc['scale_up']} / 保持 {dc['hold_test']} / 降bid {dc['reduce_bid']} / 否词 {dc['negative_candidate']} / Listing反馈 {dc['listing_feedback']} / 低量池 {dc['observe']} / 人工复核 {dc['manual_review']}",
         f"- 0 单花费合计：{fmt_money(summary['waste']['zero_order_spend'])}　否词候选花费：{fmt_money(summary['waste']['negative_candidate_spend'])}",
-        f"- 待判定占比：词数 {fmt_pct(summary['pending_ratio_terms'])}，花费 {fmt_pct(summary['pending_ratio_spend'])}（目标均 ≤10%）",
+        f"- 待判定占比：词数 {fmt_pct(summary['pending_ratio_terms'])}，花费 {fmt_pct(summary['pending_ratio_spend'])}（如实披露，不强制降低）",
         "",
         "💡 **分析推断**",
         "",
@@ -906,6 +627,11 @@ def render_markdown(payload: dict, status: str, warnings: list) -> str:
         block.append("")
         return block
 
+    lines += table(
+        "暂停测试（经济止损，不等于否词）",
+        ["搜索词", "币种", "预警线", "暂停线", "原因"],
+        [f"| {x['term']} | {x['budget'].get('currency')} | {fmt_money(x['budget'].get('warning_spend'))} | {fmt_money(x['budget'].get('stop_spend'))} | {x['reason']} |" for x in actions.get('pause_tests',[])],
+    )
     lines += table(
         "否词候选（negative exact）📊",
         ["搜索词", "点击", "花费", "理由"],
@@ -960,12 +686,12 @@ def render_markdown(payload: dict, status: str, warnings: list) -> str:
         "",
         "## 验收指标",
         "",
-        f"- 待判定占比（词数）：{fmt_pct(summary['pending_ratio_terms'])}（目标 ≤10%）",
-        f"- 待判定占比（花费）：{fmt_pct(summary['pending_ratio_spend'])}（目标 ≤10%）",
+        f"- 待判定占比（词数）：{fmt_pct(summary['pending_ratio_terms'])}（如实披露）",
+        f"- 待判定占比（花费）：{fmt_pct(summary['pending_ratio_spend'])}（如实披露）",
         "",
         "## 方法论脚注",
         "",
-        "💡 长尾词按词根聚合继承词根级语义分类与决策（词根样本量足够下结论），避免逐词落入待判定；",
+        "💡 词根用于分类背景和排查顺序，不继承否词或放量结论；8/12次点击仅作筛查。",
         "数值指标由脚本确定性计算，词根语义分类由 AI 助手结合 Listing 上下文完成。",
         f"数据来源：{meta.get('source_file') or '未知'}；区间 {date_range[0]} ~ {date_range[1]}。",
         "",
@@ -978,7 +704,9 @@ DETAIL_COLUMNS = [
     "root", "match_types", "clicks", "spend", "orders", "sales", "cvr", "acos",
     "cpc", "ctr", "w7_clicks", "w7_cvr", "w7_acos", "w14_clicks", "w14_cvr",
     "w14_acos", "w30_clicks", "w30_cvr", "w30_acos", "trend", "listing_flag",
-    "negative_match_suggestion",
+    "negative_match_suggestion", "budget_state", "target_cpa", "warning_spend", "stop_spend",
+    "currency", "attribution_state", "sample_state", "zero_order_probability", "cumulative_spend",
+    "cumulative_orders", "core_protected", "classification_evidence", "budget_scope", "test_episode",
 ]
 
 
@@ -996,6 +724,12 @@ def write_details_csv(payload: dict, path: Path) -> None:
                 t["w14"]["clicks"], t["w14"]["cvr"], t["w14"]["acos"],
                 t["w30"]["clicks"], t["w30"]["cvr"], t["w30"]["acos"],
                 t["trend"], t["listing_flag"], t["negative_match_suggestion"],
+                t.get('budget_state'), t.get('budget',{}).get('target_cpa'),
+                t.get('budget',{}).get('warning_spend'), t.get('budget',{}).get('stop_spend'),
+                t.get('budget',{}).get('currency'),t.get('attribution_state'),t.get('sample_state'),
+                t.get('zero_order_probability'),t.get('cumulative_spend'),t.get('cumulative_orders'),
+                t.get('core_protected'),t.get('classification_evidence'),t.get('budget',{}).get('scope'),
+                t.get('budget',{}).get('test_episode'),
             ])
 
 
@@ -1030,6 +764,7 @@ def parse_args(argv: Optional[list] = None) -> argparse.Namespace:
     parser.add_argument("workbook", help="Stage A 产出的 workbook.json 路径")
     parser.add_argument("--classifications", required=True, help="Stage B 产出的 root_classifications.json 路径")
     parser.add_argument("--output-dir", required=True, help="输出目录")
+    parser.add_argument("--policy", help="统一规则JSON：币种、目标CPA或客单价、归因成熟度及可选独立预算")
     parser.add_argument("--report-title-prefix", help="输出文件前缀，默认 {date}_{brand}_{asin}")
     parser.add_argument("--console-template", help=f"操作台模板路径（默认 {DEFAULT_CONSOLE_TEMPLATE}）")
     parser.add_argument("--report-template", help=f"汇报页模板路径（默认 {DEFAULT_REPORT_TEMPLATE}）")
@@ -1047,6 +782,11 @@ def run(argv: Optional[list] = None) -> dict:
 
     workbook = load_json(workbook_path)
     classifications = load_json(classifications_path)
+    if args.policy:
+        workbook.setdefault('meta', {})['decision_policy'] = policy.validate_policy(load_json(Path(args.policy)))
+    workbook.setdefault('meta', {})['policy_version'] = policy.VERSION
+    workbook['meta']['thresholds'] = dict(THRESHOLDS)
+    policy.validate_policy(workbook['meta'].get('decision_policy') or {})
 
     # 启动严格校验：覆盖率 + 枚举，fail loud
     validate_classifications(workbook, classifications)
@@ -1065,16 +805,20 @@ def run(argv: Optional[list] = None) -> dict:
     payload = build_payload(workbook, classifications, records, summary, root_negatives)
 
     warnings = []
+    if not (meta.get('decision_policy') or {}).get('attribution_mature'):
+        warnings.append('归因尚未成熟或未确认；零单为暂定，不能作效果无效结论。')
+    if any(r.get('budget',{}).get('stop_spend') is None for r in records):
+        warnings.append('部分词未配置测试上限；不套用固定金额，不可据此无限续测。')
     if summary["pending_ratio_terms"] > 0.10:
         warnings.append(
-            f"待判定词数占比 {fmt_pct(summary['pending_ratio_terms'])} 超过 10% 目标，需复盘分类或阈值"
+            f"待判定词数占比 {fmt_pct(summary['pending_ratio_terms'])} 较高，请说明证据缺口；不为降低占比强行判断"
         )
     if summary["pending_ratio_spend"] > 0.10:
         warnings.append(
-            f"待判定花费占比 {fmt_pct(summary['pending_ratio_spend'])} 超过 10% 目标，需复盘分类或阈值"
+            f"待判定花费占比 {fmt_pct(summary['pending_ratio_spend'])} 较高，请说明证据缺口；不为降低占比强行判断"
         )
     if not meta.get("has_orders_data", True):
-        warnings.append("报表无订单/销售字段，本次仅做浪费检测，不输出转化结论（局限已在报告声明）")
+        warnings.append("报表无订单/销售字段，本次仅描述已知花费和语义证据，不将缺失字段当零单（局限已在报告声明）")
     status = "DONE_WITH_CONCERNS" if warnings else "DONE"
 
     output_dir.mkdir(parents=True, exist_ok=True)
@@ -1108,7 +852,9 @@ def run(argv: Optional[list] = None) -> dict:
         "root_count": len(workbook.get("roots") or []),
         "pending_ratio_terms": summary["pending_ratio_terms"],
         "pending_ratio_spend": summary["pending_ratio_spend"],
-        "pending_target": 0.10,
+        "pending_target": None,
+        "policy_version": policy.VERSION,
+        "decision_policy": meta.get("decision_policy") or {},
         "pool": summary["pool"],
         "decision_counts": summary["decision_counts"],
         "decision_spend": summary["decision_spend"],
