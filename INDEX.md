@@ -1,6 +1,6 @@
 # 当前工作技能目录
 
-**当前保留 707 项。** 在上一轮774项基础上，新增清理67项专用开发工具；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
+**当前保留 714 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
 
 [中文领域与工具说明](reports/domain-guide-zh.md) · [完整用途CSV](reports/domain-catalog.csv) · [本轮删除记录](reports/specialized-purge.md)
 
@@ -28,6 +28,13 @@
 | [doubao-product-selection](<skills/amazon-ecommerce/doubao-product-selection/SKILL.md>) | amazon-ecommerce | 电商选品与品类机会分析技能。根据商家的预算、目标平台、货源优势，按"市场需求×竞争度×利润空间×季节性×复购率"五维打分，输出3-5个候选品类及切入建议。适用于新手不知道卖什么、老商家想拓新品类、想判断某个品值不值得进货的场景。 |
 | [ecommerce-related-traffic-optimizer](<skills/amazon-ecommerce/ecommerce-related-traffic-optimizer/SKILL.md>) | amazon-ecommerce | amazon marketplace listing and traffic optimization workflow for products identified by amazon product links or asins. supports single-ASIN deep-dive  |
 | [geo-listing-auditor](<skills/amazon-ecommerce/geo-listing-auditor/SKILL.md>) | amazon-ecommerce | analyze a rufus answer report against an amazon listing title and bullets, then generate a structured geo and listing optimization report. use when ch |
+| [hanna-acos-diagnosis](<skills/amazon-ecommerce/hanna-acos-diagnosis/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告ACoS升高、花费无单、成本结构失衡与高贡献流量保护。按CPC/CVR/AOV和花费订单贡献诊断，区分样本不足与经济停损；输出优先级动作。具体否词范围交否词审计，具体bid/预算配置交实验。 |
+| [hanna-amazon-ads](<skills/amazon-ecommerce/hanna-amazon-ads/SKILL.md>) | amazon-ecommerce | Hanna亚马逊广告运营总入口。用于未明确子任务的跨环节诊断、课程概览与术语，以及广告目标、流量结构、报表口径、否词检查、竞价预算实验、预算测算、自然单实验、广告相关Listing改进和广告类型选择。若需求已明确为建词库、新品测试、RES→PER迁移、ACoS诊断、老品增量或库存 |
+| [hanna-growth-plan](<skills/amazon-ecommerce/hanna-growth-plan/SKILL.md>) | amazon-ecommerce | 用于亚马逊老品已有稳定贡献后要拓量、扩中长尾/ASIN、寻找低成本替代流量，或把SP胜出候选扩到SBV/SD时，制定保护核心与限制探索的预算及复测计划。触发：老品增量、单量瓶颈、scale、alternative traffic。纯ACoS降费、新品首轮架构、单个bid/广告位试 |
+| [hanna-keyword-research](<skills/amazon-ecommerce/hanna-keyword-research/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告核心词正查、同赛道ASIN反查、词表去重分层、全量词根表现计算和受控测试队列。仅迁移已验证赢家、只求预算公式或诊断现有ACoS问题时不单独触发；不把人工组合冒充真实搜索词。 |
+| [hanna-new-product-launch](<skills/amazon-ecommerce/hanna-new-product-launch/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告新品或订单尚不稳定商品的首轮架构、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。 |
+| [hanna-res-per-migration](<skills/amazon-ecommerce/hanna-res-per-migration/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告把已有真实表现的搜索词/ASIN从RES探索转入PER精细管理、核心保护、源否定审核及迁移回滚。没有词级成熟证据的首次测试、纯竞价预算实验或自然增量因果测试时不单独触发。 |
+| [hanna-scenario-triage](<skills/amazon-ecommerce/hanna-scenario-triage/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告遇断货/补货、大促/过季、CVR暴跌或ACoS暴涨、竞品促销、新品有投却不动等事件时，先核可售、归因和漏斗，再给分支处置、停损与恢复计划。触发：stockout recovery、conversion shock、promotion、launch troublesh |
 | [keyword-asset-library](<skills/amazon-ecommerce/keyword-asset-library/SKILL.md>) | amazon-ecommerce | Build a complete 13-sheet keyword asset library for any Amazon product line. Use when the user asks to build a keyword library, keyword asset library, |
 | [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | amazon-ecommerce | TRIGGER IMMEDIATELY when the user: - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bulle |
 | [listing-rufus-auditor](<skills/amazon-ecommerce/listing-rufus-auditor/SKILL.md>) | amazon-ecommerce | audit and improve amazon marketplace listing pages for rufus-style ai shopping retrieval. use when reviewing amazon product detail pages, listings, ti |

@@ -1,8 +1,19 @@
 {
   "valid": true,
-  "bundles_verified": 1280,
-  "formal_work_entries": 707,
+  "bundles_verified": 1287,
+  "formal_work_entries": 714,
   "archive_packages_deleted": 385,
   "errors": [],
-  "details": "curated/specialized-purge-validation.json"
+  "details": "curated/specialized-purge-validation.json",
+  "baseline_before_hanna_addition": {
+    "bundles_verified": 1280,
+    "formal_work_entries": 707,
+    "details": "curated/specialized-purge-validation.json"
+  },
+  "latest_addition": {
+    "date": "2026-11-13",
+    "bundles_added": 7,
+    "report": "reports/hanna-amazon-ads-2026-11-13.md",
+    "scope": "既有验证基线＋新增七目录与已验证编译文件逐SHA256一致；未重跑全库业务任务。"
+  }
 }

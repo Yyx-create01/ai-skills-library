@@ -4,7 +4,7 @@
     "scope": "保留电商、办公、设计、数据与通用开发；移出六类非工作用途275项，并清理专用开发工具67项。",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 707,
+    "curated_entries": 714,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
@@ -12,7 +12,7 @@
     "historical_bundles_retained": 586,
     "dependency_review_entries": 76,
     "categories": {
-      "amazon-ecommerce": 33,
+      "amazon-ecommerce": 40,
       "apps-integrations": 91,
       "development-automation": 123,
       "documents-data": 38,
@@ -26,7 +26,8 @@
     "excluded_by_user_scope": 275,
     "specialized_tools_removed": 67,
     "scope_removed_total": 342,
-    "historical_same_name_correction": "meeting-prep and signal-detector have both fixture and formal variants; exclude only fixture paths, retain formal variants."
+    "historical_same_name_correction": "meeting-prep and signal-detector have both fixture and formal variants; exclude only fixture paths, retain formal variants.",
+    "last_updated": "2026-11-13"
   },
   "entries": [
     {
@@ -12221,6 +12222,146 @@
         "codex-installed",
         "project-or-source"
       ]
+    },
+    {
+      "name": "hanna-acos-diagnosis",
+      "description": "用于亚马逊广告ACoS升高、花费无单、成本结构失衡与高贡献流量保护。按CPC/CVR/AOV和花费订单贡献诊断，区分样本不足与经济停损；输出优先级动作。具体否词范围交否词审计，具体bid/预算配置交实验。",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-acos-diagnosis",
+      "original_archive_path": "skills/amazon-ecommerce/hanna-acos-diagnosis",
+      "selection": "verified-personal-addition",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "personal-course-distillation"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/hanna-amazon-ads-2026-11-13.md",
+        "scope": "合成离线任务与显式加载；不代表真实广告效果或桌面自动发现已验证"
+      }
+    },
+    {
+      "name": "hanna-amazon-ads",
+      "description": "Hanna亚马逊广告运营总入口。用于未明确子任务的跨环节诊断、课程概览与术语，以及广告目标、流量结构、报表口径、否词检查、竞价预算实验、预算测算、自然单实验、广告相关Listing改进和广告类型选择。若需求已明确为建词库、新品测试、RES→PER迁移、ACoS诊断、老品增量或库存促销/CVR异常处置，优先对应独立Hanna技能；不处理一般文案、采购清货账本或其他平台广告。",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads",
+      "original_archive_path": "skills/amazon-ecommerce/hanna-amazon-ads",
+      "selection": "verified-personal-addition",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "personal-course-distillation"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/hanna-amazon-ads-2026-11-13.md",
+        "scope": "合成离线任务与显式加载；不代表真实广告效果或桌面自动发现已验证"
+      }
+    },
+    {
+      "name": "hanna-growth-plan",
+      "description": "用于亚马逊老品已有稳定贡献后要拓量、扩中长尾/ASIN、寻找低成本替代流量，或把SP胜出候选扩到SBV/SD时，制定保护核心与限制探索的预算及复测计划。触发：老品增量、单量瓶颈、scale、alternative traffic。纯ACoS降费、新品首轮架构、单个bid/广告位试验分别交相邻能力；不保证跨类型效果或净增长。",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-growth-plan",
+      "original_archive_path": "skills/amazon-ecommerce/hanna-growth-plan",
+      "selection": "verified-personal-addition",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "personal-course-distillation"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/hanna-amazon-ads-2026-11-13.md",
+        "scope": "合成离线任务与显式加载；不代表真实广告效果或桌面自动发现已验证"
+      }
+    },
+    {
+      "name": "hanna-keyword-research",
+      "description": "用于亚马逊广告核心词正查、同赛道ASIN反查、词表去重分层、全量词根表现计算和受控测试队列。仅迁移已验证赢家、只求预算公式或诊断现有ACoS问题时不单独触发；不把人工组合冒充真实搜索词。",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-keyword-research",
+      "original_archive_path": "skills/amazon-ecommerce/hanna-keyword-research",
+      "selection": "verified-personal-addition",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "personal-course-distillation"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/hanna-amazon-ads-2026-11-13.md",
+        "scope": "合成离线任务与显式加载；不代表真实广告效果或桌面自动发现已验证"
+      }
+    },
+    {
+      "name": "hanna-new-product-launch",
+      "description": "用于亚马逊广告新品或订单尚不稳定商品的首轮架构、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-new-product-launch",
+      "original_archive_path": "skills/amazon-ecommerce/hanna-new-product-launch",
+      "selection": "verified-personal-addition",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "personal-course-distillation"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/hanna-amazon-ads-2026-11-13.md",
+        "scope": "合成离线任务与显式加载；不代表真实广告效果或桌面自动发现已验证"
+      }
+    },
+    {
+      "name": "hanna-res-per-migration",
+      "description": "用于亚马逊广告把已有真实表现的搜索词/ASIN从RES探索转入PER精细管理、核心保护、源否定审核及迁移回滚。没有词级成熟证据的首次测试、纯竞价预算实验或自然增量因果测试时不单独触发。",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-res-per-migration",
+      "original_archive_path": "skills/amazon-ecommerce/hanna-res-per-migration",
+      "selection": "verified-personal-addition",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "personal-course-distillation"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/hanna-amazon-ads-2026-11-13.md",
+        "scope": "合成离线任务与显式加载；不代表真实广告效果或桌面自动发现已验证"
+      }
+    },
+    {
+      "name": "hanna-scenario-triage",
+      "description": "用于亚马逊广告遇断货/补货、大促/过季、CVR暴跌或ACoS暴涨、竞品促销、新品有投却不动等事件时，先核可售、归因和漏斗，再给分支处置、停损与恢复计划。触发：stockout recovery、conversion shock、promotion、launch troubleshooting。常规花费治理交acos-diagnosis，正常新品建架构交new-product-launch，已定位页面事实问题交listing-improve。",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-scenario-triage",
+      "original_archive_path": "skills/amazon-ecommerce/hanna-scenario-triage",
+      "selection": "verified-personal-addition",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "personal-course-distillation"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-13",
+        "report": "reports/hanna-amazon-ads-2026-11-13.md",
+        "scope": "合成离线任务与显式加载；不代表真实广告效果或桌面自动发现已验证"
+      }
     }
   ],
   "excluded_from_production_index": [
@@ -16396,5 +16537,20 @@
     "previous_275_archive_bundles_deleted": true,
     "archive_packages_deleted": 385,
     "git_history_policy": "删除当前分支文件，旧提交历史保留，没有force-push或重写历史。"
+  },
+  "hanna_amazon_ads_addition": {
+    "date": "2026-11-13",
+    "names": [
+      "hanna-acos-diagnosis",
+      "hanna-amazon-ads",
+      "hanna-growth-plan",
+      "hanna-keyword-research",
+      "hanna-new-product-launch",
+      "hanna-res-per-migration",
+      "hanna-scenario-triage"
+    ],
+    "report": "reports/hanna-amazon-ads-2026-11-13.md",
+    "capabilities": 15,
+    "scope": "新增七个亚马逊广告运营入口，原有技能和历史清理结论不变。"
   }
 }

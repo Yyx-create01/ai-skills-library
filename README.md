@@ -1,22 +1,26 @@
 # AI Skills Library
 
-面向个人亚马逊业务与相关工作的私有技能库。当前正式入口 **707 项**，保留电商、办公、设计、数据分析及通用开发。
+面向个人亚马逊业务与相关工作的私有技能库。当前正式入口 **714 项**，保留电商、办公、设计、数据分析及通用开发。
 
 ## 从这里开始
 
 - [正式技能目录](INDEX.md)
 - [中文领域和工具用途](reports/domain-guide-zh.md)
-- [全部707项用途清单CSV](reports/domain-catalog.csv)
+- [全部714项用途清单CSV](reports/domain-catalog.csv)
 - [机器可读正式索引](curated/manifest.json)
 - [本轮清理记录](reports/specialized-purge.md)
 
-## 本轮结果
+## 新增亚马逊广告运营技能（2026-11-13）
+
+新增 [Hanna总入口](skills/amazon-ecommerce/hanna-amazon-ads/SKILL.md)及六个独立技能，均归入 `skills/amazon-ecommerce/`。包含15张能力卡、离线测算与动作模板；[来源、测试范围和使用边界](reports/hanna-amazon-ads-2026-11-13.md)。
+
+## 此前清理结果
 
 从774项中新增清理67项专用工具：macOS/iOS开发、Expo/Android测试、游戏开发、NVIDIA专用计算与仿真、嵌入式设备、CircleCI/Temporal专用工作流及Figma的SwiftUI交付。
 
 同时删除上一轮275项的原始归档及不同版本，以及此前排除的测试/示例包；当前分支共删除385个文件包、3,410个文件，不再只隐藏索引。保留的知识库与产品设计同名实现不受影响，8处旧归档链接已修正。
 
-仓库当前还保留 **1,280 个文件包**，包含保留技能的不同版本。日常安装使用707项正式索引指向的路径；[总表](ALL-SKILLS.md)和[catalog.json](catalog.json)用于查找保留版本。
+仓库当前还保留 **1,287 个文件包**，包含保留技能的不同版本。日常安装使用714项正式索引指向的路径；[总表](ALL-SKILLS.md)和[catalog.json](catalog.json)用于查找保留版本。
 
 ## 使用条件
 

@@ -1,11 +1,11 @@
 {
-  "date": "2026-11-11",
-  "total": 707,
+  "date": "2026-11-13",
+  "total": 714,
   "domains": [
     {
       "key": "commerce",
       "name": "电商运营与店铺开发",
-      "count": 67,
+      "count": 74,
       "purpose": "选品、Listing、评论/VOC、广告、清库存、在线客服，以及 Shopify 店铺与扩展开发。"
     },
     {
@@ -75,7 +75,7 @@
       "purpose": "浏览器控制、网页采集、桌面操作、截图、录制回放和电脑性能整理。"
     }
   ],
-  "source_packages": 64,
+  "source_packages": 65,
   "reference_review": 76,
   "explicit_internal_subflows_lower_bound": 1,
   "method": "根据正式索引的用途描述与归档来源，按主要任务分配一个领域；跨领域条目只计一次。来源包不等于已安装工具。",
@@ -247,6 +247,13 @@
       "count": 7,
       "purpose": "开发和升级支付/Connect/Stripe 应用，查阅接口及接入最佳实践。",
       "dependency": "需要 Stripe 开发者账号、API 密钥和测试/生产环境权限。"
+    },
+    {
+      "key": "hanna-amazon-ads",
+      "name": "Hanna 亚马逊广告课程蒸馏",
+      "count": 7,
+      "purpose": "目标、流量、词库、新品测试、RES/PER迁移、ACoS、老品增量与异常处置，共15张内部能力卡。",
+      "dependency": "需要对应任务的广告、产品与库存数据；计算脚本仅用Python标准库。真实操作核当前规则与有效授权，离线测试不证明收益。"
     },
     {
       "key": "adobe",

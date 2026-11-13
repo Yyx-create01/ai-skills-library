@@ -1,17 +1,17 @@
 {
   "summary": {
     "scan_date": "2026-11-11",
-    "current_bundles": 1280,
-    "bundles": 1280,
-    "current_formal_entries": 707,
-    "distinct_skill_names": 708,
-    "preferred": 708,
+    "current_bundles": 1287,
+    "bundles": 1287,
+    "current_formal_entries": 714,
+    "distinct_skill_names": 715,
+    "preferred": 715,
     "variants": 572,
-    "packaged_bytes": 260007504,
+    "packaged_bytes": 260356503,
     "archive_packages_deleted": 385,
     "scope_removed_entries": 342,
     "categories": {
-      "amazon-ecommerce": 33,
+      "amazon-ecommerce": 40,
       "general": 363,
       "development-automation": 122,
       "documents-data": 38,
@@ -19,7 +19,8 @@
       "learning-life": 3,
       "apps-integrations": 91
     },
-    "note": "当前内容统计；原始扫描快照另存original_scan_snapshot，已删除包不在skills数组中。"
+    "note": "当前内容统计；原始扫描快照另存original_scan_snapshot，已删除包不在skills数组中。",
+    "last_updated": "2026-11-13"
   },
   "skills": [
     {
@@ -28323,6 +28324,139 @@
           "path": "D:\\yyx工作文件\\JianyingPro\\11.6.0.14552\\Resources\\canvas_agent\\skills\\jianying.hub.studio_edit_reference_recall_v2\\SKILL.md",
           "class": "application-bundled",
           "origin": ""
+        }
+      ],
+      "frontmatter_warning": null
+    },
+    {
+      "name": "hanna-acos-diagnosis",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-acos-diagnosis",
+      "preferred": true,
+      "description": "用于亚马逊广告ACoS升高、花费无单、成本结构失衡与高贡献流量保护。按CPC/CVR/AOV和花费订单贡献诊断，区分样本不足与经济停损；输出优先级动作。具体否词范围交否词审计，具体bid/预算配置交实验。",
+      "bundle_sha256": "eb291bf77013fd84c2d1126ae42824b7e91021a137e8972d7f351e32bc6eec73",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "entry_sha256": "530f2d3a5c2fe1903649d710c8ca0ca1dd9ea6522fdb66a6734baabb1069ad43",
+      "file_count": 3,
+      "bytes": 11958,
+      "sources": [
+        {
+          "class": "personal-course-distillation",
+          "origin": "Hanna Academy；44课；课号/时间戳见随包能力卡"
+        }
+      ],
+      "frontmatter_warning": null
+    },
+    {
+      "name": "hanna-amazon-ads",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-amazon-ads",
+      "preferred": true,
+      "description": "Hanna亚马逊广告运营总入口。用于未明确子任务的跨环节诊断、课程概览与术语，以及广告目标、流量结构、报表口径、否词检查、竞价预算实验、预算测算、自然单实验、广告相关Listing改进和广告类型选择。若需求已明确为建词库、新品测试、RES→PER迁移、ACoS诊断、老品增量或库存促销/CVR异常处置，优先对应独立Hanna技能；不处理一般文案、采购清货账本或其他平台广告。",
+      "bundle_sha256": "42eb33686be126407739e22960acadaeb165645ca8f0f82613c10577e4d3f1ea",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "entry_sha256": "01eef6886b4e9a4eab8f0f72afc591fe42e7dc4b53d12591d8202498f400209f",
+      "file_count": 22,
+      "bytes": 265969,
+      "sources": [
+        {
+          "class": "personal-course-distillation",
+          "origin": "Hanna Academy；44课；课号/时间戳见随包能力卡"
+        }
+      ],
+      "frontmatter_warning": null
+    },
+    {
+      "name": "hanna-growth-plan",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-growth-plan",
+      "preferred": true,
+      "description": "用于亚马逊老品已有稳定贡献后要拓量、扩中长尾/ASIN、寻找低成本替代流量，或把SP胜出候选扩到SBV/SD时，制定保护核心与限制探索的预算及复测计划。触发：老品增量、单量瓶颈、scale、alternative traffic。纯ACoS降费、新品首轮架构、单个bid/广告位试验分别交相邻能力；不保证跨类型效果或净增长。",
+      "bundle_sha256": "64fd094d8ff599e65fddfa3c3ccc29cfcba6294654d1b9a42e80740e81e8edc9",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "entry_sha256": "3dc99470f17c3efd38fa5d8117daf885539b3ab26b8a5ef4b5deff877daa757f",
+      "file_count": 3,
+      "bytes": 14257,
+      "sources": [
+        {
+          "class": "personal-course-distillation",
+          "origin": "Hanna Academy；44课；课号/时间戳见随包能力卡"
+        }
+      ],
+      "frontmatter_warning": null
+    },
+    {
+      "name": "hanna-keyword-research",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-keyword-research",
+      "preferred": true,
+      "description": "用于亚马逊广告核心词正查、同赛道ASIN反查、词表去重分层、全量词根表现计算和受控测试队列。仅迁移已验证赢家、只求预算公式或诊断现有ACoS问题时不单独触发；不把人工组合冒充真实搜索词。",
+      "bundle_sha256": "b6fc2ba78b626bcc1b54cf167b92b76c5ffe6a3ededddc579bb9e30e3780d48a",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "entry_sha256": "87158c7ed5442b256a01829a7a7007311a8d3754b5aba6ce6cdf72a8f25d3aae",
+      "file_count": 3,
+      "bytes": 13951,
+      "sources": [
+        {
+          "class": "personal-course-distillation",
+          "origin": "Hanna Academy；44课；课号/时间戳见随包能力卡"
+        }
+      ],
+      "frontmatter_warning": null
+    },
+    {
+      "name": "hanna-new-product-launch",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-new-product-launch",
+      "preferred": true,
+      "description": "用于亚马逊广告新品或订单尚不稳定商品的首轮架构、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。",
+      "bundle_sha256": "2f83e7b2070bce509c6a6fc17cbc5498d99329f1722284aad92227e8df2d0574",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "entry_sha256": "2210e6ac2d0fffe6a6caa47cf3135a7c2e44d82f33df0f05ee5e08c7aa435ed2",
+      "file_count": 3,
+      "bytes": 13964,
+      "sources": [
+        {
+          "class": "personal-course-distillation",
+          "origin": "Hanna Academy；44课；课号/时间戳见随包能力卡"
+        }
+      ],
+      "frontmatter_warning": null
+    },
+    {
+      "name": "hanna-res-per-migration",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-res-per-migration",
+      "preferred": true,
+      "description": "用于亚马逊广告把已有真实表现的搜索词/ASIN从RES探索转入PER精细管理、核心保护、源否定审核及迁移回滚。没有词级成熟证据的首次测试、纯竞价预算实验或自然增量因果测试时不单独触发。",
+      "bundle_sha256": "49bd02975eb2a968ab334f69db37e8e32cc838a01b355bed04d75011ff352bb0",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "entry_sha256": "fa73fc375bf7db74d0073fda58f6b17d705c2c74c29b9504782ef8c285762f52",
+      "file_count": 3,
+      "bytes": 14034,
+      "sources": [
+        {
+          "class": "personal-course-distillation",
+          "origin": "Hanna Academy；44课；课号/时间戳见随包能力卡"
+        }
+      ],
+      "frontmatter_warning": null
+    },
+    {
+      "name": "hanna-scenario-triage",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/hanna-scenario-triage",
+      "preferred": true,
+      "description": "用于亚马逊广告遇断货/补货、大促/过季、CVR暴跌或ACoS暴涨、竞品促销、新品有投却不动等事件时，先核可售、归因和漏斗，再给分支处置、停损与恢复计划。触发：stockout recovery、conversion shock、promotion、launch troubleshooting。常规花费治理交acos-diagnosis，正常新品建架构交new-product-launch，已定位页面事实问题交listing-improve。",
+      "bundle_sha256": "0903b9abb74221cfbc3778dfb4df0a744143f548326b615889d29b63f43b0092",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)",
+      "entry_sha256": "23bb1348692c9fef6a9be521ffb1bcc2c24518d20f289b3ae62d9814d34269f1",
+      "file_count": 3,
+      "bytes": 14866,
+      "sources": [
+        {
+          "class": "personal-course-distillation",
+          "origin": "Hanna Academy；44课；课号/时间戳见随包能力卡"
         }
       ],
       "frontmatter_warning": null

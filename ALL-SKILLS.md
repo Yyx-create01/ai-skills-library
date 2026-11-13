@@ -1,6 +1,6 @@
 # 当前技能文件包总表
 
-正式工作入口 **707 项**；仓库共保留 **1,280 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
+正式工作入口 **714 项**；仓库共保留 **1,287 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
@@ -577,6 +577,13 @@
 | [guard](<variants/guard/d5f2397d7aed/SKILL.md>) | 其他保留版本 | Full safety mode: destructive command warnings + directory-scoped edits. Combines /careful (warns before rm -rf, DROP TABLE, force-push, etc.) with /freeze (blo |
 | [guide-desire](<skills/marketing-copywriting/guide-desire/SKILL.md>) | 首选 | 当用户在思考"文案应该说什么才能打动人"的根本方法论问题，或纠结于 "是创造需求还是满足需求"时调用。适用于：理解文案与消费者心理的关系、 制定文案策略方向、为新产品确定营销切入点。 不适用于：具体文案写作执行、标题创作（用headline相关skills）。  |
 | [hackernews-frontpage](<skills/general/hackernews-frontpage/SKILL.md>) | 首选 | Scrape the Hacker News front page (titles, points, comment counts). |
+| [hanna-acos-diagnosis](<skills/amazon-ecommerce/hanna-acos-diagnosis/SKILL.md>) | 首选 | 用于亚马逊广告ACoS升高、花费无单、成本结构失衡与高贡献流量保护。按CPC/CVR/AOV和花费订单贡献诊断，区分样本不足与经济停损；输出优先级动作。具体否词范围交否词审计，具体bid/预算配置交实验。 |
+| [hanna-amazon-ads](<skills/amazon-ecommerce/hanna-amazon-ads/SKILL.md>) | 首选 | Hanna亚马逊广告运营总入口。用于未明确子任务的跨环节诊断、课程概览与术语，以及广告目标、流量结构、报表口径、否词检查、竞价预算实验、预算测算、自然单实验、广告相关Listing改进和广告类型选择。若需求已明确为建词库、新品测试、RES→PER迁移、ACoS诊断、老品增量或库存 |
+| [hanna-growth-plan](<skills/amazon-ecommerce/hanna-growth-plan/SKILL.md>) | 首选 | 用于亚马逊老品已有稳定贡献后要拓量、扩中长尾/ASIN、寻找低成本替代流量，或把SP胜出候选扩到SBV/SD时，制定保护核心与限制探索的预算及复测计划。触发：老品增量、单量瓶颈、scale、alternative traffic。纯ACoS降费、新品首轮架构、单个bid/广告位试 |
+| [hanna-keyword-research](<skills/amazon-ecommerce/hanna-keyword-research/SKILL.md>) | 首选 | 用于亚马逊广告核心词正查、同赛道ASIN反查、词表去重分层、全量词根表现计算和受控测试队列。仅迁移已验证赢家、只求预算公式或诊断现有ACoS问题时不单独触发；不把人工组合冒充真实搜索词。 |
+| [hanna-new-product-launch](<skills/amazon-ecommerce/hanna-new-product-launch/SKILL.md>) | 首选 | 用于亚马逊广告新品或订单尚不稳定商品的首轮架构、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。 |
+| [hanna-res-per-migration](<skills/amazon-ecommerce/hanna-res-per-migration/SKILL.md>) | 首选 | 用于亚马逊广告把已有真实表现的搜索词/ASIN从RES探索转入PER精细管理、核心保护、源否定审核及迁移回滚。没有词级成熟证据的首次测试、纯竞价预算实验或自然增量因果测试时不单独触发。 |
+| [hanna-scenario-triage](<skills/amazon-ecommerce/hanna-scenario-triage/SKILL.md>) | 首选 | 用于亚马逊广告遇断货/补货、大促/过季、CVR暴跌或ACoS暴涨、竞品促销、新品有投却不动等事件时，先核可售、归因和漏斗，再给分支处置、停损与恢复计划。触发：stockout recovery、conversion shock、promotion、launch troublesh |
 | [hatch-pet](<skills/general/hatch-pet/SKILL.md>) | 首选 | Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect |
 | [headline-eight-types](<skills/marketing-copywriting/headline-eight-types/SKILL.md>) | 首选 | 当用户需要为广告/邮件/着陆页创作标题，且需要选择标题的写法风格时调用。 适用于：标题创作卡壳、想尝试不同风格的标题、分析竞品标题属于哪种类型。 不适用于：标题评估（用headline-four-functions）、正文写作。  |
 | [headline-four-formulas](<skills/marketing-copywriting/headline-four-formulas/SKILL.md>) | 首选 | 当用户需要按公式化方法构造广告标题，或想把产品信息转化为有力标题时调用。 适用于：从零开始写标题、把产品卖点转化为标题、需要快速产出多个标题方案。 不适用于：评估已有标题（用headline-four-functions）、分析竞品（用headline-eight-types）。  |
