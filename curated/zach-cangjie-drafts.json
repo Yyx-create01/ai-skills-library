@@ -2,33 +2,6 @@
   "date": "2026-11-13",
   "entries": [
     {
-      "number": 1,
-      "name": "zach-01-amazon-algorithm-notebook",
-      "title": "给我一个小时 就能回答你所有亚马逊算法的问题",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook",
-      "capabilities": 1,
-      "status": "source-scoped-draft",
-      "runtime_verified": false,
-      "sources": [
-        "https://mp.weixin.qq.com/s/t1bOrJt8zkXLbYvWjT3QMA",
-        "https://my.feishu.cn/docx/AXbpdylICoqKi6x2dWqc59zPnG7"
-      ]
-    },
-    {
-      "number": 2,
-      "name": "zach-02-after-sales-workflow",
-      "title": "跟售后邮件说再见 我用AI自动化解决啦",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow",
-      "capabilities": 2,
-      "status": "source-scoped-draft",
-      "runtime_verified": false,
-      "sources": [
-        "https://mp.weixin.qq.com/s/KmtUrvAvEpYE2oF0Wf7F5A"
-      ]
-    },
-    {
       "number": 3,
       "name": "zach-03-report-skill-iteration",
       "title": "Skill：新的一年亚马逊运营最应该掌握的AI技能",
@@ -83,19 +56,6 @@
       "runtime_verified": false,
       "sources": [
         "https://mp.weixin.qq.com/s/mlIS8_H0GC01GhStIh6_Lw"
-      ]
-    },
-    {
-      "number": 7,
-      "name": "zach-company-ai-foundations",
-      "title": "别折腾 N8N 了，电商公司落地 AI 只要两件小事",
-      "category": "development-automation",
-      "path": "skills/development-automation/zach-company-ai-foundations",
-      "capabilities": 2,
-      "status": "source-scoped-draft",
-      "runtime_verified": false,
-      "sources": [
-        "https://mp.weixin.qq.com/s/Y5kBlMqvKoT3fVSRNyyW2w"
       ]
     },
     {
@@ -181,19 +141,6 @@
       ]
     },
     {
-      "number": 14,
-      "name": "zach-strength-first-ai",
-      "title": "别急着用 AI 补短板，先把你的 90 分放大",
-      "category": "learning-life",
-      "path": "skills/learning-life/zach-strength-first-ai",
-      "capabilities": 2,
-      "status": "source-scoped-draft",
-      "runtime_verified": false,
-      "sources": [
-        "https://mp.weixin.qq.com/s/LzWu-DCnSQ_svboEypvImg"
-      ]
-    },
-    {
       "number": 15,
       "name": "zach-terminology-framework-brief",
       "title": "跟 AI 协作的一个心得：用专业术语说话，比大白话准得多（附开源 Skill ）",
@@ -206,108 +153,14 @@
         "https://github.com/zach22-1999/generic-skills",
         "https://mp.weixin.qq.com/s/w0xih8VW469P0Qmwez2vkQ"
       ]
-    },
-    {
-      "number": 16,
-      "name": "zach-16-skill-github-collaboration",
-      "title": "Skill 从一个人用到团队一起用：亚马逊运营的 GitHub 六项能力",
-      "category": "development-automation",
-      "path": "skills/development-automation/zach-16-skill-github-collaboration",
-      "capabilities": 4,
-      "status": "source-scoped-draft",
-      "runtime_verified": false,
-      "sources": [
-        "https://mp.weixin.qq.com/s/z_ntt7ulV9WnJvwLKlH3SA",
-        "https://my.feishu.cn/docx/B6Uad27yson4KpxjJBecdEEtnRb"
-      ]
     }
   ],
-  "entry_count": 16,
-  "capabilities": 36,
+  "entry_count": 11,
+  "capabilities": 25,
   "installed": false,
   "status": "source-scoped-drafts",
   "formal_catalog_promotion": false,
   "files": [
-    {
-      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/BUILD_MANIFEST.json",
-      "sha256": "d752257012d039c97b651ef2aabb1543c4791f1c524758ebde4d37d627225c2b",
-      "bytes": 1625
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/capabilities/paper-notebook-question-plan.md",
-      "sha256": "71ca0438bb196354682abc4b9d626a412a24637a778c5187b7c9b1f19fcd3ab4",
-      "bytes": 4644
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/capability-index.md",
-      "sha256": "c412b501cf780d7b79a096b60b6a38b8ec9774d399a53871a326e5a337eeb592",
-      "bytes": 501
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/cheatsheet.md",
-      "sha256": "3c31059c591e74afa98f439e89843abbbf626dabefbf2843f056093499932362",
-      "bytes": 355
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/glossary.md",
-      "sha256": "520265913a223bfddf7dbe794abf61cf5adc9cc0c69266f5e8536ec8e2b169b8",
-      "bytes": 768
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/references/overview.md",
-      "sha256": "29f0648d88ec4959d32a22b15923cf508538875be11b91c02bd21c6e9c501774",
-      "bytes": 6117
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/resources/paper-research-brief.md",
-      "sha256": "54292aa9e6e109fb9b6107d9155084d3dce773255751c5cd9b325be239474105",
-      "bytes": 907
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-01-amazon-algorithm-notebook/SKILL.md",
-      "sha256": "5aad729b15971559fa37737939a65044b14b0207f90f16b598cfe3405f8e1722",
-      "bytes": 2438
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/BUILD_MANIFEST.json",
-      "sha256": "140d292141e12aa9e00e05d560a8b410a7f26a2b69c97dce2d40f709bd87b9e1",
-      "bytes": 1618
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/capabilities/approval-mail-flow.md",
-      "sha256": "79a9297582b993d56904f94c2c83801e04961cc0655ad6cae5258c00ae0d165b",
-      "bytes": 3339
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/capabilities/node-io-check.md",
-      "sha256": "dceeb8b22cc00fec1e625fa98dda2d58938a1ee41925026ea2df54832986fcf0",
-      "bytes": 2993
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/capability-index.md",
-      "sha256": "ba831a930fb5c5c573c2c1f5ba53df9c41f581537e04cd544d64f3004fa49e92",
-      "bytes": 687
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/cheatsheet.md",
-      "sha256": "ecfe8fe2d318b5c5935fb88292b04cf526572b2062a242e2b17fd676cdf4b831",
-      "bytes": 449
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/glossary.md",
-      "sha256": "e7b69c1e97733720ae9fc18a68ab08e1be636eeb5e289a8e6ed0b86af440d03f",
-      "bytes": 563
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/references/overview.md",
-      "sha256": "abf5ba23fb1fadf6117f2234dfde48f7a47462c1cd29fd665891297fc20e4e16",
-      "bytes": 4864
-    },
-    {
-      "path": "skills/amazon-ecommerce/zach-02-after-sales-workflow/SKILL.md",
-      "sha256": "7ee440a01102fadea82750f04e34341c91da8090e655c2fc379e96e67f4b4ee3",
-      "bytes": 2542
-    },
     {
       "path": "skills/amazon-ecommerce/zach-03-report-skill-iteration/BUILD_MANIFEST.json",
       "sha256": "c7e9cca562582e253142afb21c892fcd7094f6e30a162b64190f5ec51cba28f0",
@@ -487,46 +340,6 @@
       "path": "skills/development-automation/zach-skill-constraint-spectrum/SKILL.md",
       "sha256": "6735551906d5d065382101a06756d900f69e07e74288725b0c608ede41f233c8",
       "bytes": 2610
-    },
-    {
-      "path": "skills/development-automation/zach-company-ai-foundations/BUILD_MANIFEST.json",
-      "sha256": "f4dcd770c040a6d75834fa1a87c92d1882d43183fd6f65fd2934e24aa71ac2e4",
-      "bytes": 1620
-    },
-    {
-      "path": "skills/development-automation/zach-company-ai-foundations/references/capabilities/adoption-audit.md",
-      "sha256": "c8c7ff5e3f96dcd65ba81a1dc61706e61135283a8dfde1aa2cfef182d9cb2561",
-      "bytes": 1964
-    },
-    {
-      "path": "skills/development-automation/zach-company-ai-foundations/references/capabilities/dual-track-plan.md",
-      "sha256": "c4ecc52c0e155cf832294b3134390fe4fa2eda7f1e7d50f29933ef433d725a41",
-      "bytes": 2254
-    },
-    {
-      "path": "skills/development-automation/zach-company-ai-foundations/references/capability-index.md",
-      "sha256": "70705495137f4832400e3addbaad2ec1e2422783a9a0f09459dee89590cce33c",
-      "bytes": 635
-    },
-    {
-      "path": "skills/development-automation/zach-company-ai-foundations/references/cheatsheet.md",
-      "sha256": "f8c839e1bfaf621a2ff4e275a4799691f9f250e3559d11c625c4fe994571eb37",
-      "bytes": 475
-    },
-    {
-      "path": "skills/development-automation/zach-company-ai-foundations/references/glossary.md",
-      "sha256": "ba198951ebe91a61630a07cc1e548783a59bfd9db1923b2765f4743978f0d7fd",
-      "bytes": 372
-    },
-    {
-      "path": "skills/development-automation/zach-company-ai-foundations/references/overview.md",
-      "sha256": "4172892e8831190e2bf258f35b728f23307c9cc3ddb614070a1e748b0b335150",
-      "bytes": 2965
-    },
-    {
-      "path": "skills/development-automation/zach-company-ai-foundations/SKILL.md",
-      "sha256": "bc922190bc94a9da7029be4c8b3a0f06102ba5e6281be184e89a0aa10b518632",
-      "bytes": 2495
     },
     {
       "path": "skills/amazon-ecommerce/zach-seller-skill-six-questions/BUILD_MANIFEST.json",
@@ -829,46 +642,6 @@
       "bytes": 2803
     },
     {
-      "path": "skills/learning-life/zach-strength-first-ai/BUILD_MANIFEST.json",
-      "sha256": "08fd08603082d27990d6b97a0800ccac7160dddca26116749ee464dda6385ab6",
-      "bytes": 1639
-    },
-    {
-      "path": "skills/learning-life/zach-strength-first-ai/references/capabilities/expert-acceptance-loop.md",
-      "sha256": "12052b66136d06efa346c37c161dd469d3527109a8489d3751fc8ffd3ae5fd8a",
-      "bytes": 2385
-    },
-    {
-      "path": "skills/learning-life/zach-strength-first-ai/references/capabilities/strength-frequency-intersection.md",
-      "sha256": "bd502961f83b9873eaa1cfcb611e5cfc3d80e81fa64dff4a488c5727b0001e4e",
-      "bytes": 2340
-    },
-    {
-      "path": "skills/learning-life/zach-strength-first-ai/references/capability-index.md",
-      "sha256": "43edc1ef2901e048dcedbeabdc02420959a8c26bcd5b1ae3bb0cde39e53e2dbc",
-      "bytes": 790
-    },
-    {
-      "path": "skills/learning-life/zach-strength-first-ai/references/cheatsheet.md",
-      "sha256": "2c68a12786347f2bc14e7a7380d8fb04e91414d4acc5f79be764cf51ca02d336",
-      "bytes": 490
-    },
-    {
-      "path": "skills/learning-life/zach-strength-first-ai/references/glossary.md",
-      "sha256": "27d5ce3cc2f653580d325cf7cee23b22efa7b1d9327eab648f6dca9b97c3076d",
-      "bytes": 361
-    },
-    {
-      "path": "skills/learning-life/zach-strength-first-ai/references/overview.md",
-      "sha256": "9878b27c3893b5979ba1a930a23fe53eb097e984968ba53c3ce30a1eeb04bd31",
-      "bytes": 2634
-    },
-    {
-      "path": "skills/learning-life/zach-strength-first-ai/SKILL.md",
-      "sha256": "90da95f48724fd8b37deac9e74f6466a5894107c5e311ad24a3c0ba38b81b0a5",
-      "bytes": 2687
-    },
-    {
       "path": "skills/development-automation/zach-terminology-framework-brief/BUILD_MANIFEST.json",
       "sha256": "0af426e9b836d813e54c6965ed562efe69ce958d1c736b1130594b5bc1527681",
       "bytes": 2094
@@ -927,61 +700,6 @@
       "path": "skills/development-automation/zach-terminology-framework-brief/SKILL.md",
       "sha256": "51e59c972ddb3c126424bdea57ae3edaaf095018d7fd0a7ff25ee03969cdb1ec",
       "bytes": 3124
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/BUILD_MANIFEST.json",
-      "sha256": "5c99502ceef6d46235a88350309301f39984097b591ee8c9cf72f5550967b5c9",
-      "bytes": 1995
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capabilities/branch-pr-review.md",
-      "sha256": "124af655ec48a459134b9936ceda115e5ee37c8ccb2a1e9732d547155ce06579",
-      "bytes": 3676
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capabilities/clone-pull-install-plan.md",
-      "sha256": "e9d0a1b7a0cff5d8858ca2654ea0d4efaf7ba4ecc0e41b7d24960a78afc2f11e",
-      "bytes": 3643
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capabilities/commit-push-check.md",
-      "sha256": "84a9a70c5babe3000af43044b628be329b60297af1d8aa1a9995637c848c67c9",
-      "bytes": 3670
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capabilities/sensitive-history-check.md",
-      "sha256": "e8fe85e464fafb33eb43466ca4e68ad84f6f5223b55e6b79df6b934cbc64e1d9",
-      "bytes": 3780
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/capability-index.md",
-      "sha256": "594c034d1a1a657805627e216be7bb29b897d19ce51ee19e4041a073fdb5c64a",
-      "bytes": 1187
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/cheatsheet.md",
-      "sha256": "2638214b1432add538ae0690b7108171a0821976b083b05645e06f166f01e9cd",
-      "bytes": 763
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/glossary.md",
-      "sha256": "774db6215b8b941b5e8ee81deee882dea862a12ce211d031dc1a448f2196a064",
-      "bytes": 1033
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/references/overview.md",
-      "sha256": "1d6848dd1decc3eaf297c7f9efdb5f31ef06f570bee130a331088df56c62710f",
-      "bytes": 7476
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/resources/github-setup-handoff.md",
-      "sha256": "1927af6a1be3fcfd1fb04709ae95723a76ce36a1b34fa74101f118417a6d7470",
-      "bytes": 1170
-    },
-    {
-      "path": "skills/development-automation/zach-16-skill-github-collaboration/SKILL.md",
-      "sha256": "559fb9d1e9a4d4004dd560567faf7b9dc9c3fff81ccc059c5e819ee9f00a442c",
-      "bytes": 3402
     }
   ]
 }

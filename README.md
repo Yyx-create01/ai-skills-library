@@ -1,12 +1,12 @@
 # AI Skills Library
 
-新增交付：[Zach公众号与配套资料的16个Skill草稿](reports/zach-cangjie-20261113.md)（36张能力卡，单列草稿，不计入现有709项正式统计）。
+新增交付：[Zach公众号与配套资料的11个Skill草稿](reports/zach-cangjie-20261113.md)（25张能力卡，单列草稿，不计入现有709项正式统计）。
 
 面向个人亚马逊业务与相关工作的私有技能库。当前正式入口 **709 项**，保留电商、办公、设计、数据分析及通用开发。
 
 ## 从这里开始
 
-- [新增16个Zach Skill：中文功能、输入输出与调用示例](reports/zach-skill-functions-zh.md)
+- [新增11个Zach Skill：中文功能、输入输出与调用示例](reports/zach-skill-functions-zh.md)
 - [亚马逊技能中文分类导航：35项功能与调用示例](skills/amazon-ecommerce/README.md)
 - [正式技能目录](INDEX.md)
 - [中文领域和工具用途](reports/domain-guide-zh.md)
@@ -24,7 +24,7 @@
 
 同时删除上一轮275项的原始归档及不同版本，以及此前排除的测试/示例包；当前分支共删除385个文件包、3,410个文件，不再只隐藏索引。保留的知识库与产品设计同名实现不受影响，8处旧归档链接已修正。
 
-仓库当前还保留 **1,298 个文件包**，包含保留技能的不同版本。日常安装使用709项正式索引指向的路径；[总表](ALL-SKILLS.md)和[catalog.json](catalog.json)用于查找保留版本。
+仓库当前还保留 **1,293 个文件包**，包含保留技能的不同版本。日常安装使用709项正式索引指向的路径；[总表](ALL-SKILLS.md)和[catalog.json](catalog.json)用于查找保留版本。
 
 ## 使用条件
 
