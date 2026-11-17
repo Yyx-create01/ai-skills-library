@@ -1,0 +1,27 @@
+{
+  "profile_id": "999",
+  "portfolio_id": "888",
+  "asin": "B000000001",
+  "sku": "DEMO-SKU",
+  "currency": "USD",
+  "site_timezone": "America/Los_Angeles",
+  "start_date": "2030-01-01",
+  "end_date": "2030-01-07",
+  "daily_budget_limit": 2,
+  "first_round_limit": 12,
+  "stop_method": "manual",
+  "stop_owner": "合成示例负责人",
+  "stop_evidence": "合成示例：已约定人工按实际花费暂停，不代表自动停止",
+  "historical_cpc": 1.1,
+  "campaigns": [{
+    "campaign_id": "101",
+    "ad_group_id": "201",
+    "name": "合成测试精准",
+    "budget": 2,
+    "default_bid": 0.9,
+    "bid_strategy": "MANUAL",
+    "placements": {"top": 10, "rest": 0, "product": 0},
+    "keywords": [{"text": "example mounting screw", "match": "EXACT", "bid": 0.9, "source": "constructed"}]
+  }],
+  "existing_keywords": []
+}

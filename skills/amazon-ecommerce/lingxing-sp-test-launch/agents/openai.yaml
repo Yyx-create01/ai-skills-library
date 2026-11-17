@@ -1,0 +1,4 @@
+interface:
+  display_name: "领星 SP 测试广告创建与验收"
+  short_description: "核历史竞价和广告位证据，创建有预算边界的关键词测试广告并回查验收"
+  default_prompt: "使用 $lingxing-sp-test-launch，通过领星 MCP 为指定产品准备或执行 SP 长尾测试，并核验实际配置。"
