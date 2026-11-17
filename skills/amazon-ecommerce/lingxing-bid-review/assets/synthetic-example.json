@@ -1,0 +1,292 @@
+{
+  "plan": {
+    "scope": {
+      "profile_id": "900001",
+      "portfolio_id": "900002",
+      "currency": "USD"
+    },
+    "candidates": [
+      {
+        "entity_id": "900005",
+        "campaign_id": "900003",
+        "ad_group_id": "900004",
+        "kind": "keyword",
+        "text": "synthetic connector",
+        "match_type": "phrase",
+        "old_bid": "1.00",
+        "new_bid": "0.95",
+        "reason": "合成：低贡献高成本小步降价",
+        "placement_risk": "合成：检查有效搜索流量",
+        "hold_for_recent_update": false,
+        "baseline_campaign": {
+          "state": "enabled",
+          "daily_budget": "1.00",
+          "bidding": {
+            "strategy": "legacyForSales",
+            "adjustments": [
+              {
+                "predicate": "placementTop",
+                "percentage": 10
+              }
+            ]
+          }
+        }
+      }
+    ]
+  },
+  "raw_before": {
+    "scope": {
+      "profile_id": "900001",
+      "portfolio_id": "900002",
+      "currency": "USD"
+    },
+    "captured_at": "2030-01-02T04:00:00Z",
+    "groups": [
+      {
+        "role": "keywords",
+        "pages": [
+          {
+            "request": {
+              "page": 1,
+              "length": 200
+            },
+            "response": {
+              "success": true,
+              "code": 1,
+              "traceId": "synthetic-trace",
+              "data": {
+                "code": 1,
+                "recordsFiltered": 1,
+                "data": [
+                  {
+                    "keyword_id": null
+                  },
+                  {
+                    "profile_id": "900001",
+                    "portfolio_id": "900002",
+                    "keyword_id": "900005",
+                    "campaign_id": "900003",
+                    "ad_group_id": "900004",
+                    "keyword_text": "synthetic connector",
+                    "match_type": "phrase",
+                    "bid": "1.00",
+                    "state": "enabled",
+                    "campaign_state": "enabled",
+                    "ad_group_state": "enabled",
+                    "is_apply_time": false,
+                    "is_ad_group_apply_time": false,
+                    "is_apply_rule": false
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "role": "campaigns",
+        "pages": [
+          {
+            "request": {
+              "page": 1,
+              "length": 200
+            },
+            "response": {
+              "success": true,
+              "code": 1,
+              "traceId": "synthetic-trace",
+              "data": {
+                "code": 1,
+                "recordsFiltered": 1,
+                "data": [
+                  {
+                    "campaign_id": null
+                  },
+                  {
+                    "profile_id": "900001",
+                    "portfolio_id": "900002",
+                    "campaign_id": "900003",
+                    "state": "enabled",
+                    "daily_budget": "1.00",
+                    "bidding": {
+                      "strategy": "legacyForSales",
+                      "adjustments": [
+                        {
+                          "predicate": "placementTop",
+                          "percentage": 10
+                        }
+                      ]
+                    },
+                    "is_apply_time": false,
+                    "is_apply_rule": false
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "raw_after": {
+    "scope": {
+      "profile_id": "900001",
+      "portfolio_id": "900002",
+      "currency": "USD"
+    },
+    "captured_at": "2030-01-02T04:02:00Z",
+    "groups": [
+      {
+        "role": "keywords",
+        "pages": [
+          {
+            "request": {
+              "page": 1,
+              "length": 200
+            },
+            "response": {
+              "success": true,
+              "code": 1,
+              "traceId": "synthetic-trace",
+              "data": {
+                "code": 1,
+                "recordsFiltered": 1,
+                "data": [
+                  {
+                    "keyword_id": null
+                  },
+                  {
+                    "profile_id": "900001",
+                    "portfolio_id": "900002",
+                    "keyword_id": "900005",
+                    "campaign_id": "900003",
+                    "ad_group_id": "900004",
+                    "keyword_text": "synthetic connector",
+                    "match_type": "phrase",
+                    "bid": "0.95",
+                    "state": "enabled",
+                    "campaign_state": "enabled",
+                    "ad_group_state": "enabled",
+                    "is_apply_time": false,
+                    "is_ad_group_apply_time": false,
+                    "is_apply_rule": false
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      },
+      {
+        "role": "campaigns",
+        "pages": [
+          {
+            "request": {
+              "page": 1,
+              "length": 200
+            },
+            "response": {
+              "success": true,
+              "code": 1,
+              "traceId": "synthetic-trace",
+              "data": {
+                "code": 1,
+                "recordsFiltered": 1,
+                "data": [
+                  {
+                    "campaign_id": null
+                  },
+                  {
+                    "profile_id": "900001",
+                    "portfolio_id": "900002",
+                    "campaign_id": "900003",
+                    "state": "enabled",
+                    "daily_budget": "1.00",
+                    "bidding": {
+                      "strategy": "legacyForSales",
+                      "adjustments": [
+                        {
+                          "predicate": "placementTop",
+                          "percentage": 10
+                        }
+                      ]
+                    },
+                    "is_apply_time": false,
+                    "is_apply_rule": false
+                  }
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "receipt": {
+    "success": true,
+    "code": 1,
+    "data": {
+      "success": true,
+      "code": 1,
+      "data": [
+        {
+          "targetId": "900005",
+          "code": "SUCCESS",
+          "bid": 0.95,
+          "campaignId": "900003",
+          "adGroupId": "900004"
+        }
+      ]
+    }
+  },
+  "periods": {
+    "scope": {
+      "profile_id": "900001",
+      "portfolio_id": "900002",
+      "currency": "USD"
+    },
+    "changed_entity_ids": [
+      "900005"
+    ],
+    "goals": {
+      "acos": 0.15,
+      "cpa": 2.5
+    },
+    "attribution": {
+      "before_mature": true,
+      "after_mature": false
+    },
+    "context": {
+      "comparable": true
+    },
+    "cutover_day_excluded": true,
+    "before": {
+      "days": 7,
+      "entities": [
+        {
+          "entity_id": "900005",
+          "impressions": 1000,
+          "clicks": 100,
+          "spends": 100,
+          "orders": 20,
+          "sales": 1000
+        }
+      ],
+      "placements": []
+    },
+    "after": {
+      "days": 7,
+      "entities": [
+        {
+          "entity_id": "900005",
+          "impressions": 1000,
+          "clicks": 100,
+          "spends": 90,
+          "orders": 18,
+          "sales": 900
+        }
+      ],
+      "placements": []
+    }
+  }
+}
