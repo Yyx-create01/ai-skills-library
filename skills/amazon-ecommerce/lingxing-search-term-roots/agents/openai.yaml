@@ -1,0 +1,4 @@
+interface:
+  display_name: "领星搜索词与双三词根清洗"
+  short_description: "核对完整分页及子体归属，用全量分母计算搜索词与双三词根表现并交付词池"
+  default_prompt: "使用 $lingxing-search-term-roots，通过领星 MCP 按本次指定窗口清洗子体搜索词、双词根和三词根，保留零单点击并输出待审核词池。"

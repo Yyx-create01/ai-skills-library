@@ -97,14 +97,14 @@ def preflight(plan):
     ident(plan.get("profile_id"), "profile_id")
     ident(plan.get("portfolio_id"), "portfolio_id")
     require(isinstance(plan.get("asin"), str) and re.fullmatch(r"[A-Z0-9]{10}", plan["asin"]), "Invalid child ASIN")
-    for field in ("sku", "currency", "site_timezone", "stop_owner", "stop_evidence"):
+    for field in ("sku", "currency", "site_timezone"):
         require(isinstance(plan.get(field), str) and plan[field].strip(), f"Missing {field}")
     try:
         start = date.fromisoformat(plan["start_date"])
-        end = date.fromisoformat(plan["end_date"])
+        end = date.fromisoformat(plan["end_date"]) if plan.get("end_date") else None
     except (KeyError, ValueError, TypeError):
         raise InputError("Invalid start_date/end_date") from None
-    require(start <= end, "end_date before start_date")
+    require(end is None or start <= end, "end_date before start_date")
     # Python on Windows can lack IANA tzdata. Validate syntax, warn instead of importing a dependency.
     warnings = []
     try:
@@ -112,8 +112,16 @@ def preflight(plan):
     except ZoneInfoNotFoundError:
         require(re.fullmatch(r"[A-Za-z_+-]+(?:/[A-Za-z_+-]+)+|UTC", plan["site_timezone"]), "Invalid timezone")
         warnings.append("Timezone database unavailable or zone unknown; verify site_timezone in MCP before execution")
-    require(plan.get("stop_method") in ("manual", "automatic"), "Unresolved cumulative stop method")
-    require(money(plan.get("first_round_limit")) > 0, "first_round_limit must be positive")
+    budget_mode = plan.get("budget_mode", "cumulative")
+    require(budget_mode in ("daily_only", "cumulative"), "Unknown budget_mode")
+    if budget_mode == "cumulative":
+        for field in ("stop_owner", "stop_evidence"):
+            require(isinstance(plan.get(field), str) and plan[field].strip(), f"Missing {field}")
+        require(plan.get("stop_method") in ("manual", "automatic"), "Unresolved cumulative stop method")
+        require(money(plan.get("first_round_limit")) > 0, "first_round_limit must be positive")
+    else:
+        require(plan.get("budget_authorization"), "daily_only needs current budget_authorization")
+        require(plan.get("first_round_limit") is None, "daily_only cannot silently discard a cumulative limit")
     cap = money(plan.get("daily_budget_limit"))
     require(cap > 0, "daily_budget_limit must be positive")
     campaigns = plan.get("campaigns")
@@ -131,7 +139,7 @@ def preflight(plan):
                 value = ident(c[field], field)
                 require(value not in seen, f"Duplicate {field}")
                 seen.add(value)
-        require(c.get("bid_strategy") == "MANUAL", "Helper supports fixed MANUAL bids only")
+        require(c.get("bid_strategy") in ("MANUAL", "LEGACY_FOR_SALES"), "Helper supports fixed or down-only bids")
         budget, default_bid = money(c.get("budget")), money(c.get("default_bid"))
         require(budget > 0 and default_bid > 0, "budget/default_bid must be positive")
         total += budget
@@ -146,7 +154,9 @@ def preflight(plan):
             k = key(word)
             require(k not in own, f"Duplicate keyword in {name}: {k}")
             own.add(k)
-            require(k not in existing, f"Already targeted for this product: {k}")
+            if k in existing:
+                require(plan.get("allow_existing_overlap") is True and plan.get("existing_overlap_reason"), f"Already targeted for this product: {k}")
+                warnings.append(f"Authorized existing same-match overlap retained: {k}")
             if k in all_targets:
                 duplicate_targets.append({"text": word["text"], "match": k[1]})
             all_targets.add(k)
@@ -168,7 +178,7 @@ def preflight(plan):
         for c in summaries:
             c["bid_to_historical_cpc"] = [round(w["base_bid"] / float(hist), 4) for w in c["effective_bids"]]
     warnings.extend(["Daily budgets are not hard spend caps", "Script does not enforce cumulative spend or authorize advertising"])
-    return {"ok": True, "authorization": "not_assessed", "platform_acceptance": "not_assessed", "daily_budget_total": float(total), "first_round_limit": float(money(plan["first_round_limit"])),
+    return {"ok": True, "authorization": "not_assessed", "platform_acceptance": "not_assessed", "daily_budget_total": float(total), "first_round_limit": float(money(plan["first_round_limit"])) if budget_mode == "cumulative" else None,
             "campaigns": summaries, "warnings": warnings}
 
 
@@ -223,7 +233,7 @@ def identity(plan, actual):
         g = one(actual["groups"], "ad_group_id", gid)
         require(a.get("profile_id") == plan["profile_id"] and a.get("portfolio_id") == plan["portfolio_id"], "Campaign account/portfolio mismatch")
         require(a.get("name") == c["name"], "Campaign name mismatch")
-        require(a.get("bid_strategy") == "MANUAL" and not a.get("audience_adjustments") and not a.get("other_bid_adjustments"), "Unsupported live bid settings")
+        require(a.get("bid_strategy") == c["bid_strategy"] and not a.get("audience_adjustments") and not a.get("other_bid_adjustments"), "Unsupported/mismatched live bid settings")
         require(a.get("state", "").upper() in ("ENABLED", "PAUSED"), "Campaign cannot be resumed")
         require(g.get("campaign_id") == cid, "Group campaign mismatch")
         products = [p for p in actual["products"] if p.get("campaign_id") == cid and str(p.get("state", "")).upper() != "ARCHIVED"]
@@ -255,7 +265,7 @@ def verify(plan, actual, expected_state="ENABLED", ignore_state=False):
         if money(g.get("default_bid")) != money(c["default_bid"]):
             differences.append(f"{cid}: default_bid")
         for field in ("start_date", "end_date"):
-            if a.get(field) != plan[field]:
+            if a.get(field) != plan.get(field):
                 differences.append(f"{cid}: {field}")
         if a.get("placements") != c["placements"]:
             differences.append(f"{cid}: placements")

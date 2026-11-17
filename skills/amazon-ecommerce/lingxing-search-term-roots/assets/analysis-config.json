@@ -1,0 +1,12 @@
+{
+  "cvr_threshold":0.15,
+  "small_sample_orders":3,
+  "root_sizes":[2,3],
+  "edge_stopwords":["a","an","the","and","or","for","of","to","with","in","on","by","at","from","is","are","as","no","not"],
+  "approvals":[
+    {"kind":"full","term":"example wire connector","approved":true,"theme":"接线","evidence":"合成示例产品事实已核"},
+    {"kind":"full","term":"marine wire connector","approved":true,"theme":"接线","evidence":"合成示例产品事实已核"},
+    {"kind":"root2","term":"wire connector","approved":true,"theme":"接线","evidence":"合成示例产品事实已核"},
+    {"kind":"root3","term":"example wire connector","approved":true,"theme":"接线","evidence":"合成示例产品事实已核"}
+  ]
+}

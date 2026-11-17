@@ -1,0 +1,8 @@
+{
+  "context": {"profile_id":"999","asin":"B000000001","sku":"DEMO-SKU","currency":"USD","ad_type":"SP","start_date":"2030-01-01","end_date":"2030-03-31","allowed_ad_group_ids":["201"],"scope_evidence":"合成示例：同期广告商品报告核对为专投"},
+  "records": [
+    {"record_id":"demo-1","campaign_id":"101","ad_group_id":"201","query":"example wire connector","clicks":10,"orders":3,"direct_orders":2,"spend":8,"sales":60,"impressions":100},
+    {"record_id":"demo-2","campaign_id":"101","ad_group_id":"201","query":"example wire connector kit","clicks":10,"orders":0,"direct_orders":0,"spend":7,"sales":0,"impressions":200},
+    {"record_id":"demo-3","campaign_id":"101","ad_group_id":"201","query":"marine wire connector","clicks":5,"orders":1,"direct_orders":1,"spend":3,"sales":20,"impressions":50}
+  ]
+}

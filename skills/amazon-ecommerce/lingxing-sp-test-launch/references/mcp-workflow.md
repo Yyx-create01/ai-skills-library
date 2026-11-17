@@ -13,23 +13,23 @@
 | 广告商品配置 | ad_sp_product_ads | sid、campaign_ids；处理 next_token |
 | SKU 区间表现 | ad_campaign_product_report | campaign_id、同一区间；排除空 ASIN 汇总行 |
 | 组/词/否词验收 | ad_campaign_group_report / ad_campaign_keyword_report / ad_sp_negative_target_list | 关键词报告分页上限 200；回查实际 target ID |
-| 创建 | advertising_create_sp_campaign / advertising_create_sp_ad_group / advertising_create_sp_ad / post_keywords | Schema 不同，不能套一个通用 wrapper；活动先 PAUSED |
+| 创建 | advertising_create_sp_campaign / advertising_create_sp_ad_group / advertising_create_sp_ad / advertising_sp_add_keywords（或当前可用post_keywords） | Schema 不同，不能套一个通用 wrapper；活动先 PAUSED；业务条数与传输字节分别限制 |
 | 修改 | put_campaigns_sp / put_adGroups_sp / put_targets_sp | AdsV1 wrapper，独立词 bid 与组 defaultBid 分开更新 |
 | 否词 | post_targets_sp | Campaign 否定只给 campaignId，组否定只给 adGroupId；negative=true 不传 bid |
 
 每次完整读取需要核 total/recordsFiltered、分页和重复。报告日期通常是 `YYYY-MM-DD - YYYY-MM-DD`；原始日表接口可能只收单日。`name` 可能要配合 `search_type`，必须核返回 ID，不能假定筛选生效。
 
-读接口业务码常见外层 1 / 内层 0；写接口还有逐项 SUCCESS 或 apiResult。脚本只接受行数组或成功返回的嵌套 data/list，不检查逐项创建回执；执行者仍须检查所有失败项。若 API返回 isError=true、success=false 或失败 code，脚本停止解析。
+读接口业务码常见外层 1 / 内层 0；写接口有apiResult逐项SUCCESS、success[]/error[]等结构。sp_test.py读取完整报告；sp_batch.py单独登记创建回执。若API返回isError、success=false或结果缺失，视为未知先回查，不把它当零成功后安全重试。
 
-普通广告位更新枚举为 `PLACEMENT_TOP / PLACEMENT_REST_OF_SEARCH / PLACEMENT_PRODUCT_PAGE`；创建接口可能用 `TOP_OF_SEARCH / REST_OF_SEARCH / PRODUCT_PAGE`。不可混用。SPV、企业购、动态竞价和受众不在脚本支持范围；存在这些设置时人工核验，不生成简单固定竞价请求。
+普通广告位更新枚举为 `PLACEMENT_TOP / PLACEMENT_REST_OF_SEARCH / PLACEMENT_PRODUCT_PAGE`；创建接口可能用 `TOP_OF_SEARCH / REST_OF_SEARCH / PRODUCT_PAGE`。不可混用。脚本支持MANUAL固定与LEGACY_FOR_SALES仅降低（创建时SALES_DOWN_ONLY），不支持动态提高、SPV、企业购或受众叠加。存在额外设置时人工核验，不生成简单竞价草案。
 
 ## 计划 JSON
 
 见 example-plan。要求 profile_id/portfolio_id 是数字字符串，产品 ASIN/MSKU、currency、site_timezone、start_date/end_date 齐备。`daily_budget_limit` 表示本批日预算合计上限；`first_round_limit` 和 `stop_method` 为本轮约束，支持已落实的 `manual` 或 `automatic`。`stop_owner` 是负责方，`stop_evidence` 记录用户授权/接口核验，不能填未发生的自动停止。
 
-每条 campaign 有本批唯一 name、budget、default_bid、bid_strategy=MANUAL、placements（top/rest/product 百分比）、keywords（text/match/bid/source）。source 写 historical / external / constructed，另在任务文件保留具体证据。`campaign_id`、`ad_group_id` 在平台创建回查后加入；脚本以 ID 连接，不按数组顺序推断。
+每条 campaign 有本批唯一 name、budget、default_bid、bid_strategy=MANUAL或LEGACY_FOR_SALES、placements（top/rest/product 百分比）、keywords（text/match/bid/source）。source 写 historical / external / constructed，另在任务文件保留具体证据。`campaign_id`、`ad_group_id` 在平台创建回查后加入；脚本以 ID 连接，不按数组顺序推断。end_date可为空；仅日预算模式见batch-create中的budget_mode及授权字段。
 
-`existing_keywords` 可选，内容为 text/match。只放同店铺同推广产品的在投条目，跨匹配不用自动删除；脚本发现同匹配重复时拒绝，若确需重复测试，应人工说明并调整输入范围。
+`existing_keywords` 可选，内容为 text/match。只放同店铺同推广产品的在投条目，跨匹配不用自动删除；同匹配重复默认拒绝，确有本次授权时设置allow_existing_overlap=true与existing_overlap_reason，保留原有查重记录。新批次内部重复仍拒绝。
 
 ## 广告位输入
 
