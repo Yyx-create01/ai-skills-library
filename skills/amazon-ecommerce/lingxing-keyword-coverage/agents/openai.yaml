@@ -1,0 +1,4 @@
+interface:
+  display_name: "领星关键词覆盖查漏与复核"
+  short_description: "对账拓词词池、检查已有精准覆盖和表现，生成逐词去向及补投清单"
+  default_prompt: "使用 $lingxing-keyword-coverage 核对这个产品的拓词候选、已有投放和实际表现，列出需补投及需优化的词。"

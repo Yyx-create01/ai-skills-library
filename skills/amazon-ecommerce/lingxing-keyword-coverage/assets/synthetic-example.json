@@ -1,0 +1,69 @@
+{
+  "scope": {
+    "profile_id": "10001",
+    "sku": "DEMO-SKU",
+    "asin": "DEMO-ASIN",
+    "country": "US",
+    "timezone": "America/Los_Angeles",
+    "product_evidence": "synthetic-listing-mapping"
+  },
+  "pools": {
+    "competitor": ["copper terminal kit", "marine terminal kit", "marine terminal kit", "oversized lug", "wire tool set", "spade connector", "wire-only accessory"],
+    "own": ["copper terminal kit", "wire-only accessory"],
+    "candidate": ["copper terminal kit", "marine terminal kit", "custom long tail"],
+    "first": ["marine terminal kit"]
+  },
+  "snapshot": {
+    "profile_id": "10001",
+    "fetched_at": "2026-01-01T08:00:00Z",
+    "groups": [
+      {"campaign_id": "20001", "ad_group_id": "30001", "skus": ["DEMO-SKU"], "evidence": "synthetic-product-ad-config-A"},
+      {"campaign_id": "20002", "ad_group_id": "30002", "skus": ["DEMO-SKU", "OTHER-DEMO-SKU"], "evidence": "synthetic-product-ad-config-B"}
+    ],
+    "total": 4,
+    "pages": [
+      {"page": 1, "records": [
+        {"keyword_id": "40001", "text": "copper terminal kit", "match": "EXACT", "campaign_id": "20001", "ad_group_id": "30001", "state": "enabled", "campaign_state": "enabled", "ad_group_state": "enabled", "bid": 1.0},
+        {"keyword_id": "40002", "text": "marine terminal kit", "match": "EXACT", "campaign_id": "20001", "ad_group_id": "30001", "state": "paused", "campaign_state": "enabled", "ad_group_state": "enabled", "bid": 1.4}
+      ]},
+      {"page": 2, "records": [
+        {"keyword_id": "40003", "text": "spade connector", "match": "PHRASE", "campaign_id": "20001", "ad_group_id": "30001", "state": "enabled", "campaign_state": "enabled", "ad_group_state": "enabled", "bid": 0.6},
+        {"keyword_id": "40004", "text": "copper terminal kit", "match": "EXACT", "campaign_id": "20002", "ad_group_id": "30002", "state": "enabled", "campaign_state": "enabled", "ad_group_state": "enabled", "bid": 1.1, "serving_status": "CAMPAIGN_OUT_OF_BUDGET"}
+      ]}
+    ]
+  },
+  "windows": [
+    {
+      "name": "history",
+      "profile_id": "10001",
+      "start": "2025-12-01",
+      "end": "2025-12-30",
+      "attribution_mature": true,
+      "total": 2,
+      "pages": [{"page": 1, "records": [
+        {"keyword_id": "40001", "impressions": 1000, "clicks": 10, "spend": 10, "orders": 1, "sales": 40, "product_scope": "target_only", "scope_evidence": "synthetic-historical-product-report"},
+        {"keyword_id": "40004", "impressions": 2000, "clicks": 20, "spend": 40, "orders": 2, "sales": 80, "product_scope": "mixed"}
+      ]}]
+    },
+    {
+      "name": "recent",
+      "profile_id": "10001",
+      "start": "2025-12-25",
+      "end": "2025-12-31",
+      "attribution_mature": false,
+      "total": 1,
+      "pages": [{"page": 1, "records": [
+        {"keyword_id": "40001", "impressions": 100, "clicks": 2, "spend": 2, "orders": 0, "sales": 0, "product_scope": "unknown"}
+      ]}]
+    }
+  ],
+  "decisions": {
+    "copper terminal kit": {"action": "reuse", "reason": "Synthetic example: two enabled Exact entries; review both, mixed group separately."},
+    "marine terminal kit": {"action": "add", "reason": "Synthetic reviewed product fit; old Exact entry is paused, authorize a limited retest separately.", "bid": 0.7, "bid_ceiling": 1.0, "theme": "marine", "source": "external"},
+    "custom long tail": {"action": "add", "reason": "Synthetic constructed candidate, not a verified market traffic term.", "bid": 0.6, "bid_ceiling": 0.9, "theme": "terminal", "source": "constructed"},
+    "spade connector": {"action": "add", "reason": "Synthetic product has spade terminals; existing Phrase is not Exact coverage.", "bid": 0.55, "bid_ceiling": 0.8, "theme": "terminal", "source": "external"},
+    "oversized lug": {"action": "exclude", "reason": "Synthetic specification mismatch."},
+    "wire tool set": {"action": "exclude", "reason": "Synthetic product has no crimping tool."},
+    "wire-only accessory": {"action": "hold", "reason": "Synthetic broad accessory intent, outside this round's priority."}
+  }
+}
