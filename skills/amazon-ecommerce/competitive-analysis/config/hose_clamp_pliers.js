@@ -77,23 +77,7 @@ function classifyType(row) {
 }
 
 // ── Section 4: Entry analysis scores ──
-function buildEntryScores(allGroups, totalUnits) {
-  const cr3 = allGroups.slice(0, 3).reduce((s, g) => s + g.parentUnits, 0) / totalUnits * 100;
-  const cr10 = allGroups.slice(0, 10).reduce((s, g) => s + g.parentUnits, 0) / totalUnits * 100;
-  const top1Share = ((allGroups[0]?.parentUnits || 0) / totalUnits * 100).toFixed(1);
-  return [
-    ['市场规模与需求', '6/10', 60, '核心词"hose clamp pliers"月搜索46.6K，Top 20总月销约' + (totalUnits || 0).toLocaleString() + '件。市场偏中小但稳定增长，DIY汽修和工业维护双需求驱动。'],
-    ['竞争格局', '8/10', 80, '极度分散，CR3=' + cr3.toFixed(1) + '%，CR10=' + cr10.toFixed(1) + '%。Top 1仅占' + top1Share + '%份额。无品牌护城河。'],
-    ['供应链可行性', '8/10', 80, '钳子制造技术成熟（中国阳江/永康/义乌），起订量500-1000件，单件出厂价$1.5-$5。OEM门槛极低。'],
-    ['利润空间', '7/10', 70, '售价$12-$50，制造成本$3-$16，FBA$3-$4。毛利率40-60%，净利率15-30%。多件套利润率优于单品。'],
-    ['差异化空间', '7/10', 70, '品类同质化严重（均为红黑配色+D形手柄），但品牌包装、视频教程、场景化套装和专利设计可形成壁垒。'],
-    ['进入门槛', '8/10', 80, '无专利风险，无合规壁垒（非食品接触/非带电），启动资金$3,000-8,000可完成首批备货+FBA。'],
-    ['时间窗口', '7/10', 70, '品类尚无品牌化趋势，头部品牌未做A+内容。建议3-6个月内完成上架和首批Vine评论积累。'],
-    ['综合进入性评分', '7.3/10', 73, '高进入性 · 低风险 · 低投入。核心竞争力：多件套组合+品牌包装+场景化视频内容+精准关键词矩阵。'],
-  ];
-}
-
-// ── Section 5: New product filter ──
+function buildEntryScores(allGroups) { return require('../engine/helpers').buildEntryScores(allGroups); }
 const NEW_PRODUCT_FILTER = { minUnits: 100, maxAgeMonths: 12 };
 
 // ── Section 6: Strategy ──
@@ -277,7 +261,7 @@ module.exports = {
   name: 'Hose Clamp Pliers',
   productKey: 'hose_clamp_pliers',
   outputName: 'Amazon Hose Clamp Pliers 竞品调研报告',
-  reportDate: '2026-06-17',
+  reportDate: new Date().toISOString().slice(0, 10),
   reportDesc: '数据来源：Seller Sprite MCP API | 站点：Amazon US | 月份：近30天 | BSR类目交叉验证',
   rate: RATE,
 

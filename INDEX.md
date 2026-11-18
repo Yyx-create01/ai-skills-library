@@ -2,9 +2,9 @@
 
 本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-[亚马逊技能中文分类导航：按8类业务和1类工具查找34项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
+[亚马逊技能中文分类导航：按8类业务和1类工具查找36项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
 
-**当前保留 709 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
+**当前保留 711 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
 
 [中文领域与工具说明](reports/domain-guide-zh.md) · [完整用途CSV](reports/domain-catalog.csv) · [本轮删除记录](reports/specialized-purge.md)
 
@@ -12,6 +12,8 @@
 
 | 名称 | 分类 | 说明 |
 |---|---|---|
+| [amazon-product-economics](skills/amazon-ecommerce/amazon-product-economics/SKILL.md) | amazon-ecommerce | 同口径核算广告前后贡献利润、广告承受力、MOQ和首批现金暴露。 |
+| [amazon-product-sample-validation](skills/amazon-ecommerce/amazon-product-sample-validation/SKILL.md) | amazon-ecommerce | 接收任一现有VOC的有效产品定义，形成规格、同口径询价、样品测试和小批量评审。 |
 | [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | amazon-ecommerce | 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。 |
 | [amazon-bundle-automation](<skills/amazon-ecommerce/amazon-bundle-automation/SKILL.md>) | amazon-ecommerce | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-image-composer](<skills/amazon-ecommerce/amazon-bundle-image-composer/SKILL.md>) | amazon-ecommerce | Batch-compose Amazon Bundle main images from grouped white-background product photos. Trigger for requests such as 生成bundle图片、Bundle主图、组合产品图、端子加工具合成，o |
@@ -730,3 +732,5 @@
 本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill34项、全库已收录709项、物理包1,282个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。
 
 本轮三组亚马逊Skill合并后，当前亚马逊34项、全库709个正式入口、1,282个物理包；Bundle两项保持独立。搜索词采用用户确认的统一CPA预算和逐词证据规则。[合并与验证](reports/amazon-skill-consolidation-round2-2026-11-13.md)。
+
+

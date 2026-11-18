@@ -58,8 +58,7 @@ async function fetchAsinKeywords(asin, brand) {
   const resp = await mcpCall('traffic_keyword', { marketplace: 'US', asin });
 
   if (!resp || resp.code !== 'OK' || !resp.data || !resp.data.items) {
-    console.log('    No data' + (resp?.message ? ': ' + resp.message : ''));
-    return [];
+    throw new Error('Traffic keyword response failed or has unsupported schema');
   }
 
   const items = resp.data.items || [];
@@ -132,7 +131,7 @@ async function main() {
         asin: t.asin,
         brand: t.brand,
         units: t.units,
-        keywords: keywords,
+        keywords: keywords, status: keywords.length ? 'available' : 'empty',
       };
       console.log(keywords.length + ' keywords');
       if (keywords.length > 0) {
@@ -140,7 +139,7 @@ async function main() {
       }
     } catch (e) {
       console.log('ERROR: ' + e.message);
-      output[t.parent] = { asin: t.asin, brand: t.brand, units: t.units, keywords: [] };
+      output[t.parent] = { asin: t.asin, brand: t.brand, units: t.units, keywords: [], status: 'failed' };
     }
     done++;
 
@@ -150,7 +149,7 @@ async function main() {
 
   // Fill in zero-unit ASINs with empty data
   topAsins.filter(t => t.units === 0).forEach(t => {
-    output[t.parent] = { asin: t.asin, brand: t.brand, units: 0, keywords: [] };
+    output[t.parent] = { asin: t.asin, brand: t.brand, units: 0, keywords: [], status: 'not_requested_zero_units' };
   });
 
   fs.writeFileSync(OUT_FILE, JSON.stringify(output, null, 2), 'utf8');

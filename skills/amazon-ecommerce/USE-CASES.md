@@ -1,4 +1,4 @@
-# 34项Skill：功能、资料与调用示例
+# 36项Skill：功能、资料与调用示例
 
 [返回任务分类](README.md) · [结构化目录](catalog.zh-CN.json)
 
@@ -22,11 +22,14 @@
 | 月度业绩 / 节点活动 / 库存清退 | [artifact-template-amazon-performance-plan](<artifact-template-amazon-performance-plan/SKILL.md>) / [doubao-ecommerce-proposal](<doubao-ecommerce-proposal/SKILL.md>) / [amazon-clearance-jp-us](<amazon-clearance-jp-us/SKILL.md>) | 分别计划常规经营目标、专项活动、逐SKU清货与弃置。 |
 | 页面状态 / 转化与排名风险 | [amazon-listing-monitor](<amazon-listing-monitor/SKILL.md>) / [zach-sif-cvr-threshold-analyzer](<zach-sif-cvr-threshold-analyzer/SKILL.md>) | 前者检查前台可见状态与变化；后者用业务日报和SIF历史缓存回测关联。 |
 
-## 全部34项功能卡
+
+产品经济测算与样品验收可直接接收五套VOC中的有效证据；已有产品定义时不要求再跑voc-product-strategist，也不要求五套全跑。
+
+## 全部36项功能卡
 
 <a id="selection"></a>
 
-## 选品与产品开发（5项）
+## 选品与产品开发（7项）
 
 ### 方向初筛
 
@@ -103,6 +106,30 @@
 - **调用示例**：用 `$voc-product-strategist`：从这批竞品评论中判断，是否值得做端子加压接工具套装，哪些规格还需要验证。
 - **使用边界**：面向产品开发；不把评论频次当市场需求量，也不直接生成可发布Listing。
 - **来源**：既有项目或工具；收录、安装、离线验证与实际业务效果分别判断。
+
+### 经济性、供应商与样品验证
+
+<a id="amazon-product-economics"></a>
+
+#### 产品经济性与首批投资测算
+
+- **入口**：[amazon-product-economics](amazon-product-economics/SKILL.md)
+- **什么时候用**：需要决定产品能否盈利、广告能花多少或首批占用多少资金。
+- **资料**：站点、币种、成交收入、逐项成本、广告CVR、报价、MOQ、交期与首批数量；未知单列。
+- **交付**：三情景经济测算JSON/CSV、现金支付节点、缺口和投资条件。
+- **示例**：按供应商报价和保守/基准/乐观假设，计算目标CPA、允许CPC和首批资金占用。
+- **边界**：离线计算已验证；不查询实时FBA，不推断真实销量，不替代专利、准入与样品验收。
+
+<a id="amazon-product-sample-validation"></a>
+
+#### 产品规格、供应商打样与验收
+
+- **入口**：[amazon-product-sample-validation](amazon-product-sample-validation/SKILL.md)
+- **什么时候用**：已有产品方向，需要打样、供应商比较、测试或小批量验收。
+- **资料**：产品定义与证据锚点、规格版本、BOM、报价、任务测试协议和实测记录。
+- **交付**：规格/BOM、报价对比、样品验收JSON/CSV、整改记录与小批量验收条件。
+- **示例**：把已有VOC产品定义转成工厂规格，对比同规格报价并核对样品是否达到验收门槛。
+- **边界**：不新增评论分析；离线核对不等于物理实验、法规认证、供应商背书或量产批准。
 
 <a id="voc"></a>
 

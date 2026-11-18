@@ -7,31 +7,35 @@ const H = require('./helpers');
 
 // ── Data loading ──
 function loadData(config, dataDir) {
-  const allGroups = JSON.parse(fs.readFileSync(path.join(dataDir, config.data.allGroupsFile), 'utf8'));
-  const reviewSummaries = config.data.reviewFile
-    ? JSON.parse(fs.readFileSync(path.join(dataDir, config.data.reviewFile), 'utf8'))
-    : {};
-  const asinKeywords = config.data.asinKeywordsFile
-    ? JSON.parse(fs.readFileSync(path.join(dataDir, config.data.asinKeywordsFile), 'utf8'))
-    : {};
-  const keywordData = config.data.keywordDataFile
-    ? JSON.parse(fs.readFileSync(path.join(dataDir, config.data.keywordDataFile), 'utf8'))
-    : [];
-
-  // Enrich
+  const allGroups = H.normalizeGroups(JSON.parse(fs.readFileSync(path.join(dataDir, config.data.allGroupsFile), 'utf8')));
+  const dataStatuses = {};
+  const statusPath = path.join(dataDir, 'pipeline_status_' + config.productKey + '.json');
+  const recorded = fs.existsSync(statusPath) ? JSON.parse(fs.readFileSync(statusPath, 'utf8')) : {};
+  dataStatuses.bsr = recorded.bsr || 'not_recorded';
+  function optional(field, fallback) {
+    const file = config.data[field];
+    if (!file || !fs.existsSync(path.join(dataDir, file))) {
+      dataStatuses[field] = recorded[field] || 'missing'; return fallback;
+    }
+    const value = JSON.parse(fs.readFileSync(path.join(dataDir, file), 'utf8'));
+    dataStatuses[field] = recorded[field] || (Object.keys(value).length ? 'available' : 'empty');
+    return value;
+  }
+  const reviewSummaries = optional('reviewFile', {});
+  const asinKeywords = optional('asinKeywordsFile', {});
+  const keywordData = optional('keywordDataFile', []);
   allGroups.forEach(g => {
-    g.subType = g.subType || (config.helpers.classifyGroup || (() => '标准型'))(g.title);
+    g.subType = g.subType || (config.helpers?.classifyGroup || (() => '标准型'))(g.title);
+    g._subCat = g.subCategory || (g.children || []).find(c => c.subCategory)?.subCategory || '';
     g.children.forEach(c => {
-      if (!c.fba) c.fba = H.estFba(c.price || g.price || 0);
-      if (!c.sales) c.sales = (c.price || 0) * (c.units || 0);
-      if (!c.rating) c.rating = g.rating;
-      if (!c.ratings) c.ratings = g.ratings;
+      // An unknown fee remains unknown; the old price-based fee estimator is not used.
+      if (c.sales == null && Number.isFinite(c.price) && Number.isFinite(c.units)) c.sales = c.price * c.units;
+      if (c.rating == null) c.rating = g.rating;
+      if (c.ratings == null) c.ratings = g.ratings;
       if (!c.date) c.date = g.listingDate || '';
     });
-    if (!g.parentRevenue) g.parentRevenue = g.children.reduce((s, c) => s + (c.sales || 0), 0);
   });
-
-  return { allGroups, reviewSummaries, asinKeywords, keywordData };
+  return {allGroups, reviewSummaries, asinKeywords, keywordData, dataStatuses};
 }
 
 // ── Build child-per-row model ──
@@ -47,13 +51,13 @@ function buildRows(allGroups) {
         parentRevenue: group.parentRevenue || 0,
         mainBsr: group.mainBsr || group.bsr,
         mainCategory: group.mainCategory || '',
-        subBsr: group.subBsr || '',
+        subBsr: child.subBsr || group.subBsr || '',
         subCatName: group.category || '',
         subCategory: group.subCategory || '',
         parentListingDate: group.listingDate,
         childCount: (group.children || []).length,
         imageUrl: child.imageUrl || '',
-        fba: child.fba || H.estFba(child.price || group.price || 0),
+        fba: child.fba ?? null,
         rating: child.rating || group.rating,
         ratings: child.ratings || group.ratings,
         date: child.date || group.listingDate,
@@ -68,7 +72,7 @@ function buildRows(allGroups) {
 function buildParentColorMap(allGroups) {
   const colors = ['f0f4ff', 'fff7ed', 'f0fdf4', 'fef2f2', 'f5f3ff', 'fffbeb', 'ecfeff', 'fdf2f8', 'f0fdfa', 'fff1f2', 'f0f8ff'];
   const map = {};
-  allGroups.forEach((g, i) => { map[g.parent] = colors[i % colors.length]; });
+  allGroups.forEach((g, i) => { map[g.parent] = '#' + colors[i % colors.length]; });
   return map;
 }
 
@@ -111,16 +115,30 @@ function renderCell(row, col, ctx) {
 }
 
 // ── Main HTML generation ──
-function generateHTML(config, data, imgCache) {
+function generateHTML(config, data, imgCache = {}) {
+  const asOfDate = H.resolveAsOf(config, data);
+  config = {...config, reportDate: asOfDate, reportDesc: data.sourceSummary || '本次导入竞品样本；提供方与统计周期按来源记录核对'};
+  // Escape only data text; trusted configuration templates may contain intentional markup.
+  function escapeData(v) {
+    if (typeof v === 'string') return H.escapeHtml(v);
+    if (Array.isArray(v)) return v.map(escapeData);
+    if (v && typeof v === 'object') return Object.fromEntries(Object.entries(v).map(([k,x]) => [k,escapeData(x)]));
+    return v;
+  }
+  data = {...data, allGroups: H.normalizeGroups(data.allGroups)};
+  const market = H.marketMetrics(data.allGroups);
+  const marketText = H.marketConclusion(market);
+  const statusText = Object.entries(data.dataStatuses || {}).map(([k,v]) => k + '=' + v).join('；') || '来自传入数据；采集状态未记录';
+  data = escapeData(data);
   const { allGroups, reviewSummaries, asinKeywords, keywordData } = data;
   const allRows = buildRows(allGroups);
   const parentColorMap = buildParentColorMap(allGroups);
 
   const totalUnits = allGroups.reduce((s, g) => s + g.parentUnits, 0);
   const totalRevenue = allGroups.reduce((s, g) => s + (g.parentRevenue || 0), 0);
-  const avgPrice = allGroups.reduce((s, g) => s + (g.price || 0), 0) / allGroups.length;
-  const cr3 = allGroups.slice(0, 3).reduce((s, g) => s + g.parentUnits, 0) / totalUnits * 100;
-  const cr10 = allGroups.slice(0, 10).reduce((s, g) => s + g.parentUnits, 0) / totalUnits * 100;
+  const avgPrice = allGroups.reduce((s, g) => s + (g.price || 0), 0) / (allGroups.length || 1);
+  const cr3 = market.cr3;
+  const cr10 = market.cr10;
   const totalBrands = [...new Set(allRows.map(r => r.brand))].filter(Boolean).length;
 
   const columns = config.buildColumns();
@@ -192,7 +210,7 @@ function generateHTML(config, data, imgCache) {
       cellHTML += val;
     });
 
-    return '<tr style="background:' + bg + '">' + spanCells + cellHTML + '</tr>';
+    return '<tr data-parent="' + r.parentAsin + '" data-brand="' + r.brand + '" data-price="' + (r.price ?? '') + '" data-parentunits="' + (r.parentUnits ?? '') + '" data-childunits="' + (r.units ?? '') + '" data-sales="' + (r.sales ?? '') + '" data-date="' + (r.date || '') + '" style="background:' + bg + '">' + spanCells + cellHTML + '</tr>';
   }).join('\n');
 
   // ── Section 1: Column headers ──
@@ -214,21 +232,21 @@ function generateHTML(config, data, imgCache) {
   ).join('\n');
 
   // ── Section 1: product type distribution ──
-  const typeRows = config.buildTypeRows(allGroups, totalUnits);
+  const typeRows = H.buildTypeRows(allGroups);
   const typeRowsHTML = typeRows.map(t =>
     '<tr><td>' + t.type + '</td><td style="text-align:center">' + t.count + '</td><td style="font-size:10px">' + t.brands + '</td><td>' + t.priceRange + '</td><td style="text-align:right">' + t.share + '</td><td style="font-size:10px">' + t.feature + '</td></tr>'
   ).join('\n');
 
   // ── Section 3: Keyword rows ──
   const kwRows = keywordData.map((k, i) =>
-    '<tr><td>' + (i + 1) + '</td><td><b>' + k.keyword + '</b></td><td style="text-align:right">#' + H.$N(k.abaRank) + '</td><td style="text-align:right">' + H.$N(k.searches) + '</td><td style="text-align:right">' + H.$N(k.purchases) + '</td><td style="text-align:right">' + (k.purchaseRate * 100).toFixed(1) + '%</td><td style="text-align:right">$' + k.bid.toFixed(2) + '</td><td style="text-align:right">' + k.spr + '</td><td>' + k.competition + '</td><td style="font-size:10px">' + k.topBrands + '</td><td style="text-align:right">' + k.cpr + '</td></tr>'
+    '<tr><td>' + (i + 1) + '</td><td><b>' + k.keyword + '</b></td><td style="text-align:right">#' + H.$N(k.abaRank) + '</td><td style="text-align:right">' + H.$N(k.searches) + '</td><td style="text-align:right">' + H.$N(k.purchases) + '</td><td style="text-align:right">' + (Number.isFinite(k.purchaseRate) ? (k.purchaseRate * 100).toFixed(1) : '未知') + '%</td><td style="text-align:right">' + H.$P(k.bid) + '</td><td style="text-align:right">' + k.spr + '</td><td>' + k.competition + '</td><td style="font-size:10px">' + k.topBrands + '</td><td style="text-align:right">' + k.cpr + '</td></tr>'
   ).join('');
 
-  const blueKwCount = keywordData.filter(k => k.spr <= 10).length;
-  const lowCprCount = keywordData.filter(k => k.cpr <= 10).length;
+  const blueKwCount = keywordData.filter(k => Number.isFinite(k.spr) && k.spr <= 10).length;
+  const lowCprCount = keywordData.filter(k => Number.isFinite(k.cpr) && k.cpr <= 10).length;
 
   // ── Section 4: Entry scores ──
-  const scores = config.buildEntryScores(allGroups, totalUnits);
+  const scores = H.buildEntryScores(allGroups);
   const scoreRows = scores.map(s =>
     '<tr><td>' + s[0] + '</td><td style="text-align:center;font-weight:bold;color:' + (s[2] >= 80 ? '#16a34a' : s[2] >= 60 ? '#ea580c' : '#dc2626') + '">' + s[1] + '</td><td><div class="score-bg"><div class="score-bar" style="width:' + s[2] + '%;background:' + (s[2] >= 80 ? '#16a34a' : s[2] >= 60 ? '#ea580c' : '#dc2626') + '"></div></div></td><td style="font-size:12px">' + s[3] + '</td></tr>'
   ).join('\n');
@@ -330,7 +348,7 @@ function generateHTML(config, data, imgCache) {
       totalWithReviews, allGood, allBad, topGood, topBad, specificGood, specificBad, topScenes, topAudiences, listingTips, bundleTips,
       html: '<div style="margin-top:16px">'
         + '<h3 style="color:#e65100;font-size:16px;margin-bottom:12px">★ 评论洞察与新品建议</h3>'
-        + '<p style="font-size:11px;color:#888;margin-bottom:12px">基于 ' + totalWithReviews + '/' + allGroups.length + ' 个竞品父体的评论综合分析（涵盖 ' + allGood.length + ' 条好评 + ' + allBad.length + ' 条差评）</p>'
+        + '<p style="font-size:11px;color:#888;margin-bottom:12px">基于 ' + totalWithReviews + '/' + allGroups.length + ' 个竞品父体的评论综合分析（父体摘要标签数：' + allGood.length + ' 个正面标签 + ' + allBad.length + ' 个负面标签；非独立评论数）</p>'
         + '<div class="section-conclusion"><strong>一句话总结：</strong>' + (function() {
           const parts = [];
           if (specificGood.length > 0) parts.push('买家核心认可「' + specificGood[0][0].slice(0, 30) + '」');
@@ -341,8 +359,8 @@ function generateHTML(config, data, imgCache) {
           return parts.join('；') + '。';
         })() + '</div>'
         + '<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px">'
-        + '<div style="background:#f1f8e9;border-radius:8px;padding:12px"><b style="color:#2e7d32;font-size:13px">好评高频主题 (Top ' + topGood.length + ')</b><ul style="margin:6px 0 0;padding-left:16px;font-size:11px;line-height:2">' + topGood.map(t => '<li>' + t[0] + ' (' + t[1] + '次)</li>').join('') + '</ul></div>'
-        + '<div style="background:#fbe9e7;border-radius:8px;padding:12px"><b style="color:#c62828;font-size:13px">差评高频主题 (Top ' + topBad.length + ')</b><ul style="margin:6px 0 0;padding-left:16px;font-size:11px;line-height:2">' + topBad.map(t => '<li>' + t[0] + ' (' + t[1] + '次)</li>').join('') + '</ul></div>'
+        + '<div style="background:#f1f8e9;border-radius:8px;padding:12px"><b style="color:#2e7d32;font-size:13px">正面摘要标签 (Top ' + topGood.length + ')</b><ul style="margin:6px 0 0;padding-left:16px;font-size:11px;line-height:2">' + topGood.map(t => '<li>' + t[0] + ' (' + t[1] + '次)</li>').join('') + '</ul></div>'
+        + '<div style="background:#fbe9e7;border-radius:8px;padding:12px"><b style="color:#c62828;font-size:13px">负面摘要标签 (Top ' + topBad.length + ')</b><ul style="margin:6px 0 0;padding-left:16px;font-size:11px;line-height:2">' + topBad.map(t => '<li>' + t[0] + ' (' + t[1] + '次)</li>').join('') + '</ul></div>'
         + '</div>'
         + (topScenes.length > 0 ? '<div style="margin-bottom:8px"><b style="font-size:12px;color:#1a237e">高频使用场景：</b><span style="font-size:11px">' + topScenes.map(s => '<span style="display:inline-block;background:#e8eaf6;padding:2px 8px;border-radius:4px;margin:2px">' + s[0] + ' (' + s[1] + '次)</span>').join(' ') + '</span></div>' : '')
         + (topAudiences.length > 0 ? '<div style="margin-bottom:12px"><b style="font-size:12px;color:#1a237e">目标人群画像：</b><span style="font-size:11px">' + topAudiences.map(a => '<span style="display:inline-block;background:#fff3e0;padding:2px 8px;border-radius:4px;margin:2px">' + a[0] + ' (' + a[1] + '次)</span>').join(' ') + '</span></div>' : '')
@@ -354,13 +372,10 @@ function generateHTML(config, data, imgCache) {
   })();
 
   // ── Section 5: New product cards ──
-  const newProducts = allGroups.filter(g => {
-    const d = g.listingDate || '';
-    return d && (d.includes('2025') || d.includes('2026')) && g.parentUnits >= config.newProductFilter.minUnits;
-  }).sort((a, b) => b.parentUnits - a.parentUnits).slice(0, 8);
+  const newProducts = H.selectNewProducts(allGroups, config.newProductFilter, asOfDate).slice(0, 8);
 
   const npCards = newProducts.map((np, idx) => {
-    const monthsAgo = np.listingDate ? Math.round((new Date('2026-06-17') - new Date(np.listingDate)) / (86400000 * 30)) : '?';
+    const monthsAgo = Math.floor(H.monthsSince(np.listingDate, asOfDate));
     const st = np.subType || '';
     const bestChild = np.children[0] || {};
     const npColors = ['#c62828', '#1a237e', '#e65100', '#16a34a', '#7b1fa2', '#00695c', '#0277bd', '#78909c'];
@@ -371,20 +386,20 @@ function generateHTML(config, data, imgCache) {
   }).join('\n');
 
   // ── Section 6: Competitor comparison ──
-  const compData = config.buildCompetitorComparison(allGroups);
+  const compData = allGroups.slice(0,5).map(g=>({brand:g.brand,units:g.parentUnits,ratings:g.ratings,reviewLevel:'样本描述',weakness:'需原文与实测验证',counter:'按任务证据确定改进方向'}));
   const compRows = compData.map(c =>
     '<tr><td><b>' + c.brand + '</b></td><td style="text-align:right">' + H.$N(c.units) + '</td><td>' + H.$N(c.ratings) + ' 评论 (' + c.reviewLevel + ')</td><td>' + c.weakness + '</td><td style="font-size:11px">' + c.counter + '</td></tr>'
   ).join('\n');
 
   // ── Section 7: SKU plan ──
-  const skuPlan = config.buildSkuPlans();
+  const skuPlan = H.normalizeSkuPlan(config.buildSkuPlans());
   const totalEstMonthly = skuPlan.flat.reduce((s, x) => s + (x.estSales || 0), 0);
 
   let skuRows = '';
   skuPlan.parents.forEach(p => {
     p.children.forEach((s, si) => {
       const isFirst = si === 0;
-      const orderQty = (s.estSales || 0) * 3;
+      const orderQty = '待测算';
       // Look up flat entry for computed fields (fba, ship, profit, etc.)
       const f = skuPlan.flat.find(x => x.sku === s.sku) || {};
       skuRows += '<tr style="background:' + (p.bgColor || '#f0f4ff') + '">'
@@ -400,22 +415,21 @@ function generateHTML(config, data, imgCache) {
         + '<td style="text-align:right;font-size:9px">$' + (s.price || 0).toFixed(2) + '</td>'
         + '<td style="text-align:right;font-size:9px">¥' + ((s.cost || 0) * config.rate).toFixed(2) + '</td>'
         + '<td style="text-align:right;font-size:9px">$' + (s.cost || 0).toFixed(2) + '</td>'
-        + '<td style="text-align:right;font-size:9px">$' + (f.fba || 0).toFixed(2) + '</td>'
-        + '<td style="text-align:right;font-size:9px">$' + (f.ship || 0).toFixed(2) + '</td>'
-        + '<td style="text-align:right;font-size:9px">$' + (f.platformFee || 0).toFixed(2) + '</td>'
-        + '<td style="text-align:right;font-size:9px">$' + (f.returnLoss || 0).toFixed(2) + '</td>'
-        + '<td style="text-align:right;font-size:9px">$' + (f.storageFee || 0).toFixed(2) + '</td>'
-        + '<td style="text-align:right;font-weight:bold;font-size:9px">$' + (f.profit || 0).toFixed(2) + '</td>'
-        + '<td style="text-align:right;font-weight:bold;font-size:9px;color:' + ((f.margin || 0) >= 0.25 ? '#16a34a' : (f.margin || 0) >= 0.1 ? '#ea8c00' : '#dc2626') + '">' + ((f.margin || 0) * 100).toFixed(0) + '%</td>'
+        + '<td style="text-align:right;font-size:9px">' + H.$P(f.fba) + '</td>'
+        + '<td style="text-align:right;font-size:9px">' + H.$P(f.ship) + '</td>'
+        + '<td style="text-align:right;font-size:9px">' + H.$P(f.platformFee) + '</td>'
+        + '<td style="text-align:right;font-size:9px">' + H.$P(f.returnLoss) + '</td>'
+        + '<td style="text-align:right;font-size:9px">' + H.$P(f.storageFee) + '</td>'
+        + '<td style="text-align:right;font-weight:bold;font-size:9px">' + H.$P(f.profit) + '</td>'
+        + '<td style="text-align:right;font-weight:bold;font-size:9px;color:' + ((f.margin || 0) >= 0.25 ? '#16a34a' : (f.margin || 0) >= 0.1 ? '#ea8c00' : '#dc2626') + '">' + (f.margin == null ? '待核实' : (f.margin * 100).toFixed(0)) + '%</td>'
         + '<td style="text-align:right;font-size:10px;font-weight:bold;color:#1a237e">' + (s.estSales || 0) + '<span style="font-size:8px;color:#888"> 件/月</span></td>'
         + '<td style="text-align:right;font-size:10px;font-weight:bold;color:#c62828">' + H.$N(orderQty) + '<span style="font-size:8px;color:#888"> 件</span></td>'
         + '</tr>';
     });
   });
 
-  const wpr = skuPlan.flat.reduce((s, x) => s + x.price, 0) / skuPlan.flat.length;
-  const wp = skuPlan.flat.reduce((s, x) => s + x.profit, 0) / skuPlan.flat.length;
-  const wm = skuPlan.flat.reduce((s, x) => s + x.margin, 0) / skuPlan.flat.length;
+  const weighted = H.weightedSkuMetrics(skuPlan.flat);
+  const wpr = weighted.price, wp = weighted.profit, wm = weighted.margin;
 
   const top1Share = ((allGroups[0]?.parentUnits || 0) / totalUnits * 100).toFixed(1);
 
@@ -487,57 +501,38 @@ function generateHTML(config, data, imgCache) {
   Hout += '<div class="header"><h1>' + config.outputName + '</h1><p>' + config.reportDesc + ' | 共 ' + allGroups.length + ' 父体、' + allRows.length + ' 子ASIN | 报告日期：' + config.reportDate + '</p></div>';
 
   // KPI CARDS
-  Hout += '<div class="kpi-cards"><div class="kpi-card"><div class="v">' + allGroups.length + '</div><div class="l">竞争品牌/父体数</div></div><div class="kpi-card"><div class="v">' + H.$N(totalUnits) + '</div><div class="l">月总销量(件)</div></div><div class="kpi-card"><div class="v">$' + (totalRevenue / 10000).toFixed(1) + '万</div><div class="l">月总销售额</div></div><div class="kpi-card"><div class="v">$' + avgPrice.toFixed(2) + '</div><div class="l">市场均价</div></div><div class="kpi-card"><div class="v">' + cr3.toFixed(1) + '%</div><div class="l">CR3 集中度</div></div><div class="kpi-card"><div class="v">' + cr10.toFixed(1) + '%</div><div class="l">CR10 集中度</div></div></div>';
+  Hout += '<div class="kpi-cards"><div class="kpi-card"><div class="v">' + allGroups.length + '</div><div class="l">竞争品牌/父体数</div></div><div class="kpi-card"><div class="v">' + H.$N(totalUnits) + '</div><div class="l">月总销量(件)</div></div><div class="kpi-card"><div class="v">$' + (totalRevenue / 10000).toFixed(1) + '万</div><div class="l">月总销售额</div></div><div class="kpi-card"><div class="v">$' + avgPrice.toFixed(2) + '</div><div class="l">市场均价</div></div><div class="kpi-card"><div class="v">' + (cr3 == null ? '待核实' : cr3.toFixed(1)) + '%</div><div class="l">CR3 集中度</div></div><div class="kpi-card"><div class="v">' + (cr10 == null ? '待核实' : cr10.toFixed(1)) + '%</div><div class="l">CR10 集中度</div></div></div>';
 
   // ===== SECTION 1: Market Overview =====
-  Hout += '<div class="section"><h2>一、' + config.section1.title + '</h2><h3>1.1 品类定义与范围</h3><p>' + config.section1.intro + '</p><h3>1.2 市场规模</h3><div class="kpi-cards"><div class="kpi-card"><div class="v">$' + (totalRevenue / 10000).toFixed(1) + '万</div><div class="l">月销售额</div></div><div class="kpi-card"><div class="v">' + H.$N(totalUnits) + '</div><div class="l">月销量(件)</div></div><div class="kpi-card"><div class="v">' + allGroups.length + '</div><div class="l">活跃竞品(父体)</div></div><div class="kpi-card"><div class="v">$' + avgPrice.toFixed(2) + '</div><div class="l">平均售价</div></div></div><h3>1.3 品牌排名 Top 20</h3><table><thead><tr><th>#</th><th>品牌</th><th>月销量</th><th>父体数</th><th>子ASIN</th><th>月销售额</th></tr></thead><tbody>' + brandRows + '</tbody></table><h3>1.4 产品类型分布</h3><table><thead><tr><th>产品类型</th><th>品牌数</th><th>代表品牌</th><th>价格带</th><th>月销占比</th><th>特征</th></tr></thead><tbody>' + typeRowsHTML + '</tbody></table><div class="section-conclusion"><strong>市场特征总结：</strong>品类竞争极度分散（CR3=' + cr3.toFixed(1) + '%，CR10=' + cr10.toFixed(1) + '%），无明显品牌垄断。新品牌进入机会巨大。</div></div>';
+  Hout += '<div class="section"><h2>一、' + config.section1.title + '</h2><h3>1.1 品类定义与范围</h3><p>' + '当前报告只覆盖本次导入并通过筛选的竞品样本；不保证覆盖全类目。采集状态：' + H.escapeHtml(statusText) + '</p><h3>1.2 市场规模</h3><div class="kpi-cards"><div class="kpi-card"><div class="v">$' + (totalRevenue / 10000).toFixed(1) + '万</div><div class="l">月销售额</div></div><div class="kpi-card"><div class="v">' + H.$N(totalUnits) + '</div><div class="l">月销量(件)</div></div><div class="kpi-card"><div class="v">' + allGroups.length + '</div><div class="l">活跃竞品(父体)</div></div><div class="kpi-card"><div class="v">$' + avgPrice.toFixed(2) + '</div><div class="l">平均售价</div></div></div><h3>1.3 品牌排名 Top 20</h3><table><thead><tr><th>#</th><th>品牌</th><th>月销量</th><th>父体数</th><th>子ASIN</th><th>月销售额</th></tr></thead><tbody>' + brandRows + '</tbody></table><h3>1.4 产品类型分布</h3><table><thead><tr><th>产品类型</th><th>品牌数</th><th>代表品牌</th><th>价格带</th><th>月销占比</th><th>特征</th></tr></thead><tbody>' + typeRowsHTML + '</tbody></table><div class="section-conclusion"><strong>市场特征总结：</strong>' + H.escapeHtml(marketText) + '</div></div>';
 
   // ===== SECTION 2: Competitor Grid =====
-  Hout += '<div class="section"><h2>二、全量竞品对比表 — ' + allGroups.length + ' 父体 · ' + allRows.length + ' 子ASIN</h2><div class="filter-row"><select onchange="filterByBrand(this.value)"><option value="">全部品牌</option></select><select onchange="filterByPriceRange(this.value)"><option value="">全部价格</option><option value=",10">Under $10</option><option value="10,20">$10-$20</option><option value="20,30">$20-$30</option><option value="30,50">$30-$50</option><option value="50,">$50+</option></select><select onchange="filterByParentUnits(this.value)"><option value="">全部父体月销</option><option value="500">≥500件</option><option value="300">≥300件</option><option value="100">≥100件</option></select><select onchange="filterByChildUnits(this.value)"><option value="">全部子体月销</option><option value="200">≥200件</option><option value="100">≥100件</option><option value="50">≥50件</option></select><select onchange="filterBySales(this.value)"><option value="">全部月销额</option><option value="5000">≥$5,000</option><option value="2000">≥$2,000</option><option value="1000">≥$1,000</option></select><select onchange="filterByDate(this.value)"><option value="">全部上架日期</option><option value="2025">2025年起</option><option value="2026">2026年起</option></select><button onclick="resetFilters()">重置</button></div><div class="top-scroll" id="topScrollBar"><div id="topScrollInner"></div></div><div id="mainTableWrap"><table id="competitorTable"><thead><tr>' + headerHTML + '</tr></thead><tbody>' + rowsHTML + '</tbody></table></div><div class="section-conclusion"><strong>竞品对比总结：</strong>品类竞争极度分散，CR3仅' + cr3.toFixed(1) + '%，CR10仅' + cr10.toFixed(1) + '%。头部品牌' + (allGroups[0]?.brand || '-') + '月销' + H.$N(allGroups[0]?.parentUnits || 0) + '件仅占' + top1Share + '%份额。品类护城河极浅，新品牌进入机会巨大。</div>' + reviewInsights.html + '</div>';
+  Hout += '<div class="section"><h2>二、全量竞品对比表 — ' + allGroups.length + ' 父体 · ' + allRows.length + ' 子ASIN</h2><div class="filter-row"><select onchange="filterByBrand(this.value)"><option value="">全部品牌</option></select><select onchange="filterByPriceRange(this.value)"><option value="">全部价格</option><option value=",10">Under $10</option><option value="10,20">$10-$20</option><option value="20,30">$20-$30</option><option value="30,50">$30-$50</option><option value="50,">$50+</option></select><select onchange="filterByParentUnits(this.value)"><option value="">全部父体月销</option><option value="500">≥500件</option><option value="300">≥300件</option><option value="100">≥100件</option></select><select onchange="filterByChildUnits(this.value)"><option value="">全部子体月销</option><option value="200">≥200件</option><option value="100">≥100件</option><option value="50">≥50件</option></select><select onchange="filterBySales(this.value)"><option value="">全部月销额</option><option value="5000">≥$5,000</option><option value="2000">≥$2,000</option><option value="1000">≥$1,000</option></select><select onchange="filterByDate(this.value)"><option value="">全部上架日期</option><option value="2025">2025年起</option><option value="2026">2026年起</option></select><button onclick="resetFilters()">重置</button></div><div class="top-scroll" id="topScrollBar"><div id="topScrollInner"></div></div><div id="mainTableWrap"><table id="competitorTable"><thead><tr>' + headerHTML + '</tr></thead><tbody>' + rowsHTML + '</tbody></table></div><div class="section-conclusion"><strong>竞品对比总结：</strong>' + H.escapeHtml(marketText) + '</div>' + reviewInsights.html + '</div>';
 
   // ===== SECTION 3: Keyword Traffic =====
-  Hout += '<div class="section"><h2>三、关键词流量全景</h2><h3>3.1 核心关键词分析（' + keywordData.length + '个关键词）</h3><table><thead><tr><th>#</th><th>关键词</th><th>ABA排名</th><th>月搜索量</th><th>月购买量</th><th>购买率</th><th>CPC($)</th><th>SPR</th><th>竞争强度</th><th>头部品牌</th><th>CPR(竞争热度)</th></tr></thead><tbody>' + kwRows + '</tbody></table><p style="font-size:10px;color:#94a3b8;margin-top:2px"><b>数据来源：</b>关键词列表 → <b>关键词挖掘</b>（种子词展开+搜索下拉联想词交叉补充）；ABA排名、月搜索量 → <b>ABA趋势分析</b>（aba_research_trend）；月购买量、购买率 → <b>关键词研究趋势</b>（keyword_research_trends）；CPC、SPR、竞争强度、头部品牌、CPR → <b>关键词研究</b>搜索结果概览页</p><div class="section-conclusion"><strong>关键词策略总结：</strong>' + config.keywordSummaryTemplate(keywordData, blueKwCount, lowCprCount) + '</div></div>';
+  Hout += '<div class="section"><h2>三、关键词流量全景</h2><h3>3.1 核心关键词分析（' + keywordData.length + '个关键词）</h3><table><thead><tr><th>#</th><th>关键词</th><th>ABA排名</th><th>搜索量(周期见源)</th><th>购买量(周期见源)</th><th>购买率</th><th>建议竞价($)</th><th>搜索/商品比</th><th>竞争强度</th><th>头部品牌</th><th>商品/购买比(派生)</th></tr></thead><tbody>' + kwRows + '</tbody></table><p style="font-size:10px;color:#94a3b8;margin-top:2px">来源与时间窗口以原始记录为准；当前采集状态：' + H.escapeHtml(statusText) + '</p><div class="section-conclusion"><strong>关键词策略总结：</strong>' + H.escapeHtml(keywordData.length + '条关键词记录；搜索量、购买量及竞价指标仅按来源周期解释，不能直接推成本品广告CVR或实际CPC。') + '</div></div>';
 
   // ===== SECTION 4: Entry Analysis =====
-  Hout += '<div class="section"><h2>四、市场进入性分析</h2><h3>4.1 进入性评估</h3><table><thead><tr><th>评估维度</th><th>评分</th><th>可视化</th><th>分析</th></tr></thead><tbody>' + scoreRows + '</tbody></table><div class="section-conclusion"><strong>进入策略总结：</strong>综合进入性评分 ' + H.HR('7.3/10') + ' — 高进入性 · 低风险。品类核心优势：' + H.HG('竞争极度分散') + ' + ' + H.HG('供应链成熟低门槛') + '。建议以 ' + H.HL('多件套一站式套装 + 品牌包装 + 视频教程', '#1565c0') + ' 为核心差异化方向。' + (reviewInsights.hasData ? '<br><span style="color:#e65100">★ 评论洞察验证：</span>买家高频好评主题 (' + (reviewInsights.specificGood.length > 0 ? reviewInsights.specificGood.slice(0, 2).map(t => t[0].slice(0, 25)).join(' / ') : reviewInsights.topGood.slice(0, 2).map(t => t[0].slice(0, 25)).join(' / ')) + ') 可作为产品核心卖点；高频差评 (' + (reviewInsights.specificBad.length > 0 ? reviewInsights.specificBad.slice(0, 2).map(t => t[0].slice(0, 25)).join(' / ') : reviewInsights.topBad.slice(0, 2).map(t => t[0].slice(0, 25)).join(' / ')) + ') 指明差异化改进方向。' : '') + '</div></div>';
+  Hout += '<div class="section"><h2>四、市场进入性分析</h2><h3>4.1 进入性评估</h3><table><thead><tr><th>评估维度</th><th>评分</th><th>可视化</th><th>分析</th></tr></thead><tbody>' + scoreRows + '</tbody></table><div class="section-conclusion"><strong>进入策略总结：</strong>' + H.escapeHtml(H.entrySummary()) + '</div></div>';
 
   // ===== SECTION 5: New Products =====
-  Hout += '<div class="section"><h2>五、新品成功案例分析 — 近一年内上架 · 月销≥' + config.newProductFilter.minUnits + ' 的新品成长路径</h2><p style="color:#64748b;font-size:12px;margin-bottom:8px">筛选标准：2025年6月后上架 + 月销≥' + config.newProductFilter.minUnits + '件。' + newProducts.length + '个新品按父体月销排序，卡片式展示。</p><div class="new-product-grid">' + npCards + '</div><div class="section-conclusion"><strong>新品成功共性：</strong><br><span class="success-factor">多件套组合</span> 一站式套装降低决策成本，多件套均价$25-35利润率最高<br><span class="success-factor">快速评论积累</span> 成功新品均通过Vine或促销在3-6个月内获得50+评论<br><span class="success-factor">精准场景定位</span> 汽车水管/散热器/燃油管等场景化标题提升长尾搜索转化<br><span class="success-factor">多变体策略</span> 2-5变体覆盖$10-$50全价格带，最大化搜索曝光<br><span class="success-factor">品牌包装空白</span> 所有新品无品牌化包装+A+内容，这是新进入者的最佳差异化方向</div></div>';
+  Hout += '<div class="section"><h2>五、新品样本 — 截至 ' + asOfDate + ' 的近 ' + (config.newProductFilter.maxAgeMonths ?? 12) + ' 个月上架产品</h2><p>月销门槛≥' + config.newProductFilter.minUnits + '件；共' + newProducts.length + '个符合条件的样本。当前月销不是历史增长曲线，不能据此判断投放、Vine、包装或起量原因。卡片策略仅为待验证假设。</p><div class="new-product-grid">' + npCards + '</div></div>';
+
 
   // ===== SECTION 6: Strategy =====
-  Hout += '<div class="section"><h2>六、差异化竞争策略与执行路线图</h2><h3>6.1 核心竞品对标</h3><table><thead><tr><th>竞品品牌</th><th>月销</th><th>评论壁垒</th><th>核心弱点</th><th>应对策略</th></tr></thead><tbody>' + compRows + '</tbody></table><h3>6.2 差异化定位</h3><table><thead><tr><th>维度</th><th>当前市场现状</th><th>差异化方向</th><th>竞争优势来源</th></tr></thead><tbody><tr><td>产品组合</td><td>单品钳子或简单套装为主</td><td>' + H.HG('多件套一站式软管维修工具包（钳子+常用夹+教程）') + '</td><td>客单价提升50-100%，买家感知价值倍增</td></tr><tr><td>包装</td><td>通用吹塑盒/塑料袋，无品牌设计</td><td>' + H.HG('品牌化吸塑卡纸+尺寸/用途标签系统') + '</td><td>包装成本+$0.30，可支撑20-30%品牌溢价</td></tr><tr><td>内容</td><td>0个竞品有有效的A+或视频内容</td><td>' + H.HG('安装教程视频+A+对比图+应用场景图') + '</td><td>一次制作长期复用，转化率预期+20-40%</td></tr><tr><td>场景</td><td>通用"hose clamp pliers"，无场景化</td><td>' + H.HG('汽车水管维修套装 / 散热器维修套装 / 燃油管套装') + '</td><td>精准匹配搜索词，转化率和客单价双提升</td></tr></tbody></table><h3>6.3 执行路线图</h3><table><thead><tr><th>阶段</th><th>时间</th><th>动作</th><th>目标</th></tr></thead><tbody>';
+  Hout += '<div class="section"><h2>六、差异化竞争策略与执行路线图</h2><h3>6.1 核心竞品对标</h3><table><thead><tr><th>竞品品牌</th><th>月销</th><th>评论壁垒</th><th>核心弱点</th><th>应对策略</th></tr></thead><tbody>' + compRows + '</tbody></table><h3>6.2 待验证方向</h3><p>直接复用现有VOC的需求、任务失败与产品定义证据，转成规格、报价与样品测试。尚未验证的溢价、转化提升和销量不得写成既成事实。</p><h3>6.3 执行路线图</h3><table><thead><tr><th>阶段</th><th>时间</th><th>动作</th><th>目标</th></tr></thead><tbody>';
 
   (config.section6.phases || []).forEach(ph => {
     Hout += '<tr style="background:' + ph.color + '"><td><b>' + ph.name + '</b></td><td>' + ph.time + '</td><td>' + ph.action + '</td><td>' + ph.goal + '</td></tr>';
   });
 
-  Hout += '</tbody></table><div class="section-conclusion"><strong>总结：</strong>品类竞争护城河极浅，差异化路径清晰：' + H.HG('多件套组合 → 品牌包装 → A+视频内容 → 场景化扩展 → 品牌矩阵') + '。关键窗口期为 ' + H.HR('6-12个月') + '，需在头部品牌觉醒前完成品牌认知建立。启动资金约 ' + H.HR('$5,000-$8,000') + '，预计 ' + H.HR('3-6个月') + ' 实现正向 ROI。</div></div>';
+  Hout += '</tbody></table><div class="section-conclusion"><strong>总结：</strong>路线图为候选安排，需结合需求、有效报价、实际测试与预算确定；时间窗口、溢价、转化提升和投入规模均待验证。</div></div>';
 
   // ===== SECTION 7: SKU Plan =====
-  Hout += '<div class="section"><h2>七、建议组套方案与利润模型</h2><p style="color:#64748b;font-size:12px;margin-bottom:8px">采购成本基于1688批量价 (2026.06) | 汇率 1 USD = ' + config.rate.toFixed(2) + ' RMB | 平台费15% + 退货3% + 仓储3% | FBA 2026轻小件费率 | 毛利 = 售价 - 全部成本 | 下单数 = 预估月销 × 3个月</p><div style="margin:10px 0;padding:12px;background:#f8fafc;border-radius:8px;font-size:11px;line-height:1.8"><b>组套逻辑与定位：</b><br>' + skuPlan.parents.map((p, i) => { const colors = ['#1a237e','#c62828','#ea8c00','#d4a017']; const labels = ['主力品类','高利润差异化','场景化扩展','品牌锚点']; return '<span style="color:' + (colors[i] || '#555') + ';font-weight:bold">' + (i+1) + '. ' + p.name + ' (' + p.parent + ')</span> — ' + (labels[i] || '产品线') + '，对标 ' + p.compBenchmark + '。' + p.compAdvantage + '。'; }).join('<br>') + (reviewInsights.hasData ? '<br><span style="color:#e65100">★ 评论驱动建议：</span>组套配置可针对性强化「' + (reviewInsights.specificGood.length > 0 ? reviewInsights.specificGood.slice(0, 2).map(t => t[0].slice(0, 20)).join('」「') : reviewInsights.topGood.slice(0, 2).map(t => t[0].slice(0, 20)).join('」「')) + '」等好评特性，同时通过配件/材质升级解决「' + (reviewInsights.specificBad.length > 0 ? reviewInsights.specificBad.slice(0, 2).map(t => t[0].slice(0, 20)).join('」「') : reviewInsights.topBad.slice(0, 2).map(t => t[0].slice(0, 20)).join('」「')) + '」等高频差评痛点。' : '') + '</div><table><thead><tr><th>父体</th><th>父体名称</th><th>竞品对标</th><th>竞争优势</th><th>目标人群</th><th>定位</th><th>子SKU</th><th>子体名称</th><th>产品说明</th><th>售价</th><th>采购成本(¥)</th><th>采购成本($)</th><th>FBA</th><th>头程</th><th>平台费15%</th><th>退货损耗3%</th><th>仓储费3%</th><th>毛利</th><th>毛利率</th><th>预估月销</th><th>建议下单数<br>(3个月)</th></tr></thead><tbody>' + skuRows + '</tbody></table><div style="margin:12px 0;padding:12px;background:#f8fafc;border-radius:8px;font-size:13px"><b>全矩阵汇总：</b> ' + skuPlan.flat.length + ' SKU 多线矩阵覆盖 $' + skuPlan.flat.reduce((s, x) => Math.min(s, x.price), 999).toFixed(2) + '-$' + skuPlan.flat.reduce((s, x) => Math.max(s, x.price), 0).toFixed(2) + ' 价格带 | 加权均价 $' + wpr.toFixed(2) + ' | 加权毛利 $' + wp.toFixed(2) + ' | 加权毛利率 ' + (wm * 100).toFixed(0) + '% | 预估总月销 ' + totalEstMonthly + ' 件 | 建议首批下单 ' + H.$N(totalEstMonthly * 3) + ' 件（3个月量）</div><div class="section-conclusion"><strong>总结：</strong>' + skuPlan.flat.length + ' SKU 多线矩阵覆盖多个价格带，预估总月销 ' + H.HR(totalEstMonthly + '件') + '。建议首批备货 ' + H.HR(H.$N(totalEstMonthly * 3) + '件') + '（3个月预估销量），启动资金约 ' + H.HR('$5,000-$8,000') + (reviewInsights.hasData ? '。<br><span style="color:#e65100">★ 评论验证：</span>上述组套方案基于 ' + reviewInsights.totalWithReviews + ' 个竞品父体的评论数据交叉验证，好评主题支撑产品定位、差评主题指导改进方向。' : '') + '。</div>';
+  Hout += '<div class="section"><h2>七、建议组套方案与利润模型</h2><p style="color:#64748b;font-size:12px;margin-bottom:8px">以下保留品类配置中的估算情景，不代表已询价或官方费率；成本、FBA、退货、仓储及销量假设须逐项验证。表内贡献利润未扣广告与开发摊销；首批数量与现金需求请用 amazon-product-economics 测算。汇率假设：1 USD = ' + config.rate.toFixed(2) + ' RMB</p><div style="margin:10px 0;padding:12px;background:#f8fafc;border-radius:8px;font-size:11px;line-height:1.8"><b>组套逻辑与定位：</b><br>' + skuPlan.parents.map((p, i) => { const colors = ['#1a237e','#c62828','#ea8c00','#d4a017']; const labels = ['主力品类','高利润差异化','场景化扩展','品牌锚点']; return '<span style="color:' + (colors[i] || '#555') + ';font-weight:bold">' + (i+1) + '. ' + p.name + ' (' + p.parent + ')</span> — ' + (labels[i] || '产品线') + '，对标 ' + p.compBenchmark + '。' + p.compAdvantage + '。'; }).join('<br>') + (reviewInsights.hasData ? '<br><span style="color:#e65100">★ 评论驱动建议：</span>组套配置可针对性强化「' + (reviewInsights.specificGood.length > 0 ? reviewInsights.specificGood.slice(0, 2).map(t => t[0].slice(0, 20)).join('」「') : reviewInsights.topGood.slice(0, 2).map(t => t[0].slice(0, 20)).join('」「')) + '」等好评特性，同时通过配件/材质升级解决「' + (reviewInsights.specificBad.length > 0 ? reviewInsights.specificBad.slice(0, 2).map(t => t[0].slice(0, 20)).join('」「') : reviewInsights.topBad.slice(0, 2).map(t => t[0].slice(0, 20)).join('」「')) + '」等高频差评痛点。' : '') + '</div><table><thead><tr><th>父体</th><th>父体名称</th><th>竞品对标</th><th>竞争优势</th><th>目标人群</th><th>定位</th><th>子SKU</th><th>子体名称</th><th>产品说明</th><th>售价</th><th>采购成本(¥)</th><th>采购成本($)</th><th>FBA</th><th>头程</th><th>平台费(情景)</th><th>退货准备(情景)</th><th>仓储摊额(情景)</th><th>广告前贡献利润<br>(估算)</th><th>贡献率</th><th>预估月销</th><th>首批数量<br>(待测算)</th></tr></thead><tbody>' + skuRows + '</tbody></table><div style="margin:12px 0;padding:12px;background:#f8fafc;border-radius:8px;font-size:13px"><b>全矩阵汇总：</b> ' + skuPlan.flat.length + ' SKU 多线矩阵覆盖 $' + (skuPlan.flat.length ? Math.min(...skuPlan.flat.map(x=>x.price)) : 0).toFixed(2) + '-$' + skuPlan.flat.reduce((s, x) => Math.max(s, x.price), 0).toFixed(2) + ' 价格带 | 加权均价 $' + (wpr == null ? '待核实' : wpr.toFixed(2)) + ' | 情景加权贡献利润 $' + (wp == null ? '待核实' : wp.toFixed(2)) + ' | 情景加权贡献率 ' + (wm == null ? '待核实' : (wm * 100).toFixed(0)) + '% | 预估总月销 ' + totalEstMonthly + ' 件 | 首批数量待验证</div><div class="section-conclusion"><strong>总结：</strong>SKU组合和数量仍为概念假设。复用现有VOC证据验证任务与规格，再按实际报价、MOQ、预算、交期及样品结果决定小批量；不默认备三个月货。</div>';
 
-  // FOOTER + CLIENT JS
-  Hout += '<hr style="margin:40px 0;border-color:#e2e8f0"><p style="text-align:center;color:#94a3b8;font-size:11px">' + config.outputName + ' · 数据来源: Seller Sprite 竞品追踪 · BSR多节点交叉验证 · 生成日期: ' + new Date().toISOString().slice(0, 10) + '</p></div><script>(function(){var topScroll=document.getElementById("topScrollBar");var topScrollInner=document.getElementById("topScrollInner");var mainWrap=document.getElementById("mainTableWrap");var table=document.getElementById("competitorTable");if(topScroll&&mainWrap&&table){setTimeout(function(){topScrollInner.style.width=table.offsetWidth+"px";topScroll.onscroll=function(){mainWrap.scrollLeft=topScroll.scrollLeft;};mainWrap.onscroll=function(){topScroll.scrollLeft=mainWrap.scrollLeft;};},500);window.addEventListener("resize",function(){topScrollInner.style.width=table.offsetWidth+"px";});}'
-    + 'var tableRows=[];function getRows(){var tbody=document.querySelector("#competitorTable tbody");if(tbody&&!tableRows.length) tableRows=Array.from(tbody.querySelectorAll("tr"));return tableRows;}'
-    + 'function getCell(row,colNum){var cell=row.querySelector(\'td[data-col="\'+colNum+\'"]\');if(cell) return cell;var prev=row.previousElementSibling;while(prev){cell=prev.querySelector(\'td[data-col="\'+colNum+\'"][rowspan]\');if(cell) return cell;prev=prev.previousElementSibling;}return null;}'
-    + 'function getCellText(row,colNum){var cell=getCell(row,colNum);return cell?cell.textContent.trim():\'\';}'
-    + '(function initBrandDropdown(){var brands=new Set();getRows().forEach(function(row){var t=getCellText(row,3);if(t) brands.add(t);});var sel=document.querySelector(\'.filter-row select[onchange*="filterByBrand"]\');if(sel){Array.from(brands).sort().forEach(function(b){var opt=document.createElement(\'option\');opt.value=b;opt.textContent=b;sel.appendChild(opt);});}})();'
-    + 'var activeFilters={};'
-    + 'function applyAllFilters(){getRows().forEach(function(row){var visible=true;if(activeFilters.brand){if(getCellText(row,3)!==activeFilters.brand) visible=false;}'
-    + 'if(activeFilters.priceMin!==undefined||activeFilters.priceMax!==undefined){var p=parseFloat(getCellText(row,9).replace(\'$\',\'\'));if(isNaN(p)){visible=false;}else{if(activeFilters.priceMin!==undefined&&p<activeFilters.priceMin) visible=false;if(activeFilters.priceMax!==undefined&&p>activeFilters.priceMax) visible=false;}}'
-    + 'if(activeFilters.parentMin!==undefined){var pu=parseInt(getCellText(row,13).replace(/,/g,\'\'));if(isNaN(pu)||pu<activeFilters.parentMin) visible=false;}'
-    + 'if(activeFilters.childMin!==undefined){var cu=parseInt(getCellText(row,14).replace(/,/g,\'\'));if(isNaN(cu)||cu<activeFilters.childMin) visible=false;}'
-    + 'if(activeFilters.salesMin!==undefined){var sa=getCellText(row,15).replace(\'$\',\'\').replace(/,/g,\'\');var sv=parseFloat(sa);if(isNaN(sv)||sv<activeFilters.salesMin) visible=false;}'
-    + 'if(activeFilters.dateMin!==undefined){var dt=getCellText(row,11);if(dt&&dt<activeFilters.dateMin) visible=false;}'
-    + 'row.style.display=visible?\'\':\'none\';});}'
-    + 'function filterByBrand(v){activeFilters.brand=v||undefined;applyAllFilters();}'
-    + 'function filterByPriceRange(v){if(!v){activeFilters.priceMin=undefined;activeFilters.priceMax=undefined;}else{var parts=v.split(\',\');activeFilters.priceMin=parts[0]?parseFloat(parts[0]):undefined;activeFilters.priceMax=parts[1]?parseFloat(parts[1]):undefined;}applyAllFilters();}'
-    + 'function filterByParentUnits(v){activeFilters.parentMin=v?parseInt(v):undefined;applyAllFilters();}'
-    + 'function filterByChildUnits(v){activeFilters.childMin=v?parseInt(v):undefined;applyAllFilters();}'
-    + 'function filterBySales(v){activeFilters.salesMin=v?parseInt(v):undefined;applyAllFilters();}'
-    + 'function filterByDate(v){activeFilters.dateMin=v||undefined;applyAllFilters();}'
-    + 'function resetFilters(){activeFilters={};var sels=document.querySelectorAll(\'.filter-row select\');sels.forEach(function(s){s.selectedIndex=0;});applyAllFilters();}'
-    + '</script>';
+  // Filtering includes the whole parent group if any child matches.
+  Hout += '<p>筛选保留含匹配子体的整个父体组。采集状态：' + H.escapeHtml(statusText) + '</p></div><script>' + "(function(){\nvar rows=Array.from(document.querySelectorAll('#competitorTable tbody tr'));\nvar filters={};\nvar select=document.querySelector('.filter-row select');\nif(select){Array.from(new Set(rows.map(r=>r.dataset.brand))).sort().forEach(b=>{var o=document.createElement('option');o.value=b;o.textContent=b;select.appendChild(o);});}\nfunction numberAtLeast(v,n){return v!=='' && Number.isFinite(Number(v)) && Number(v)>=n;}\nfunction apply(){var groups=new Map();rows.forEach(r=>{var d=r.dataset;var ok=(!filters.brand||d.brand===filters.brand);\nif(filters.priceMin!==undefined)ok=ok&&numberAtLeast(d.price,filters.priceMin);\nif(filters.priceMax!==undefined)ok=ok&&d.price!==''&&Number(d.price)<=filters.priceMax;\nif(filters.parentMin!==undefined)ok=ok&&numberAtLeast(d.parentunits,filters.parentMin);\nif(filters.childMin!==undefined)ok=ok&&numberAtLeast(d.childunits,filters.childMin);\nif(filters.salesMin!==undefined)ok=ok&&numberAtLeast(d.sales,filters.salesMin);\nif(filters.dateMin)ok=ok&&d.date!==''&&d.date>=filters.dateMin;\ngroups.set(d.parent,(groups.get(d.parent)||false)||ok);});rows.forEach(r=>r.style.display=groups.get(r.dataset.parent)?'':'none');}\nwindow.filterByBrand=v=>{filters.brand=v;apply();};\nwindow.filterByPriceRange=v=>{var p=v.split(',');filters.priceMin=p[0]?Number(p[0]):undefined;filters.priceMax=p[1]?Number(p[1]):undefined;apply();};\nwindow.filterByParentUnits=v=>{filters.parentMin=v?Number(v):undefined;apply();};\nwindow.filterByChildUnits=v=>{filters.childMin=v?Number(v):undefined;apply();};\nwindow.filterBySales=v=>{filters.salesMin=v?Number(v):undefined;apply();};\nwindow.filterByDate=v=>{filters.dateMin=v;apply();};\nwindow.resetFilters=()=>{filters={};document.querySelectorAll('.filter-row select').forEach(s=>s.selectedIndex=0);apply();};\nvar top=document.getElementById('topScrollBar'),inner=document.getElementById('topScrollInner'),wrap=document.getElementById('mainTableWrap'),table=document.getElementById('competitorTable');\nfunction resize(){if(inner&&table)inner.style.width=table.scrollWidth+'px';}\nif(top&&wrap){top.onscroll=()=>wrap.scrollLeft=top.scrollLeft;wrap.onscroll=()=>top.scrollLeft=wrap.scrollLeft;window.addEventListener('resize',resize);resize();}\n})();" + '</script></body></html>';
 
   return Hout;
 }

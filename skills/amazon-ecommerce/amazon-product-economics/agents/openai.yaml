@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品经济性与首批投资测算"
+  short_description: "统一成本与广告口径，比较三种利润情景、首批数量及资金占用"
+  default_prompt: "使用 $amazon-product-economics 测算这个产品的广告承受力和首批投资，并列明报价、估算与缺失输入。"

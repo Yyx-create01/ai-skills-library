@@ -28,6 +28,7 @@ function parseArgs() {
 // ── Cell value extractors ──
 function extractAsin(val) {
   if (val == null) return '';
+  if (val instanceof Date) return val.toISOString().slice(0, 10);
   if (typeof val === 'string') return val.trim();
   if (typeof val === 'number') return String(val);
   if (typeof val === 'object') {
@@ -42,6 +43,7 @@ function extractAsin(val) {
 
 function safeStr(val) {
   if (val == null) return '';
+  if (val instanceof Date) return val.toISOString().slice(0, 10);
   if (typeof val === 'string') return val.trim();
   if (typeof val === 'number') return String(val);
   if (typeof val === 'object') {
@@ -93,14 +95,20 @@ function detectColumns(headerRow) {
     dimensions: ['dimensions', '尺寸', '体积'],
   };
 
-  for (let col = 1; col <= headerRow.cellCount; col++) {
-    const val = safeStr(headerRow.getCell(col).value).toLowerCase();
-    for (const [field, aliases] of Object.entries(colNames)) {
-      if (aliases.some(a => val.includes(a)) && !map[field]) {
-        map[field] = col;
-        break;
-      }
+  const normalize = value => safeStr(value).toLowerCase().replace(/[\s_（）()\-]/g, '');
+  const aliases = new Map();
+  for (const [field, names] of Object.entries(colNames)) {
+    for (const name of names) {
+      const key = normalize(name);
+      if (aliases.has(key) && aliases.get(key) !== field) throw new Error('Ambiguous alias: ' + name);
+      aliases.set(key, field);
     }
+  }
+  for (let col = 1; col <= headerRow.cellCount; col++) {
+    const field = aliases.get(normalize(headerRow.getCell(col).value));
+    if (!field) continue;
+    if (map[field]) throw new Error('Duplicate/ambiguous column: ' + field);
+    map[field] = col;
   }
   return map;
 }
@@ -109,13 +117,14 @@ function detectColumns(headerRow) {
 function parseRow(row, cols) {
   const asin = extractAsin(row.getCell(cols.asin).value);
   if (!asin) return null;
+  if (!/^[A-Z0-9]{10}$/.test(asin)) throw new Error('Invalid child ASIN: ' + asin);
 
   return {
     asin,
-    sku: safeStr(row.getCell(cols.sku).value),
-    brand: safeStr(row.getCell(cols.brand).value),
-    title: safeStr(row.getCell(cols.title).value),
-    imageUrl: safeStr(row.getCell(cols.imageUrl).value),
+    sku: cols.sku ? safeStr(row.getCell(cols.sku).value) : '',
+    brand: cols.brand ? safeStr(row.getCell(cols.brand).value) : '',
+    title: cols.title ? safeStr(row.getCell(cols.title).value) : '',
+    imageUrl: cols.imageUrl ? safeStr(row.getCell(cols.imageUrl).value) : '',
     parentAsin: cols.parentAsin ? extractAsin(row.getCell(cols.parentAsin).value) : '',
     categoryPath: cols.categoryPath ? safeStr(row.getCell(cols.categoryPath).value) : '',
     mainCategory: cols.mainCategory ? safeStr(row.getCell(cols.mainCategory).value) : '',
@@ -201,7 +210,7 @@ function buildGroups(rows, minUnits) {
 
   let groupList = Object.values(groups).sort((a, b) => b.parentUnits - a.parentUnits);
   groupList = groupList.filter(g => g.parentUnits > minUnits);
-  return groupList;
+  return require('./engine/analysis').normalizeGroups(groupList);
 }
 
 // ── Main ──
@@ -216,7 +225,9 @@ async function main() {
     process.exit(1);
   }
 
-  const minUnits = cli.minUnits || 50;
+  const minUnits = cli.minUnits ?? 50;
+  if (!Number.isFinite(minUnits) || minUnits < 0) throw new Error('Invalid min-units');
+  if (!/^[a-z][a-z0-9_]{0,63}$/.test(cli.product)) throw new Error('Invalid product key');
   const dataDir = cli.dataDir || __dirname;
   const productKey = cli.product;
 
@@ -230,7 +241,7 @@ async function main() {
   console.log(`Min units: ${minUnits}`);
 
   // Load product config for filtering
-  const configPath = path.join(dataDir, 'config', productKey + '.js');
+  const configPath = path.join(__dirname, 'config', productKey + '.js');
   let config = null;
   if (fs.existsSync(configPath)) {
     config = require(configPath);
@@ -256,11 +267,17 @@ async function main() {
     process.exit(1);
   }
 
+  if (!cols.monthlySales) throw new Error('Missing parent monthly sales column; map the source explicitly');
+
   // Parse all rows
   const rows = [];
   for (let r = 2; r <= ws.rowCount; r++) {
     const parsed = parseRow(ws.getRow(r), cols);
-    if (parsed) rows.push(parsed);
+    if (parsed) {
+      const rawSales = safeNum(ws.getRow(r).getCell(cols.monthlySales).value);
+      if (rawSales == null || rawSales < 0) throw new Error('Missing or invalid parent sales at row ' + r);
+      rows.push(parsed);
+    }
   }
   console.log(`\nParsed ${rows.length} valid rows`);
 
@@ -302,6 +319,13 @@ async function main() {
   // Sort
   groups.sort((a, b) => b.parentUnits - a.parentUnits);
 
+  const finalParents = new Set(groups.map(g => g.parent));
+  const seenChildren = new Set();
+  filtered = filtered.filter(r => {
+    if (!finalParents.has(r.parentAsin || r.asin) || seenChildren.has(r.asin)) return false;
+    seenChildren.add(r.asin); return true;
+  });
+
   // Save
   const outGroups = path.join(dataDir, `all_groups_data_${productKey}.json`);
   const outCompetitors = path.join(dataDir, `all_competitors_data_${productKey}.json`);
@@ -329,4 +353,5 @@ async function main() {
   });
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+module.exports = {detectColumns, parseRow, buildGroups, safeNum, safeStr, extractAsin};
+if (require.main === module) main().catch(e => { console.error(e.message); process.exitCode = 1; });

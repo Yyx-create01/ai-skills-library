@@ -18,6 +18,9 @@ function parseArgs(argv) {
   const args = { productKey: null, outDir: null };
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === '--out-dir' && argv[i + 1]) { args.outDir = argv[++i]; }
+    else if (argv[i] === '--data-dir' && argv[i + 1]) { args.dataDir = argv[++i]; }
+    else if (argv[i] === '--as-of' && argv[i + 1]) { args.asOfDate = argv[++i]; }
+    else if (argv[i] === '--skip-images') { args.skipImages = true; }
     else if (!argv[i].startsWith('--')) { args.productKey = argv[i]; }
   }
   return args;
@@ -34,6 +37,9 @@ async function main() {
     process.exit(1);
   }
 
+  if (!/^[a-z][a-z0-9_]{0,63}$/.test(productKey)) throw new Error('Invalid product key');
+  const dataDir = path.resolve(cli.dataDir || DATA_DIR);
+
   // Load config
   const configPath = path.join(__dirname, 'config', productKey + '.js');
   if (!fs.existsSync(configPath)) {
@@ -45,14 +51,15 @@ async function main() {
 
   // Load data
   const { loadData } = require('./engine/gen_html');
-  const data = loadData(config, DATA_DIR);
+  const data = loadData(config, dataDir);
+  data.asOfDate = require('./engine/helpers').resolveAsOf({asOfDate:cli.asOfDate});
   const { allGroups, reviewSummaries, asinKeywords, keywordData } = data;
   console.log('Data loaded: ' + allGroups.length + ' parents, ' +
     allGroups.reduce((s, g) => s + (g.children || []).length, 0) + ' children, ' +
     keywordData.length + ' keywords');
 
   // Image cache dir
-  const cacheDir = path.join(DATA_DIR, config.data.cacheDir || 'img_cache');
+  const cacheDir = path.join(dataDir, config.data.cacheDir || 'img_cache');
   ensureDir(cacheDir);
   ensureDir(OUT_DIR);
 
@@ -68,10 +75,7 @@ async function main() {
     });
   });
   // Also download images for new products (best child per group)
-  const newProducts = allGroups.filter(g => {
-    const d = g.listingDate || '';
-    return d && (d.includes('2025') || d.includes('2026')) && g.parentUnits >= (config.newProductFilter?.minUnits || 100);
-  });
+  const newProducts = require('./engine/helpers').selectNewProducts(allGroups,config.newProductFilter,data.asOfDate);
   newProducts.forEach(np => {
     const bestChild = np.children[0];
     if (bestChild && bestChild.imageUrl && bestChild.imageUrl.includes('http')) {
@@ -83,7 +87,7 @@ async function main() {
 
   console.log('Total images to download: ' + tasks.length);
   const BATCH = 20;
-  for (let i = 0; i < tasks.length; i += BATCH) {
+  for (let i = 0; !cli.skipImages && i < tasks.length; i += BATCH) {
     const batch = tasks.slice(i, i + BATCH);
     const results = await Promise.all(batch.map(t => downloadImage(t.url, t.asin, cacheDir)));
     results.forEach((fp, j) => { if (fp) imgCache[batch[j].asin] = fp; });
@@ -109,4 +113,4 @@ async function main() {
   console.log('  Excel: ' + excelPath);
 }
 
-main().catch(e => { console.error(e); process.exit(1); });
+if (require.main === module) main().catch(e => { console.error(e.message); process.exitCode=1; });

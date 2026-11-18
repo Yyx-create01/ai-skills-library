@@ -4,7 +4,7 @@
     "scope": "保留电商、办公、设计、数据与通用开发；移出六类非工作用途275项，并清理专用开发工具67项。",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 709,
+    "curated_entries": 711,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
@@ -12,7 +12,7 @@
     "historical_bundles_retained": 573,
     "dependency_review_entries": 78,
     "categories": {
-      "amazon-ecommerce": 34,
+      "amazon-ecommerce": 36,
       "apps-integrations": 91,
       "development-automation": 124,
       "documents-data": 38,
@@ -27,7 +27,7 @@
     "specialized_tools_removed": 67,
     "scope_removed_total": 342,
     "historical_same_name_correction": "meeting-prep and signal-detector have both fixture and formal variants; exclude only fixture paths, retain formal variants.",
-    "last_updated": "2026-11-13"
+    "last_updated": "2026-11-18"
   },
   "entries": [
     {
@@ -170,7 +170,7 @@
     },
     {
       "name": "competitive-analysis",
-      "description": "Amazon 竞品调研报告生成。当用户提供竞品数据 Excel (.xlsx)、要求生成竞品调研报告、或说\"竞品分析\"/\"竞品调研\"/\"竞品报告\"时触发。一键全流程：数据解析 → 关键词拉取 → 评论摘要 → HTML + Excel 双格式报告。",
+      "description": "解析亚马逊竞品Excel并生成父子体、品牌集中度、关键词和可用VOC摘要的HTML/Excel对比报告。适用于已有竞品清单时的市场结构核对；产品需求、财务投入和样品验收衔接现有专门技能。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/competitive-analysis",
       "original_archive_path": "skills/amazon-ecommerce/competitive-analysis",
@@ -355,7 +355,7 @@
     },
     {
       "name": "voc-product-strategist",
-      "description": "Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes, product-positioning opportunities, SKU definitions, component needs, bundle architectures, and prototype validation plans. Trigger when the user asks to use reviews for 新品开发、产品定位、 重新定位、重新组套、套装设计、规格配比、SKU规划、产品定义、用户任务分析，或想判断评论能否支持 某个产品/组套机会. Do not use as the primary skill for Listing copy, image, or A+ optimization.",
+      "description": "Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes, product-positioning opportunities, SKU definitions, component needs, bundle architectures, and prototype validation plans. Trigger when the user asks to use reviews for 新品开发、产品定位、 重新定位、重新组套、套装设计、规格配比、SKU规划、产品定义、用户任务分析，或想判断评论能否支持 某个产品/组套机会. Do not use as the primary skill for Listing copy, image, or A+ optimization.\n",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/voc-product-strategist",
       "original_archive_path": "skills/amazon-ecommerce/voc-product-strategist",
@@ -12200,7 +12200,7 @@
     },
     {
       "name": "zach-product-research",
-      "description": "基于Sorftime MCP的选品分析，发现高潜力市场机会、多维度属性标注与交叉分析、验证竞争格局、测算投入产出、输出Go/No-Go决策与选品报告。\n使用时机：选品立项前的市场调研。新品上架工作流第一步。\n触发词：/zach-product-research",
+      "description": "基于Sorftime MCP的选品分析，发现高潜力市场机会、多维度属性标注与交叉分析、验证竞争格局、测算投入产出、筛查目标市场技术专利/外观设计与商标壁垒，输出Go/No-Go决策与选品报告。\n使用时机：选品立项前的市场调研。新品上架工作流第一步。\n触发词：/zach-product-research\n",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/zach-product-research",
       "original_archive_path": "skills/amazon-ecommerce/zach-product-research",
@@ -12220,7 +12220,7 @@
     },
     {
       "name": "zach-feature-demand-validator",
-      "description": "功能需求真伪验证器。用三维数据（Review/关键词/社区）验证微创新是否真实需求。\n使用时机：品类选定后评估微创新、竞品分析发现差异点后判断要不要跟进。\n触发词：/zach-feature-demand-validator",
+      "description": "功能需求真伪验证器。用三维数据（Review/关键词/社区）验证微创新是否真实需求。\n使用时机：品类选定后评估微创新、竞品分析发现差异点后判断要不要跟进。\n触发词：/zach-feature-demand-validator\n",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/zach-feature-demand-validator",
       "original_archive_path": "skills/amazon-ecommerce/zach-feature-demand-validator",
@@ -12336,6 +12336,46 @@
         "date": "2026-11-13",
         "report": "reports/zach-original-skills-20261113.md",
         "scope": "作者29项校验、渲染及负向检查通过；实时来源核验需可用搜索工具。"
+      }
+    },
+    {
+      "name": "amazon-product-economics",
+      "description": "亚马逊新品立项与首批投资测算。用报价、履约费用和广告假设计算广告前贡献利润、盈亏平衡ACoS、目标CPA、允许CPC与首批现金占用，比较保守、基准、乐观情景。适用于选品投入判断和产品方案成本比较。",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/amazon-product-economics",
+      "original_archive_path": "skills/amazon-ecommerce/amazon-product-economics",
+      "selection": "maintained-product-development",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "project-or-source"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-18",
+        "report": "reports/product-development-upgrade-20261118.md",
+        "scope": "Synthetic offline calculation/evidence tests; not live business or physical testing"
+      }
+    },
+    {
+      "name": "amazon-product-sample-validation",
+      "description": "把已确认的产品需求或VOC产品定义转成可询价规格、供应商报价对比、样品对照测试与小批量验收。适用于新品打样、改款、组套兼容性与供应商选择；不负责重新采集和分析评论。",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/amazon-product-sample-validation",
+      "original_archive_path": "skills/amazon-ecommerce/amazon-product-sample-validation",
+      "selection": "maintained-product-development",
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "dependency_review": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "project-or-source"
+      ],
+      "offline_task_validation": {
+        "date": "2026-11-18",
+        "report": "reports/product-development-upgrade-20261118.md",
+        "scope": "Synthetic offline calculation/evidence tests; not live business or physical testing"
       }
     }
   ],

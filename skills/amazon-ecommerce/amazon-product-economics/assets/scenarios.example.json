@@ -1,0 +1,539 @@
+{
+  "project_id": "SYNTHETIC-DEMO",
+  "marketplace": "US",
+  "currency": "USD",
+  "as_of": "2026-11-18",
+  "scenarios": [
+    {
+      "name": "conservative",
+      "unit": {
+        "revenue": {
+          "value": 22,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "ad_revenue": {
+          "value": 22,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "ad_cost": {
+          "value": 4,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "retained_profit": {
+          "value": 2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "ad_cvr": {
+          "value": 0.06,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "development_amortization": {
+          "value": 0.5,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        }
+      },
+      "costs": {
+        "procurement": {
+          "value": 4,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "packaging": {
+          "value": 0.5,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "inbound_freight": {
+          "value": 1,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "inbound_duty": {
+          "value": 0.2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "fba": {
+          "value": 4,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "referral": {
+          "value": 3.3,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "promotion": {
+          "value": 0,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "storage": {
+          "value": 0.3,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "returns": {
+          "value": 0.6,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "other_variable": {
+          "value": 0.2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        }
+      },
+      "inventory": {
+        "quantity": {
+          "value": 200,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "moq": {
+          "value": 100,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "deposit_rate": {
+          "value": 0.3,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "fixed_tooling": {
+          "value": 100,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "fixed_testing": {
+          "value": 100,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "other_fixed": {
+          "value": 0,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "launch_ads": {
+          "value": 800,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "cash_buffer_rate": {
+          "value": 0.1,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "production_days": {
+          "value": 20,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "shipping_days": {
+          "value": 30,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "sell_through_days": {
+          "value": 60,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "payout_lag_days": {
+          "value": 14,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        }
+      }
+    },
+    {
+      "name": "base",
+      "unit": {
+        "revenue": {
+          "value": 25,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "ad_revenue": {
+          "value": 25,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "ad_cost": {
+          "value": 4,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "retained_profit": {
+          "value": 2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "ad_cvr": {
+          "value": 0.1,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "development_amortization": {
+          "value": 0.5,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        }
+      },
+      "costs": {
+        "procurement": {
+          "value": 4,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "packaging": {
+          "value": 0.5,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "inbound_freight": {
+          "value": 1,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "inbound_duty": {
+          "value": 0.2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "fba": {
+          "value": 4,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "referral": {
+          "value": 3.75,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "promotion": {
+          "value": 0,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "storage": {
+          "value": 0.3,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "returns": {
+          "value": 0.6,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "other_variable": {
+          "value": 0.2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        }
+      },
+      "inventory": {
+        "quantity": {
+          "value": 200,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "moq": {
+          "value": 100,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "deposit_rate": {
+          "value": 0.3,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "fixed_tooling": {
+          "value": 100,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "fixed_testing": {
+          "value": 100,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "other_fixed": {
+          "value": 0,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "launch_ads": {
+          "value": 800,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "cash_buffer_rate": {
+          "value": 0.1,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "production_days": {
+          "value": 20,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "shipping_days": {
+          "value": 30,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "sell_through_days": {
+          "value": 60,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "payout_lag_days": {
+          "value": 14,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        }
+      }
+    },
+    {
+      "name": "optimistic",
+      "unit": {
+        "revenue": {
+          "value": 28,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "ad_revenue": {
+          "value": 28,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "ad_cost": {
+          "value": 4,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "retained_profit": {
+          "value": 2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "ad_cvr": {
+          "value": 0.13,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "development_amortization": {
+          "value": 0.5,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        }
+      },
+      "costs": {
+        "procurement": {
+          "value": 4,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "packaging": {
+          "value": 0.5,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "inbound_freight": {
+          "value": 1,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "inbound_duty": {
+          "value": 0.2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "fba": {
+          "value": 4,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "referral": {
+          "value": 4.2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "promotion": {
+          "value": 0,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "storage": {
+          "value": 0.3,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "returns": {
+          "value": 0.6,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "other_variable": {
+          "value": 0.2,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        }
+      },
+      "inventory": {
+        "quantity": {
+          "value": 200,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "moq": {
+          "value": 100,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "deposit_rate": {
+          "value": 0.3,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "fixed_tooling": {
+          "value": 100,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "fixed_testing": {
+          "value": 100,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "other_fixed": {
+          "value": 0,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "launch_ads": {
+          "value": 800,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "cash_buffer_rate": {
+          "value": 0.1,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "production_days": {
+          "value": 20,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "shipping_days": {
+          "value": 30,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "sell_through_days": {
+          "value": 60,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        },
+        "payout_lag_days": {
+          "value": 14,
+          "status": "estimated",
+          "source": "Synthetic demonstration, not a quote or live fee",
+          "as_of": "2026-11-18"
+        }
+      }
+    }
+  ]
+}

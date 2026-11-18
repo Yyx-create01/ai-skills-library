@@ -7,40 +7,7 @@ const path = require('path');
 const H = require('./helpers');
 
 // ── Data loading (shared with gen_html) ──
-function loadData(config, dataDir) {
-  const allGroups = JSON.parse(fs.readFileSync(path.join(dataDir, config.data.allGroupsFile), 'utf8'));
-  const reviewSummaries = config.data.reviewFile
-    ? JSON.parse(fs.readFileSync(path.join(dataDir, config.data.reviewFile), 'utf8'))
-    : {};
-  const asinKeywords = config.data.asinKeywordsFile
-    ? JSON.parse(fs.readFileSync(path.join(dataDir, config.data.asinKeywordsFile), 'utf8'))
-    : {};
-  const keywordData = config.data.keywordDataFile
-    ? JSON.parse(fs.readFileSync(path.join(dataDir, config.data.keywordDataFile), 'utf8'))
-    : [];
-
-  allGroups.forEach(g => {
-    g.subType = g.subType || config.helpers.classifyGroup(g.title);
-    g.children.forEach(c => {
-      if (!c.fba) c.fba = H.estFba(c.price || g.price || 0);
-      if (!c.sales) c.sales = (c.price || 0) * (c.units || 0);
-      if (!c.rating) c.rating = g.rating;
-      if (!c.ratings) c.ratings = g.ratings;
-      if (!c.date) c.date = g.listingDate || '';
-    });
-    if (!g.parentRevenue) g.parentRevenue = g.children.reduce((s, c) => s + (c.sales || 0), 0);
-  });
-
-  // Build subCat for each group
-  allGroups.forEach(g => {
-    g._subCat = '';
-    g.children.forEach(c => {
-      if (!g._subCat && c.subCategory) g._subCat = c.subCategory;
-    });
-  });
-
-  return { allGroups, reviewSummaries, asinKeywords, keywordData };
-}
+function loadData(config, dataDir) { return require('./gen_html').loadData(config, dataDir); }
 
 // ── Build child-per-row model ──
 function buildRows(allGroups) {
@@ -55,12 +22,12 @@ function buildRows(allGroups) {
         parentRevenue: group.parentRevenue || 0,
         mainBsr: group.mainBsr || group.bsr,
         mainCategory: group.mainCategory || '',
-        subBsr: group.bsr || group.mainBsr,
+        subBsr: child.subBsr || group.subBsr || '',
         subCategory: group.subCategory || '',
         parentListingDate: group.listingDate,
         childCount: (group.children || []).length,
         imageUrl: child.imageUrl || '',
-        fba: child.fba || H.estFba(child.price || group.price || 0),
+        fba: child.fba ?? null,
         rating: child.rating || group.rating,
         ratings: child.ratings || group.ratings,
         date: child.date || group.listingDate,
@@ -91,15 +58,20 @@ function getKeywordText(r, kwi, asinKeywords) {
 
 // ── Build Excel workbook ──
 async function buildExcel(config, data, imgCache, outPath) {
+  const asOfDate = H.resolveAsOf(config, data);
+  config = {...config, reportDate: asOfDate};
+  data = {...data, allGroups: H.normalizeGroups(data.allGroups)};
+  const market = H.marketMetrics(data.allGroups);
+  const marketText = H.marketConclusion(market);
   const { allGroups, reviewSummaries, asinKeywords, keywordData } = data;
   const allRows = buildRows(allGroups);
   const parentColorMap = buildParentColorMap(allGroups);
 
   const totalUnits = allGroups.reduce((s, g) => s + g.parentUnits, 0);
   const totalRevenue = allGroups.reduce((s, g) => s + (g.parentRevenue || 0), 0);
-  const avgPrice = allGroups.reduce((s, g) => s + (g.price || 0), 0) / allGroups.length;
-  const cr3 = allGroups.slice(0, 3).reduce((s, g) => s + g.parentUnits, 0) / totalUnits * 100;
-  const cr10 = allGroups.slice(0, 10).reduce((s, g) => s + g.parentUnits, 0) / totalUnits * 100;
+  const avgPrice = allGroups.reduce((s, g) => s + (g.price || 0), 0) / (allGroups.length || 1);
+  const cr3 = market.cr3;
+  const cr10 = market.cr10;
 
   const wb = new ExcelJS.Workbook();
   wb.creator = 'Claude Code Report Engine';
@@ -244,10 +216,7 @@ async function buildExcel(config, data, imgCache, outPath) {
 
   // Summary row
   ws1.mergeCells(row, 1, row, 25);
-  ws1.getCell(row, 1).value = H.makeRT([
-    H.RTNorm('【总结】品类竞争极度分散，CR3='), H.RTRed(cr3.toFixed(1) + '%'), H.RTNorm('，CR10='), H.RTOrg(cr10.toFixed(1) + '%'),
-    H.RTNorm('。头部品牌 ' + (allGroups[0]?.brand || '-') + ' 月销 ' + H.$N(allGroups[0]?.parentUnits || 0) + ' 件。品类护城河极浅，新品牌进入机会巨大。'),
-  ]);
+  ws1.getCell(row, 1).value = '【总结】' + marketText;
   ws1.getCell(row, 1).style = H.con; ws1.getRow(row).height = 36;
 
   // ════════════════════════════════
@@ -281,7 +250,7 @@ async function buildExcel(config, data, imgCache, outPath) {
 
   row++; // spacer
   H.writeHeader(ws2, row, ['产品类型', '品牌数', '代表品牌', '价格带', '月销占比', '特征']); row++;
-  const typeRows = config.buildTypeRows(allGroups, totalUnits);
+  const typeRows = H.buildTypeRows(allGroups);
   typeRows.forEach(t => {
     ws2.getCell(row, 1).value = t.type; ws2.getCell(row, 1).style = H.cel;
     ws2.getCell(row, 2).value = t.count; ws2.getCell(row, 2).style = H.celNum;
@@ -293,9 +262,7 @@ async function buildExcel(config, data, imgCache, outPath) {
   });
 
   ws2.mergeCells(row, 1, row, 6);
-  ws2.getCell(row, 1).value = H.makeRT([
-    H.RTNorm('【总结】竞争极度分散，CR3='), H.RTRed(cr3.toFixed(1) + '%'), H.RTNorm('，CR10='), H.RTOrg(cr10.toFixed(1) + '%'), H.RTNorm('。无品牌垄断，新进入者空间大。'),
-  ]);
+  ws2.getCell(row, 1).value = '【总结】' + marketText;
   ws2.getCell(row, 1).style = H.con; ws2.getRow(row).height = 30;
   [6, 10, 24, 10, 16, 8, 40].forEach((w, i) => ws2.getColumn(i + 1).width = w);
 
@@ -309,7 +276,7 @@ async function buildExcel(config, data, imgCache, outPath) {
   ws3.getCell(row, 1).style = H.tit; ws3.getRow(row).height = 28;
   row++;
 
-  H.writeHeader(ws3, row, ['#', '关键词', 'ABA排名', '月搜索量', '月购买量', '购买率', 'CPC', 'SPR', '竞争强度', '头部品牌', 'CPR(竞争热度)']); row++;
+  H.writeHeader(ws3, row, ['#', '关键词', 'ABA排名', '搜索量(周期见源)', '购买量(周期见源)', '购买率', '建议竞价', '搜索/商品比', '竞争强度', '头部品牌', '商品/购买比(派生)']); row++;
 
   keywordData.forEach((k, i) => {
     ws3.getCell(row, 1).value = i + 1;
@@ -317,8 +284,8 @@ async function buildExcel(config, data, imgCache, outPath) {
     ws3.getCell(row, 3).value = k.abaRank;
     ws3.getCell(row, 4).value = k.searches;
     ws3.getCell(row, 5).value = k.purchases;
-    ws3.getCell(row, 6).value = (k.purchaseRate * 100).toFixed(1) + '%';
-    ws3.getCell(row, 7).value = '$' + k.bid.toFixed(2);
+    ws3.getCell(row, 6).value = (Number.isFinite(k.purchaseRate) ? (k.purchaseRate * 100).toFixed(1) : '未知') + '%';
+    ws3.getCell(row, 7).value = H.$P(k.bid);
     ws3.getCell(row, 8).value = k.spr;
     ws3.getCell(row, 9).value = k.competition;
     ws3.getCell(row, 10).value = k.topBrands;
@@ -330,22 +297,18 @@ async function buildExcel(config, data, imgCache, outPath) {
   });
 
   // Summary
-  const blueKwCount = keywordData.filter(k => k.spr <= 10).length;
-  const lowCprCount = keywordData.filter(k => k.cpr <= 10).length;
+  const blueKwCount = keywordData.filter(k => Number.isFinite(k.spr) && k.spr <= 10).length;
+  const lowCprCount = keywordData.filter(k => Number.isFinite(k.cpr) && k.cpr <= 10).length;
   ws3.mergeCells(row, 1, row, 11);
-  ws3.getCell(row, 1).value = H.makeRT([
-    H.RTNorm('【总结】"hose clamp pliers" 月搜索 '), H.RTRed(H.$N(keywordData[0]?.searches || 0)), H.RTNorm('，ABA排名 #'), H.RTRed(H.$N(keywordData[0]?.abaRank || 0)),
-    H.RTNorm('，是品类核心大词。"spring clamp pliers" 是蓝海机会 SPR='), H.RTGrn('6'), H.RTNorm('。CPR<10的关键词有 '),
-    H.RTRed(lowCprCount + ' 个'), H.RTNorm('，适合新品低成本切入。'),
-  ]);
+  ws3.getCell(row, 1).value = keywordData.length + '条关键词记录；各指标按原始来源和周期解释，不能推断本品广告CVR或实际CPC。';
   ws3.getCell(row, 1).style = H.con; ws3.getRow(row).height = 36;
   row++;
 
   // Data source note
   ws3.mergeCells(row, 1, row, 11);
   ws3.getCell(row, 1).value = H.makeRT([
-    H.RTNorm('数据来源：关键词列表 → '), H.RTBold('关键词挖掘'), H.RTNorm('（种子词展开+搜索下拉联想词交叉补充）；ABA排名、月搜索量 → '),
-    H.RTBold('ABA趋势分析'), H.RTNorm('（aba_research_trend）；月购买量、购买率 → '), H.RTBold('关键词研究趋势'),
+    H.RTNorm('数据来源：关键词列表 → '), H.RTBold('关键词挖掘'), H.RTNorm('（种子词展开+搜索下拉联想词交叉补充）；ABA排名、搜索量(周期见源) → '),
+    H.RTBold('ABA趋势分析'), H.RTNorm('（aba_research_trend）；购买量(周期见源)、购买率 → '), H.RTBold('关键词研究趋势'),
     H.RTNorm('（keyword_research_trends）；CPC、SPR、竞争强度、头部品牌、CPR → '), H.RTBold('关键词研究'), H.RTNorm('搜索结果概览页'),
   ]);
   ws3.getCell(row, 1).style = { ...H.con, font: { name: 'Microsoft YaHei', size: 9, color: { argb: 'FF94a3b8' } } }; ws3.getRow(row).height = 20;
@@ -364,7 +327,7 @@ async function buildExcel(config, data, imgCache, outPath) {
   row++;
 
   H.writeHeader(ws4, row, ['评估维度', '评分', '可视化', '分析']); row++;
-  const scores = config.buildEntryScores(allGroups, totalUnits);
+  const scores = H.buildEntryScores(allGroups);
   scores.forEach(s => {
     ws4.getCell(row, 1).value = s[0];
     ws4.getCell(row, 2).value = s[1];
@@ -378,35 +341,29 @@ async function buildExcel(config, data, imgCache, outPath) {
   });
 
   ws4.mergeCells(row, 1, row, 4);
-  ws4.getCell(row, 1).value = H.makeRT([
-    H.RTNorm('【总结】综合进入性评分 '), H.RTRed('7.3/10'), H.RTNorm(' — 高进入性 · 低风险。核心优势：'), H.RTGrn('竞争极度分散'), H.RTNorm(' + '), H.RTGrn('供应链成熟低门槛'), H.RTNorm('。建议策略：'), H.RTBlue('多件套+品牌包装+视频内容+场景化组合'), H.RTNorm('实现差异化突围。'),
-  ]);
+  ws4.getCell(row, 1).value = '【总结】' + H.entrySummary();
   ws4.getCell(row, 1).style = H.con; ws4.getRow(row).height = 42;
   [20, 8, 12, 50].forEach((w, i) => ws4.getColumn(i + 1).width = w);
 
   // ════════════════════════════════
   // SHEET 5: New Products
   // ════════════════════════════════
-  const ws5 = wb.addWorksheet('5-新品成功案例分析');
+  const ws5 = wb.addWorksheet('5-新品样本');
   row = 1;
   ws5.mergeCells(row, 1, row, 7);
-  ws5.getCell(row, 1).value = '五、新品成功案例分析 — 近一年内上架 · 月销≥' + config.newProductFilter.minUnits + '件';
+  ws5.getCell(row, 1).value = '五、新品样本 — 按报告日期与配置窗口筛选 · 月销≥' + config.newProductFilter.minUnits + '件';
   ws5.getCell(row, 1).style = H.tit; ws5.getRow(row).height = 28;
   row++;
 
   H.writeHeader(ws5, row, ['主图', '品牌', 'ASIN', '上架日期', '月销(件)', '变体/价格', '成长策略与启示']); row++;
 
-  const newProducts = allGroups.filter(g => {
-    const d = g.listingDate || '';
-    return d && (d.includes('2025') || d.includes('2026')) && g.parentUnits >= config.newProductFilter.minUnits;
-  }).sort((a, b) => b.parentUnits - a.parentUnits).slice(0, 15);
-
+  const newProducts = H.selectNewProducts(allGroups, config.newProductFilter, asOfDate).slice(0, 8);
   const imgIds5 = {};
 
   for (const np of newProducts) {
     const bestChild = np.children[0] || {};
     const displayAsin = bestChild.asin || np.parent;
-    const monthsAgo = np.listingDate ? Math.round((new Date('2026-06-17') - new Date(np.listingDate)) / (86400000 * 30)) : '?';
+    const monthsAgo = Math.floor(H.monthsSince(np.listingDate, asOfDate));
     const st = np.subType || '';
     const strategy = config.getNewProductStrategy(st);
     const insight = config.getNewProductInsight(np.children.length);
@@ -465,9 +422,7 @@ async function buildExcel(config, data, imgCache, outPath) {
   }
 
   ws5.mergeCells(row, 1, row, 7);
-  ws5.getCell(row, 1).value = H.makeRT([
-    H.RTNorm('【总结】新品成功共性：'), H.RTGrn('多件套组合'), H.RTNorm(' + '), H.RTGrn('快速评论积累'), H.RTNorm(' + '), H.RTGrn('精准场景定位'), H.RTNorm(' + '), H.RTGrn('品牌包装空白机会'),
-  ]);
+  ws5.getCell(row, 1).value = '当前快照不能证明新品增长、Vine使用或起量原因；策略保留为待验证假设。';
   ws5.getCell(row, 1).style = H.con; ws5.getRow(row).height = 36;
   [12, 14, 14, 10, 10, 24, 24].forEach((w, i) => ws5.getColumn(i + 1).width = w);
 
@@ -482,7 +437,7 @@ async function buildExcel(config, data, imgCache, outPath) {
   row++;
 
   H.writeHeader(ws6, row, ['竞品品牌', '月销', '评论壁垒', '核心弱点', '应对策略']); row++;
-  const compData = config.buildCompetitorComparison(allGroups);
+  const compData = allGroups.slice(0,5).map(g=>({brand:g.brand,units:g.parentUnits,ratings:g.ratings,reviewLevel:'样本描述',weakness:'需原文与实测验证',counter:'按任务证据确定改进方向'}));
   compData.forEach(c => {
     ws6.getCell(row, 1).value = c.brand; ws6.getCell(row, 1).style = { ...H.cel, font: { ...H.cel.font, bold: true } };
     ws6.getCell(row, 2).value = c.units; ws6.getCell(row, 2).style = H.celNumRight;
@@ -494,12 +449,7 @@ async function buildExcel(config, data, imgCache, outPath) {
 
   row++; // spacer
   H.writeHeader(ws6, row, ['维度', '当前市场现状', '差异化方向', '竞争优势来源']); row++;
-  const diffRows = [
-    ['产品组合', '单品钳子或简单套装', '多件套一站式软管维修工具包', '客单价+50-100%，买家感知价值倍增'],
-    ['包装', '通用吹塑盒，无品牌设计', '品牌化吸塑卡纸+标签系统', '包装成本+$0.30，支撑20-30%品牌溢价'],
-    ['内容', '0个竞品有A+或视频内容', '安装教程视频+A+对比图', '一次制作，转化率预期+20-40%'],
-    ['场景', '通用"hose clamp pliers"', '汽车水管/散热器/燃油管套装', '精准匹配搜索词，转化率+客单价双提升'],
-  ];
+  const diffRows = [['产品任务','复用现有VOC证据','明确规格与不支持边界','待任务测试'],['成本与价格','供应商同规格报价','愿付溢价与经济测算','待价格验证'],['质量与兼容性','竞品样品与候选样品','对照测试和整改记录','待实测验收']];
   diffRows.forEach(d => {
     ws6.getCell(row, 1).value = d[0]; ws6.getCell(row, 1).style = H.cel;
     ws6.getCell(row, 2).value = d[1]; ws6.getCell(row, 2).style = H.cel;
@@ -520,9 +470,7 @@ async function buildExcel(config, data, imgCache, outPath) {
 
   row++;
   ws6.mergeCells(row, 1, row, 4);
-  ws6.getCell(row, 1).value = H.makeRT([
-    H.RTNorm('【总结】差异化路径：'), H.RTGrn('多件套组合 → 品牌包装 → A+视频内容 → 场景化扩展 → 品牌矩阵'), H.RTNorm('。关键窗口期 '), H.RTRed('6-12个月'), H.RTNorm('，启动资金约 '), H.RTRed('$5,000-$8,000'), H.RTNorm('。'),
-  ]);
+  ws6.getCell(row, 1).value = '按VOC证据定义产品，完成报价和任务测试后决定投入；启动资金与时间窗口均待核实。';
   ws6.getCell(row, 1).style = H.con; ws6.getRow(row).height = 36;
   [18, 18, 30, 30].forEach((w, i) => ws6.getColumn(i + 1).width = w);
 
@@ -536,15 +484,15 @@ async function buildExcel(config, data, imgCache, outPath) {
   ws7.getCell(row, 1).style = H.tit; ws7.getRow(row).height = 28;
   row++;
 
-  const skuPlan = config.buildSkuPlans();
+  const skuPlan = H.normalizeSkuPlan(config.buildSkuPlans());
   const totalEstMonthly = skuPlan.flat.reduce((s, x) => s + (x.estSales || 0), 0);
-  const headers7 = ['父体', '父体名称', '竞品对标', '竞争优势', '目标人群', '定位', '子SKU', '子体名称', '产品说明', '售价', '采购成本(¥)', '采购成本($)', 'FBA', '头程', '平台费15%', '退货损耗3%', '仓储费3%', '毛利', '毛利率', '预估月销', '建议下单数(3个月)'];
+  const headers7 = ['父体', '父体名称', '竞品对标', '竞争优势', '目标人群', '定位', '子SKU', '子体名称', '产品说明', '售价', '采购成本(¥)', '采购成本($)', 'FBA', '头程', '平台费(情景)', '退货准备(情景)', '仓储摊额(情景)', '广告前贡献利润(估算)', '贡献率', '预估月销', '首批数量(待测算)'];
   H.writeHeader(ws7, row, headers7); row++;
 
   skuPlan.parents.forEach(p => {
     p.children.forEach((s, si) => {
       const isFirst = si === 0;
-      const orderQty = (s.estSales || 0) * 3;
+      const orderQty = '待测算';
       if (isFirst) {
         ws7.getCell(row, 1).value = p.parent;
         ws7.getCell(row, 2).value = p.name;
@@ -559,13 +507,13 @@ async function buildExcel(config, data, imgCache, outPath) {
       ws7.getCell(row, 10).value = s.price;
       ws7.getCell(row, 11).value = ((s.cost || 0) * config.rate).toFixed(2);
       ws7.getCell(row, 12).value = (s.cost || 0).toFixed(2);
-      ws7.getCell(row, 13).value = (s.fba || 0).toFixed(2);
-      ws7.getCell(row, 14).value = (s.ship || 0).toFixed(2);
-      ws7.getCell(row, 15).value = (s.platformFee || 0).toFixed(2);
-      ws7.getCell(row, 16).value = (s.returnLoss || 0).toFixed(2);
-      ws7.getCell(row, 17).value = (s.storageFee || 0).toFixed(2);
-      ws7.getCell(row, 18).value = (s.profit || 0).toFixed(2);
-      ws7.getCell(row, 19).value = ((s.margin || 0) * 100).toFixed(0) + '%';
+      ws7.getCell(row, 13).value = (s.fba == null ? '待核实' : s.fba.toFixed(2));
+      ws7.getCell(row, 14).value = (s.ship == null ? '待核实' : s.ship.toFixed(2));
+      ws7.getCell(row, 15).value = (s.platformFee == null ? '待核实' : s.platformFee.toFixed(2));
+      ws7.getCell(row, 16).value = (s.returnLoss == null ? '待核实' : s.returnLoss.toFixed(2));
+      ws7.getCell(row, 17).value = (s.storageFee == null ? '待核实' : s.storageFee.toFixed(2));
+      ws7.getCell(row, 18).value = (s.profit == null ? '待核实' : s.profit.toFixed(2));
+      ws7.getCell(row, 19).value = (s.margin == null ? '待核实' : (s.margin * 100).toFixed(0)) + '%';
       ws7.getCell(row, 20).value = s.estSales || 0;
       ws7.getCell(row, 21).value = orderQty;
 
@@ -591,17 +539,26 @@ async function buildExcel(config, data, imgCache, outPath) {
     mergeRow7 += p.children.length;
   });
 
-  const wpr = skuPlan.flat.reduce((s, x) => s + x.price, 0) / skuPlan.flat.length;
-  const wp = skuPlan.flat.reduce((s, x) => s + x.profit, 0) / skuPlan.flat.length;
-  const wm = skuPlan.flat.reduce((s, x) => s + x.margin, 0) / skuPlan.flat.length;
+  const weighted = H.weightedSkuMetrics(skuPlan.flat);
+  const wpr = weighted.price, wp = weighted.profit, wm = weighted.margin;
 
   ws7.mergeCells(row, 1, row, 21);
   ws7.getCell(row, 1).value = H.makeRT([
-    H.RTNorm('全矩阵汇总：' + skuPlan.flat.length + ' SKU 覆盖 $' + skuPlan.flat.reduce((s, x) => Math.min(s, x.price), 999).toFixed(2) + '-$' + skuPlan.flat.reduce((s, x) => Math.max(s, x.price), 0).toFixed(2) + ' | 加权均价 $' + wpr.toFixed(2) + ' | 加权毛利 $' + wp.toFixed(2) + ' | 加权毛利率 ' + (wm * 100).toFixed(0) + '% | 预估总月销 ' + totalEstMonthly + ' 件 | 建议首批下单 ' + H.$N(totalEstMonthly * 3) + ' 件（3个月量）'),
+    H.RTNorm('全矩阵汇总：' + skuPlan.flat.length + ' SKU 覆盖 $' + (skuPlan.flat.length ? Math.min(...skuPlan.flat.map(x=>x.price)) : 0).toFixed(2) + '-$' + skuPlan.flat.reduce((s, x) => Math.max(s, x.price), 0).toFixed(2) + ' | 加权均价 $' + (wpr == null ? '待核实' : wpr.toFixed(2)) + ' | 情景加权贡献利润 $' + (wp == null ? '待核实' : wp.toFixed(2)) + ' | 情景加权贡献率 ' + (wm == null ? '待核实' : (wm * 100).toFixed(0)) + '% | 预估总月销 ' + totalEstMonthly + ' 件 | 首批数量待验证'),
   ]);
   ws7.getCell(row, 1).style = H.con; ws7.getRow(row).height = 36;
 
   [8, 16, 16, 18, 12, 10, 10, 14, 16, 8, 12, 10, 8, 8, 10, 10, 10, 8, 8, 8, 12].forEach((w, i) => ws7.getColumn(i + 1).width = w);
+
+  const notes = wb.addWorksheet('8-来源与口径');
+  notes.addRows([
+    ['项目', '说明'], ['asOfDate', asOfDate],
+    ['范围', '仅为本次竞品样本；CR3/CR10按品牌汇总父体月销量，非全市场份额'],
+    ['可用性', JSON.stringify(data.dataStatuses || {status: 'not_recorded'})],
+    ['SKU模型', '保留配置估算，非实际询价；广告前贡献利润未扣广告和开发摊销；FBA/退货/仓储均需核实'],
+    ['首批数量', '使用经济测算、MOQ、预算与样品结果决定，不自动备3个月货']
+  ]);
+  notes.getColumn(1).width = 18; notes.getColumn(2).width = 100;
 
   // ── Write file ──
   const outFile = outPath || path.join(H.resolveOutDir(), config.outputName + '_' + new Date().toISOString().slice(0, 16).replace('T', 'T').replace(/:/g, '') + '.xlsx');

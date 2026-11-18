@@ -17,15 +17,18 @@ description: >
 ## 工作流
 
 1. 确认评论库范围：全集、随机样本、星级分层样本或定向样本。
-2. 运行项目预处理器，完成字段映射、去重和规则信号提取：
+2. 优先复用用户已有的VOC证据，不强制重跑：`amazon-voc-analysis`的可追溯发现、`voc-comment-analysis`的逐条表、`voc-insight`的任务失败/产品定义、`review-analyzer-v3`的行为证据和改进假设均可输入。按本次定位/SKU/组套问题映射所需字段，保留原文锚点和原有证据限制。已有有效产品定义可直接交给测算或打样技能，不把本技能设成必经步骤。
+
+   本技能是产品决策方法，**不内置自动评论分析引擎**，无需运行脚本即可开展分析。旧版 `main.py` 预处理器属于外部项目；仅在该项目已安装且确需预处理时使用：
 
    ```bash
-   python main.py data/reviews.xlsx --product-name "品类名称"
+   python scripts/run_project.py --check
+   python scripts/run_project.py --project-root /absolute/path/to/project -- data/reviews.xlsx --product-name "品类名称"
    ```
 
-   从技能目录调用时可运行 `python scripts/run_project.py <参数>`。
+   也可显式设置 `VOC_PRODUCT_STRATEGIST_PROJECT`。没有外部项目时复用已有VOC产物，不另建评论分析器，不假称预处理成功。
 
-3. 阅读 `review_evidence_ledger.json`，再回到评论原文逐条补全：人物、时刻、环境、约束、行为、任务、结果和根因。规则标签不是最终结论。
+3. 阅读已有证据台账（或映射为 `review_evidence_ledger.json`），再回到评论原文补全本次决策所需的：人物、时刻、环境、约束、行为、任务、结果和根因。规则标签不是最终结论。
 4. 区分本品与竞品；同一父体评论按 `review_id + 正文` 去重。正文未说明变体时，不要强归因到某个子体。
 5. 聚合任务失败机制，区分：产品缺陷、兼容边界、规格选择、组件缺失、数量失衡、工具依赖、包装工作流和信息不足。
 6. 生成定位候选，再生成组套候选。没有稳定任务链证据时，不要为了差异化强行组套。
@@ -64,3 +67,7 @@ description: >
 5. `product_definition`：目标用户、场景、BOM和排除边界是否获批？
 
 任一道未通过，都不得把候选写成已确定产品方案。
+
+## 下游交接
+
+需要经济测算时交给 `amazon-product-economics`；需要供应商规格、报价和样品验收时交给 `amazon-product-sample-validation`。两者也直接接收其他VOC技能的有效产物，不要求先经本技能。按 [项目交接规范](references/project-handoff.md) 保留来源、版本、样本分母和待验证状态。

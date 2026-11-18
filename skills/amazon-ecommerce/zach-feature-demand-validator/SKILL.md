@@ -4,10 +4,11 @@ description: |
   功能需求真伪验证器。用三维数据（Review/关键词/社区）验证微创新是否真实需求。
   使用时机：品类选定后评估微创新、竞品分析发现差异点后判断要不要跟进。
   触发词：/zach-feature-demand-validator
-benefits-from: [zach-product-research]
-user-invocable: true
+metadata:
+  benefits-from: [zach-product-research]
+  user-invocable: true
+  risk-level: low
 allowed-tools: [Read, Write, Edit, Bash, Glob, Grep, WebSearch, WebFetch, mcp__sorftime__product_reviews, mcp__sorftime__keyword_detail, mcp__sorftime__keyword_extends]
-risk-level: low
 ---
 
 ## 前置建议
@@ -271,14 +272,9 @@ python3 skills/zach-feature-demand-validator/scripts/generate_community_csv.py \
 
 ### Step 4：综合判定
 
-| 判定 | 条件 | 建议 |
-|------|------|------|
-| ✅ 强真需求 | 三个维度均有正面信号 | 值得投入开发 |
-| ⚠️ 弱真需求 | 两个维度有信号，一个维度缺失 | 可考虑，但要承认风险 |
-| ❓ 待验证 | 只有一个维度有信号 | 先别上大投入 |
-| ❌ 伪需求 | 没有正面信号，或已有明显负面信号 | 不建议投入 |
+使用 [证据判定标准](references/judgment_criteria.md)，分别报告采集状态、支持证据、反对证据、实现失败与证据不足。不要按渠道正面信号数量直接判真伪；搜索零结果不证明无需求，负面实现不等于伪需求。结论为“值得继续验证 / 细分场景成立 / 实现有问题 / 待验证 / 反对当前方案”，附适用边界。
 
-如果走无 Sorftime 替代版，综合结论必须标注”关键词数据来源为 Google Trends / 第三方估算，精度低于 Sorftime”。
+需求证据不能直接批准开发量产；补任务对照和愿付溢价验证。已有VOC产物直接复用，具体分工和字段见 [项目交接规范](references/project-handoff.md)。Google Trends相对指数、第三方估算与MCP绝对量分开解释，缺失渠道保留未验证状态。
 
 ### Step 5：生成报告
 

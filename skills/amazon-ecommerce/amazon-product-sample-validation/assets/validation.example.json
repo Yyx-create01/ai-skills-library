@@ -1,0 +1,56 @@
+{
+  "project_id": "SYNTHETIC-DEMO",
+  "spec_revision": "R1",
+  "as_of": "2026-11-18",
+  "currency": "USD",
+  "order_quantity": 200,
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "need_evidence_id": "DEMO-NEED-1",
+      "metric": "retention_force",
+      "unit": "N",
+      "method": "Synthetic protocol P1, no physical test performed",
+      "min": 50,
+      "min_samples": 3,
+      "allowed_failures": 0,
+      "critical": true,
+      "approval": {}
+    }
+  ],
+  "observations": [],
+  "quotes": [
+    {
+      "supplier_id": "DEMO-FACTORY",
+      "spec_revision": "R1",
+      "quantity": 200,
+      "moq": 100,
+      "currency": "USD",
+      "incoterm": "EXW",
+      "normalization_basis": "USD delivered to same demonstration warehouse; freight and duty separately estimated",
+      "unit_price": 4.5,
+      "unit_freight": 1,
+      "unit_duty": 0.2,
+      "one_time_tooling": 100,
+      "one_time_testing": 100,
+      "lead_days": 20,
+      "source": "Synthetic quote demonstration",
+      "quoted_at": "2026-11-18",
+      "valid_until": "2026-11-30"
+    }
+  ],
+  "manual_gates": {
+    "task_compatibility": {
+      "status": "unverified"
+    },
+    "compliance": {
+      "status": "unverified"
+    },
+    "ip_screening": {
+      "status": "unverified"
+    },
+    "economics": {
+      "status": "unverified"
+    }
+  }
+}

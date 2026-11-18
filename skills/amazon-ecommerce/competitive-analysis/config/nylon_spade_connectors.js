@@ -84,26 +84,7 @@ function buildColumns() {
 }
 
 // ── Section 4: Entry analysis scores ──
-function buildEntryScores(allGroups, totalUnits) {
-  const cr3 = allGroups.slice(0, 3).reduce((s, g) => s + g.parentUnits, 0) / totalUnits * 100;
-  const cr10 = allGroups.slice(0, 10).reduce((s, g) => s + g.parentUnits, 0) / totalUnits * 100;
-  const topBrand = allGroups[0]?.brand || '-';
-  const avgPrice = allGroups.reduce((s, g) => s + (g.price || 0), 0) / allGroups.length;
-  const newCount = allGroups.filter(g => { const d = g.listingDate || ''; return d && (d.includes('2025') || d.includes('2026')); }).length;
-  const cr3Score = cr3 < 30 ? 85 : cr3 < 50 ? 70 : 50;
-  const cr10Score = cr10 < 50 ? 85 : cr10 < 70 ? 70 : 50;
-  const competitionScore = Math.round((cr3Score + cr10Score) / 2);
-  return [
-    ['市场规模与需求', cr3 < 20 ? '8/10' : cr3 < 40 ? '7/10' : '6/10', cr3 < 20 ? 80 : cr3 < 40 ? 70 : 60, '品类总计 ' + allGroups.length + ' 个活跃父体，月总销量 ' + (totalUnits >= 1000 ? (totalUnits / 1000).toFixed(1) + 'k' : totalUnits) + ' 件。集中度低（CR3=' + cr3.toFixed(1) + '%），市场分散，新品有机会。'],
-    ['竞争格局', competitionScore >= 80 ? '8/10' : competitionScore >= 70 ? '7/10' : '6/10', competitionScore, 'CR3=' + cr3.toFixed(1) + '%，CR10=' + cr10.toFixed(1) + '%。头部品牌 ' + topBrand + ' 仅占 ' + cr3.toFixed(1) + '% 份额，竞争极度分散，无品牌垄断。'],
-    ['供应链可行性', '7/10', 70, '该品类供应链成熟，1688 可找到多家供应商。建议联系 3-5 家比价，确认最小起订量和定制能力。'],
-    ['利润空间', '7/10', 70, '市场均价 $' + avgPrice.toFixed(2) + '，供应链成本预估为售价的 20-30%，毛利率空间约 40-50%。具体需根据 1688 实际报价核算。'],
-    ['差异化空间', '7/10', 70, '当前竞品在品牌包装、A+内容、视频教程方面普遍缺失。新品可通过品牌化包装 + 场景化定位 + 内容营销实现差异化。'],
-    ['进入门槛', '7/10', 70, '该品类无专利壁垒，模具成本低，供应链成熟。主要门槛为评论积累和广告投放经验。'],
-    ['时间窗口', '7/10', 70, '近一年内有 ' + newCount + ' 个新品进入且月销≥100件，说明市场仍有进入机会。建议 6-12 个月内完成布局。'],
-    ['综合进入性评分', '7.0/10', 70, '市场分散、门槛低、供应链成熟 — 高进入性品类。关键成功因素：产品组合设计 + 品牌包装 + 内容营销。数据源：SellerSprite 竞品数据。'],
-  ];
-}
+function buildEntryScores(allGroups) { return require('../engine/helpers').buildEntryScores(allGroups); }
 
 // ── Section 6: Strategy ──
 function buildCompetitorComparison(allGroups) {
@@ -218,7 +199,7 @@ module.exports = {
   name: 'Nylon Spade Connectors',
   productKey: 'nylon_spade_connectors',
   outputName: 'Amazon Nylon Spade Connectors 竞品调研报告',
-  reportDate: '2026-06-26',
+  reportDate: new Date().toISOString().slice(0, 10),
   reportDesc: '数据来源：Seller Sprite MCP API | 站点：Amazon US | 月份：近30天',
   rate: RATE,
   data: {

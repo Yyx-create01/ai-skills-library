@@ -12,8 +12,8 @@ function resolveOutDir(cliOutDir) {
 }
 
 // ── Number formatting ──
-function $N(n) { return n != null ? n.toLocaleString() : '0'; }
-function $P(n) { return n != null ? '$' + n.toFixed(2) : '-'; }
+function $N(n) { return n != null && !(typeof n === 'number' && !Number.isFinite(n)) ? n.toLocaleString() : '未知'; }
+function $P(n) { return Number.isFinite(n) ? '$' + n.toFixed(2) : '待核实'; }
 function $D(d) { return d || '-'; }
 
 // ── FBA fee estimation ──
@@ -80,6 +80,7 @@ function downloadImage(url, asin, cacheDir) {
 function ensureDir(dir) { if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true }); }
 
 module.exports = {
+  ...require('./analysis'),
   $N, $P, $D, estFba, getFbaFee,
   HL, HR, HG, HB,
   RT, RTRed, RTGrn, RTBlue, RTOrg, RTNorm, RTBold, makeRT,

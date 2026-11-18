@@ -1,15 +1,15 @@
 {
   "schema_version": 2,
-  "updated": "2026-11-13",
-  "total": 34,
-  "scope": "34个亚马逊相关Skill，按8类运营业务和1类流程工具整理；分类是导航，不改变技能ID和路径。",
-  "validation_scope": "本轮维护合并版离线校验；其他技能沿用此前验证状态，不代表全量业务验收。",
+  "updated": "2026-11-18",
+  "total": 36,
+  "scope": "36个亚马逊相关Skill，按8类运营业务和1类流程工具整理；分类是导航，不改变技能ID和路径。",
+  "validation_scope": "本轮新增经济测算/样品验证及竞品修复经离线测试；未做真实MCP调用、物理样品实验或真实业务验收。",
   "path_base": "repository_root",
   "categories": [
     {
       "id": "selection",
       "name_zh": "选品与产品开发",
-      "count": 5,
+      "count": 7,
       "summary": "决定做什么产品、怎么切入，以及哪些功能值得开发。",
       "kind": "business",
       "sections": [
@@ -31,6 +31,18 @@
           "skill_ids": [
             "zach-feature-demand-validator",
             "voc-product-strategist"
+          ]
+        },
+        {
+          "name_zh": "经济性与首批投资",
+          "skill_ids": [
+            "amazon-product-economics"
+          ]
+        },
+        {
+          "name_zh": "供应商与样品验证",
+          "skill_ids": [
+            "amazon-product-sample-validation"
           ]
         }
       ]
@@ -270,7 +282,7 @@
       "inputs": "竞品Excel、产品关键词；评论Excel可选，关键词接口按环境接入。",
       "outputs": "HTML与Excel竞品报告。",
       "example": "根据这份竞品表和评论表，分析hose clamp pliers的竞争格局。",
-      "boundary": "适合有竞品清单时做横向调研；仅想逐条分析评论时选VOC类。",
+      "boundary": "样本结构报告已离线生成回读；联网适配仍需实际环境验证，不固定给进入评分或备货量。",
       "category": "selection",
       "category_zh": "选品与产品开发",
       "preferred_path": "skills/amazon-ecommerce/competitive-analysis",
@@ -302,10 +314,10 @@
       "id": "voc-product-strategist",
       "name_zh": "从评论到产品定位与组套开发",
       "function": "从真实用户任务与失败机制推导定位、SKU、组件和组套候选，并设计验证门。",
-      "inputs": "评论数据、产品范围；已有规格、购物篮或测试证据可补充。",
+      "inputs": "任一现有VOC的有效证据、产品任务与范围；原始评论预处理为可选外部项目。",
       "outputs": "评论证据台账、失败矩阵、定位候选、组套架构与原型验证计划。",
       "example": "从这批竞品评论中判断，是否值得做端子加压接工具套装，哪些规格还需要验证。",
-      "boundary": "面向产品开发；不把评论频次当市场需求量，也不直接生成可发布Listing。",
+      "boundary": "仅需重新决定定位、SKU或组套时使用；不设必经步骤，不内置自动评论分析引擎。",
       "category": "selection",
       "category_zh": "选品与产品开发",
       "preferred_path": "skills/amazon-ecommerce/voc-product-strategist",
@@ -813,6 +825,42 @@
       "installed_in_codex": true,
       "task_group": "Skill编写与迭代",
       "use_when": "某个重复流程已明确，想把它做成以后可调用的Skill。"
+    },
+    {
+      "id": "amazon-product-economics",
+      "name_zh": "产品经济性与首批投资测算",
+      "function": "同口径核算广告前后贡献利润、广告承受力、MOQ和首批现金暴露。",
+      "inputs": "站点、币种、成交收入、逐项成本、广告CVR、报价、MOQ、交期与首批数量；未知单列。",
+      "outputs": "三情景经济测算JSON/CSV、现金支付节点、缺口和投资条件。",
+      "example": "按供应商报价和保守/基准/乐观假设，计算目标CPA、允许CPC和首批资金占用。",
+      "boundary": "离线计算已验证；不查询实时FBA，不推断真实销量，不替代专利、准入与样品验收。",
+      "task_group": "经济性与首批投资",
+      "use_when": "需要决定产品能否盈利、广告能花多少或首批占用多少资金。",
+      "category": "selection",
+      "category_zh": "选品与产品开发",
+      "preferred_path": "skills/amazon-ecommerce/amazon-product-economics",
+      "original_path": "skills/amazon-ecommerce/amazon-product-economics",
+      "dependency_review": false,
+      "origin_type": "maintained-local-skill",
+      "installed_in_codex": false
+    },
+    {
+      "id": "amazon-product-sample-validation",
+      "name_zh": "产品规格、供应商打样与验收",
+      "function": "接收任一现有VOC的有效产品定义，形成规格、同口径询价、样品测试和小批量评审。",
+      "inputs": "产品定义与证据锚点、规格版本、BOM、报价、任务测试协议和实测记录。",
+      "outputs": "规格/BOM、报价对比、样品验收JSON/CSV、整改记录与小批量验收条件。",
+      "example": "把已有VOC产品定义转成工厂规格，对比同规格报价并核对样品是否达到验收门槛。",
+      "boundary": "不新增评论分析；离线核对不等于物理实验、法规认证、供应商背书或量产批准。",
+      "task_group": "供应商与样品验证",
+      "use_when": "已有产品方向，需要打样、供应商比较、测试或小批量验收。",
+      "category": "selection",
+      "category_zh": "选品与产品开发",
+      "preferred_path": "skills/amazon-ecommerce/amazon-product-sample-validation",
+      "original_path": "skills/amazon-ecommerce/amazon-product-sample-validation",
+      "dependency_review": false,
+      "origin_type": "maintained-local-skill",
+      "installed_in_codex": false
     }
   ],
   "retired_skill_ids": [

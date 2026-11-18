@@ -43,10 +43,8 @@ async function discoverKeywords(seedKeyword, limit) {
   });
 
   let items = resp?.data?.items || resp?.items || [];
-  if (items.length === 0 && resp?.code !== 'OK') {
-    console.error('keyword_research returned no data:', resp?.message || '');
-    return [];
-  }
+  if (resp?.code != null && resp.code !== 'OK') throw new Error('Keyword research returned a business error');
+  if (!Array.isArray(items)) throw new Error('Unsupported keyword response schema');
 
   console.log(`  Got ${items.length} related keywords from MCP`);
 
@@ -89,30 +87,19 @@ async function fetchAbaRank(keyword) {
 }
 
 // ── Build competition metadata from keyword_research data ──
-function buildCompetitionMeta(kwItem) {
-  const searches = kwItem.searches || 0;
-  const products = kwItem.products || 1;
-  const purchases = kwItem.purchases || 0;
-  const spr = Math.round(searches / products);
-  const cpr = purchases > 0 ? Math.round(products / purchases) : null;
-  const bid = kwItem.bid || null;
-  const brands = (kwItem.brands || []).slice(0, 3).join(', ');
-
-  // Derive competition level from SPR
-  let competition;
-  if (spr <= 5) competition = '高 · 垄断';
-  else if (spr <= 10) competition = '中 · 品牌集中';
-  else if (spr <= 20) competition = '中低 · 分散';
-  else competition = '低 · 蓝海';
-
-  return { spr, bid, competition, topBrands: brands || '-', cpr };
+function buildCompetitionMeta(item) {
+  const valid = v => typeof v === 'number' && Number.isFinite(v) && v >= 0;
+  const spr = valid(item.searches) && valid(item.products) && item.products > 0 ? item.searches/item.products : null;
+  const cpr = valid(item.products) && valid(item.purchases) && item.purchases > 0 ? item.products/item.purchases : null;
+  return {spr,cpr,bid:valid(item.bid) ? item.bid : null,competition:'需结合品牌、产品与广告证据判断',
+    topBrands:Array.isArray(item.brands) ? item.brands.slice(0,3).join(', ') : '-'};
 }
 
 // ── Main ──
 async function main() {
   const cli = parseArgs();
 
-  if (!cli.seed) {
+  if (!cli.seed || !cli.out) {
     console.error('Usage: node fetch_keywords_aba.js --seed "hose clamp pliers" --out keyword_data_pliers.json [--limit 12]');
     console.error('');
     console.error('Options:');
@@ -153,10 +140,15 @@ async function main() {
 
     const entry = {
       keyword,
-      searches: item.searches || 0,
-      purchases: item.purchases || 0,
-      purchaseRate: item.purchaseRate || 0,
-      abaRank: abaRank || 9999999,
+      source: 'SellerSprite MCP keyword_research',
+      sourcePeriod: 'provider_period_requires_verification',
+      collectedAt: new Date().toISOString(),
+      metricBasis: 'spr=searches/products;cpr=products/purchases;bid=suggested_bid_not_actual_cpc',
+      abaStatus: abaRank == null ? 'unverified' : 'available',
+      searches: item.searches ?? null,
+      purchases: item.purchases ?? null,
+      purchaseRate: item.purchaseRate ?? null,
+      abaRank: abaRank,
       spr: meta.spr,
       bid: meta.bid,
       competition: meta.competition,
@@ -164,7 +156,7 @@ async function main() {
       cpr: meta.cpr,
     };
     results.push(entry);
-    console.log(`    ABA: #${entry.abaRank}, searches: ${entry.searches.toLocaleString()}, purchases: ${entry.purchases.toLocaleString()}, SPR: ${entry.spr}, bid: ${entry.bid}, brands: ${entry.topBrands}`);
+    console.log(`    ABA: #${entry.abaRank}, searches: ${(entry.searches == null ? '未知' : entry.searches.toLocaleString())}, purchases: ${(entry.purchases == null ? '未知' : entry.purchases.toLocaleString())}, SPR: ${entry.spr}, bid: ${entry.bid}, brands: ${entry.topBrands}`);
 
     if (i < discovered.length - 1) await delay(300);
   }
@@ -178,7 +170,7 @@ async function main() {
   // Print summary
   console.log('\n── Summary ──');
   results.forEach((r, i) => {
-    console.log(`  ${i + 1}. ${r.keyword} — searches: ${r.searches.toLocaleString()}, ABA: #${r.abaRank}, SPR: ${r.spr}, CPR: ${r.cpr}`);
+    console.log(`  ${i + 1}. ${r.keyword} — searches: ${(r.searches == null ? '未知' : r.searches.toLocaleString())}, ABA: #${r.abaRank}, SPR: ${r.spr}, CPR: ${r.cpr}`);
   });
 }
 

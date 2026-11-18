@@ -1,0 +1,12 @@
+node_modules/
+output/
+mcp_config.json
+.env
+*.xlsx
+all_groups_data_*.json
+all_competitors_data_*.json
+review_summaries_*.json
+keyword_data_*.json
+asin_keywords_*.json
+pipeline_status_*.json
+img_cache*/

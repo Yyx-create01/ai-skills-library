@@ -1,37 +1,30 @@
+"""Optional launcher for an explicitly configured external preprocessor."""
 from __future__ import annotations
-
+import argparse
+import json
+import os
+from pathlib import Path
 import subprocess
 import sys
-from pathlib import Path
 
-
-def find_project() -> Path:
-    candidates: list[Path] = []
-    for origin in (Path.cwd().resolve(), Path(__file__).resolve()):
-        candidates.extend([origin, *origin.parents])
-    seen: set[Path] = set()
-    for base in candidates:
-        if base in seen:
-            continue
-        seen.add(base)
-        direct = base / "main.py"
-        if base.name == "voc-product-strategist" and direct.is_file():
-            return base
-        sibling = base / "voc-product-strategist" / "main.py"
-        if sibling.is_file():
-            return sibling.parent
-    raise FileNotFoundError("未找到 voc-product-strategist 项目目录。")
-
-
-def main() -> int:
-    try:
-        project = find_project()
-    except FileNotFoundError as exc:
-        print(str(exc), file=sys.stderr)
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--project-root', type=Path)
+    parser.add_argument('--check', action='store_true')
+    parser.add_argument('args', nargs=argparse.REMAINDER)
+    options = parser.parse_args()
+    root = options.project_root or (Path(os.environ['VOC_PRODUCT_STRATEGIST_PROJECT']) if os.environ.get('VOC_PRODUCT_STRATEGIST_PROJECT') else None)
+    entry = root.resolve() / 'main.py' if root else None
+    available = bool(entry and entry.is_file())
+    if options.check:
+        print(json.dumps({'external_preprocessor_available': available, 'method_skill_usable_without_preprocessor': True,
+            'next_action': 'reuse existing VOC evidence or explicitly configure --project-root'}, ensure_ascii=False))
+        return 0
+    if not available:
+        print('No external preprocessor configured. Reuse existing VOC outputs, or provide --project-root with main.py.', file=sys.stderr)
         return 2
-    command = [sys.executable, str(project / "main.py"), *sys.argv[1:]]
-    return subprocess.call(command, cwd=project)
+    forwarded = options.args[1:] if options.args[:1] == ['--'] else options.args
+    return subprocess.call([sys.executable, str(entry), *forwarded], cwd=entry.parent)
 
-
-if __name__ == "__main__":
+if __name__ == '__main__':
     raise SystemExit(main())

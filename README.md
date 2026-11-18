@@ -2,7 +2,7 @@
 
 先前导入记录（本轮维护合并见文末）：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-面向个人亚马逊业务与相关工作的私有技能库。当前已收录入口 **709 项**，保留电商、办公、设计、数据分析及通用开发。
+面向个人亚马逊业务与相关工作的私有技能库。当前已收录入口 **711 项**，保留电商、办公、设计、数据分析及通用开发。
 
 ## 从这里开始
 
@@ -10,10 +10,10 @@
 - [公众号知识库：11项方法参考](knowledge/README.md)
 - [Hanna课程知识精华](knowledge/hanna/README.md) · [GBrain知识检索与核验记录](knowledge/gbrain/README.md)
 
-- [亚马逊技能任务导航：34项功能与调用示例](skills/amazon-ecommerce/README.md)
+- [亚马逊技能任务导航：36项功能与调用示例](skills/amazon-ecommerce/README.md)
 - [已收录Skill目录](INDEX.md)
 - [中文领域和工具用途](reports/domain-guide-zh.md)
-- [全部709项用途清单CSV](reports/domain-catalog.csv)
+- [用途清单CSV（此前快照）](reports/domain-catalog.csv)
 - [机器可读收录索引](curated/manifest.json)
 - [本轮清理记录](reports/specialized-purge.md)
 
@@ -27,7 +27,7 @@
 
 同时删除上一轮275项的原始归档及不同版本，以及此前排除的测试/示例包；当前分支共删除385个文件包、3,410个文件，不再只隐藏索引。保留的知识库与产品设计同名实现不受影响，8处旧归档链接已修正。
 
-仓库当前还保留 **1,282 个文件包**，包含保留技能的不同版本。日常安装使用709项正式索引指向的路径；[总表](ALL-SKILLS.md)和[catalog.json](catalog.json)用于查找保留版本。
+仓库当前还保留 **1,284 个文件包**，包含保留技能的不同版本。日常安装使用711项正式索引指向的路径；[总表](ALL-SKILLS.md)和[catalog.json](catalog.json)用于查找保留版本。
 
 ## 使用条件
 
@@ -50,3 +50,7 @@
 本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill34项、全库已收录709项、物理包1,282个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。
 
 本轮三组亚马逊Skill合并后，当前亚马逊34项、全库709个正式入口、1,282个物理包；Bundle两项保持独立。搜索词采用用户确认的统一CPA预算和逐词证据规则。[合并与验证](reports/amazon-skill-consolidation-round2-2026-11-13.md)。
+
+## 产品开发能力完善（2026-11-18）
+
+新增[产品经济性与首批投资测算](skills/amazon-ecommerce/amazon-product-economics/SKILL.md)、[产品规格、供应商打样与验收](skills/amazon-ecommerce/amazon-product-sample-validation/SKILL.md)，当前亚马逊入口36项、全库711项。保留五套VOC分工，直接复用任一有效证据，不设voc-product-strategist为必经步骤；同时修正竞品报告固定结论与财务口径。[改动与验证范围](reports/product-development-upgrade-20261118.md)。

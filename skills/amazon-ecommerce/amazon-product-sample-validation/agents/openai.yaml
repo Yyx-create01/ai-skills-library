@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品规格、供应商打样与验收"
+  short_description: "复用产品定义，形成同口径询价、样品对照测试与小批量验收记录"
+  default_prompt: "使用 $amazon-product-sample-validation 把已有产品定义转成工厂规格、报价对比和样品验收方案。"

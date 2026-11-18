@@ -1,6 +1,6 @@
 # 亚马逊运营Skill：按任务找入口
 
-当前 **34 项：8 类运营业务＋1 类流程工具**。先找你要完成的任务，再看对应技能需要的资料和交付物。分类不改变技能ID、调用方式或安装路径。
+当前 **36 项：8 类运营业务＋1 类流程工具**。先找你要完成的任务，再看对应技能需要的资料和交付物。分类不改变技能ID、调用方式或安装路径。
 
 [逐项功能、输入输出与调用示例](USE-CASES.md) · [相似技能怎么选](USE-CASES.md#compare) · [机器可读目录](catalog.zh-CN.json)
 
@@ -8,7 +8,7 @@
 
 | 分类 | 数量 | 什么时候打开 |
 |---|---:|---|
-| [选品与产品开发](#selection) | 5 | 决定做什么产品、怎么切入，以及哪些功能值得开发。 |
+| [选品与产品开发](#selection) | 7 | 决定做什么产品、怎么切入，以及哪些功能值得开发。 |
 | [评论分析与买家洞察](#voc) | 4 | 翻译和统计评论、追踪痛点，或把证据转成内容方案。 |
 | [关键词资产与搜索数据](#search) | 3 | 维护关键词资产，分别分析BA热门搜索词和SQP品牌搜索漏斗。 |
 | [Listing制作、审计与本地化](#listing) | 4 | 从零规划内容、优化现有页面、检查问答和搜索意图，或跨市场改写。 |
@@ -37,7 +37,7 @@ BA热门搜索词、SQP品牌搜索漏斗和广告搜索词是三种报表；[�
 
 <a id="selection"></a>
 
-## 选品与产品开发（5项）
+## 选品与产品开发（7项）
 
 决定做什么产品、怎么切入，以及哪些功能值得开发。
 
@@ -60,6 +60,15 @@ BA热门搜索词、SQP品牌搜索漏斗和广告搜索词是三种报表；[�
 |---|---|---|---|
 | [新功能需求验证：评论、搜索与社区](USE-CASES.md#zach-feature-demand-validator) | 想加某个功能，需要先确认消费者是否真的在意。 | [zach-feature-demand-validator](<zach-feature-demand-validator/SKILL.md>) | 需求判断报告和五份来源CSV，含支持、反对、信号强弱与数据缺口。 |
 | [从评论到产品定位与组套开发](USE-CASES.md#voc-product-strategist) | 有评论证据，想决定产品定位、SKU或组套结构。 | [voc-product-strategist](<voc-product-strategist/SKILL.md>) | 评论证据台账、失败矩阵、定位候选、组套架构与原型验证计划。 |
+
+### 经济性、供应商与样品验证
+
+| 中文用途 | 什么时候用 | Skill入口 | 主要交付 |
+|---|---|---|---|
+| 产品经济性与首批投资测算 | 需要算清利润、广告承受力和首批现金占用。 | [amazon-product-economics](amazon-product-economics/SKILL.md) | 三情景JSON/CSV、目标CPA、允许CPC、现金支付节点及缺失项。 |
+| 产品规格、供应商打样与验收 | 已有产品方向，需要规格、报价对比、任务测试和小批量评审。 | [amazon-product-sample-validation](amazon-product-sample-validation/SKILL.md) | 规格/BOM、报价对比、样品测试记录、整改及验收条件。 |
+
+这两项直接接收任一现有VOC的有效产物，不要求先经过 `voc-product-strategist`。飞书取证、逐条统计、任务失败洞察、内容方案和定位/SKU决策按任务选择，已有结果优先复用。[交接字段与五套VOC分工](amazon-product-economics/references/project-handoff.md)。
 
 <a id="voc"></a>
 

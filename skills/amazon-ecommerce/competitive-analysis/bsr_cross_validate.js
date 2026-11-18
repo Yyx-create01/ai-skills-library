@@ -13,10 +13,12 @@
 const https = require('https');
 const fs = require('fs');
 const path = require('path');
-const XLSX = require('xlsx');
+const ExcelJS = require('exceljs');
+const {detectColumns,extractAsin} = require('./build_data');
+const {mcpCall} = require('./mcp_helper');
 
-const MCP_URL = 'https://mcp.sellersprite.com/mcp?secret-key=06594abb126c497aa42ccb9286ec6b66';
-const OUT_DIR = 'C:\\Users\\1\\.claude\\Competitive Analysis';
+
+const OUT_DIR = process.env.COMPETITIVE_ANALYSIS_DATA_DIR || __dirname;
 
 // Parse CLI args
 const args = {};
@@ -28,39 +30,12 @@ process.argv.slice(2).forEach((arg, i, arr) => {
   }
 });
 
-const CATEGORY_KEYWORD = args.keyword || 'Grease Guns';
+const CATEGORY_KEYWORD = args.keyword;
+if (!CATEGORY_KEYWORD) throw new Error('Provide --keyword');
 const MARKETPLACE = args.marketplace || 'US';
 const MIN_UNITS = parseInt(args.minUnits) || 50;
-const COMPETITORS_FILE = args.competitors || path.join(OUT_DIR, '竞品调研数据源', 'spring hose clamps.xlsx');
-
-function mcpCall(toolName, toolArgs) {
-  return new Promise((resolve, reject) => {
-    const payload = JSON.stringify({ jsonrpc: '2.0', id: Date.now(), method: 'tools/call', params: { name: toolName, arguments: toolArgs } });
-    const url = new URL(MCP_URL);
-    const options = {
-      hostname: url.hostname, port: 443, path: url.pathname + url.search, method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json, text/event-stream', 'Content-Length': Buffer.byteLength(payload) },
-      timeout: 60000
-    };
-    const req = https.request(options, (res) => {
-      let data = '';
-      res.on('data', chunk => data += chunk);
-      res.on('end', () => {
-        try {
-          const result = JSON.parse(data);
-          if (result.error) { reject(new Error(JSON.stringify(result.error))); }
-          else if (result.result && result.result.content && result.result.content[0]) {
-            resolve(JSON.parse(result.result.content[0].text));
-          } else { resolve(result); }
-        } catch (e) { reject(new Error(e.message)); }
-      });
-    });
-    req.on('error', reject);
-    req.on('timeout', () => { req.destroy(); reject(new Error('Timeout')); });
-    req.write(payload);
-    req.end();
-  });
-}
+const COMPETITORS_FILE = args.competitors;
+if (!COMPETITORS_FILE) throw new Error('Provide --competitors <Excel>');
 
 // ======================== NODE RELEVANCE FILTER ========================
 // Returns true if the node path is relevant to the target product category.
@@ -210,7 +185,7 @@ async function main() {
             ratings: item.ratings || 0,
             rating: item.rating || 0,
             variations: item.variations || 0,
-            parent: item.parentAsin || asin
+            parent: item.parentAsin || null
           });
           addedThisPage++;
           nodeAdded++;
@@ -238,7 +213,7 @@ async function main() {
     const ok = isTargetProduct(item.title || '');
     if (ok && item.totalUnits > MIN_UNITS) {
       targetItems.push({
-        asin: item.asin, brand: item.brand, units: item.totalUnits,
+        asin: item.asin, parentAsin: item.parent || null, childAsin: item.asin, brand: item.brand, units: item.totalUnits,
         rank: item.ranking, price: item.price, title: item.title,
         sourceNode: item.sourceNode, ratings: item.ratings, rating: item.rating
       });
@@ -260,34 +235,30 @@ async function main() {
   console.log('[4/5] Cross-referencing with existing competitor list...');
   let existingData = { parentASINs: new Set(), allASINs: new Set() };
   try {
-    const wb = XLSX.readFile(COMPETITORS_FILE);
-    const ws = wb.Sheets[wb.SheetNames[0]];
-    const rows = XLSX.utils.sheet_to_json(ws, { header: 1, defval: '' });
-    // Row 0 = header, data starts row 1
-    // col 0 = ASIN, col 8 = 父ASIN (parent)
-    for (let i = 1; i < rows.length; i++) {
-      const asin = rows[i][0];
-      const parent = rows[i][8];
+    const wb = new ExcelJS.Workbook();
+    await wb.xlsx.readFile(COMPETITORS_FILE);
+    const ws = wb.getWorksheet(1), cols = detectColumns(ws.getRow(1));
+    if (!cols.asin) throw new Error('Missing ASIN header');
+    for (let row = 2; row <= ws.rowCount; row++) {
+      const asin = extractAsin(ws.getCell(row,cols.asin).value);
+      const parent = cols.parentAsin ? extractAsin(ws.getCell(row,cols.parentAsin).value) : '';
       if (asin) existingData.allASINs.add(asin);
-      if (parent) {
-        existingData.parentASINs.add(parent);
-        existingData.allASINs.add(parent);
-      }
+      if (parent) { existingData.parentASINs.add(parent); existingData.allASINs.add(parent); }
     }
     console.log('  Existing parents: ' + existingData.parentASINs.size);
     console.log('  Existing ASINs (parents+children): ' + existingData.allASINs.size);
   } catch (e) {
-    console.log('  WARNING: Cannot read competitor file: ' + e.message);
+    throw new Error('Cannot cross-reference competitor file: ' + e.message);
   }
 
   console.log('');
   console.log('=== RESULTS ===');
 
   const newCompetitors = targetItems.filter(item =>
-    !existingData.allASINs.has(item.asin) && !existingData.parentASINs.has(item.asin)
+    !existingData.allASINs.has(item.asin) && !existingData.parentASINs.has(item.parentAsin)
   );
   const existingCompetitors = targetItems.filter(item =>
-    existingData.allASINs.has(item.asin) || existingData.parentASINs.has(item.asin)
+    existingData.allASINs.has(item.asin) || existingData.parentASINs.has(item.parentAsin)
   );
 
   console.log('');
@@ -304,7 +275,8 @@ async function main() {
       console.log('    ' + c.title);
       console.log('    Source node: ' + c.sourceNode);
     });
-    const outFile = path.join(OUT_DIR, 'bsr_new_competitors.json');
+    const outFile = path.join(args['data-dir'] || OUT_DIR, 'bsr_new_competitors.json');
+    fs.mkdirSync(path.dirname(outFile),{recursive:true});
     fs.writeFileSync(outFile, JSON.stringify(newCompetitors, null, 2));
     console.log('');
     console.log('  Saved to bsr_new_competitors.json — run competitor_lookup on these to get children.');
