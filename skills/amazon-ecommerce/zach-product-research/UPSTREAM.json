@@ -101,7 +101,20 @@
       "bytes": 67675
     }
   ],
-  "original_bytes_unchanged": true,
+  "original_bytes_unchanged": false,
   "installed_in_codex": true,
-  "verification_scope": "已通过作者示例渲染校验；当前会话无Sorftime工具，在线采集尚待连接。"
+  "verification_scope": "已通过作者示例渲染校验；当前会话无Sorftime工具，在线采集尚待连接。",
+  "local_customizations": {
+    "updated_on": "2026-11-18",
+    "scope": "增加拓品知识产权筛查、逐方案开发门槛与现有报告字段接入；不修改渲染器接口。原始文件哈希仅作为上游基线，不表示当前文件保持原样。",
+    "files": [
+      "SKILL.md",
+      "references/ip-screening.md",
+      "references/payload_schema.md",
+      "references/payload_schema_v2.md",
+      "agents/insight-writer.md",
+      "LOCAL_SETUP.md",
+      "UPSTREAM.json"
+    ]
+  }
 }
