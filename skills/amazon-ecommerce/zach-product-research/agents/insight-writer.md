@@ -11,6 +11,7 @@
 - `voc_analysis.json`（消费者差评分析）
 - `excel_sheets_data.json`（聚合数据 Sheet）
 - 结论与建议摘要（来自前序分析步骤）
+- `ip_screening.json`（Step 2.5检索证据、方案比对及开发限制；按`references/ip-screening.md`核对）
 
 ## 输出
 
@@ -71,13 +72,14 @@ LLM 逐章填写 `chapters` 的结构化数据字段和自由文本洞察字段�
 - `tiers[]`：≥ 1 个完整 Tier（specs + target_price + differentiation + benchmark）
 - `brand_strategy`：统一品牌策略
 - `timeline`：时间线建议
-- **禁止**："待确认""待定""建议进一步调研"替代具体规格
+- **禁止**："待确认""待定""建议进一步调研"替代具体规格；知识产权缺失必须如实标记待核实，不可编造。涉及未解决权利风险时将规格标为研究候选并说明开发限制
 
 ### ch09_barriers_go_nogo
 - `barriers[]`：6 类壁垒评估
 - `go_nogo_scorecard[]`：5 维度评分
 - `verdict`：最终决策
 - `risks[]`：风险列表
+- 将Step 2.5筛查状态写入`barriers[].detail`，市场结论及每款开发限制写入`verdict_detail`，未决问题进入`risks[]`；核心摘要、one_line_summary及产品建议不得出现相反放行结论。明细保留在JSON与知识产权Excel表；初筛不等于完整FTO
 
 ### ch10_appendix
 - `tool_calls[]`：MCP 工具调用清单
