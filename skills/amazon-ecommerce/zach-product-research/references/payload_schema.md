@@ -51,3 +51,10 @@
 
 - `excel_sheets` 可按实际调用补充 `1688参考`
 - `artifacts` 可追加 `voc_analysis.json`、`keyword_details.json`、`new_product_analysis.json`
+
+
+## 知识产权筛查扩展（正式拓品交付必做）
+
+按 [ip-screening.md](ip-screening.md) 执行Step 2.5，使用现有字段接入，不修改schema版本或10章结构。`metadata.data_sources`记录实际查询来源；`artifacts["ip_screening.json"]`保存检索、权利记录与逐款开发判断；`excel_sheets`增加「知识产权检索记录」「知识产权方案比对」。
+
+v2在`ch09.barriers`、`ch09.verdict_detail`、`ch09.risks`及核心摘要记录范围、筛查状态与开发限制；v1在MD/HTML决策区写同样内容。市场高分不能抵消未解决权利风险。渲染器只检验既有数据结构，须另做Step 2.5的事实与覆盖检查。未检索或访问受限可据实交付待核实结论，不得写成无风险或开发已获放行。
