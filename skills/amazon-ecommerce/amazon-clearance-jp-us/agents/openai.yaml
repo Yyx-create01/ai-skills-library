@@ -1,4 +1,4 @@
 interface:
   display_name: "日本与美国清货测算"
-  short_description: "逐SKU比较清货、广告增投与弃置，拆分仓储等费用并汇总人民币亏损"
-  default_prompt: "使用 $amazon-clearance-jp-us，核对库存、销量、成本及最新费率，制作日本或美国逐SKU清货方案与费用亏损总览。"
+  short_description: "比较日本与美国逐SKU清货、FBA批量清货及弃置，拆分费用并汇总人民币亏损"
+  default_prompt: "使用 $amazon-clearance-jp-us，按日本或美国站点核对库存、销量、成本与最新费率，比较零售、增投、FBA批量清货及弃置，输出逐SKU操作与总亏损。"

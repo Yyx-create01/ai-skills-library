@@ -2,7 +2,9 @@ from copy import deepcopy
 from datetime import date
 import unittest
 from clearance_math import (volume_in,jp_disposal_fee_2025,ad_budget_for_target,
-                            holding_cost,calculate_plan,fee_bounds,validate_cohorts)
+                            holding_cost,calculate_plan,fee_bounds,validate_cohorts,
+                            us_liquidation_processing_fee,us_liquidation_scenarios,
+                            jp_liquidation_processing_fee,jp_liquidation_scenarios)
 
 
 def card():
@@ -27,6 +29,122 @@ def plan():
 
 
 class MathTests(unittest.TestCase):
+    def jp_liquid(self,**changes):
+        args=dict(market='JP',qty=10,purchase_cny=14,freight_jpy=100,fx_to_cny=.05,
+                  value_basis_jpy=1000,processing_fee_jpy=50,eligibility='confirmed',
+                  eligibility_source='Synthetic eligibility',value_basis_source='Synthetic ASP proxy',
+                  fee_source='Synthetic Japan card',other_cost_jpy=0,other_cost_note='Synthetic baseline')
+        args.update(changes)
+        return jp_liquidation_scenarios(**args)
+
+    def test_jp_liquidation_size_and_currency(self):
+        self.assertEqual(jp_liquidation_processing_fee(True),50)
+        self.assertEqual(jp_liquidation_processing_fee(False),160)
+        with self.assertRaises(ValueError):jp_liquidation_processing_fee('standard')
+        r=self.jp_liquid();mid=r['recovery_cases'][1]
+        self.assertEqual(r['currency'],'JPY');self.assertEqual(r['commission_rate'],.11)
+        self.assertAlmostEqual(mid['gross_recovery_jpy'],750)
+        self.assertAlmostEqual(mid['commission_jpy'],82.5)
+        self.assertAlmostEqual(mid['net_recovery_jpy'],167.5)
+        self.assertAlmostEqual(mid['loss_cny'],190-167.5*.05)
+        self.assertNotIn('net_recovery_usd',mid)
+
+    def test_jp_liquidation_negative_and_large(self):
+        r=self.jp_liquid(processing_fee_jpy=jp_liquidation_processing_fee(False))
+        self.assertLess(r['recovery_cases'][2]['net_recovery_jpy'],0)
+        self.assertGreater(r['loss_low_cny'],190)
+
+    def test_jp_liquidation_eligibility(self):
+        self.assertFalse(self.jp_liquid(eligibility='unknown')['comparable'])
+        self.assertFalse(self.jp_liquid(eligibility='ineligible')['available'])
+        with self.assertRaises(ValueError):self.jp_liquid(market='US')
+
+    def test_jp_liquidation_in_plan(self):
+        p=plan();p['market']='JP';p['fx_to_cny']=.05
+        p['skus'][0]['scenarios'][0]['units_per_day']=0
+        p['skus'][0]['liquidation']=dict(market='JP',currency='JPY',eligibility='confirmed',eligibility_source='Synthetic',
+              value_basis_local=1000,value_basis_source='Synthetic proxy',
+              processing_fee_per_unit_local=50,fee_source='Synthetic card',
+              other_cost_local=0,other_cost_note='Synthetic baseline')
+        r=calculate_plan(p)['rows'][0]
+        liq=r['scenarios'][1]
+        self.assertEqual(liq['currency'],'JPY')
+        self.assertAlmostEqual(liq['recovery_cases'][0]['commission_jpy'],55)
+        self.assertAlmostEqual(liq['recovery_cases'][0]['processing_jpy'],500)
+        self.assertNotIn('disposal_cny',liq)
+        p['skus'][0]['liquidation']['currency']='USD'
+        with self.assertRaises(ValueError):calculate_plan(p)
+
+    def liquid(self,**changes):
+        args=dict(market='US',qty=10,purchase_cny=14,freight_usd=.5,fx_to_cny=7,
+                  value_basis_usd=20,processing_fee_usd=.25,eligibility='confirmed',
+                  eligibility_source='Synthetic eligibility',value_basis_source='Synthetic ASP proxy',
+                  fee_source='Synthetic processing card',other_cost_usd=0,other_cost_note='Synthetic baseline')
+        args.update(changes)
+        return us_liquidation_scenarios(**args)
+
+    def test_us_liquidation_tiers(self):
+        for w,fee in [(.01,.25),(.5,.25),(.5001,.30),(1,.30),(1.0001,.35),(2,.35)]:
+            with self.subTest(w=w):self.assertAlmostEqual(us_liquidation_processing_fee(w,True),fee)
+        for w,fee in [(1,.60),(1.001,.70),(2,.70),(2.001,.90),(4,.90),(4.001,1.45),(10,1.45)]:
+            with self.subTest(w=w):self.assertAlmostEqual(us_liquidation_processing_fee(w,False),fee)
+
+    def test_us_liquidation_excess_explicit(self):
+        with self.assertRaises(ValueError):us_liquidation_processing_fee(2.5,True)
+        self.assertAlmostEqual(us_liquidation_processing_fee(2.5,True,excess_rule='proportional_estimate'),.50)
+        self.assertAlmostEqual(us_liquidation_processing_fee(2.5,True,excess_rule='ceil_lb_verified'),.60)
+        self.assertAlmostEqual(us_liquidation_processing_fee(10.5,False,excess_rule='proportional_estimate'),2)
+        with self.assertRaises(ValueError):us_liquidation_processing_fee(0,True)
+
+    def test_us_liquidation_commission_on_gross(self):
+        r=self.liquid();low,mid,high=r['recovery_cases']
+        self.assertAlmostEqual(mid['gross_recovery_usd'],15)
+        self.assertAlmostEqual(mid['commission_usd'],2.25)
+        self.assertAlmostEqual(mid['net_recovery_usd'],10.25)
+        self.assertAlmostEqual(mid['loss_cny'],175-10.25*7)
+        self.assertGreater(low['loss_cny'],high['loss_cny'])
+        self.assertAlmostEqual(r['loss_high_cny'],low['loss_cny'])
+
+    def test_us_liquidation_negative_recovery_kept(self):
+        r=self.liquid(value_basis_usd=1,processing_fee_usd=.25)
+        self.assertLess(r['recovery_cases'][0]['net_recovery_usd'],0)
+        self.assertLess(r['loss_high_cny'],245)  # Synthetic disposal cost $1/unit.
+        self.assertAlmostEqual(self.liquid(qty=0)['loss_high_cny'],0)
+
+    def test_us_liquidation_eligibility_and_market(self):
+        self.assertFalse(self.liquid(eligibility='unknown')['comparable'])
+        self.assertFalse(self.liquid(eligibility='ineligible')['available'])
+        with self.assertRaises(ValueError):self.liquid(market='JP')
+        with self.assertRaises(ValueError):self.liquid(fee_source='')
+        with self.assertRaises(ValueError):self.liquid(other_cost_note='')
+
+    def test_us_liquidation_plan_conditional_candidate(self):
+        p=plan();p['skus'][0]['scenarios'][0]['units_per_day']=0
+        before=calculate_plan(p)['rows'][0]['lowest_modeled_loss_candidate']
+        l=dict(market='US',currency='USD',eligibility='unknown',eligibility_source='Synthetic eligibility',
+                      value_basis_local=20,value_basis_source='Synthetic proxy',
+                      processing_fee_per_unit_local=.25,fee_source='Synthetic fee',
+                      other_cost_local=0,other_cost_note='Synthetic baseline')
+        p['skus'][0]['liquidation']=l
+        r=calculate_plan(p)['rows'][0]
+        self.assertEqual(r['lowest_modeled_loss_candidate'],before)
+        self.assertEqual(len(r['scenarios']),3)
+        l['eligibility']='confirmed';r=calculate_plan(p)['rows'][0]
+        self.assertEqual(r['lowest_modeled_loss_candidate'],'美国FBA批量清货')
+        liq=r['scenarios'][1]
+        self.assertAlmostEqual(liq['loss_high_cny'],liq['recovery_cases'][0]['loss_cny'])
+        self.assertNotIn('disposal_cny',liq)
+        l['eligibility']='ineligible';self.assertEqual(len(calculate_plan(p)['rows'][0]['scenarios']),2)
+        p['market']='EU'
+        with self.assertRaises(ValueError):calculate_plan(p)
+
+    def test_us_liquidation_costs_and_fx(self):
+        a=self.liquid();b=self.liquid(other_cost_usd=3)
+        self.assertAlmostEqual(b['loss_high_cny']-a['loss_high_cny'],21)
+        c=self.liquid(fx_to_cny=8)['recovery_cases'][0]
+        self.assertEqual(c['purchase_cny'],140)
+        self.assertAlmostEqual(c['loss_cny'],140+40-c['future_net_usd']*8)
+
     def test_volume(self):
         self.assertAlmostEqual(volume_in(.001,'m3','dm3'),1)
         self.assertAlmostEqual(volume_in(1728,'in3','ft3'),1)

@@ -43,6 +43,94 @@ def jp_disposal_fee_2025(weight_g, small_standard):
     return 870+(w-5000)*100/1000
 
 
+def us_liquidation_processing_fee(weight_lb, standard, *, excess_rule=None):
+    """User-supplied US card, recorded 2026-11-20; not an eligibility check.
+
+    Above the base tiers explicitly choose proportional estimate or a verified
+    whole-pound rule. The source does not establish excess-weight rounding.
+    """
+    w=positive(weight_lb,'weight_lb')
+    if not isinstance(standard,bool):raise ValueError('Explicit US size group required')
+    if excess_rule not in [None,'proportional_estimate','ceil_lb_verified']:
+        raise ValueError('Unknown excess weight rule')
+    tiers=[(.5,.25),(1,.30),(2,.35)] if standard else [(1,.60),(2,.70),(4,.90),(10,1.45)]
+    for cap,fee in tiers:
+        if w<=cap:return fee
+    if excess_rule is None:raise ValueError('Excess-weight rounding is unverified; specify an estimate or verified rule')
+    excess=w-(2 if standard else 10)
+    if excess_rule=='ceil_lb_verified':excess=math.ceil(excess)
+    return (.40 if standard else 1.90)+.20*excess
+
+
+def jp_liquidation_processing_fee(standard):
+    """User-provided Japan paid-order card: 50/160 JPY, not disposal fees."""
+    if not isinstance(standard,bool):raise ValueError('Explicit JP size group required')
+    return 50. if standard else 160.
+
+
+def liquidation_scenarios(*, market, qty, purchase_cny, freight_local,
+                          fx_to_cny, value_basis_local, processing_fee_local,
+                          eligibility, eligibility_source, value_basis_source,
+                          fee_source, other_cost_local, other_cost_note):
+    """Full-lot immediate-acceptance scenarios, not a quote or cash forecast."""
+    if market not in ['JP','US']:raise ValueError('Liquidation market must be JP or US')
+    currency='JPY' if market=='JP' else 'USD'
+    commission_rate=.11 if market=='JP' else .15
+    if eligibility not in ['confirmed','unknown','ineligible']:raise ValueError('Invalid eligibility state')
+    for label,value in [('eligibility_source',eligibility_source),('value_basis_source',value_basis_source),
+                        ('fee_source',fee_source),('other_cost_note',other_cost_note)]:
+        if not isinstance(value,str) or not value.strip():raise ValueError(f'{label} required')
+    q=number(qty,'qty');p=number(purchase_cny,'purchase_cny');f=number(freight_local,'freight_local')
+    fx=positive(fx_to_cny,'fx_to_cny');a=number(value_basis_local,'value_basis_local')
+    proc=number(processing_fee_local,'processing_fee_local');other=number(other_cost_local,'other_cost_local')
+    if eligibility=='ineligible':
+        return dict(available=False,eligibility=eligibility,recovery_cases=[],reason='Not eligible for this route')
+    cases=[];landed=q*(p+f*fx)
+    for rate in [.05,.075,.10]:
+        gross=q*a*rate;commission=gross*commission_rate;processing=q*proc
+        net=gross-commission-processing;future=net-other
+        case=dict(recovery_rate=rate,gross_recovery_local=gross,commission_local=commission,
+                  processing_local=processing,net_recovery_local=net,other_cost_local=other,
+                  future_net_local=future,future_net_cny=future*fx,
+                  purchase_cny=q*p,freight_cny=q*f*fx,loss_cny=landed-future*fx)
+        # Explicit currency aliases make exports unambiguous; never mix USD/JPY.
+        case.update({k[:-6]+'_'+currency.lower():v for k,v in case.items() if k.endswith('_local')})
+        cases.append(case)
+    return dict(available=True,market=market,currency=currency,commission_rate=commission_rate,
+                eligibility=eligibility,comparable=eligibility=='confirmed',
+                recovery_cases=cases,loss_low_cny=min(c['loss_cny'] for c in cases),
+                loss_high_cny=max(c['loss_cny'] for c in cases),
+                future_net_low_cny=min(c['future_net_cny'] for c in cases),
+                future_net_high_cny=max(c['future_net_cny'] for c in cases),
+                value_basis_source=value_basis_source,eligibility_source=eligibility_source,
+                fee_source=fee_source,other_cost_note=other_cost_note,
+                warning='Assumes full-lot acceptance; 5% is not a guaranteed floor. Model cancellation/unaccepted stock separately; no receipt date predicted')
+
+
+def us_liquidation_scenarios(*, market, qty, purchase_cny, freight_usd,
+                             fx_to_cny, value_basis_usd, processing_fee_usd,
+                             eligibility, eligibility_source, value_basis_source,
+                             fee_source, other_cost_usd, other_cost_note):
+    if market!='US':raise ValueError('USD wrapper is US-only; use Japan helper for JPY')
+    return liquidation_scenarios(market=market,qty=qty,purchase_cny=purchase_cny,
+        freight_local=freight_usd,fx_to_cny=fx_to_cny,value_basis_local=value_basis_usd,
+        processing_fee_local=processing_fee_usd,eligibility=eligibility,
+        eligibility_source=eligibility_source,value_basis_source=value_basis_source,
+        fee_source=fee_source,other_cost_local=other_cost_usd,other_cost_note=other_cost_note)
+
+
+def jp_liquidation_scenarios(*, market, qty, purchase_cny, freight_jpy,
+                             fx_to_cny, value_basis_jpy, processing_fee_jpy,
+                             eligibility, eligibility_source, value_basis_source,
+                             fee_source, other_cost_jpy, other_cost_note):
+    if market!='JP':raise ValueError('JPY wrapper is Japan-only; use US helper for USD')
+    return liquidation_scenarios(market=market,qty=qty,purchase_cny=purchase_cny,
+        freight_local=freight_jpy,fx_to_cny=fx_to_cny,value_basis_local=value_basis_jpy,
+        processing_fee_local=processing_fee_jpy,eligibility=eligibility,
+        eligibility_source=eligibility_source,value_basis_source=value_basis_source,
+        fee_source=fee_source,other_cost_local=other_cost_jpy,other_cost_note=other_cost_note)
+
+
 def ad_budget_for_target(qty, days, baseline_daily, baseline_ad_daily,
                          spend, clicks, direct_orders, units_per_order,
                          cpc_factor=1, cvr_factor=1, incrementality=1):
@@ -177,7 +265,22 @@ def calculate_plan(data):
                                  loss_low_cny=landed+q*(dis+extra)*fx,loss_high_cny=landed+q*(dis+extra)*fx,
                                  future_net_low_cny=-q*(dis+extra)*fx,future_net_high_cny=-q*(dis+extra)*fx,
                                  sold=0.,remaining=q))
-        names={'提前弃置'}
+        if 'liquidation' in x:
+            l=x['liquidation']
+            expected_currency='JPY' if market=='JP' else 'USD'
+            if l['market']!=market or l['currency']!=expected_currency:
+                raise ValueError('Liquidation market/currency must match plan; do not reuse another marketplace card')
+            liquid=liquidation_scenarios(
+                market=market,qty=q,purchase_cny=p,freight_local=freight,fx_to_cny=fx,
+                value_basis_local=l['value_basis_local'],processing_fee_local=l['processing_fee_per_unit_local'],
+                eligibility=l['eligibility'],eligibility_source=l['eligibility_source'],
+                value_basis_source=l['value_basis_source'],fee_source=l['fee_source'],
+                other_cost_local=l['other_cost_local'],other_cost_note=l['other_cost_note'])
+            if liquid['available']:
+                outcomes.append(dict(name=('日本' if market=='JP' else '美国')+'FBA批量清货',**liquid))
+            else:warn.append('FBA liquidation ineligible: excluded, not modeled as zero-cost clearance')
+            if l['eligibility']!='ineligible':warn.append(liquid['warning'])
+        names={'提前弃置','美国FBA批量清货','日本FBA批量清货'}
         for s in x['scenarios']:
             if s['name'] in names:raise ValueError('Duplicate or reserved scenario name')
             names.add(s['name']);daily=number(s['units_per_day'],'units_per_day')
@@ -206,8 +309,9 @@ def calculate_plan(data):
                                  loss_high_cny=landed-net_low if complete else None,
                                  recognized_period_loss_high_cny=sold*(p+freight*fx)-net_low,
                                  remaining_cost_asset_cny=0. if terminal=='dispose' else remaining*(p+freight*fx)))
-        closed=all(s['loss_high_cny'] is not None for s in outcomes)
-        best=min(outcomes,key=lambda s:s['loss_high_cny']) if closed and outcomes else None
+        candidates=[s for s in outcomes if s.get('comparable',True)]
+        closed=all(s['loss_high_cny'] is not None for s in candidates)
+        best=min(candidates,key=lambda s:s['loss_high_cny']) if closed and candidates else None
         rows.append(dict(sku=key,name=x['name'],warnings=warn,scenarios=outcomes,
                          lowest_modeled_loss_candidate=best['name'] if best else None,
                          candidate_loss_high_cny=best['loss_high_cny'] if best else None,
