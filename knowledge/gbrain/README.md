@@ -43,3 +43,8 @@
 ## Apollo第二批七篇（2026-11-24）
 
 [第二批知识入口](../apollo-wechat/batches/20261124-batch2/README.md)继续使用entity `knowledge/apollo-wechat`，摘要前缀`APOLLO20261124B2`。使用`grep`查询“生命周期”“否词范围”“零单概率”“报表粒度”“商品页”“预算耗尽”“ACoS突增”“新品预算”“核心转长尾”等术语。[本批回读记录](../apollo-wechat/batches/20261124-batch2/gbrain/verification.json)。仍为关键词记忆检索与完整知识卡定位，不是全文向量入库。
+
+
+## 统一运营知识入口（2026-11-24）
+
+[按任务统一检索知识、方法卡和Skill](../amazon-operations/README.md)。GBrain路由实体为 `knowledge/amazon-operations`；64张核心卡仍保留原来源实体。用户停用的53个旧书籍方法不再进入默认检索或调用。

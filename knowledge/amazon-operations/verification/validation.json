@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "records": 229,
+  "source_commit": "36c179565fd23484f1324e9552e2f7edcbe28e6a",
+  "scope": "embedded content integrity and references; not business effectiveness",
+  "coverage": {
+    "method-card": 64,
+    "amazon-skill": 57,
+    "unregistered-skill": 1,
+    "knowledge-resource": 85,
+    "article-implementation-notes": 22
+  },
+  "core_sources": {
+    "Hanna课程": 15,
+    "Zach公众号": 25,
+    "Apollo公众号": 24
+  },
+  "retired_books": 53,
+  "retired_book_archive_verified": true,
+  "representative_searches": 5,
+  "source_blob_references_verified": true,
+  "private_path_leaks": false
+}

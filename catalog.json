@@ -1,13 +1,13 @@
 {
   "summary": {
     "scan_date": "2026-11-11",
-    "current_bundles": 1316,
-    "bundles": 1316,
-    "current_formal_entries": 732,
-    "distinct_skill_names": 734,
-    "preferred": 744,
-    "variants": 574,
-    "packaged_bytes": 257555320,
+    "current_bundles": 1263,
+    "bundles": 1263,
+    "current_formal_entries": 679,
+    "distinct_skill_names": 681,
+    "preferred": 691,
+    "variants": 572,
+    "packaged_bytes": 256881459,
     "archive_packages_deleted": 385,
     "scope_removed_entries": 342,
     "categories": {
@@ -17,7 +17,7 @@
       "documents-data": 38,
       "general": 361,
       "learning-life": 3,
-      "marketing-copywriting": 58
+      "marketing-copywriting": 5
     },
     "note": "当前Skill文件包统计；公众号蒸馏知识单列knowledge/，不计入Skill。收录不等于真实业务验收或全部已安装。",
     "last_updated": "2026-11-24",
@@ -51,7 +51,14 @@
     },
     "packaged_bytes_snapshot_date": "2026-11-11; historical scan, not refreshed by Apollo import",
     "package_count_definition": "All tracked directories containing a SKILL.md, including variants and curated references; formal entries are a separate manifest.",
-    "preferred_note": "Package preference is independent of the formal manifest."
+    "preferred_note": "Package preference is independent of the formal manifest.",
+    "book_method_retirement": {
+      "date": "2026-11-24",
+      "count": 53,
+      "report": "reports/book-method-retirement-20261124.md",
+      "reason": "用户表示少用并要求移除四组旧版书籍方法；保留本地可恢复归档及Git历史",
+      "prevent_reimport": true
+    }
   },
   "skills": [
     {
@@ -1691,64 +1698,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "authority",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/authority",
-      "preferred": true,
-      "description": "用户在面对权威人士（或权威象征）的请求/指示时，感到\"不得不服从\"或\"不好质疑\"时激活；用户提到\"专家说\"\"上面要求的\"\"医生/领导/老师说的\"等触发词时激活。\n典型场景：用户在决定是否听从某人的建议，但仅因为对方身份（头衔、制服、豪车）而不敢独立判断；或用户对\"权威人士\"提出的明显不合理要求感到困惑但无法拒绝。\n不适用于：纯信息查询、对等关系中的正常建议交换、有充分时间独立验证的建议采纳。\n",
-      "bundle_sha256": "8e3a4ad84dfba2b44569cf5097be4fb6799f94222798c7540f6a5e51d9b12eba",
-      "entry_sha256": "05531e62e53e280bfdccfbecf4d9c1ec068136660d2cfc08d1f22e80d1e471b1",
-      "file_count": 2,
-      "bytes": 13396,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\authority\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\authority\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\authority\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "authority-transfer",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/authority-transfer",
-      "preferred": true,
-      "description": "当用户需要为产品或品牌引入权威背书以建立信任时调用此 skill。适用场景：新品上市缺乏认知度、高客单价产品需要信任支撑、功效型产品需要专业认可。不适用于：已有强品牌认知的成熟产品、低价快消品（权威背书反而显得过度包装）。关键 trigger 信号：用户提到\"认证\"\"获奖\"\"合作机构\"\"专家推荐\"\"权威背书\"。核心方法：树立权威的高地位，再描述权威的严格标准，将权威的光环嫁接到产品上。\n",
-      "bundle_sha256": "2e5167e24fde76b4a15ee9060ca80726b8e912e7278688958bdcd465d101dbc5",
-      "entry_sha256": "98d8297a19b6f739985f8dafbc5b1c7ecec368607891ebdfe9c162ef783b6303",
-      "file_count": 2,
-      "bytes": 13473,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\authority-transfer\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\authority-transfer\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\authority-transfer\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "autoplan",
       "category": "general",
       "path": "skills/general/autoplan",
@@ -2390,35 +2339,6 @@
           "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\.cursor\\skills\\gstack-benchmark-models\\SKILL.md",
           "class": "claude-installed",
           "origin": "https://gitee.com/mirrors/gstack.git"
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "bfd-formula",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/bfd-formula",
-      "preferred": true,
-      "description": "当用户需要深入理解目标客户的心理动机来撰写有共鸣的文案时调用。\n适用于：写文案前分析客户心理、客户画像不够深入、文案太平面缺乏情感共鸣、\n做用户调研准备。核心信号：用户在问\"客户到底在想什么\"\"怎么打动他们\"。\n不适用于：纯功能型产品文案（技术规格就够了）、不需要情感共鸣的B2B技术文档。\n",
-      "bundle_sha256": "7177905fad12f9dfb5d9548f7188619c283ec7893944c3e3e5c34305054a1a00",
-      "entry_sha256": "67d24774e2945d84f53693f5fb83df2768456e46c37d0d3322e6f296beb09db4",
-      "file_count": 2,
-      "bytes": 8902,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\bfd-formula\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\bfd-formula\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\bfd-formula\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
         }
       ],
       "frontmatter_warning": null
@@ -4730,35 +4650,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "click-whirr",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/click-whirr",
-      "preferred": true,
-      "description": "用户在分析自己或他人为何做出\"不理性\"的快速决策时激活；用户提到\"下意识\"\"直觉反应\"\"条件反射\"\"习惯性\"等触发词时激活。\n典型场景：用户困惑于\"为什么涨价反而卖得更好\"\"为什么一说'因为'别人就同意了\"\"为什么我没想就答应了\"。\n不适用于：纯信息查询、有充分时间深思熟虑后的决策分析、需要概率/统计工具的问题。\n",
-      "bundle_sha256": "28ee934f10e90962f697fd03aafcd6d2a05efdc69990ba076c782ddfe3e77ef0",
-      "entry_sha256": "6df070dcb2e341392838029022c2aa746477cddf211a1ab83dbd13673b6b3461",
-      "file_count": 2,
-      "bytes": 11933,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\click-whirr\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\click-whirr\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\click-whirr\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "cloudflare",
       "category": "general",
       "path": "skills/general/cloudflare",
@@ -4893,35 +4784,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "cognitive-contrast",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/cognitive-contrast",
-      "preferred": true,
-      "description": "当用户需要放大产品相对于竞品的优势时，调用此 skill。核心操作是先描述竞品差+利益少，再描述自己好+利益大，利用心理学对比原理制造心理落差。特别适用于成熟品类中\"在某些方面更好\"的产品。不适用于全新品类（没有竞品可对比）、也不适用于品牌形象广告（对比显得格局低）。关键触发信号：用户提到\"产品比竞品好但读者感知不到\"\"怎么突出差异化优势\"\"卖点太平淡想放大效果\"。\n",
-      "bundle_sha256": "48f53f0dc14f27c70d1a861bae63c6b45e57b81837c69387f1c7c633cad1d3dd",
-      "entry_sha256": "1fa51e51828081650c5697d971d129129642606b4d688e28c1e846f859f046b1",
-      "file_count": 2,
-      "bytes": 13920,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\cognitive-contrast\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\cognitive-contrast\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\cognitive-contrast\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "cold-start",
       "category": "general",
       "path": "skills/general/cold-start",
@@ -5012,35 +4874,6 @@
         {
           "path": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Microsoft VS Code\\0958016b2a\\resources\\app\\out\\vs\\sessions\\skills\\commit\\SKILL.md",
           "class": "application-bundled",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "commitment-consistency",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/commitment-consistency",
-      "preferred": true,
-      "description": "当用户因之前的承诺或表态而感到\"必须坚持下去\"，或在\"明知不对但因说到做到而无法退出\"时激活。用于识别承诺如何操控自我认知和行为，并区分机械一致与理性坚持。\n不适用于: 纯信息查询、日常惯例性选择、正常的信守承诺行为。\n",
-      "bundle_sha256": "32f4df6649f11195d70a8260cc3a90e43edf5f3879590e5c6190f661864d2773",
-      "entry_sha256": "3af4f8900bb31672266fa16bef0e3ffbbcf626fbe969d33b5ccc4f9619e7ced8",
-      "file_count": 2,
-      "bytes": 14429,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\commitment-consistency\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\commitment-consistency\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\commitment-consistency\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -5773,35 +5606,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "contrast-principle",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/contrast-principle",
-      "preferred": true,
-      "description": "用户在分析\"为什么同一件事前后感受完全不同\"\"为什么先看了贵的再看便宜的就不觉得贵\"\"为什么对方先提大要求再提小要求我就答应了\"时激活。\n典型场景：价格感知扭曲、谈判中被先大后小策略操控、人际评价被前置参照物影响。\n不适用于：单纯的价格比较、无参照物的独立判断、统计分析中的对照组设计。\n",
-      "bundle_sha256": "369642f13d6cc85096e03df29bc6c8356b244f35790c3aaf5c144c57b46ef25e",
-      "entry_sha256": "97296a56188eb0cfbaea14de81dd0d97de3c6d210b2bb09bf52af9abe2183e50",
-      "file_count": 2,
-      "bytes": 12883,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\contrast-principle\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\contrast-principle\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\contrast-principle\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "control-chrome",
       "category": "general",
       "path": "skills/general/control-chrome",
@@ -5903,35 +5707,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "copywriting-four-step-system",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/copywriting-four-step-system",
-      "preferred": true,
-      "description": "当用户需要从零写一篇完整的销售型文案，或需要诊断一篇已有文案\"为什么不卖货\"时，调用此 skill。它是元框架，统领标题抓眼球、激发购买欲、赢得信任、引导马上下单四个不可跳过的步骤，并负责组合调度其他子 skill。当用户只需要优化某个局部环节（如只想写好标题）时，不调用此 skill，而是直接调用对应的子 skill。关键触发信号：用户提到\"写文案卖货\"\"文案转化率低\"\"帮我写一篇推文/详情页/广告\"\"文案不知道哪里出了问题\"。\n",
-      "bundle_sha256": "f89756e7397abd90a290a71f4477ab272ed3f7d5307061f959acf5ae540b52ca",
-      "entry_sha256": "ce641fbc737d6905e9cee7b3484e10319188b763dae16e378fb2010e586490cf",
-      "file_count": 2,
-      "bytes": 15397,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\copywriting-four-step-system\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\copywriting-four-step-system\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\copywriting-four-step-system\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "correction-pipeline",
       "category": "general",
       "path": "skills/general/correction-pipeline",
@@ -5970,35 +5745,6 @@
         {
           "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\skills\\correction-pipeline\\SKILL.md",
           "class": "package-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "cost-accounting",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/cost-accounting",
-      "preferred": true,
-      "description": "当用户需要把产品价格\"拆解\"成小额日常消费来降低价格抵触时调用此 skill。适用场景：耐用消费品（家电、家具、课程）消费者觉得一次性支出太高、节能型产品需要展示长期节省、增量产品需要让额外花费显得微不足道。不适用于：低价一次性消费品（无需拆解）、冲动消费品类（算账反而破坏氛围）。关键 trigger 信号：用户提到\"嫌贵\"\"怎么降低价格感知\"\"每天才多少钱\"\"长期划算\"。两种核心方法：平摊法（高价品除以使用天数）和省钱法（算出长期使用节省的金额）。\n",
-      "bundle_sha256": "01df467c1b878475b632dab79f4ddfca25a56c6dbf1edbf772673076206c69dc",
-      "entry_sha256": "1ba3f8e663fcd53da004b99ee079f7ed59d31df43702fee32a7fe49561a2ece1",
-      "file_count": 2,
-      "bytes": 10780,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\cost-accounting\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\cost-accounting\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\cost-accounting\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -6578,35 +6324,6 @@
           "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\.gbrain\\skills\\gstack-cso\\SKILL.md",
           "class": "claude-installed",
           "origin": "https://gitee.com/mirrors/gstack.git"
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "customer-testimonial",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/customer-testimonial",
-      "preferred": true,
-      "description": "当用户需要为产品文案选择和编排顾客评价/口碑素材时调用此 skill。适用场景：电商详情页、落地页、社交媒体推广中需要用真实用户反馈增强说服力。不适用于：产品功能说明、品牌故事、技术参数描述。关键 trigger 信号：用户提到\"好评\"\"口碑\"\"用户反馈\"\"证言\"\"社会证明\"\"买家秀\"。此 skill 包含畅销暗示技巧——大企业列销量数据，中小企业讲生动细节。\n",
-      "bundle_sha256": "0cdcc7b433b6271d255c932715e7d47c418865611bc3987247a57709e6154915",
-      "entry_sha256": "40c8de89aa61f3fbac06c2f7291a2699a58fc87fad44529b38a5311db147ad45",
-      "file_count": 2,
-      "bytes": 12220,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\customer-testimonial\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\customer-testimonial\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\customer-testimonial\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
         }
       ],
       "frontmatter_warning": null
@@ -9713,64 +9430,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "emotion-arousal-model",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/emotion-arousal-model",
-      "preferred": true,
-      "description": "当用户在设计内容的情绪策略、选择传播内容的情绪基调、或分析\"为什么有的内容被大量分享有的却无人转发\"时激活此 skill。\n典型触发信号：用户在问\"应该用什么样的情感来打动受众\"\"为什么正能量的内容没人分享\"\"恐惧营销是否有效\"。\n不适用于：纯粹的情绪管理、心理健康咨询、或与内容传播无关的情绪设计。\n核心判断：用户是否在讨论\"情绪类型如何影响分享/传播行为\"。\n",
-      "bundle_sha256": "0b1b2213f6942d3c24710e376ee5c07576ffd55ff3a15c4ab3305575623cca39",
-      "entry_sha256": "fc0fc8eefc1ab30c9e451030a22072c5a31f1e41af929d921761b3fd695f32ea",
-      "file_count": 2,
-      "bytes": 13601,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\emotion-arousal-model\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\emotion-arousal-model\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\emotion-arousal-model\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "emotion-injection",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/emotion-injection",
-      "preferred": true,
-      "description": "当用户说\"内容质量好但没人分享\"\"产品很棒但传播不动\"时激活此 skill。\n典型触发信号：用户已有高质量内容但分享率低于预期，或在问\"怎么让内容更容易被转发\"。\n不适用于：纯粹的情绪设计理论探讨（应使用 emotion-arousal-model）、与传播无关的内容创作。\n核心判断：用户是否在寻求\"如何让已有内容获得更多分享\"的实操方法。\n",
-      "bundle_sha256": "633f4175becffe344090dbd95237a92b5ef4d59719fd5ca71ae8008565bacebb",
-      "entry_sha256": "3c019dfc3112a079af175ab312ebf33a4b23b57e1556d7e4cef94bca7f3bb99b",
-      "file_count": 2,
-      "bytes": 14087,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\emotion-injection\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\emotion-injection\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\emotion-injection\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "enrich",
       "category": "general",
       "path": "skills/general/enrich",
@@ -10073,93 +9732,6 @@
         {
           "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\skills\\fact-check\\SKILL.md",
           "class": "package-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "factual-evidence",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/factual-evidence",
-      "preferred": true,
-      "description": "当用户需要用客观数据或直观实验来证明产品性能时调用此 skill。适用场景：产品有可量化的性能优势（如更强、更轻、更持久）、需要视觉化展示产品实力、消费者对产品功效有理性疑虑。不适用于：纯情感型产品（如礼品）、无法量化的体验（如口感）。关键 trigger 信号：用户提到\"数据证明\"\"实验对比\"\"性能参数\"\"效果演示\"\"直观展示\"。核心方法分两路：直接证明（精确数据 + 链接到熟悉事物）和间接证明（设计实验创造视觉对比）。\n",
-      "bundle_sha256": "de65156e07b3907b61fac95557a0e5f5a62b942a7394334596dbb0dde1719d73",
-      "entry_sha256": "2aafc0f762fe221d8e6de76e7a82afdd6842a9ab2d6a19f6b1b33b0f9ed37c30",
-      "file_count": 2,
-      "bytes": 11771,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\factual-evidence\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\factual-evidence\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\factual-evidence\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "fear-appeal",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/fear-appeal",
-      "preferred": true,
-      "description": "当用户需要用\"先让读者感到痛，再递上解决方案\"的方式激发购买欲时，调用此 skill。核心操作是痛苦场景（具体、清晰）+ 严重后果（难以承受）两步法。特别适用于省事型、预防型和治疗型产品。不适用于享乐型/体验型产品（如零食、旅游、娱乐），也不适用于品牌形象广告。关键触发信号：用户提到\"怎么让读者意识到问题的严重性\"\"怎么制造紧迫需求\"\"产品解决一个痛点但读者不够重视\"。\n",
-      "bundle_sha256": "b1c45ee4f3d1ab3d22d1551a5442c17d1b54d9099b097acd2aedefe36f868c90",
-      "entry_sha256": "775934e7f872c749b9e976778bc47627e8238922de69bdcb04bf553c0986d915",
-      "file_count": 2,
-      "bytes": 15605,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\fear-appeal\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\fear-appeal\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\fear-appeal\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "feature-to-benefit",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/feature-to-benefit",
-      "preferred": true,
-      "description": "当用户需要将产品/服务/个人的特点转化为对受众有吸引力的利益点时调用。\n适用于：写产品文案不知从何下笔、准备销售话术、撰写简历或自我介绍、\n做产品定位思考。核心信号：用户在列举产品特点但不清楚\"别人为什么要在乎\"。\n不适用于：纯技术文档、产品规格说明（此时特色本身就是目的）。\n",
-      "bundle_sha256": "5ca6f669fde4e47ab210e97a743a50c8133a1acb6043dae53fc79c1e33952120",
-      "entry_sha256": "ad97c73fc92a4583dc4f9b8634d1d7f3d950028a2139a86c92700cc53e83dd27",
-      "file_count": 2,
-      "bytes": 9230,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\feature-to-benefit\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\feature-to-benefit\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\feature-to-benefit\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -10727,35 +10299,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "five-stage-sales",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/five-stage-sales",
-      "preferred": true,
-      "description": "当用户需要组织一段有说服力的销售文案/演示/邮件，且需要完整的逻辑结构时调用。\n适用于：写产品介绍页面、准备销售演示、写长篇销售信/邮件、设计着陆页。\n核心信号：用户有多个卖点但不知道按什么顺序排列、在写\"说服型\"文案。\n不适用于：纯信息传递、品牌口号创作、单句slogan。\n",
-      "bundle_sha256": "4f9062e8e2482fa5988a21bc5341f8af994c91661802f8ff2109482337f94ec9",
-      "entry_sha256": "3e2d86ca8d8b3d6d7550727af86afc9d29f52103b858979c53f13614b7198b3d",
-      "file_count": 2,
-      "bytes": 9189,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\five-stage-sales\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\five-stage-sales\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\five-stage-sales\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "fix-customization-evaluation-diagnostics",
       "category": "general",
       "path": "skills/general/fix-customization-evaluation-diagnostics",
@@ -11022,35 +10565,6 @@
           "path": "C:\\Users\\Administrator\\.claude\\skills\\gstack\\.slate\\skills\\gstack-freeze\\SKILL.md",
           "class": "claude-installed",
           "origin": "https://gitee.com/mirrors/gstack.git"
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "friend-chat-title",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/friend-chat-title",
-      "preferred": true,
-      "description": "当用户需要写\"亲切、像朋友聊天一样\"的文案标题时调用此 skill。适用于社交平台推广、私域文案、个人品牌内容，特别是需要拉近与读者距离的场景。不适用于需要权威感的品牌广告、不适合口语化的高端奢侈品文案。关键触发信号：用户提到\"朋友圈\"\"社群\"\"口语化\"\"亲切\"\"像朋友说话\"\"拉近关系\"等。\n",
-      "bundle_sha256": "a6b27cb38c16ebf1baf33b88225a9f9fe938d2557aec78ad7cfc15860586b1ae",
-      "entry_sha256": "531858c724c48540194208a980fbb3926258622b678899449c3b2f3f7f8a042c",
-      "file_count": 2,
-      "bytes": 8909,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\friend-chat-title\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\friend-chat-title\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\friend-chat-title\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
         }
       ],
       "frontmatter_warning": null
@@ -12582,35 +12096,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "guide-desire",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/guide-desire",
-      "preferred": true,
-      "description": "当用户在思考\"文案应该说什么才能打动人\"的根本方法论问题，或纠结于\n\"是创造需求还是满足需求\"时调用。适用于：理解文案与消费者心理的关系、\n制定文案策略方向、为新产品确定营销切入点。\n不适用于：具体文案写作执行、标题创作（用headline相关skills）。\n",
-      "bundle_sha256": "1a849a87a79b7ac0b738383ec1e3c6aa772f9be49970ec38677197322f02af27",
-      "entry_sha256": "323c9878432533569b970add5f2e96ee68da7e6960dc0cd26af934703563424b",
-      "file_count": 2,
-      "bytes": 8687,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\guide-desire\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\guide-desire\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\guide-desire\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "hackernews-frontpage",
       "category": "general",
       "path": "skills/general/hackernews-frontpage",
@@ -12649,93 +12134,6 @@
           "path": "D:\\CodexData\\.codex\\vendor_imports\\skills\\skills\\.curated\\hatch-pet\\SKILL.md",
           "class": "vendor-import",
           "origin": "https://github.com/openai/skills.git"
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "headline-eight-types",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/headline-eight-types",
-      "preferred": true,
-      "description": "当用户需要为广告/邮件/着陆页创作标题，且需要选择标题的写法风格时调用。\n适用于：标题创作卡壳、想尝试不同风格的标题、分析竞品标题属于哪种类型。\n不适用于：标题评估（用headline-four-functions）、正文写作。\n",
-      "bundle_sha256": "e21f6fcefc2d196115f5a9ded558cf1fd288a874514adb425735beec133e6ded",
-      "entry_sha256": "86730b59ec92d8e9a588ed448e222d1fbfcf03ca77246bd822adc9e200a40f4d",
-      "file_count": 2,
-      "bytes": 8909,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\headline-eight-types\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\headline-eight-types\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\headline-eight-types\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "headline-four-formulas",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/headline-four-formulas",
-      "preferred": true,
-      "description": "当用户需要按公式化方法构造广告标题，或想把产品信息转化为有力标题时调用。\n适用于：从零开始写标题、把产品卖点转化为标题、需要快速产出多个标题方案。\n不适用于：评估已有标题（用headline-four-functions）、分析竞品（用headline-eight-types）。\n",
-      "bundle_sha256": "7058954c3f78b2da8193e037bf441fa0e30b6bcebcc57efdfde42a27604b5114",
-      "entry_sha256": "1bb1a00ea92b6f5123406b568de909fa97ac69da1b3c49b0cce3af7a75b24bec",
-      "file_count": 2,
-      "bytes": 8469,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\headline-four-formulas\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\headline-four-formulas\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\headline-four-formulas\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "headline-four-functions",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/headline-four-functions",
-      "preferred": true,
-      "description": "当用户需要撰写或评估广告标题/邮件主题/页面首屏文案时调用。\n适用于：写产品标题但不知如何组织、评估现有标题是否有效、\n设计直邮信封文案或网站首屏。核心判断：用户正在处理\"第一印象\"文案。\n不适用于：正文写作、视觉设计、品牌策略讨论。\n",
-      "bundle_sha256": "1cc8a4afb2986231707af25cb3c68d13fa73763fb14f7b17ac05bfd01de5490c",
-      "entry_sha256": "a47660927e40769f6450f8942bf5a2f34db909354422ee1c127f6f83cdc6b693",
-      "file_count": 2,
-      "bytes": 9812,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\headline-four-functions\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\headline-four-functions\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\headline-four-functions\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
         }
       ],
       "frontmatter_warning": null
@@ -13882,35 +13280,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "justified-consumption",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/justified-consumption",
-      "preferred": true,
-      "description": "当用户在撰写文案时需要消除读者\"花钱的负罪感\"，或产品本身属于\"享受型/非刚需\"品类时调用此 skill。核心任务是将购买理由重新归类到四大正当消费类别之一（上进、送礼、健康、孩子），让读者觉得\"这笔钱花得对\"。不适用于功能性刚需产品（如冰箱、洗衣机），也不适用于 B2B 场景。关键触发信号：用户提到\"客单价高\"\"客户犹豫\"\"觉得贵\"\"不好意思买\"\"享受型产品\"等。\n",
-      "bundle_sha256": "1da969889b21d3e6354fe91691a78bdd8a9cf9b16011a3cfcbbd013d07f59aaa",
-      "entry_sha256": "deb7cfb0a98c0cfedf627703dbece8782a8f989e2a5ef6b9929b29aa87376d3b",
-      "file_count": 2,
-      "bytes": 9812,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\justified-consumption\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\justified-consumption\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\justified-consumption\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "keyword-asset-library",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/keyword-asset-library",
@@ -15024,35 +14393,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "liking",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/liking",
-      "preferred": true,
-      "description": "当用户发现自己对提出请求的人产生了超乎寻常的好感、或意识到好感正在影响自己的判断时激活此 skill。\n典型场景：被销售员的热情和相似性打动、因为朋友推荐而购买不需要的东西、被恭维后难以拒绝请求、因外表魅力而信任陌生人。\n不适用于：基于理性的产品和方案比较、正常社交中自然产生的好感、已建立长期信任关系的人际互动。\n",
-      "bundle_sha256": "35c20b3be06bc720fe5e0bc13c382d0b9f00d83f93cbef7299344c306c65337c",
-      "entry_sha256": "425711f14e11ceba85889307ea16713331794bdd8b344f7169dd33aa5c900ae4",
-      "file_count": 2,
-      "bytes": 14798,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\liking\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\liking\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\liking\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "linear",
       "category": "apps-integrations",
       "path": "skills/apps-integrations/linear",
@@ -15125,64 +14465,6 @@
         {
           "path": "D:\\DesktopStorage\\项目文件\\.claude\\skills\\listing-optimizer\\skill.md",
           "class": "claude-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "long-vs-short-copy",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/long-vs-short-copy",
-      "preferred": true,
-      "description": "当用户纠结文案该写长还是写短时调用。适用于：规划广告/邮件/着陆页篇幅、\n别人说\"没人看长文案\"时需要决策依据、产品复杂不知道该写多少。\n核心信号：用户在问\"文案写多长合适\"\"会不会太长了\"。\n不适用于：已有明确篇幅要求、纯社交媒体短文案。\n",
-      "bundle_sha256": "b762354cf55459134df141242fea11a32abc8edcca3a415af83724a6c275ce71",
-      "entry_sha256": "818d6abbf6a8e3c3d321f2794287064bec18b256ab1d7d7906c29566dc0009fd",
-      "file_count": 2,
-      "bytes": 8338,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\long-vs-short-copy\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\long-vs-short-copy\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\long-vs-short-copy\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "lowball",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/lowball",
-      "preferred": true,
-      "description": "当优惠条件在交易即将完成时被悄悄撤回，或用户发现最初做决定的理由已不存在却仍想继续时激活。用于识别\"承诺自生长\"机制并做出理性重评估。\n不适用于: 正常的价格调整、交易条款的透明变更、无承诺情境下的条件变化。\n",
-      "bundle_sha256": "483b797154a1edf348a5d87164ae9123da58ea3c719518b5bd94dd19b6af9a54",
-      "entry_sha256": "1ee43bc7a76989fc210b0ae36d8d04524fa798d36edb7c30920a51afb16f5953",
-      "file_count": 2,
-      "bytes": 13816,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\lowball\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\lowball\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\lowball\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -15703,35 +14985,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "message-over-messenger",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/message-over-messenger",
-      "preferred": true,
-      "description": "当用户在纠结\"该不该投KOL\"\"预算该花在渠道还是内容上\"\"是不是找到关键人物就能引爆传播\"时调用此 skill。核心信号：用户在讨论KOL投放策略、影响者营销预算分配、是否需要找\"对的人\"来传播。不适用于：渠道运营的纯执行决策（如选哪个KOL）、B2B大客户销售（关系驱动而非传播驱动）、品牌代言人长期签约（品牌形象考量而非传播考量）。关键触发：涉及\"KOL值不值得投\"\"预算花在渠道还是内容\"\"引爆传播靠什么\"的讨论。\n",
-      "bundle_sha256": "dcaaef69da7d36f27025259d7f45670341aca5346069826776d75cba3668cdb6",
-      "entry_sha256": "d0a5a397b1395f0afcc4016ce62c4397e541bbc203c54c648aae0bfd4de450e8",
-      "file_count": 2,
-      "bytes": 15400,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\message-over-messenger\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\message-over-messenger\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\message-over-messenger\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "metric-diagnostics",
       "category": "general",
       "path": "skills/general/metric-diagnostics",
@@ -16035,35 +15288,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "motivation-crowding",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/motivation-crowding",
-      "preferred": true,
-      "description": "当用户在设计推荐计划、分销体系、用户激励方案时，需要警惕金钱激励排挤用户自发分享动机时调用此 skill。核心信号：用户在讨论\"推荐奖励\"\"推荐返现\"\"分销佣金\"\"激励用户分享\"。不适用于：完全不依赖口碑传播的获客模式（如纯SEM/SEO流量）、员工激励（非用户口碑场景）、B2B渠道返利（商业行为而非社交分享）。关键触发：涉及\"推荐奖励\"\"分享激励\"\"用户裂变\"的决策场景。\n",
-      "bundle_sha256": "a35f2d7f943f149644776b144250592c55e13ac8f3f33ddef14f68965a287f52",
-      "entry_sha256": "4c250e121ccfdff3e9c5a9f319ebd31866c08456bba0718f74637355b7e8432b",
-      "file_count": 2,
-      "bytes": 14982,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\motivation-crowding\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\motivation-crowding\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\motivation-crowding\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "narrator",
       "category": "general",
       "path": "skills/general/narrator",
@@ -16179,35 +15403,6 @@
           "path": "D:\\CodexData\\.codex\\vendor_imports\\skills\\skills\\.curated\\netlify-deploy\\SKILL.md",
           "class": "vendor-import",
           "origin": "https://github.com/openai/skills.git"
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "news-editorial-title",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/news-editorial-title",
-      "preferred": true,
-      "description": "当用户需要为产品文案撰写\"像新闻一样\"的吸引眼球标题时调用此 skill。适用于需要建立权威感、新鲜感的产品推广场景，特别是新品发布、技术突破、明星同款等。不适用于日常温馨类产品、情感类文案或私域朋友圈文案。关键触发信号：用户提到\"标题\"\"点击率\"\"新闻感\"\"权威感\"\"曝光\"\"新品\"等词。\n",
-      "bundle_sha256": "ab4668e6ba5dc8d04d4da0198b57b6d71a7d2aff895617b581a2f554e4ef73f4",
-      "entry_sha256": "bf4c953537659475045c2a8a765789ad3fa495f2e2313402152c6940993a3572",
-      "file_count": 2,
-      "bytes": 8982,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\news-editorial-title\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\news-editorial-title\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\news-editorial-title\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
         }
       ],
       "frontmatter_warning": null
@@ -18924,35 +18119,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "pluralistic-ignorance",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/pluralistic-ignorance",
-      "preferred": true,
-      "description": "当用户在紧急或模糊情境中观察到众人无动于衷、自己也因此犹豫不决时激活此 skill。\n典型场景：有人在公共场所需要帮助但无人行动、会议上没人质疑明显有问题的方案、团队中出现集体沉默。\n不适用于：有明确判断标准的决策、不存在\"人人参考人人\"循环的一般性从众行为、需要权威介入而非旁观者行动的场合。\n",
-      "bundle_sha256": "cd5cc7ad641e9f5f40b870b3f4e3625bb6fc86e2f13daf6ab5b8a88d2332c10e",
-      "entry_sha256": "6167ce6b2810ffd2a115c1ac74acf4be68b3eb24b4fae7c43bd72b5cf8245248",
-      "file_count": 2,
-      "bytes": 14188,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\pluralistic-ignorance\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\pluralistic-ignorance\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\pluralistic-ignorance\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "postgres-adopt",
       "category": "general",
       "path": "skills/general/postgres-adopt",
@@ -19050,35 +18216,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "practical-tip-title",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/practical-tip-title",
-      "preferred": true,
-      "description": "当用户需要撰写\"指出痛点+给出解决方案\"类型的文案标题时调用此 skill。适用于知识付费、工具类产品、生活服务、课程推广等场景，特别是读者有明确苦恼且产品能直接解决的状况。不适用于纯情感类文案、品牌形象广告或娱乐内容。关键触发信号：用户提到\"痛点\"\"苦恼\"\"解决方案\"\"怎么解决\"\"帮你搞定\"等。\n",
-      "bundle_sha256": "d61a074e86c52762689f0630f8090e0f766647a55907d4e85422512d0fa7bda3",
-      "entry_sha256": "7a9bc78297bad7253e15c3f943cd14141ecfa7e3abc89fae837c417a9fdc246a",
-      "file_count": 2,
-      "bytes": 9754,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\practical-tip-title\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\practical-tip-title\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\practical-tip-title\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "Presentations",
       "category": "documents-data",
       "path": "skills/documents-data/presentations",
@@ -19116,35 +18253,6 @@
         {
           "path": "C:\\Users\\Administrator\\.codex\\plugins\\cache\\openai-primary-runtime\\presentations\\26.826.12353\\skills\\presentations\\SKILL.md",
           "class": "plugin-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "price-anchor",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/price-anchor",
-      "preferred": true,
-      "description": "当用户需要让产品价格显得划算、需要降低消费者的价格抵触时调用此 skill。适用场景：中高客单价产品定价策略、促销活动文案、需要让消费者感受到\"超值\"的任何场景。不适用于：低价快消品（价格本身就低，无需锚定）、奢侈品（高价本身就是定位，不需要显得便宜）。关键 trigger 信号：用户提到\"嫌贵\"\"性价比\"\"怎么让价格看起来划算\"\"价格对比\"\"超值感\"。此 skill 包含\"惊喜优惠标题\"技巧——在标题场景中先抛出高价值信息再揭示低价。\n",
-      "bundle_sha256": "a16e803aa1f78ede7d900d351c500f0ec542edeeaad7ea0c4b732b1dc9cadc4a",
-      "entry_sha256": "dd51eb953c5a1fcbd00227c611443fee71b2e22ffa74689ed229682f126de11e",
-      "file_count": 2,
-      "bytes": 10108,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\price-anchor\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\price-anchor\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\price-anchor\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -19317,93 +18425,6 @@
         {
           "path": "C:\\Users\\Administrator\\.codex\\.tmp\\plugins\\plugins\\codex-security\\skills\\propose-security-hardening\\SKILL.md",
           "class": "plugin-marketplace-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "prospect-theory-packaging",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/prospect-theory-packaging",
-      "preferred": true,
-      "description": "当用户在设计促销、定价或折扣策略，需要让\"省钱\"感知最大化时调用此 skill。核心信号：用户在纠结\"怎么呈现折扣更有吸引力\"\"消费者会不会觉得划算\"\"原价和折扣价该怎么标\"。不适用于：纯成本核算、B2B大额复杂定价谈判、品牌溢价策略（与折扣无关）。关键触发：涉及\"打折\"\"促销\"\"优惠\"\"划算\"等定价呈现决策的场景。\n",
-      "bundle_sha256": "8495a89507c04fb603e0723a05123563758853ccf12d0fbadd7197f4dc1d283e",
-      "entry_sha256": "b69e6912a00a934e31824bbc21752c96693f35d0f3263f21014e120d40312a83",
-      "file_count": 2,
-      "bytes": 13143,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\prospect-theory-packaging\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\prospect-theory-packaging\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\prospect-theory-packaging\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "pseudo-logic-persuasion",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/pseudo-logic-persuasion",
-      "preferred": true,
-      "description": "当用户需要让广告文案中的产品承诺更有说服力、更有\"证据感\"时调用。\n适用于：写出产品好处但客户不信、需要在文案中加入\"证明\"元素、\n做竞品对比文案。核心信号：用户在问\"怎么让客户相信\"\"怎么证明我的产品好\"。\n不适用于：纯品牌形象传播（不需要证明）、虚假宣传（造假不是伪逻辑）。\n",
-      "bundle_sha256": "6c12e24277f8309e32bcba44a1091c02e4b0d703a4f0e49c072fdf885ec8005c",
-      "entry_sha256": "97e7b289e57ad3ad56f0a0c51bf8fbde20cef387f92712b823bc9702912e8b30",
-      "file_count": 2,
-      "bytes": 8720,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\pseudo-logic-persuasion\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\pseudo-logic-persuasion\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\pseudo-logic-persuasion\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "publicity-backfire",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/publicity-backfire",
-      "preferred": true,
-      "description": "当用户在设计公益宣传、负面信息传播、\"禁止做X\"类信息、或引用\"很多人在做X（不好行为）\"的数据来警示时激活此 skill。\n典型触发信号：用户说\"我要做一个反毒品/反霸凌/反盗版的宣传活动\"，或在广告中引用不良行为的发生率数据。\n不适用于：正面行为的推广、品牌建设、或与\"公共性反噬\"无关的一般传播设计。\n核心判断：用户是否在传播\"不要做某事\"的信息，且该信息可能让不良行为变得更可见。\n",
-      "bundle_sha256": "b1042a9c7f0ffdfd5425f1c57356555b6169e7c75330fc3a966d073da29cd8a0",
-      "entry_sha256": "5a39a5eefbe5bcc4a9ab98575645b762dc79b2b32c643833ca69e5774a177dd7",
-      "file_count": 2,
-      "bytes": 15524,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\publicity-backfire\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\publicity-backfire\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\publicity-backfire\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -20241,35 +19262,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "reciprocation",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/reciprocation",
-      "preferred": true,
-      "description": "用户在分析\"为什么接受别人小恩惠后无法拒绝大请求\"\"为什么免费试吃会让人买不想买的东西\"\"为什么不好意思拒绝别人的要求\"时激活。\n典型场景：被免费样品/礼物/帮忙后产生亏欠感、被不请自来的恩惠绑架、面对互惠式让步感到无法说不。\n不适用于：正常的朋友间礼尚往来（双方对等）、商业合同的公平交换、无关社交义务的纯技术决策。\n",
-      "bundle_sha256": "35917085209b0e51fef0a34aa04acbbee292f069e0c613f9bebb84f7b3866408",
-      "entry_sha256": "1c1992e75e03795a0a75e0be345757c66c143acb8089aa6e32f88e164ef755b0",
-      "file_count": 2,
-      "bytes": 15047,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\reciprocation\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\reciprocation\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\reciprocation\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "reference-pack",
       "category": "general",
       "path": "skills/general/reference-pack",
@@ -20288,35 +19280,6 @@
         {
           "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\examples\\skillpack-reference\\skills\\reference-pack\\SKILL.md",
           "class": "package-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "rejection-then-retreat",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/rejection-then-retreat",
-      "preferred": true,
-      "description": "当对方先提大要求被拒后立刻换成小要求，用户感到\"占了便宜\"或\"谈成了好交易\"时激活。用于识别拒绝-后撤策略的操控并制定防御。\n不适用于: 正常的讨价还价、双方诚意的逐步让步、纯信息查询。\n",
-      "bundle_sha256": "dd8256153f893f810da9fcdf5eae4076025d567deb9d61b387a195cb26c4be0c",
-      "entry_sha256": "53008d9dcc89133f09d7662da601afa368f92facf9a8b0108f3c6d2a5acc26fd",
-      "file_count": 2,
-      "bytes": 12337,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\rejection-then-retreat\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\rejection-then-retreat\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\rejection-then-retreat\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -20924,35 +19887,6 @@
         {
           "path": "C:\\Users\\Administrator\\.bun\\install\\global\\node_modules\\gbrain\\skills\\research-compendium\\SKILL.md",
           "class": "package-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "research-four-steps",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/research-four-steps",
-      "preferred": true,
-      "description": "当用户准备写文案/广告/销售材料，需要在动笔前收集和整理信息时调用。\n适用于：接到文案委托不知从何开始、写产品文案前做功课、\n为新客户准备提案。核心信号：用户说\"要写XX的文案\"但还没研究产品。\n不适用于：已有充分产品知识、纯创意发想（不需要研究支撑）。\n",
-      "bundle_sha256": "ea894da57984ebbd3a1d3d1aad14bbcc1ee4481f62bd0d86e5d0b9b88b974ead",
-      "entry_sha256": "8b02a9c002d97ab722c1e274cd78119203de19a715883cf3ff2c4ed684e78f78",
-      "file_count": 2,
-      "bytes": 8669,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\research-four-steps\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\research-four-steps\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\research-four-steps\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -21614,35 +20548,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "rule-of-100",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/rule-of-100",
-      "preferred": true,
-      "description": "当用户在纠结\"折扣应该用百分比还是绝对金额来呈现\"时调用此 skill。核心信号：用户在设计促销文案、纠结\"写省20%还是省50元更有吸引力\"。不适用于：B2B大额复杂定价（涉及多方审批、长期合同）、非价格类促销（赠品、增值服务）、品牌溢价定价策略。关键触发：涉及\"打折怎么写\"\"折扣怎么显示\"\"促销文案\"的决策场景。\n",
-      "bundle_sha256": "40fcafd79b55bb596299420a2d6b7409229d1b21e421a5c32c905cd7ece5917c",
-      "entry_sha256": "bebfc44be197f60545c9ab308b3f3433fe79c59997d6204c2dcc19f6a33d1af8",
-      "file_count": 2,
-      "bytes": 13530,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\rule-of-100\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\rule-of-100\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\rule-of-100\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "run-e2e-tests",
       "category": "development-automation",
       "path": "skills/development-automation/run-e2e-tests",
@@ -21743,35 +20648,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "sales-not-art",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/sales-not-art",
-      "preferred": true,
-      "description": "当用户混淆了广告文案和文学创作的目标，或正在纠结\"文案够不够有创意\"时调用。\n适用于：文案评审时陷入\"够不够漂亮\"的争论、团队创意方向偏离销售目标、\n新手文案写手建立正确的职业认知。核心信号：用户在问\"文案够不够有创意\"而不是\n\"文案能不能卖货\"。不适用于：纯文学创作、品牌视觉设计讨论。\n",
-      "bundle_sha256": "422fadfa6b46f1200ad06d2df5c670a847c65c5fe8cc79454a2bcbe5647db1bb",
-      "entry_sha256": "b4f9d5ff7b4c1ceec1ffbcd545d38e8c3a5c9c89e4ca745b8bc264de0264bc98",
-      "file_count": 2,
-      "bytes": 9194,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\sales-not-art\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\sales-not-art\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\sales-not-art\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "sandbox-sdk",
       "category": "general",
       "path": "skills/general/sandbox-sdk",
@@ -21814,35 +20690,6 @@
         {
           "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\vercel\\skills\\satori\\SKILL.md",
           "class": "plugin-marketplace-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "scarcity",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/scarcity",
-      "preferred": true,
-      "description": "用户在面对\"数量有限\"\"限时优惠\"\"最后机会\"\"别人也在抢\"等稀缺信号时感到迫切和焦虑时激活；用户提到\"抢购\"\"限量\"\"错过就没了\"\"独家\"等触发词时激活。\n典型场景：用户被\"仅剩2件\"\"限时折扣\"\"别人也在看这套房\"等信息催促做出购买决策，感到焦虑但无法冷静；或用户发现自己对某件本不感兴趣的东西因\"快买不到了\"突然变得渴望。\n不适用于：正常的供需分析、不需要紧迫决策的购买行为、对稀缺物品的专业收藏评估。\n",
-      "bundle_sha256": "983c4dbae0d168e2a8046498f0294e127a9492a2b7c62767cb3f25b69cdcdd28",
-      "entry_sha256": "41348ca4871cd4398d5d7f43bb32886f55f3875ba36afc295f398a3ed31e45f6",
-      "file_count": 2,
-      "bytes": 14933,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\scarcity\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\scarcity\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\scarcity\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -22411,35 +21258,6 @@
         {
           "path": "C:\\Users\\Administrator\\AppData\\Roaming\\LarkShell\\aha\\users\\06e3e0abe6dc2b30f645267fa31e392d\\doubao\\.doubao\\agent_mode\\workspace\\.skills\\seedream-50\\SKILL.md",
           "class": "application-bundled",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "sensory-occupation",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/sensory-occupation",
-      "preferred": true,
-      "description": "当用户需要让读者在脑海中\"试用\"产品，用文字还原产品的使用体验时，调用此 skill。核心操作是假设顾客正在使用产品，依次描述眼睛、鼻子、耳朵、舌头、身体和心里的直接感受（六感描写）。适用于所有ToC实体产品（食品、饮品、个护、家居、小家电等）的购买欲激发环节。不适用于纯逻辑/抽象产品（如保险条款、法律咨询）的感官描写。关键触发信号：用户提到\"产品体验感写不出来\"\"怎么写出好吃/好用的感觉\"\"产品卖点太平淡不够吸引人\"。\n",
-      "bundle_sha256": "f361055817314600f2ce4fe98496fa39370fd916fe23a8a3071305517945c9ad",
-      "entry_sha256": "35ab7440c261f20319d8f3494f384f25b623d9e1265e76a99f339954c5206874",
-      "file_count": 2,
-      "bytes": 13395,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\sensory-occupation\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\sensory-occupation\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\sensory-occupation\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -24016,35 +22834,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "shortcut-defense",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/shortcut-defense",
-      "preferred": true,
-      "description": "用户在面对多个影响力线索叠加（如同时出现\"限时\"\"已售X万\"\"专家推荐\"）时需要系统性判断时激活；用户提到\"信息过载\"\"决策疲劳\"\"不知道该信什么\"\"怎么判断真假\"等触发词时激活。\n典型场景：用户在信息过载的环境中感到无法深入分析，需要快速判断是否可以信任当前的捷径信号；或用户想建立一套系统性的防御框架，而非逐一应对每种影响力武器。\n不适用于：单一影响力原理的分析（应使用对应的专项skill）、纯学术讨论、不需要做决策的情境。\n",
-      "bundle_sha256": "fe62617b9bac7a087fda08a85f70d1eb9a7e08c422348cad13ab7252d62f47a0",
-      "entry_sha256": "22aaea902658d5fd53de60bfe64ab462817cb76ec5fee1fb008ce718e2290ae3",
-      "file_count": 2,
-      "bytes": 15264,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\shortcut-defense\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\shortcut-defense\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\shortcut-defense\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "sign-in-with-vercel",
       "category": "general",
       "path": "skills/general/sign-in-with-vercel",
@@ -24755,64 +23544,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "social-currency",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/social-currency",
-      "preferred": true,
-      "description": "当用户在想\"怎么让产品被人讨论\"\"为什么没人分享我的内容\"\"怎么让用户主动传播\"\"让产品成为社交谈资\"时激活此skill。\n典型触发信号：用户提到\"社交货币\"\"让人愿意分享\"\"让产品有话题性\"\"怎么制造口碑\"\"用户不愿意讨论我的产品\"等。\n不适用于：纯品牌知名度问题（那是曝光问题）、产品质量问题（那是产品问题）、价格竞争力问题（那是定价问题）。\n社交货币铸造三法：内在吸引力（反常识事实）、游戏杠杆（积分排名徽章）、稀缺归属感（限量邀请制）。三种方法分别挖掘产品中让人\"显得聪明\"\"显得有成就\"\"显得有特权\"的属性。\n",
-      "bundle_sha256": "4808e5b7f03dec3b331dae91d9d80e372d1c004e74ae409704715ff39909a011",
-      "entry_sha256": "e42cd19d762e51a24e20737c67fedab8cafbbaab0248a3addd667ed9c2c552b1",
-      "file_count": 2,
-      "bytes": 17967,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\social-currency\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\social-currency\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\social-currency\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "social-proof",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/social-proof",
-      "preferred": true,
-      "description": "当用户在不确定情境下倾向于参考他人行为做决策、或发现自己在跟随群体行动却说不清原因时激活此 skill。\n典型场景：看到\"销量第一\"标签就产生信任、新环境中观察别人怎么做自己就怎么做、被伪造的社会证据（罐头笑声、假好评）影响判断。\n不适用于：有明确标准和专业知识的决策、刻意的社会学习与模仿、有意识地参考他人经验的理性比较。\n",
-      "bundle_sha256": "56264115c4964c81d8b7d318477cc49b734c089cfa26ec413f2bfbe0d12c1667",
-      "entry_sha256": "f897efc83c770ac0043c305c3a45084e398e4d56434dd47a06004059f14727ff",
-      "file_count": 2,
-      "bytes": 14107,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\influence-skill\\social-proof\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\influence-skill\\social-proof\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\influence-skill\\social-proof\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "soul-audit",
       "category": "general",
       "path": "skills/general/soul-audit",
@@ -24989,35 +23720,6 @@
         {
           "path": "C:\\Users\\Administrator\\.cursor\\skills-cursor\\statusline\\SKILL.md",
           "class": "project-or-source",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "stepps-diagnostic",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/stepps-diagnostic",
-      "preferred": true,
-      "description": "当用户在设计传播策略、评估内容/产品/活动的传播潜力、或想知道\"为什么我的内容没人分享\"时激活此skill。\n典型触发信号：用户提到\"传播策略\"\"口碑营销\"\"病毒式传播\"\"怎么让人分享\"\"这个活动能不能火\"\"评估传播力\"等关键词。\n不适用于：纯广告投放优化（那是媒介购买问题）、内容创作技巧（那是写作skill）、品牌定位（那是战略问题）。\nSTEPPS六维诊断框架：社交货币、诱因、情绪、公共性、实用价值、故事。逐一检查传播内容的六维属性，识别短板并给出补强建议。\n",
-      "bundle_sha256": "d4009dff39a876bd2d60f398910890a4c18a350428d1e40287f0b7b1c68adf87",
-      "entry_sha256": "7e7087a3a9eb280d97a480cbb90bfe186b8aa3ed5a2621e197c79b393d5873ea",
-      "file_count": 2,
-      "bytes": 16185,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\stepps-diagnostic\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\stepps-diagnostic\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\stepps-diagnostic\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -25880,35 +24582,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "toxic-parasite",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/toxic-parasite",
-      "preferred": true,
-      "description": "当用户在讨论竞争策略、以小博大、如何利用对手的资源为自己传播时激活此 skill。\n典型触发信号：用户提到竞争对手的广告预算远超自己、想\"借力打力\"、或在寻找低成本对抗大品牌的策略。\n不适用于：产品差异化定位、一般性品牌建设、或与竞争无关的传播设计。\n核心判断：用户是否有一个明确的\"对手\"且想利用对手的已有曝光来传播自己的信息。\n",
-      "bundle_sha256": "40fb17c5e4ffe148e7fde89172b290a8397314339c7a688bf869516ded8daf81",
-      "entry_sha256": "7a82ab06662240ebd8a3169517d39aa13ecc5e069ad9ea0af7d85167df1665fe",
-      "file_count": 2,
-      "bytes": 14238,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\toxic-parasite\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\toxic-parasite\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\toxic-parasite\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "track-findings",
       "category": "general",
       "path": "skills/general/track-findings",
@@ -26003,93 +24676,6 @@
         {
           "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\codex-security\\skills\\triage-finding\\SKILL.md",
           "class": "plugin-marketplace-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "trigger-evaluation",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/trigger-evaluation",
-      "preferred": true,
-      "description": "当用户在评估\"这个诱因好不好\"\"这个场景绑定有没有效\"\"咖啡和热巧克力哪个是更好的诱因\"时激活此skill。\n典型触发信号：用户提到\"评估诱因\"\"这个场景绑定行不行\"\"选什么作为品牌诱因\"\"诱因效果好不好\"\"哪个刺激物更适合做激活线索\"等。\n不适用于：还在找诱因的阶段（那是trigger-habitat的工作）、评估内容的趣味性（那是social-currency的工作）、评估情绪感染力（那是情绪skill的工作）。\n有效诱因评估矩阵：频率（诱因多久出现一次）、强度（诱因是否专一指向产品）、情境（诱因激活时用户能否采取行动）三维量化评估。频率比强度更重要。\n",
-      "bundle_sha256": "0eb8cec983ae7708372ecadeea1a4bc4a80033db92e6466774bae82dbd96d5a9",
-      "entry_sha256": "fca104b698da4bcbb008e7487f0ef75832e04a09dad0f61bc1727ac638f668b4",
-      "file_count": 2,
-      "bytes": 16999,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\trigger-evaluation\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\trigger-evaluation\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\trigger-evaluation\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "trigger-habitat",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/trigger-habitat",
-      "preferred": true,
-      "description": "当用户在想\"怎么让产品持续被记住\"\"怎么让口碑不光是一阵风\"\"怎么让用户在日常生活中想到我的产品\"时激活此skill。\n典型触发信号：用户提到\"持续口碑\"\"长期被记住\"\"日常场景绑定\"\"怎么让产品不被遗忘\"\"产品曝光频率低\"\"怎么扩大产品的联想空间\"等。\n不适用于：纯品牌知名度问题（那需要广告曝光）、产品设计改进（那是产品skill）、一次性事件策划（那是活动skill）。\n诱因栖息地开发模型：将产品与高频日常场景绑定，扩展产品在消费者生活中的\"激活网络\"，从偶尔被想起变为频繁被激活。核心隐喻：产品需要找到自己的\"栖息地\"——一个由日常诱因构成的生态环境。\n",
-      "bundle_sha256": "c1e0471f6dcd94d8ac31090be0fa6cd94b81b6980e5d9860fe7fd20fd902cf58",
-      "entry_sha256": "364504b9df4db436d4a9cd1e68b65541e4dc32a71eaf5110be9fc3efb52b23ec",
-      "file_count": 2,
-      "bytes": 17192,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\trigger-habitat\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\trigger-habitat\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\trigger-habitat\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "trojan-horse",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/trojan-horse",
-      "preferred": true,
-      "description": "当用户在设计故事营销、内容营销或品牌叙事时，需要确保品牌信息随故事一起被传播时调用此 skill。核心信号：用户在构思\"品牌故事\"\"病毒视频\"\"内容营销\"，希望故事不仅被传播还能带动品牌。不适用于：纯品牌曝光（如Logo植入）、纯娱乐内容（不承载商业信息）、新闻公关事件（非叙事驱动）。关键触发：涉及\"讲品牌故事\"\"做病毒视频\"\"内容怎么植入品牌\"的场景。\n",
-      "bundle_sha256": "898f29a5b0cb547145f5eb93170a26e231672066442ecd645320a71b25b81c0e",
-      "entry_sha256": "fe6fa0addef7d2c9d700e1dffd9f5606fe884b9224a5d9e91e01d5db7ecad55d",
-      "file_count": 2,
-      "bytes": 14992,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\trojan-horse\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\trojan-horse\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\trojan-horse\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -26650,35 +25236,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "usage-scenario",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/usage-scenario",
-      "preferred": true,
-      "description": "当用户需要帮读者\"看到\"自己在什么具体场景下使用产品时，调用此 skill。核心操作是设计具体的一天/一周中多个使用场景，让读者无需费力想象就能看到\"什么时候用\"。不适用于只需要一个使用场景的产品（如婚纱、墓地等低频高客单价产品需要\"情感峰值最大化\"而非多场景覆盖），也不适用于产品定位模糊连目标用户都不清楚的情况。关键触发信号：用户提到\"读者不知道什么时候用\"\"怎么让读者觉得产品有用\"\"怎么展示产品的多用途\"。\n",
-      "bundle_sha256": "402a14109a50f54821036455034a7c0cc21a4b37b47f75584a2e468a51b43163",
-      "entry_sha256": "9a5bfeb354a22cc2fb8e11763e5f3546621699b7276714a56e963a682d9e11c5",
-      "file_count": 2,
-      "bytes": 14149,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\viral-copywriting-skill\\usage-scenario\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\viral-copywriting-skill\\usage-scenario\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\viral-copywriting-skill\\usage-scenario\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "user-context",
       "category": "general",
       "path": "variants/user-context/1c65b6c65efc",
@@ -26783,35 +25340,6 @@
         {
           "path": "D:\\CodexData\\.codex\\.tmp\\plugins\\plugins\\superpowers\\skills\\using-superpowers\\SKILL.md",
           "class": "plugin-marketplace-cache",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "usp-extraction",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/usp-extraction",
-      "preferred": true,
-      "description": "当用户需要找出产品/服务的独特竞争优势来写定位文案或广告主轴时调用。\n适用于：产品同质化严重不知怎么差异化、新产品定位、重新审视现有产品的竞争优势。\n核心信号：用户在问\"我的产品和别人有什么不同\"\"怎么让客户选我而不是对手\"。\n不适用于：已有明确USP只需要执行、不需要竞争分析的产品（如垄断市场）。\n",
-      "bundle_sha256": "0f19f717cec3f307e7d7356add88d7936d804347fa2470ca53482a57bab663a9",
-      "entry_sha256": "51e545835e2abd01f613954ac45d33422ca1233d8e392b11e3511e67659e1d6b",
-      "file_count": 2,
-      "bytes": 9373,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\copywriters-handbook-skill\\usp-extraction\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\copywriters-handbook-skill\\usp-extraction\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\copywriters-handbook-skill\\usp-extraction\\SKILL.md",
-          "class": "codex-installed",
           "origin": ""
         }
       ],
@@ -27297,35 +25825,6 @@
       "frontmatter_warning": null
     },
     {
-      "name": "visibility-design",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/visibility-design",
-      "preferred": true,
-      "description": "当用户在想\"怎么让别人看到我的产品\"\"怎么让用户使用产品的行为被更多人注意到\"\"产品是私密的怎么推广\"时激活此 skill。\n典型触发信号：用户的产品是私下使用的（如软件、药品、内衣），或在问\"为什么好产品没人知道\"。\n不适用于：纯广告投放策略、内容营销、或与\"可见性\"无关的品牌问题。\n核心判断：用户是否在试图解决\"产品使用行为不可被观察\"的传播瓶颈。\n",
-      "bundle_sha256": "e62c8abeec2f070583ec9d7950428b5646434bc19890a94dcf1c479900c4140d",
-      "entry_sha256": "7d04a37f73795ef5259a9968cf1d66711381aaf4bdef71aca60d4498cdafb941",
-      "file_count": 2,
-      "bytes": 14945,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\visibility-design\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\visibility-design\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\visibility-design\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "visualization-strategy-and-critique",
       "category": "general",
       "path": "skills/general/visualization-strategy-and-critique",
@@ -27801,35 +26300,6 @@
           "path": "D:\\CodexData\\.codex\\vendor_imports\\skills\\skills\\.curated\\winui-app\\SKILL.md",
           "class": "vendor-import",
           "origin": "https://github.com/openai/skills.git"
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "wom-diagnosis",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/wom-diagnosis",
-      "preferred": true,
-      "description": "当用户说\"我的活动一开始很火但后来没人提了\"\"为什么口碑很快就消失了\"\"怎么区分临时口碑和持续口碑\"\"我的产品发布获得大量关注但两周后销量断崖\"时激活此skill。\n典型触发信号：用户提到\"口碑衰减\"\"热度消退\"\"昙花一现\"\"一开始很火后来不行\"\"持续讨论\"\"口碑持续性\"等。\n不适用于：纯内容创作问题（怎么写爆款）、渠道选择问题（投哪个平台）、价格策略问题（定价是否合理）。\n临时口碑vs持续口碑诊断法：区分靠新奇感驱动的临时口碑（社交货币+情绪）和靠日常诱因驱动的持续口碑。诊断传播衰减的根本原因，给出从临时转持续的策略路径。\n",
-      "bundle_sha256": "8863f1cd0f131c2eb45cb989ecee331ae2404a365d4e9062506f09d82f109065",
-      "entry_sha256": "bcc702c5bbf8b5375ded792fb304a3bccfba5b258d79fcf33979b81d61109478",
-      "file_count": 2,
-      "bytes": 18178,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\global-skills\\contagious-skill\\wom-diagnosis\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skills-organized-20260915-130620\\global-skills\\contagious-skill\\wom-diagnosis\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        },
-        {
-          "path": "D:\\CodexData\\.codex\\skills\\contagious-skill\\wom-diagnosis\\SKILL.md",
-          "class": "codex-installed",
-          "origin": ""
         }
       ],
       "frontmatter_warning": null

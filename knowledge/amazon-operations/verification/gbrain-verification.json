@@ -1,0 +1,9 @@
+{
+  "entity": "knowledge/amazon-operations",
+  "marker": "AMAZONHUB20261124",
+  "facts_verified": 16,
+  "scenario_routes_verified": 12,
+  "dropped_count": 0,
+  "method": "published remember then exact entity/marker recall; core source entities retained; no vector retrieval setup",
+  "verified": true
+}

@@ -4,7 +4,7 @@
 
 [亚马逊技能中文分类导航：按8类业务和1类工具查找57项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
 
-**当前保留 732 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
+**当前保留 679 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
 
 [中文领域与工具说明](reports/domain-guide-zh.md) · [完整用途CSV](reports/domain-catalog.csv) · [本轮删除记录](reports/specialized-purge.md)
 
@@ -679,64 +679,11 @@
 | [decision-heuristics](<skills/learning-life/decision-heuristics/SKILL.md>) | learning-life | 当用户在重大选择上纠结（换工作/买房/搬城/合伙/结婚）、列了利弊表还是拿不定主意时调用。 核心理念: 无法决定就答否; 三个重大决定(住哪/和谁/做什么)值得花一两年; 两个均等选择选短期更痛苦的路。 不适用于: 日常琐碎选择（晚饭吃什么）、信息查询。 Triggers: 纠结/拿不定主意/要不要 |
 | [hourly-rate-time](<skills/learning-life/hourly-rate-time/SKILL.md>) | learning-life | 当用户纠结时间分配、问「这个琐事/外包值不值」「怎么安排时间」「离财务自由还差什么」时调用。 核心理念: 给时间定一个高得离谱的时薪, 低于时薪的事外包或不做; 退休=不为想象中的明天牺牲今天; 不随收入升级生活方式。 不适用于: 需要享受慢节奏的时刻（休息/家庭时间按定义不是浪费）。 Trigge |
 | [judgment-training](<curated/overrides/judgment-training/SKILL.md>) | learning-life | 当用户需要做方向性判断、评估「该往哪走/这事靠谱吗」、或想提升决策能力时调用。 核心理念: 判断力(知道行为长期后果)比努力重要; 清晰思考=从基础学科重建推理; 收集心智模型(复利/委托代理/可证伪性/基础数学)。 不适用于: 需要立即执行的具体任务步骤。 Triggers: 判断力/方向/第一性 |
-| [authority](<skills/marketing-copywriting/authority/SKILL.md>) | marketing-copywriting | 用户在面对权威人士（或权威象征）的请求/指示时，感到"不得不服从"或"不好质疑"时激活；用户提到"专家说""上面要求的""医生/领导/老师说的"等触发词时激活。 典型场景：用户在决定是否听从某人的建议，但仅因为对方身份（头衔、制服、豪车）而不敢独立判断；或用户对"权威人士"提出的明显不合理要求感到困 |
-| [authority-transfer](<skills/marketing-copywriting/authority-transfer/SKILL.md>) | marketing-copywriting | 当用户需要为产品或品牌引入权威背书以建立信任时调用此 skill。适用场景：新品上市缺乏认知度、高客单价产品需要信任支撑、功效型产品需要专业认可。不适用于：已有强品牌认知的成熟产品、低价快消品（权威背书反而显得过度包装）。关键 trigger 信号：用户提到"认证""获奖""合作机构""专家推荐"" |
-| [bfd-formula](<skills/marketing-copywriting/bfd-formula/SKILL.md>) | marketing-copywriting | 当用户需要深入理解目标客户的心理动机来撰写有共鸣的文案时调用。 适用于：写文案前分析客户心理、客户画像不够深入、文案太平面缺乏情感共鸣、 做用户调研准备。核心信号：用户在问"客户到底在想什么""怎么打动他们"。 不适用于：纯功能型产品文案（技术规格就够了）、不需要情感共鸣的B2B技术文档。  |
-| [click-whirr](<skills/marketing-copywriting/click-whirr/SKILL.md>) | marketing-copywriting | 用户在分析自己或他人为何做出"不理性"的快速决策时激活；用户提到"下意识""直觉反应""条件反射""习惯性"等触发词时激活。 典型场景：用户困惑于"为什么涨价反而卖得更好""为什么一说'因为'别人就同意了""为什么我没想就答应了"。 不适用于：纯信息查询、有充分时间深思熟虑后的决策分析、需要概率/统 |
-| [cognitive-contrast](<skills/marketing-copywriting/cognitive-contrast/SKILL.md>) | marketing-copywriting | 当用户需要放大产品相对于竞品的优势时，调用此 skill。核心操作是先描述竞品差+利益少，再描述自己好+利益大，利用心理学对比原理制造心理落差。特别适用于成熟品类中"在某些方面更好"的产品。不适用于全新品类（没有竞品可对比）、也不适用于品牌形象广告（对比显得格局低）。关键触发信号：用户提到"产品比竞 |
-| [commitment-consistency](<skills/marketing-copywriting/commitment-consistency/SKILL.md>) | marketing-copywriting | 当用户因之前的承诺或表态而感到"必须坚持下去"，或在"明知不对但因说到做到而无法退出"时激活。用于识别承诺如何操控自我认知和行为，并区分机械一致与理性坚持。 不适用于: 纯信息查询、日常惯例性选择、正常的信守承诺行为。  |
-| [contrast-principle](<skills/marketing-copywriting/contrast-principle/SKILL.md>) | marketing-copywriting | 用户在分析"为什么同一件事前后感受完全不同""为什么先看了贵的再看便宜的就不觉得贵""为什么对方先提大要求再提小要求我就答应了"时激活。 典型场景：价格感知扭曲、谈判中被先大后小策略操控、人际评价被前置参照物影响。 不适用于：单纯的价格比较、无参照物的独立判断、统计分析中的对照组设计。  |
-| [copywriting-four-step-system](<skills/marketing-copywriting/copywriting-four-step-system/SKILL.md>) | marketing-copywriting | 当用户需要从零写一篇完整的销售型文案，或需要诊断一篇已有文案"为什么不卖货"时，调用此 skill。它是元框架，统领标题抓眼球、激发购买欲、赢得信任、引导马上下单四个不可跳过的步骤，并负责组合调度其他子 skill。当用户只需要优化某个局部环节（如只想写好标题）时，不调用此 skill，而是直接调用 |
-| [cost-accounting](<skills/marketing-copywriting/cost-accounting/SKILL.md>) | marketing-copywriting | 当用户需要把产品价格"拆解"成小额日常消费来降低价格抵触时调用此 skill。适用场景：耐用消费品（家电、家具、课程）消费者觉得一次性支出太高、节能型产品需要展示长期节省、增量产品需要让额外花费显得微不足道。不适用于：低价一次性消费品（无需拆解）、冲动消费品类（算账反而破坏氛围）。关键 trigge |
-| [customer-testimonial](<skills/marketing-copywriting/customer-testimonial/SKILL.md>) | marketing-copywriting | 当用户需要为产品文案选择和编排顾客评价/口碑素材时调用此 skill。适用场景：电商详情页、落地页、社交媒体推广中需要用真实用户反馈增强说服力。不适用于：产品功能说明、品牌故事、技术参数描述。关键 trigger 信号：用户提到"好评""口碑""用户反馈""证言""社会证明""买家秀"。此 skil |
 | [doubao-contract-drafting](<skills/marketing-copywriting/doubao-contract-drafting/SKILL.md>) | marketing-copywriting | 直接起草中国大陆商业合同并生成无批注、无颜色、中文字体正确的可编辑 Word 文件。适用于采购、服务、营销、工程施工、软件许可、SaaS、委托开发、联合研发、知识产权、租赁、数据处理和保密等场景；读取题干及附件后完成交易信息拆解、风险识别、起草方标准条款与默认商业参数填充、合同生成与交付校验。涉及跨 |
 | [doubao-critical-reading-companion](<curated/overrides/doubao-critical-reading-companion/SKILL.md>) | marketing-copywriting | 深度解读文章，把新闻、长评或宣传文案等非学术公共文本转成便于理解、可追溯的阅读地图；用于重建论证链、评价证据与推理、识别隐藏前提、补充替代解释、核查关键事实，并输出可追溯的阅读地图。适用于可信度判断、论证拆解、宣传分析、作者自检和行动决策。 |
 | [doubao-headlines-calendar](<skills/marketing-copywriting/doubao-headlines-calendar/SKILL.md>) | marketing-copywriting | 跨平台内容生成、改写、评估和A/B测试标题，并结合账号定位、受众、产能和节点规划可执行的周度或月度内容选题日历。用于爆款标题、多平台标题适配、标题优化、标题拆解、A/B标题、周选题、月度排期、栏目规划、热点日历和新媒体内容策划；不用于直接写完整文章、小说、脚本、PPT或其他成品。能力范围外或多意图任 |
 | [doubao-product-content](<skills/marketing-copywriting/doubao-product-content/SKILL.md>) | marketing-copywriting | 生成或优化电商商品标题、详情文案和商品页静态图片。 |
-| [emotion-arousal-model](<skills/marketing-copywriting/emotion-arousal-model/SKILL.md>) | marketing-copywriting | 当用户在设计内容的情绪策略、选择传播内容的情绪基调、或分析"为什么有的内容被大量分享有的却无人转发"时激活此 skill。 典型触发信号：用户在问"应该用什么样的情感来打动受众""为什么正能量的内容没人分享""恐惧营销是否有效"。 不适用于：纯粹的情绪管理、心理健康咨询、或与内容传播无关的情绪设计。 |
-| [emotion-injection](<skills/marketing-copywriting/emotion-injection/SKILL.md>) | marketing-copywriting | 当用户说"内容质量好但没人分享""产品很棒但传播不动"时激活此 skill。 典型触发信号：用户已有高质量内容但分享率低于预期，或在问"怎么让内容更容易被转发"。 不适用于：纯粹的情绪设计理论探讨（应使用 emotion-arousal-model）、与传播无关的内容创作。 核心判断：用户是否在寻求 |
-| [factual-evidence](<skills/marketing-copywriting/factual-evidence/SKILL.md>) | marketing-copywriting | 当用户需要用客观数据或直观实验来证明产品性能时调用此 skill。适用场景：产品有可量化的性能优势（如更强、更轻、更持久）、需要视觉化展示产品实力、消费者对产品功效有理性疑虑。不适用于：纯情感型产品（如礼品）、无法量化的体验（如口感）。关键 trigger 信号：用户提到"数据证明""实验对比""性 |
-| [fear-appeal](<skills/marketing-copywriting/fear-appeal/SKILL.md>) | marketing-copywriting | 当用户需要用"先让读者感到痛，再递上解决方案"的方式激发购买欲时，调用此 skill。核心操作是痛苦场景（具体、清晰）+ 严重后果（难以承受）两步法。特别适用于省事型、预防型和治疗型产品。不适用于享乐型/体验型产品（如零食、旅游、娱乐），也不适用于品牌形象广告。关键触发信号：用户提到"怎么让读者意识 |
-| [feature-to-benefit](<skills/marketing-copywriting/feature-to-benefit/SKILL.md>) | marketing-copywriting | 当用户需要将产品/服务/个人的特点转化为对受众有吸引力的利益点时调用。 适用于：写产品文案不知从何下笔、准备销售话术、撰写简历或自我介绍、 做产品定位思考。核心信号：用户在列举产品特点但不清楚"别人为什么要在乎"。 不适用于：纯技术文档、产品规格说明（此时特色本身就是目的）。  |
-| [five-stage-sales](<skills/marketing-copywriting/five-stage-sales/SKILL.md>) | marketing-copywriting | 当用户需要组织一段有说服力的销售文案/演示/邮件，且需要完整的逻辑结构时调用。 适用于：写产品介绍页面、准备销售演示、写长篇销售信/邮件、设计着陆页。 核心信号：用户有多个卖点但不知道按什么顺序排列、在写"说服型"文案。 不适用于：纯信息传递、品牌口号创作、单句slogan。  |
-| [friend-chat-title](<skills/marketing-copywriting/friend-chat-title/SKILL.md>) | marketing-copywriting | 当用户需要写"亲切、像朋友聊天一样"的文案标题时调用此 skill。适用于社交平台推广、私域文案、个人品牌内容，特别是需要拉近与读者距离的场景。不适用于需要权威感的品牌广告、不适合口语化的高端奢侈品文案。关键触发信号：用户提到"朋友圈""社群""口语化""亲切""像朋友说话""拉近关系"等。  |
-| [guide-desire](<skills/marketing-copywriting/guide-desire/SKILL.md>) | marketing-copywriting | 当用户在思考"文案应该说什么才能打动人"的根本方法论问题，或纠结于 "是创造需求还是满足需求"时调用。适用于：理解文案与消费者心理的关系、 制定文案策略方向、为新产品确定营销切入点。 不适用于：具体文案写作执行、标题创作（用headline相关skills）。  |
-| [headline-eight-types](<skills/marketing-copywriting/headline-eight-types/SKILL.md>) | marketing-copywriting | 当用户需要为广告/邮件/着陆页创作标题，且需要选择标题的写法风格时调用。 适用于：标题创作卡壳、想尝试不同风格的标题、分析竞品标题属于哪种类型。 不适用于：标题评估（用headline-four-functions）、正文写作。  |
-| [headline-four-formulas](<skills/marketing-copywriting/headline-four-formulas/SKILL.md>) | marketing-copywriting | 当用户需要按公式化方法构造广告标题，或想把产品信息转化为有力标题时调用。 适用于：从零开始写标题、把产品卖点转化为标题、需要快速产出多个标题方案。 不适用于：评估已有标题（用headline-four-functions）、分析竞品（用headline-eight-types）。  |
-| [headline-four-functions](<skills/marketing-copywriting/headline-four-functions/SKILL.md>) | marketing-copywriting | 当用户需要撰写或评估广告标题/邮件主题/页面首屏文案时调用。 适用于：写产品标题但不知如何组织、评估现有标题是否有效、 设计直邮信封文案或网站首屏。核心判断：用户正在处理"第一印象"文案。 不适用于：正文写作、视觉设计、品牌策略讨论。  |
-| [justified-consumption](<skills/marketing-copywriting/justified-consumption/SKILL.md>) | marketing-copywriting | 当用户在撰写文案时需要消除读者"花钱的负罪感"，或产品本身属于"享受型/非刚需"品类时调用此 skill。核心任务是将购买理由重新归类到四大正当消费类别之一（上进、送礼、健康、孩子），让读者觉得"这笔钱花得对"。不适用于功能性刚需产品（如冰箱、洗衣机），也不适用于 B2B 场景。关键触发信号：用户提 |
 | [lark-drive](<skills/marketing-copywriting/lark-drive/SKILL.md>) | marketing-copywriting | 飞书云空间（云盘/云存储）：管理 Drive 文件和文件夹，包含上传/下载、创建文件夹、复制/移动/删除、查看元数据、查询权限设置、评论/权限/订阅、标题、版本、飞书文档密级标签（secure labels）和本地文件导入，也可通过 `drive +fetch` 把 Drive 文件读取为 Mark |
-| [liking](<skills/marketing-copywriting/liking/SKILL.md>) | marketing-copywriting | 当用户发现自己对提出请求的人产生了超乎寻常的好感、或意识到好感正在影响自己的判断时激活此 skill。 典型场景：被销售员的热情和相似性打动、因为朋友推荐而购买不需要的东西、被恭维后难以拒绝请求、因外表魅力而信任陌生人。 不适用于：基于理性的产品和方案比较、正常社交中自然产生的好感、已建立长期信任关 |
-| [long-vs-short-copy](<skills/marketing-copywriting/long-vs-short-copy/SKILL.md>) | marketing-copywriting | 当用户纠结文案该写长还是写短时调用。适用于：规划广告/邮件/着陆页篇幅、 别人说"没人看长文案"时需要决策依据、产品复杂不知道该写多少。 核心信号：用户在问"文案写多长合适""会不会太长了"。 不适用于：已有明确篇幅要求、纯社交媒体短文案。  |
-| [lowball](<skills/marketing-copywriting/lowball/SKILL.md>) | marketing-copywriting | 当优惠条件在交易即将完成时被悄悄撤回，或用户发现最初做决定的理由已不存在却仍想继续时激活。用于识别"承诺自生长"机制并做出理性重评估。 不适用于: 正常的价格调整、交易条款的透明变更、无承诺情境下的条件变化。  |
-| [message-over-messenger](<skills/marketing-copywriting/message-over-messenger/SKILL.md>) | marketing-copywriting | 当用户在纠结"该不该投KOL""预算该花在渠道还是内容上""是不是找到关键人物就能引爆传播"时调用此 skill。核心信号：用户在讨论KOL投放策略、影响者营销预算分配、是否需要找"对的人"来传播。不适用于：渠道运营的纯执行决策（如选哪个KOL）、B2B大客户销售（关系驱动而非传播驱动）、品牌代言人 |
-| [motivation-crowding](<skills/marketing-copywriting/motivation-crowding/SKILL.md>) | marketing-copywriting | 当用户在设计推荐计划、分销体系、用户激励方案时，需要警惕金钱激励排挤用户自发分享动机时调用此 skill。核心信号：用户在讨论"推荐奖励""推荐返现""分销佣金""激励用户分享"。不适用于：完全不依赖口碑传播的获客模式（如纯SEM/SEO流量）、员工激励（非用户口碑场景）、B2B渠道返利（商业行为而 |
-| [news-editorial-title](<skills/marketing-copywriting/news-editorial-title/SKILL.md>) | marketing-copywriting | 当用户需要为产品文案撰写"像新闻一样"的吸引眼球标题时调用此 skill。适用于需要建立权威感、新鲜感的产品推广场景，特别是新品发布、技术突破、明星同款等。不适用于日常温馨类产品、情感类文案或私域朋友圈文案。关键触发信号：用户提到"标题""点击率""新闻感""权威感""曝光""新品"等词。  |
-| [pluralistic-ignorance](<skills/marketing-copywriting/pluralistic-ignorance/SKILL.md>) | marketing-copywriting | 当用户在紧急或模糊情境中观察到众人无动于衷、自己也因此犹豫不决时激活此 skill。 典型场景：有人在公共场所需要帮助但无人行动、会议上没人质疑明显有问题的方案、团队中出现集体沉默。 不适用于：有明确判断标准的决策、不存在"人人参考人人"循环的一般性从众行为、需要权威介入而非旁观者行动的场合。  |
-| [practical-tip-title](<skills/marketing-copywriting/practical-tip-title/SKILL.md>) | marketing-copywriting | 当用户需要撰写"指出痛点+给出解决方案"类型的文案标题时调用此 skill。适用于知识付费、工具类产品、生活服务、课程推广等场景，特别是读者有明确苦恼且产品能直接解决的状况。不适用于纯情感类文案、品牌形象广告或娱乐内容。关键触发信号：用户提到"痛点""苦恼""解决方案""怎么解决""帮你搞定"等。  |
-| [price-anchor](<skills/marketing-copywriting/price-anchor/SKILL.md>) | marketing-copywriting | 当用户需要让产品价格显得划算、需要降低消费者的价格抵触时调用此 skill。适用场景：中高客单价产品定价策略、促销活动文案、需要让消费者感受到"超值"的任何场景。不适用于：低价快消品（价格本身就低，无需锚定）、奢侈品（高价本身就是定位，不需要显得便宜）。关键 trigger 信号：用户提到"嫌贵"" |
-| [prospect-theory-packaging](<skills/marketing-copywriting/prospect-theory-packaging/SKILL.md>) | marketing-copywriting | 当用户在设计促销、定价或折扣策略，需要让"省钱"感知最大化时调用此 skill。核心信号：用户在纠结"怎么呈现折扣更有吸引力""消费者会不会觉得划算""原价和折扣价该怎么标"。不适用于：纯成本核算、B2B大额复杂定价谈判、品牌溢价策略（与折扣无关）。关键触发：涉及"打折""促销""优惠""划算"等定 |
-| [pseudo-logic-persuasion](<skills/marketing-copywriting/pseudo-logic-persuasion/SKILL.md>) | marketing-copywriting | 当用户需要让广告文案中的产品承诺更有说服力、更有"证据感"时调用。 适用于：写出产品好处但客户不信、需要在文案中加入"证明"元素、 做竞品对比文案。核心信号：用户在问"怎么让客户相信""怎么证明我的产品好"。 不适用于：纯品牌形象传播（不需要证明）、虚假宣传（造假不是伪逻辑）。  |
-| [publicity-backfire](<skills/marketing-copywriting/publicity-backfire/SKILL.md>) | marketing-copywriting | 当用户在设计公益宣传、负面信息传播、"禁止做X"类信息、或引用"很多人在做X（不好行为）"的数据来警示时激活此 skill。 典型触发信号：用户说"我要做一个反毒品/反霸凌/反盗版的宣传活动"，或在广告中引用不良行为的发生率数据。 不适用于：正面行为的推广、品牌建设、或与"公共性反噬"无关的一般传播 |
-| [reciprocation](<skills/marketing-copywriting/reciprocation/SKILL.md>) | marketing-copywriting | 用户在分析"为什么接受别人小恩惠后无法拒绝大请求""为什么免费试吃会让人买不想买的东西""为什么不好意思拒绝别人的要求"时激活。 典型场景：被免费样品/礼物/帮忙后产生亏欠感、被不请自来的恩惠绑架、面对互惠式让步感到无法说不。 不适用于：正常的朋友间礼尚往来（双方对等）、商业合同的公平交换、无关社交 |
-| [rejection-then-retreat](<skills/marketing-copywriting/rejection-then-retreat/SKILL.md>) | marketing-copywriting | 当对方先提大要求被拒后立刻换成小要求，用户感到"占了便宜"或"谈成了好交易"时激活。用于识别拒绝-后撤策略的操控并制定防御。 不适用于: 正常的讨价还价、双方诚意的逐步让步、纯信息查询。  |
-| [research-four-steps](<skills/marketing-copywriting/research-four-steps/SKILL.md>) | marketing-copywriting | 当用户准备写文案/广告/销售材料，需要在动笔前收集和整理信息时调用。 适用于：接到文案委托不知从何开始、写产品文案前做功课、 为新客户准备提案。核心信号：用户说"要写XX的文案"但还没研究产品。 不适用于：已有充分产品知识、纯创意发想（不需要研究支撑）。  |
-| [rule-of-100](<skills/marketing-copywriting/rule-of-100/SKILL.md>) | marketing-copywriting | 当用户在纠结"折扣应该用百分比还是绝对金额来呈现"时调用此 skill。核心信号：用户在设计促销文案、纠结"写省20%还是省50元更有吸引力"。不适用于：B2B大额复杂定价（涉及多方审批、长期合同）、非价格类促销（赠品、增值服务）、品牌溢价定价策略。关键触发：涉及"打折怎么写""折扣怎么显示""促销 |
-| [sales-not-art](<skills/marketing-copywriting/sales-not-art/SKILL.md>) | marketing-copywriting | 当用户混淆了广告文案和文学创作的目标，或正在纠结"文案够不够有创意"时调用。 适用于：文案评审时陷入"够不够漂亮"的争论、团队创意方向偏离销售目标、 新手文案写手建立正确的职业认知。核心信号：用户在问"文案够不够有创意"而不是 "文案能不能卖货"。不适用于：纯文学创作、品牌视觉设计讨论。  |
-| [scarcity](<skills/marketing-copywriting/scarcity/SKILL.md>) | marketing-copywriting | 用户在面对"数量有限""限时优惠""最后机会""别人也在抢"等稀缺信号时感到迫切和焦虑时激活；用户提到"抢购""限量""错过就没了""独家"等触发词时激活。 典型场景：用户被"仅剩2件""限时折扣""别人也在看这套房"等信息催促做出购买决策，感到焦虑但无法冷静；或用户发现自己对某件本不感兴趣的东西因 |
-| [sensory-occupation](<skills/marketing-copywriting/sensory-occupation/SKILL.md>) | marketing-copywriting | 当用户需要让读者在脑海中"试用"产品，用文字还原产品的使用体验时，调用此 skill。核心操作是假设顾客正在使用产品，依次描述眼睛、鼻子、耳朵、舌头、身体和心里的直接感受（六感描写）。适用于所有ToC实体产品（食品、饮品、个护、家居、小家电等）的购买欲激发环节。不适用于纯逻辑/抽象产品（如保险条款、 |
-| [shortcut-defense](<skills/marketing-copywriting/shortcut-defense/SKILL.md>) | marketing-copywriting | 用户在面对多个影响力线索叠加（如同时出现"限时""已售X万""专家推荐"）时需要系统性判断时激活；用户提到"信息过载""决策疲劳""不知道该信什么""怎么判断真假"等触发词时激活。 典型场景：用户在信息过载的环境中感到无法深入分析，需要快速判断是否可以信任当前的捷径信号；或用户想建立一套系统性的防御 |
-| [social-currency](<skills/marketing-copywriting/social-currency/SKILL.md>) | marketing-copywriting | 当用户在想"怎么让产品被人讨论""为什么没人分享我的内容""怎么让用户主动传播""让产品成为社交谈资"时激活此skill。 典型触发信号：用户提到"社交货币""让人愿意分享""让产品有话题性""怎么制造口碑""用户不愿意讨论我的产品"等。 不适用于：纯品牌知名度问题（那是曝光问题）、产品质量问题（那 |
-| [social-proof](<skills/marketing-copywriting/social-proof/SKILL.md>) | marketing-copywriting | 当用户在不确定情境下倾向于参考他人行为做决策、或发现自己在跟随群体行动却说不清原因时激活此 skill。 典型场景：看到"销量第一"标签就产生信任、新环境中观察别人怎么做自己就怎么做、被伪造的社会证据（罐头笑声、假好评）影响判断。 不适用于：有明确标准和专业知识的决策、刻意的社会学习与模仿、有意识地 |
-| [stepps-diagnostic](<skills/marketing-copywriting/stepps-diagnostic/SKILL.md>) | marketing-copywriting | 当用户在设计传播策略、评估内容/产品/活动的传播潜力、或想知道"为什么我的内容没人分享"时激活此skill。 典型触发信号：用户提到"传播策略""口碑营销""病毒式传播""怎么让人分享""这个活动能不能火""评估传播力"等关键词。 不适用于：纯广告投放优化（那是媒介购买问题）、内容创作技巧（那是写作 |
-| [toxic-parasite](<skills/marketing-copywriting/toxic-parasite/SKILL.md>) | marketing-copywriting | 当用户在讨论竞争策略、以小博大、如何利用对手的资源为自己传播时激活此 skill。 典型触发信号：用户提到竞争对手的广告预算远超自己、想"借力打力"、或在寻找低成本对抗大品牌的策略。 不适用于：产品差异化定位、一般性品牌建设、或与竞争无关的传播设计。 核心判断：用户是否有一个明确的"对手"且想利用对 |
-| [trigger-evaluation](<skills/marketing-copywriting/trigger-evaluation/SKILL.md>) | marketing-copywriting | 当用户在评估"这个诱因好不好""这个场景绑定有没有效""咖啡和热巧克力哪个是更好的诱因"时激活此skill。 典型触发信号：用户提到"评估诱因""这个场景绑定行不行""选什么作为品牌诱因""诱因效果好不好""哪个刺激物更适合做激活线索"等。 不适用于：还在找诱因的阶段（那是trigger-habit |
-| [trigger-habitat](<skills/marketing-copywriting/trigger-habitat/SKILL.md>) | marketing-copywriting | 当用户在想"怎么让产品持续被记住""怎么让口碑不光是一阵风""怎么让用户在日常生活中想到我的产品"时激活此skill。 典型触发信号：用户提到"持续口碑""长期被记住""日常场景绑定""怎么让产品不被遗忘""产品曝光频率低""怎么扩大产品的联想空间"等。 不适用于：纯品牌知名度问题（那需要广告曝光） |
-| [trojan-horse](<skills/marketing-copywriting/trojan-horse/SKILL.md>) | marketing-copywriting | 当用户在设计故事营销、内容营销或品牌叙事时，需要确保品牌信息随故事一起被传播时调用此 skill。核心信号：用户在构思"品牌故事""病毒视频""内容营销"，希望故事不仅被传播还能带动品牌。不适用于：纯品牌曝光（如Logo植入）、纯娱乐内容（不承载商业信息）、新闻公关事件（非叙事驱动）。关键触发：涉及 |
-| [usage-scenario](<skills/marketing-copywriting/usage-scenario/SKILL.md>) | marketing-copywriting | 当用户需要帮读者"看到"自己在什么具体场景下使用产品时，调用此 skill。核心操作是设计具体的一天/一周中多个使用场景，让读者无需费力想象就能看到"什么时候用"。不适用于只需要一个使用场景的产品（如婚纱、墓地等低频高客单价产品需要"情感峰值最大化"而非多场景覆盖），也不适用于产品定位模糊连目标用户 |
-| [usp-extraction](<skills/marketing-copywriting/usp-extraction/SKILL.md>) | marketing-copywriting | 当用户需要找出产品/服务的独特竞争优势来写定位文案或广告主轴时调用。 适用于：产品同质化严重不知怎么差异化、新产品定位、重新审视现有产品的竞争优势。 核心信号：用户在问"我的产品和别人有什么不同""怎么让客户选我而不是对手"。 不适用于：已有明确USP只需要执行、不需要竞争分析的产品（如垄断市场）。 |
-| [visibility-design](<skills/marketing-copywriting/visibility-design/SKILL.md>) | marketing-copywriting | 当用户在想"怎么让别人看到我的产品""怎么让用户使用产品的行为被更多人注意到""产品是私密的怎么推广"时激活此 skill。 典型触发信号：用户的产品是私下使用的（如软件、药品、内衣），或在问"为什么好产品没人知道"。 不适用于：纯广告投放策略、内容营销、或与"可见性"无关的品牌问题。 核心判断：用 |
-| [wom-diagnosis](<skills/marketing-copywriting/wom-diagnosis/SKILL.md>) | marketing-copywriting | 当用户说"我的活动一开始很火但后来没人提了""为什么口碑很快就消失了""怎么区分临时口碑和持续口碑""我的产品发布获得大量关注但两周后销量断崖"时激活此skill。 典型触发信号：用户提到"口碑衰减""热度消退""昙花一现""一开始很火后来不行""持续讨论""口碑持续性"等。 不适用于：纯内容创作问 |
 
 ## Zach作者原版Skill
 
@@ -755,3 +702,8 @@
 本轮三组亚马逊Skill合并后，当前亚马逊34项、全库709个正式入口、1,282个物理包；Bundle两项保持独立。搜索词采用用户确认的统一CPA预算和逐词证据规则。[合并与验证](reports/amazon-skill-consolidation-round2-2026-11-13.md)。
 
 
+
+
+## 2026-11-24 知识统一与旧方法移除
+
+[亚马逊运营统一知识库](knowledge/amazon-operations/README.md)：按经营任务搜索核心卡、知识资料与Skill，来源与验证状态分别保留。按用户要求移除四组53个旧书籍方法，[逐项名称和用途](reports/book-method-retirement-20261124.md)。当前正式入口679项；文件包1,263个。旧文中的阶段数量属于历史记录。

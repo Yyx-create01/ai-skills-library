@@ -4,7 +4,7 @@
     "scope": "保留电商、办公、设计、数据与通用开发；移出六类非工作用途275项，并清理专用开发工具67项。",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 732,
+    "curated_entries": 679,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
@@ -18,7 +18,7 @@
       "documents-data": 38,
       "general": 361,
       "learning-life": 3,
-      "marketing-copywriting": 58
+      "marketing-copywriting": 5
     },
     "behavioral_validation": "未对全部技能逐项运行任务；静态通过不代表可独立运行或业务结果已验证",
     "whole_names_excluded": 28,
@@ -11098,166 +11098,6 @@
       ]
     },
     {
-      "name": "authority",
-      "description": "用户在面对权威人士（或权威象征）的请求/指示时，感到\"不得不服从\"或\"不好质疑\"时激活；用户提到\"专家说\"\"上面要求的\"\"医生/领导/老师说的\"等触发词时激活。\n典型场景：用户在决定是否听从某人的建议，但仅因为对方身份（头衔、制服、豪车）而不敢独立判断；或用户对\"权威人士\"提出的明显不合理要求感到困惑但无法拒绝。\n不适用于：纯信息查询、对等关系中的正常建议交换、有充分时间独立验证的建议采纳。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/authority",
-      "original_archive_path": "skills/marketing-copywriting/authority",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "authority-transfer",
-      "description": "当用户需要为产品或品牌引入权威背书以建立信任时调用此 skill。适用场景：新品上市缺乏认知度、高客单价产品需要信任支撑、功效型产品需要专业认可。不适用于：已有强品牌认知的成熟产品、低价快消品（权威背书反而显得过度包装）。关键 trigger 信号：用户提到\"认证\"\"获奖\"\"合作机构\"\"专家推荐\"\"权威背书\"。核心方法：树立权威的高地位，再描述权威的严格标准，将权威的光环嫁接到产品上。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/authority-transfer",
-      "original_archive_path": "skills/marketing-copywriting/authority-transfer",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "bfd-formula",
-      "description": "当用户需要深入理解目标客户的心理动机来撰写有共鸣的文案时调用。\n适用于：写文案前分析客户心理、客户画像不够深入、文案太平面缺乏情感共鸣、\n做用户调研准备。核心信号：用户在问\"客户到底在想什么\"\"怎么打动他们\"。\n不适用于：纯功能型产品文案（技术规格就够了）、不需要情感共鸣的B2B技术文档。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/bfd-formula",
-      "original_archive_path": "skills/marketing-copywriting/bfd-formula",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "click-whirr",
-      "description": "用户在分析自己或他人为何做出\"不理性\"的快速决策时激活；用户提到\"下意识\"\"直觉反应\"\"条件反射\"\"习惯性\"等触发词时激活。\n典型场景：用户困惑于\"为什么涨价反而卖得更好\"\"为什么一说'因为'别人就同意了\"\"为什么我没想就答应了\"。\n不适用于：纯信息查询、有充分时间深思熟虑后的决策分析、需要概率/统计工具的问题。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/click-whirr",
-      "original_archive_path": "skills/marketing-copywriting/click-whirr",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "cognitive-contrast",
-      "description": "当用户需要放大产品相对于竞品的优势时，调用此 skill。核心操作是先描述竞品差+利益少，再描述自己好+利益大，利用心理学对比原理制造心理落差。特别适用于成熟品类中\"在某些方面更好\"的产品。不适用于全新品类（没有竞品可对比）、也不适用于品牌形象广告（对比显得格局低）。关键触发信号：用户提到\"产品比竞品好但读者感知不到\"\"怎么突出差异化优势\"\"卖点太平淡想放大效果\"。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/cognitive-contrast",
-      "original_archive_path": "skills/marketing-copywriting/cognitive-contrast",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "commitment-consistency",
-      "description": "当用户因之前的承诺或表态而感到\"必须坚持下去\"，或在\"明知不对但因说到做到而无法退出\"时激活。用于识别承诺如何操控自我认知和行为，并区分机械一致与理性坚持。\n不适用于: 纯信息查询、日常惯例性选择、正常的信守承诺行为。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/commitment-consistency",
-      "original_archive_path": "skills/marketing-copywriting/commitment-consistency",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "contrast-principle",
-      "description": "用户在分析\"为什么同一件事前后感受完全不同\"\"为什么先看了贵的再看便宜的就不觉得贵\"\"为什么对方先提大要求再提小要求我就答应了\"时激活。\n典型场景：价格感知扭曲、谈判中被先大后小策略操控、人际评价被前置参照物影响。\n不适用于：单纯的价格比较、无参照物的独立判断、统计分析中的对照组设计。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/contrast-principle",
-      "original_archive_path": "skills/marketing-copywriting/contrast-principle",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "copywriting-four-step-system",
-      "description": "当用户需要从零写一篇完整的销售型文案，或需要诊断一篇已有文案\"为什么不卖货\"时，调用此 skill。它是元框架，统领标题抓眼球、激发购买欲、赢得信任、引导马上下单四个不可跳过的步骤，并负责组合调度其他子 skill。当用户只需要优化某个局部环节（如只想写好标题）时，不调用此 skill，而是直接调用对应的子 skill。关键触发信号：用户提到\"写文案卖货\"\"文案转化率低\"\"帮我写一篇推文/详情页/广告\"\"文案不知道哪里出了问题\"。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/copywriting-four-step-system",
-      "original_archive_path": "skills/marketing-copywriting/copywriting-four-step-system",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "cost-accounting",
-      "description": "当用户需要把产品价格\"拆解\"成小额日常消费来降低价格抵触时调用此 skill。适用场景：耐用消费品（家电、家具、课程）消费者觉得一次性支出太高、节能型产品需要展示长期节省、增量产品需要让额外花费显得微不足道。不适用于：低价一次性消费品（无需拆解）、冲动消费品类（算账反而破坏氛围）。关键 trigger 信号：用户提到\"嫌贵\"\"怎么降低价格感知\"\"每天才多少钱\"\"长期划算\"。两种核心方法：平摊法（高价品除以使用天数）和省钱法（算出长期使用节省的金额）。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/cost-accounting",
-      "original_archive_path": "skills/marketing-copywriting/cost-accounting",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "customer-testimonial",
-      "description": "当用户需要为产品文案选择和编排顾客评价/口碑素材时调用此 skill。适用场景：电商详情页、落地页、社交媒体推广中需要用真实用户反馈增强说服力。不适用于：产品功能说明、品牌故事、技术参数描述。关键 trigger 信号：用户提到\"好评\"\"口碑\"\"用户反馈\"\"证言\"\"社会证明\"\"买家秀\"。此 skill 包含畅销暗示技巧——大企业列销量数据，中小企业讲生动细节。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/customer-testimonial",
-      "original_archive_path": "skills/marketing-copywriting/customer-testimonial",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
       "name": "doubao-contract-drafting",
       "description": "直接起草中国大陆商业合同并生成无批注、无颜色、中文字体正确的可编辑 Word 文件。适用于采购、服务、营销、工程施工、软件许可、SaaS、委托开发、联合研发、知识产权、租赁、数据处理和保密等场景；读取题干及附件后完成交易信息拆解、风险识别、起草方标准条款与默认商业参数填充、合同生成与交付校验。涉及跨境交易、境外法域或境外争议解决安排时，需升级并要求复核。",
       "category": "marketing-copywriting",
@@ -11318,198 +11158,6 @@
       ]
     },
     {
-      "name": "emotion-arousal-model",
-      "description": "当用户在设计内容的情绪策略、选择传播内容的情绪基调、或分析\"为什么有的内容被大量分享有的却无人转发\"时激活此 skill。\n典型触发信号：用户在问\"应该用什么样的情感来打动受众\"\"为什么正能量的内容没人分享\"\"恐惧营销是否有效\"。\n不适用于：纯粹的情绪管理、心理健康咨询、或与内容传播无关的情绪设计。\n核心判断：用户是否在讨论\"情绪类型如何影响分享/传播行为\"。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/emotion-arousal-model",
-      "original_archive_path": "skills/marketing-copywriting/emotion-arousal-model",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "emotion-injection",
-      "description": "当用户说\"内容质量好但没人分享\"\"产品很棒但传播不动\"时激活此 skill。\n典型触发信号：用户已有高质量内容但分享率低于预期，或在问\"怎么让内容更容易被转发\"。\n不适用于：纯粹的情绪设计理论探讨（应使用 emotion-arousal-model）、与传播无关的内容创作。\n核心判断：用户是否在寻求\"如何让已有内容获得更多分享\"的实操方法。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/emotion-injection",
-      "original_archive_path": "skills/marketing-copywriting/emotion-injection",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "factual-evidence",
-      "description": "当用户需要用客观数据或直观实验来证明产品性能时调用此 skill。适用场景：产品有可量化的性能优势（如更强、更轻、更持久）、需要视觉化展示产品实力、消费者对产品功效有理性疑虑。不适用于：纯情感型产品（如礼品）、无法量化的体验（如口感）。关键 trigger 信号：用户提到\"数据证明\"\"实验对比\"\"性能参数\"\"效果演示\"\"直观展示\"。核心方法分两路：直接证明（精确数据 + 链接到熟悉事物）和间接证明（设计实验创造视觉对比）。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/factual-evidence",
-      "original_archive_path": "skills/marketing-copywriting/factual-evidence",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "fear-appeal",
-      "description": "当用户需要用\"先让读者感到痛，再递上解决方案\"的方式激发购买欲时，调用此 skill。核心操作是痛苦场景（具体、清晰）+ 严重后果（难以承受）两步法。特别适用于省事型、预防型和治疗型产品。不适用于享乐型/体验型产品（如零食、旅游、娱乐），也不适用于品牌形象广告。关键触发信号：用户提到\"怎么让读者意识到问题的严重性\"\"怎么制造紧迫需求\"\"产品解决一个痛点但读者不够重视\"。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/fear-appeal",
-      "original_archive_path": "skills/marketing-copywriting/fear-appeal",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "feature-to-benefit",
-      "description": "当用户需要将产品/服务/个人的特点转化为对受众有吸引力的利益点时调用。\n适用于：写产品文案不知从何下笔、准备销售话术、撰写简历或自我介绍、\n做产品定位思考。核心信号：用户在列举产品特点但不清楚\"别人为什么要在乎\"。\n不适用于：纯技术文档、产品规格说明（此时特色本身就是目的）。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/feature-to-benefit",
-      "original_archive_path": "skills/marketing-copywriting/feature-to-benefit",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "five-stage-sales",
-      "description": "当用户需要组织一段有说服力的销售文案/演示/邮件，且需要完整的逻辑结构时调用。\n适用于：写产品介绍页面、准备销售演示、写长篇销售信/邮件、设计着陆页。\n核心信号：用户有多个卖点但不知道按什么顺序排列、在写\"说服型\"文案。\n不适用于：纯信息传递、品牌口号创作、单句slogan。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/five-stage-sales",
-      "original_archive_path": "skills/marketing-copywriting/five-stage-sales",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "friend-chat-title",
-      "description": "当用户需要写\"亲切、像朋友聊天一样\"的文案标题时调用此 skill。适用于社交平台推广、私域文案、个人品牌内容，特别是需要拉近与读者距离的场景。不适用于需要权威感的品牌广告、不适合口语化的高端奢侈品文案。关键触发信号：用户提到\"朋友圈\"\"社群\"\"口语化\"\"亲切\"\"像朋友说话\"\"拉近关系\"等。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/friend-chat-title",
-      "original_archive_path": "skills/marketing-copywriting/friend-chat-title",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "guide-desire",
-      "description": "当用户在思考\"文案应该说什么才能打动人\"的根本方法论问题，或纠结于\n\"是创造需求还是满足需求\"时调用。适用于：理解文案与消费者心理的关系、\n制定文案策略方向、为新产品确定营销切入点。\n不适用于：具体文案写作执行、标题创作（用headline相关skills）。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/guide-desire",
-      "original_archive_path": "skills/marketing-copywriting/guide-desire",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "headline-eight-types",
-      "description": "当用户需要为广告/邮件/着陆页创作标题，且需要选择标题的写法风格时调用。\n适用于：标题创作卡壳、想尝试不同风格的标题、分析竞品标题属于哪种类型。\n不适用于：标题评估（用headline-four-functions）、正文写作。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/headline-eight-types",
-      "original_archive_path": "skills/marketing-copywriting/headline-eight-types",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "headline-four-formulas",
-      "description": "当用户需要按公式化方法构造广告标题，或想把产品信息转化为有力标题时调用。\n适用于：从零开始写标题、把产品卖点转化为标题、需要快速产出多个标题方案。\n不适用于：评估已有标题（用headline-four-functions）、分析竞品（用headline-eight-types）。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/headline-four-formulas",
-      "original_archive_path": "skills/marketing-copywriting/headline-four-formulas",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "headline-four-functions",
-      "description": "当用户需要撰写或评估广告标题/邮件主题/页面首屏文案时调用。\n适用于：写产品标题但不知如何组织、评估现有标题是否有效、\n设计直邮信封文案或网站首屏。核心判断：用户正在处理\"第一印象\"文案。\n不适用于：正文写作、视觉设计、品牌策略讨论。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/headline-four-functions",
-      "original_archive_path": "skills/marketing-copywriting/headline-four-functions",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "justified-consumption",
-      "description": "当用户在撰写文案时需要消除读者\"花钱的负罪感\"，或产品本身属于\"享受型/非刚需\"品类时调用此 skill。核心任务是将购买理由重新归类到四大正当消费类别之一（上进、送礼、健康、孩子），让读者觉得\"这笔钱花得对\"。不适用于功能性刚需产品（如冰箱、洗衣机），也不适用于 B2B 场景。关键触发信号：用户提到\"客单价高\"\"客户犹豫\"\"觉得贵\"\"不好意思买\"\"享受型产品\"等。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/justified-consumption",
-      "original_archive_path": "skills/marketing-copywriting/justified-consumption",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
       "name": "lark-drive",
       "description": "飞书云空间（云盘/云存储）：管理 Drive 文件和文件夹，包含上传/下载、创建文件夹、复制/移动/删除、查看元数据、查询权限设置、评论/权限/订阅、标题、版本、飞书文档密级标签（secure labels）和本地文件导入，也可通过 `drive +fetch` 把 Drive 文件读取为 Markdown（含知识库里映射为 wiki URL 的 Drive 文件）。用户需要整理云盘目录、处理云空间资源 URL/token、判断链接类型/真实 token/标题、读取/总结 Drive 文件的内容、或导入 Word/Markdown/Excel/CSV/PPTX/.base 为 docx/sheet/bitable/slides 时使用；doubao.com 云空间 URL/token 也按资源路径和 token 路由，不回退 WebFetch。不负责：文档内容编辑（走 lark-doc）、表格/Base 表内数据操作（走 sheet/lark-base）、知识空间节点/成员管理（走 lark-wiki）、原生 Markdown 文件读写/patch/diff（走 lark-markdown）。",
       "category": "marketing-copywriting",
@@ -11565,502 +11213,6 @@
       ],
       "source_classes": [
         "application-bundled"
-      ]
-    },
-    {
-      "name": "liking",
-      "description": "当用户发现自己对提出请求的人产生了超乎寻常的好感、或意识到好感正在影响自己的判断时激活此 skill。\n典型场景：被销售员的热情和相似性打动、因为朋友推荐而购买不需要的东西、被恭维后难以拒绝请求、因外表魅力而信任陌生人。\n不适用于：基于理性的产品和方案比较、正常社交中自然产生的好感、已建立长期信任关系的人际互动。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/liking",
-      "original_archive_path": "skills/marketing-copywriting/liking",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "long-vs-short-copy",
-      "description": "当用户纠结文案该写长还是写短时调用。适用于：规划广告/邮件/着陆页篇幅、\n别人说\"没人看长文案\"时需要决策依据、产品复杂不知道该写多少。\n核心信号：用户在问\"文案写多长合适\"\"会不会太长了\"。\n不适用于：已有明确篇幅要求、纯社交媒体短文案。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/long-vs-short-copy",
-      "original_archive_path": "skills/marketing-copywriting/long-vs-short-copy",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "lowball",
-      "description": "当优惠条件在交易即将完成时被悄悄撤回，或用户发现最初做决定的理由已不存在却仍想继续时激活。用于识别\"承诺自生长\"机制并做出理性重评估。\n不适用于: 正常的价格调整、交易条款的透明变更、无承诺情境下的条件变化。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/lowball",
-      "original_archive_path": "skills/marketing-copywriting/lowball",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "message-over-messenger",
-      "description": "当用户在纠结\"该不该投KOL\"\"预算该花在渠道还是内容上\"\"是不是找到关键人物就能引爆传播\"时调用此 skill。核心信号：用户在讨论KOL投放策略、影响者营销预算分配、是否需要找\"对的人\"来传播。不适用于：渠道运营的纯执行决策（如选哪个KOL）、B2B大客户销售（关系驱动而非传播驱动）、品牌代言人长期签约（品牌形象考量而非传播考量）。关键触发：涉及\"KOL值不值得投\"\"预算花在渠道还是内容\"\"引爆传播靠什么\"的讨论。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/message-over-messenger",
-      "original_archive_path": "skills/marketing-copywriting/message-over-messenger",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "motivation-crowding",
-      "description": "当用户在设计推荐计划、分销体系、用户激励方案时，需要警惕金钱激励排挤用户自发分享动机时调用此 skill。核心信号：用户在讨论\"推荐奖励\"\"推荐返现\"\"分销佣金\"\"激励用户分享\"。不适用于：完全不依赖口碑传播的获客模式（如纯SEM/SEO流量）、员工激励（非用户口碑场景）、B2B渠道返利（商业行为而非社交分享）。关键触发：涉及\"推荐奖励\"\"分享激励\"\"用户裂变\"的决策场景。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/motivation-crowding",
-      "original_archive_path": "skills/marketing-copywriting/motivation-crowding",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "news-editorial-title",
-      "description": "当用户需要为产品文案撰写\"像新闻一样\"的吸引眼球标题时调用此 skill。适用于需要建立权威感、新鲜感的产品推广场景，特别是新品发布、技术突破、明星同款等。不适用于日常温馨类产品、情感类文案或私域朋友圈文案。关键触发信号：用户提到\"标题\"\"点击率\"\"新闻感\"\"权威感\"\"曝光\"\"新品\"等词。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/news-editorial-title",
-      "original_archive_path": "skills/marketing-copywriting/news-editorial-title",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "pluralistic-ignorance",
-      "description": "当用户在紧急或模糊情境中观察到众人无动于衷、自己也因此犹豫不决时激活此 skill。\n典型场景：有人在公共场所需要帮助但无人行动、会议上没人质疑明显有问题的方案、团队中出现集体沉默。\n不适用于：有明确判断标准的决策、不存在\"人人参考人人\"循环的一般性从众行为、需要权威介入而非旁观者行动的场合。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/pluralistic-ignorance",
-      "original_archive_path": "skills/marketing-copywriting/pluralistic-ignorance",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "practical-tip-title",
-      "description": "当用户需要撰写\"指出痛点+给出解决方案\"类型的文案标题时调用此 skill。适用于知识付费、工具类产品、生活服务、课程推广等场景，特别是读者有明确苦恼且产品能直接解决的状况。不适用于纯情感类文案、品牌形象广告或娱乐内容。关键触发信号：用户提到\"痛点\"\"苦恼\"\"解决方案\"\"怎么解决\"\"帮你搞定\"等。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/practical-tip-title",
-      "original_archive_path": "skills/marketing-copywriting/practical-tip-title",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "price-anchor",
-      "description": "当用户需要让产品价格显得划算、需要降低消费者的价格抵触时调用此 skill。适用场景：中高客单价产品定价策略、促销活动文案、需要让消费者感受到\"超值\"的任何场景。不适用于：低价快消品（价格本身就低，无需锚定）、奢侈品（高价本身就是定位，不需要显得便宜）。关键 trigger 信号：用户提到\"嫌贵\"\"性价比\"\"怎么让价格看起来划算\"\"价格对比\"\"超值感\"。此 skill 包含\"惊喜优惠标题\"技巧——在标题场景中先抛出高价值信息再揭示低价。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/price-anchor",
-      "original_archive_path": "skills/marketing-copywriting/price-anchor",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "prospect-theory-packaging",
-      "description": "当用户在设计促销、定价或折扣策略，需要让\"省钱\"感知最大化时调用此 skill。核心信号：用户在纠结\"怎么呈现折扣更有吸引力\"\"消费者会不会觉得划算\"\"原价和折扣价该怎么标\"。不适用于：纯成本核算、B2B大额复杂定价谈判、品牌溢价策略（与折扣无关）。关键触发：涉及\"打折\"\"促销\"\"优惠\"\"划算\"等定价呈现决策的场景。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/prospect-theory-packaging",
-      "original_archive_path": "skills/marketing-copywriting/prospect-theory-packaging",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "pseudo-logic-persuasion",
-      "description": "当用户需要让广告文案中的产品承诺更有说服力、更有\"证据感\"时调用。\n适用于：写出产品好处但客户不信、需要在文案中加入\"证明\"元素、\n做竞品对比文案。核心信号：用户在问\"怎么让客户相信\"\"怎么证明我的产品好\"。\n不适用于：纯品牌形象传播（不需要证明）、虚假宣传（造假不是伪逻辑）。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/pseudo-logic-persuasion",
-      "original_archive_path": "skills/marketing-copywriting/pseudo-logic-persuasion",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "publicity-backfire",
-      "description": "当用户在设计公益宣传、负面信息传播、\"禁止做X\"类信息、或引用\"很多人在做X（不好行为）\"的数据来警示时激活此 skill。\n典型触发信号：用户说\"我要做一个反毒品/反霸凌/反盗版的宣传活动\"，或在广告中引用不良行为的发生率数据。\n不适用于：正面行为的推广、品牌建设、或与\"公共性反噬\"无关的一般传播设计。\n核心判断：用户是否在传播\"不要做某事\"的信息，且该信息可能让不良行为变得更可见。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/publicity-backfire",
-      "original_archive_path": "skills/marketing-copywriting/publicity-backfire",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "reciprocation",
-      "description": "用户在分析\"为什么接受别人小恩惠后无法拒绝大请求\"\"为什么免费试吃会让人买不想买的东西\"\"为什么不好意思拒绝别人的要求\"时激活。\n典型场景：被免费样品/礼物/帮忙后产生亏欠感、被不请自来的恩惠绑架、面对互惠式让步感到无法说不。\n不适用于：正常的朋友间礼尚往来（双方对等）、商业合同的公平交换、无关社交义务的纯技术决策。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/reciprocation",
-      "original_archive_path": "skills/marketing-copywriting/reciprocation",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "rejection-then-retreat",
-      "description": "当对方先提大要求被拒后立刻换成小要求，用户感到\"占了便宜\"或\"谈成了好交易\"时激活。用于识别拒绝-后撤策略的操控并制定防御。\n不适用于: 正常的讨价还价、双方诚意的逐步让步、纯信息查询。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/rejection-then-retreat",
-      "original_archive_path": "skills/marketing-copywriting/rejection-then-retreat",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "research-four-steps",
-      "description": "当用户准备写文案/广告/销售材料，需要在动笔前收集和整理信息时调用。\n适用于：接到文案委托不知从何开始、写产品文案前做功课、\n为新客户准备提案。核心信号：用户说\"要写XX的文案\"但还没研究产品。\n不适用于：已有充分产品知识、纯创意发想（不需要研究支撑）。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/research-four-steps",
-      "original_archive_path": "skills/marketing-copywriting/research-four-steps",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "rule-of-100",
-      "description": "当用户在纠结\"折扣应该用百分比还是绝对金额来呈现\"时调用此 skill。核心信号：用户在设计促销文案、纠结\"写省20%还是省50元更有吸引力\"。不适用于：B2B大额复杂定价（涉及多方审批、长期合同）、非价格类促销（赠品、增值服务）、品牌溢价定价策略。关键触发：涉及\"打折怎么写\"\"折扣怎么显示\"\"促销文案\"的决策场景。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/rule-of-100",
-      "original_archive_path": "skills/marketing-copywriting/rule-of-100",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "sales-not-art",
-      "description": "当用户混淆了广告文案和文学创作的目标，或正在纠结\"文案够不够有创意\"时调用。\n适用于：文案评审时陷入\"够不够漂亮\"的争论、团队创意方向偏离销售目标、\n新手文案写手建立正确的职业认知。核心信号：用户在问\"文案够不够有创意\"而不是\n\"文案能不能卖货\"。不适用于：纯文学创作、品牌视觉设计讨论。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/sales-not-art",
-      "original_archive_path": "skills/marketing-copywriting/sales-not-art",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "scarcity",
-      "description": "用户在面对\"数量有限\"\"限时优惠\"\"最后机会\"\"别人也在抢\"等稀缺信号时感到迫切和焦虑时激活；用户提到\"抢购\"\"限量\"\"错过就没了\"\"独家\"等触发词时激活。\n典型场景：用户被\"仅剩2件\"\"限时折扣\"\"别人也在看这套房\"等信息催促做出购买决策，感到焦虑但无法冷静；或用户发现自己对某件本不感兴趣的东西因\"快买不到了\"突然变得渴望。\n不适用于：正常的供需分析、不需要紧迫决策的购买行为、对稀缺物品的专业收藏评估。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/scarcity",
-      "original_archive_path": "skills/marketing-copywriting/scarcity",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "sensory-occupation",
-      "description": "当用户需要让读者在脑海中\"试用\"产品，用文字还原产品的使用体验时，调用此 skill。核心操作是假设顾客正在使用产品，依次描述眼睛、鼻子、耳朵、舌头、身体和心里的直接感受（六感描写）。适用于所有ToC实体产品（食品、饮品、个护、家居、小家电等）的购买欲激发环节。不适用于纯逻辑/抽象产品（如保险条款、法律咨询）的感官描写。关键触发信号：用户提到\"产品体验感写不出来\"\"怎么写出好吃/好用的感觉\"\"产品卖点太平淡不够吸引人\"。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/sensory-occupation",
-      "original_archive_path": "skills/marketing-copywriting/sensory-occupation",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "shortcut-defense",
-      "description": "用户在面对多个影响力线索叠加（如同时出现\"限时\"\"已售X万\"\"专家推荐\"）时需要系统性判断时激活；用户提到\"信息过载\"\"决策疲劳\"\"不知道该信什么\"\"怎么判断真假\"等触发词时激活。\n典型场景：用户在信息过载的环境中感到无法深入分析，需要快速判断是否可以信任当前的捷径信号；或用户想建立一套系统性的防御框架，而非逐一应对每种影响力武器。\n不适用于：单一影响力原理的分析（应使用对应的专项skill）、纯学术讨论、不需要做决策的情境。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/shortcut-defense",
-      "original_archive_path": "skills/marketing-copywriting/shortcut-defense",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "social-currency",
-      "description": "当用户在想\"怎么让产品被人讨论\"\"为什么没人分享我的内容\"\"怎么让用户主动传播\"\"让产品成为社交谈资\"时激活此skill。\n典型触发信号：用户提到\"社交货币\"\"让人愿意分享\"\"让产品有话题性\"\"怎么制造口碑\"\"用户不愿意讨论我的产品\"等。\n不适用于：纯品牌知名度问题（那是曝光问题）、产品质量问题（那是产品问题）、价格竞争力问题（那是定价问题）。\n社交货币铸造三法：内在吸引力（反常识事实）、游戏杠杆（积分排名徽章）、稀缺归属感（限量邀请制）。三种方法分别挖掘产品中让人\"显得聪明\"\"显得有成就\"\"显得有特权\"的属性。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/social-currency",
-      "original_archive_path": "skills/marketing-copywriting/social-currency",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "social-proof",
-      "description": "当用户在不确定情境下倾向于参考他人行为做决策、或发现自己在跟随群体行动却说不清原因时激活此 skill。\n典型场景：看到\"销量第一\"标签就产生信任、新环境中观察别人怎么做自己就怎么做、被伪造的社会证据（罐头笑声、假好评）影响判断。\n不适用于：有明确标准和专业知识的决策、刻意的社会学习与模仿、有意识地参考他人经验的理性比较。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/social-proof",
-      "original_archive_path": "skills/marketing-copywriting/social-proof",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "stepps-diagnostic",
-      "description": "当用户在设计传播策略、评估内容/产品/活动的传播潜力、或想知道\"为什么我的内容没人分享\"时激活此skill。\n典型触发信号：用户提到\"传播策略\"\"口碑营销\"\"病毒式传播\"\"怎么让人分享\"\"这个活动能不能火\"\"评估传播力\"等关键词。\n不适用于：纯广告投放优化（那是媒介购买问题）、内容创作技巧（那是写作skill）、品牌定位（那是战略问题）。\nSTEPPS六维诊断框架：社交货币、诱因、情绪、公共性、实用价值、故事。逐一检查传播内容的六维属性，识别短板并给出补强建议。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/stepps-diagnostic",
-      "original_archive_path": "skills/marketing-copywriting/stepps-diagnostic",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "toxic-parasite",
-      "description": "当用户在讨论竞争策略、以小博大、如何利用对手的资源为自己传播时激活此 skill。\n典型触发信号：用户提到竞争对手的广告预算远超自己、想\"借力打力\"、或在寻找低成本对抗大品牌的策略。\n不适用于：产品差异化定位、一般性品牌建设、或与竞争无关的传播设计。\n核心判断：用户是否有一个明确的\"对手\"且想利用对手的已有曝光来传播自己的信息。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/toxic-parasite",
-      "original_archive_path": "skills/marketing-copywriting/toxic-parasite",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "trigger-evaluation",
-      "description": "当用户在评估\"这个诱因好不好\"\"这个场景绑定有没有效\"\"咖啡和热巧克力哪个是更好的诱因\"时激活此skill。\n典型触发信号：用户提到\"评估诱因\"\"这个场景绑定行不行\"\"选什么作为品牌诱因\"\"诱因效果好不好\"\"哪个刺激物更适合做激活线索\"等。\n不适用于：还在找诱因的阶段（那是trigger-habitat的工作）、评估内容的趣味性（那是social-currency的工作）、评估情绪感染力（那是情绪skill的工作）。\n有效诱因评估矩阵：频率（诱因多久出现一次）、强度（诱因是否专一指向产品）、情境（诱因激活时用户能否采取行动）三维量化评估。频率比强度更重要。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/trigger-evaluation",
-      "original_archive_path": "skills/marketing-copywriting/trigger-evaluation",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "trigger-habitat",
-      "description": "当用户在想\"怎么让产品持续被记住\"\"怎么让口碑不光是一阵风\"\"怎么让用户在日常生活中想到我的产品\"时激活此skill。\n典型触发信号：用户提到\"持续口碑\"\"长期被记住\"\"日常场景绑定\"\"怎么让产品不被遗忘\"\"产品曝光频率低\"\"怎么扩大产品的联想空间\"等。\n不适用于：纯品牌知名度问题（那需要广告曝光）、产品设计改进（那是产品skill）、一次性事件策划（那是活动skill）。\n诱因栖息地开发模型：将产品与高频日常场景绑定，扩展产品在消费者生活中的\"激活网络\"，从偶尔被想起变为频繁被激活。核心隐喻：产品需要找到自己的\"栖息地\"——一个由日常诱因构成的生态环境。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/trigger-habitat",
-      "original_archive_path": "skills/marketing-copywriting/trigger-habitat",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "trojan-horse",
-      "description": "当用户在设计故事营销、内容营销或品牌叙事时，需要确保品牌信息随故事一起被传播时调用此 skill。核心信号：用户在构思\"品牌故事\"\"病毒视频\"\"内容营销\"，希望故事不仅被传播还能带动品牌。不适用于：纯品牌曝光（如Logo植入）、纯娱乐内容（不承载商业信息）、新闻公关事件（非叙事驱动）。关键触发：涉及\"讲品牌故事\"\"做病毒视频\"\"内容怎么植入品牌\"的场景。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/trojan-horse",
-      "original_archive_path": "skills/marketing-copywriting/trojan-horse",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "usage-scenario",
-      "description": "当用户需要帮读者\"看到\"自己在什么具体场景下使用产品时，调用此 skill。核心操作是设计具体的一天/一周中多个使用场景，让读者无需费力想象就能看到\"什么时候用\"。不适用于只需要一个使用场景的产品（如婚纱、墓地等低频高客单价产品需要\"情感峰值最大化\"而非多场景覆盖），也不适用于产品定位模糊连目标用户都不清楚的情况。关键触发信号：用户提到\"读者不知道什么时候用\"\"怎么让读者觉得产品有用\"\"怎么展示产品的多用途\"。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/usage-scenario",
-      "original_archive_path": "skills/marketing-copywriting/usage-scenario",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "usp-extraction",
-      "description": "当用户需要找出产品/服务的独特竞争优势来写定位文案或广告主轴时调用。\n适用于：产品同质化严重不知怎么差异化、新产品定位、重新审视现有产品的竞争优势。\n核心信号：用户在问\"我的产品和别人有什么不同\"\"怎么让客户选我而不是对手\"。\n不适用于：已有明确USP只需要执行、不需要竞争分析的产品（如垄断市场）。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/usp-extraction",
-      "original_archive_path": "skills/marketing-copywriting/usp-extraction",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "visibility-design",
-      "description": "当用户在想\"怎么让别人看到我的产品\"\"怎么让用户使用产品的行为被更多人注意到\"\"产品是私密的怎么推广\"时激活此 skill。\n典型触发信号：用户的产品是私下使用的（如软件、药品、内衣），或在问\"为什么好产品没人知道\"。\n不适用于：纯广告投放策略、内容营销、或与\"可见性\"无关的品牌问题。\n核心判断：用户是否在试图解决\"产品使用行为不可被观察\"的传播瓶颈。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/visibility-design",
-      "original_archive_path": "skills/marketing-copywriting/visibility-design",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "wom-diagnosis",
-      "description": "当用户说\"我的活动一开始很火但后来没人提了\"\"为什么口碑很快就消失了\"\"怎么区分临时口碑和持续口碑\"\"我的产品发布获得大量关注但两周后销量断崖\"时激活此skill。\n典型触发信号：用户提到\"口碑衰减\"\"热度消退\"\"昙花一现\"\"一开始很火后来不行\"\"持续讨论\"\"口碑持续性\"等。\n不适用于：纯内容创作问题（怎么写爆款）、渠道选择问题（投哪个平台）、价格策略问题（定价是否合理）。\n临时口碑vs持续口碑诊断法：区分靠新奇感驱动的临时口碑（社交货币+情绪）和靠日常诱因驱动的持续口碑。诊断传播衰减的根本原因，给出从临时转持续的策略路径。\n",
-      "category": "marketing-copywriting",
-      "path": "skills/marketing-copywriting/wom-diagnosis",
-      "original_archive_path": "skills/marketing-copywriting/wom-diagnosis",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "codex-installed",
-        "project-or-source"
       ]
     },
     {
@@ -16600,6 +15752,377 @@
       "path": "skills/learning-life/wealth-structure",
       "reason": "已从工作范围移出，并按用户确认删除当前分支中的原始文件包；此记录仅用于审计。",
       "archive_content_deleted": true
+    },
+    {
+      "name": "bfd-formula",
+      "path": "skills/marketing-copywriting/bfd-formula",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "feature-to-benefit",
+      "path": "skills/marketing-copywriting/feature-to-benefit",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "five-stage-sales",
+      "path": "skills/marketing-copywriting/five-stage-sales",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "guide-desire",
+      "path": "skills/marketing-copywriting/guide-desire",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "headline-eight-types",
+      "path": "skills/marketing-copywriting/headline-eight-types",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "headline-four-formulas",
+      "path": "skills/marketing-copywriting/headline-four-formulas",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "headline-four-functions",
+      "path": "skills/marketing-copywriting/headline-four-functions",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "long-vs-short-copy",
+      "path": "skills/marketing-copywriting/long-vs-short-copy",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "pseudo-logic-persuasion",
+      "path": "skills/marketing-copywriting/pseudo-logic-persuasion",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "research-four-steps",
+      "path": "skills/marketing-copywriting/research-four-steps",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "sales-not-art",
+      "path": "skills/marketing-copywriting/sales-not-art",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "usp-extraction",
+      "path": "skills/marketing-copywriting/usp-extraction",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "authority-transfer",
+      "path": "skills/marketing-copywriting/authority-transfer",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "cognitive-contrast",
+      "path": "skills/marketing-copywriting/cognitive-contrast",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "copywriting-four-step-system",
+      "path": "skills/marketing-copywriting/copywriting-four-step-system",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "cost-accounting",
+      "path": "skills/marketing-copywriting/cost-accounting",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "customer-testimonial",
+      "path": "skills/marketing-copywriting/customer-testimonial",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "factual-evidence",
+      "path": "skills/marketing-copywriting/factual-evidence",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "fear-appeal",
+      "path": "skills/marketing-copywriting/fear-appeal",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "friend-chat-title",
+      "path": "skills/marketing-copywriting/friend-chat-title",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "justified-consumption",
+      "path": "skills/marketing-copywriting/justified-consumption",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "news-editorial-title",
+      "path": "skills/marketing-copywriting/news-editorial-title",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "practical-tip-title",
+      "path": "skills/marketing-copywriting/practical-tip-title",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "price-anchor",
+      "path": "skills/marketing-copywriting/price-anchor",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "sensory-occupation",
+      "path": "skills/marketing-copywriting/sensory-occupation",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "usage-scenario",
+      "path": "skills/marketing-copywriting/usage-scenario",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "authority",
+      "path": "skills/marketing-copywriting/authority",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "click-whirr",
+      "path": "skills/marketing-copywriting/click-whirr",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "commitment-consistency",
+      "path": "skills/marketing-copywriting/commitment-consistency",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "contrast-principle",
+      "path": "skills/marketing-copywriting/contrast-principle",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "liking",
+      "path": "skills/marketing-copywriting/liking",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "lowball",
+      "path": "skills/marketing-copywriting/lowball",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "pluralistic-ignorance",
+      "path": "skills/marketing-copywriting/pluralistic-ignorance",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "reciprocation",
+      "path": "skills/marketing-copywriting/reciprocation",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "rejection-then-retreat",
+      "path": "skills/marketing-copywriting/rejection-then-retreat",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "scarcity",
+      "path": "skills/marketing-copywriting/scarcity",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "shortcut-defense",
+      "path": "skills/marketing-copywriting/shortcut-defense",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "social-proof",
+      "path": "skills/marketing-copywriting/social-proof",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "emotion-arousal-model",
+      "path": "skills/marketing-copywriting/emotion-arousal-model",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "emotion-injection",
+      "path": "skills/marketing-copywriting/emotion-injection",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "message-over-messenger",
+      "path": "skills/marketing-copywriting/message-over-messenger",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "motivation-crowding",
+      "path": "skills/marketing-copywriting/motivation-crowding",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "prospect-theory-packaging",
+      "path": "skills/marketing-copywriting/prospect-theory-packaging",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "publicity-backfire",
+      "path": "skills/marketing-copywriting/publicity-backfire",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "rule-of-100",
+      "path": "skills/marketing-copywriting/rule-of-100",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "social-currency",
+      "path": "skills/marketing-copywriting/social-currency",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "stepps-diagnostic",
+      "path": "skills/marketing-copywriting/stepps-diagnostic",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "toxic-parasite",
+      "path": "skills/marketing-copywriting/toxic-parasite",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "trigger-evaluation",
+      "path": "skills/marketing-copywriting/trigger-evaluation",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "trigger-habitat",
+      "path": "skills/marketing-copywriting/trigger-habitat",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "trojan-horse",
+      "path": "skills/marketing-copywriting/trojan-horse",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "visibility-design",
+      "path": "skills/marketing-copywriting/visibility-design",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
+    },
+    {
+      "name": "wom-diagnosis",
+      "path": "skills/marketing-copywriting/wom-diagnosis",
+      "reason": "用户2026-11-24停用旧版书籍方法；不从缓存或归档重新注册",
+      "archive_content_deleted": true,
+      "report": "reports/book-method-retirement-20261124.md"
     }
   ],
   "work_focus_pruning": {
@@ -17087,5 +16610,12 @@
     },
     "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
     "amazon_formal_entries": 34
+  },
+  "book_method_retirement": {
+    "date": "2026-11-24",
+    "count": 53,
+    "report": "reports/book-method-retirement-20261124.md",
+    "reason": "用户表示少用并要求移除四组旧版书籍方法；保留本地可恢复归档及Git历史",
+    "prevent_reimport": true
   }
 }

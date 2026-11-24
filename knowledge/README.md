@@ -14,3 +14,8 @@
 ## 2026-11-24 第二批7篇
 
 - [Apollo七篇：上架90/270天、低样本否词、广告位、预算、ACoS与新品/标品增长](apollo-wechat/batches/20261124-batch2/README.md)。原文局限、限定评测和GBrain回读随文保存。
+
+
+## 统一运营知识入口（2026-11-24）
+
+[按任务统一检索知识、方法卡和Skill](amazon-operations/README.md)。GBrain路由实体为 `knowledge/amazon-operations`；64张核心卡仍保留原来源实体。用户停用的53个旧书籍方法不再进入默认检索或调用。

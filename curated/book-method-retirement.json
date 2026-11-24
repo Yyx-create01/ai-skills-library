@@ -1,0 +1,386 @@
+{
+  "date": "2026-11-24",
+  "count": 53,
+  "prevent_reimport": true,
+  "families": [
+    "copywriters-handbook-skill",
+    "viral-copywriting-skill",
+    "influence-skill",
+    "contagious-skill"
+  ],
+  "entries": [
+    {
+      "id": "bfd-formula",
+      "title": "BFD文案公式（信念→情感→渴望）",
+      "source": "《文案创作完全手册》",
+      "purpose": "按信念、情感、渴望分析客户心理，准备文案切入点。",
+      "path": "skills/marketing-copywriting/bfd-formula"
+    },
+    {
+      "id": "feature-to-benefit",
+      "title": "特色→功效转化（双栏表格法）",
+      "source": "《文案创作完全手册》",
+      "purpose": "把产品参数和特色转换为顾客能理解的利益点。",
+      "path": "skills/marketing-copywriting/feature-to-benefit"
+    },
+    {
+      "id": "five-stage-sales",
+      "title": "五阶段销售公式",
+      "source": "《文案创作完全手册》",
+      "purpose": "将卖点组织成一篇销售文案或演示的说服顺序。",
+      "path": "skills/marketing-copywriting/five-stage-sales"
+    },
+    {
+      "id": "guide-desire",
+      "title": "引导欲望，不创造欲望",
+      "source": "《文案创作完全手册》",
+      "purpose": "辨认已有需求，选择文案应回应的欲望。",
+      "path": "skills/marketing-copywriting/guide-desire"
+    },
+    {
+      "id": "headline-eight-types",
+      "title": "八种基本标题类型",
+      "source": "《文案创作完全手册》",
+      "purpose": "按八种标题类型生成和比较写法。",
+      "path": "skills/marketing-copywriting/headline-eight-types"
+    },
+    {
+      "id": "headline-four-formulas",
+      "title": "标题创作四大公式",
+      "source": "《文案创作完全手册》",
+      "purpose": "套用四组结构生成标题候选。",
+      "path": "skills/marketing-copywriting/headline-four-formulas"
+    },
+    {
+      "id": "headline-four-functions",
+      "title": "标题四大功能评估框架",
+      "source": "《文案创作完全手册》",
+      "purpose": "从吸引注意等四个目标评价标题。",
+      "path": "skills/marketing-copywriting/headline-four-functions"
+    },
+    {
+      "id": "long-vs-short-copy",
+      "title": "长文案 vs 短文案决策框架",
+      "source": "《文案创作完全手册》",
+      "purpose": "根据产品复杂度和受众决定文案篇幅。",
+      "path": "skills/marketing-copywriting/long-vs-short-copy"
+    },
+    {
+      "id": "pseudo-logic-persuasion",
+      "title": "伪逻辑说服技巧",
+      "source": "《文案创作完全手册》",
+      "purpose": "为产品主张组织说服依据；事实与推论仍需核实。",
+      "path": "skills/marketing-copywriting/pseudo-logic-persuasion"
+    },
+    {
+      "id": "research-four-steps",
+      "title": "市场研究四步法",
+      "source": "《文案创作完全手册》",
+      "purpose": "动笔前收集产品、市场和受众资料。",
+      "path": "skills/marketing-copywriting/research-four-steps"
+    },
+    {
+      "id": "sales-not-art",
+      "title": "文案的本质是销售，不是艺术",
+      "source": "《文案创作完全手册》",
+      "purpose": "按销售目标评价文案，避免只追求文学表达。",
+      "path": "skills/marketing-copywriting/sales-not-art"
+    },
+    {
+      "id": "usp-extraction",
+      "title": "USP（独特销售卖点）提炼",
+      "source": "《文案创作完全手册》",
+      "purpose": "寻找与竞品相比独特、可证明的卖点。",
+      "path": "skills/marketing-copywriting/usp-extraction"
+    },
+    {
+      "id": "authority-transfer",
+      "title": "权威转嫁写作法",
+      "source": "《爆款文案》",
+      "purpose": "选择认证、机构或专家等可核实的背书。",
+      "path": "skills/marketing-copywriting/authority-transfer"
+    },
+    {
+      "id": "cognitive-contrast",
+      "title": "认知对比写作法",
+      "source": "《爆款文案》",
+      "purpose": "通过竞品与自身对照，突出具体价值差异。",
+      "path": "skills/marketing-copywriting/cognitive-contrast"
+    },
+    {
+      "id": "copywriting-four-step-system",
+      "title": "文案卖货四步骤系统",
+      "source": "《爆款文案》",
+      "purpose": "按抓注意、激发欲望、赢信任、引行动组织完整文案。",
+      "path": "skills/marketing-copywriting/copywriting-four-step-system"
+    },
+    {
+      "id": "cost-accounting",
+      "title": "算账说服法",
+      "source": "《爆款文案》",
+      "purpose": "把一次性价格换算成日常成本或长期节省。",
+      "path": "skills/marketing-copywriting/cost-accounting"
+    },
+    {
+      "id": "customer-testimonial",
+      "title": "顾客证言精选法",
+      "source": "《爆款文案》",
+      "purpose": "筛选和编排真实顾客评价来支持卖点。",
+      "path": "skills/marketing-copywriting/customer-testimonial"
+    },
+    {
+      "id": "factual-evidence",
+      "title": "事实证明写作法",
+      "source": "《爆款文案》",
+      "purpose": "用客观数据、实验和演示支持性能主张。",
+      "path": "skills/marketing-copywriting/factual-evidence"
+    },
+    {
+      "id": "fear-appeal",
+      "title": "恐惧诉求写作法",
+      "source": "《爆款文案》",
+      "purpose": "描述真实痛点和后果，再引出解决方案。",
+      "path": "skills/marketing-copywriting/fear-appeal"
+    },
+    {
+      "id": "friend-chat-title",
+      "title": "好友对话标题法",
+      "source": "《爆款文案》",
+      "purpose": "写亲切、口语化的社交或私域标题。",
+      "path": "skills/marketing-copywriting/friend-chat-title"
+    },
+    {
+      "id": "justified-consumption",
+      "title": "正当消费重构法",
+      "source": "《爆款文案》",
+      "purpose": "从送礼、健康、孩子或成长角度表达购买理由。",
+      "path": "skills/marketing-copywriting/justified-consumption"
+    },
+    {
+      "id": "news-editorial-title",
+      "title": "新闻社论标题法",
+      "source": "《爆款文案》",
+      "purpose": "以新闻感和新鲜信息构造推广标题。",
+      "path": "skills/marketing-copywriting/news-editorial-title"
+    },
+    {
+      "id": "practical-tip-title",
+      "title": "实用锦囊标题法",
+      "source": "《爆款文案》",
+      "purpose": "用痛点与解决方案组成实用型标题。",
+      "path": "skills/marketing-copywriting/practical-tip-title"
+    },
+    {
+      "id": "price-anchor",
+      "title": "价格锚点设置法",
+      "source": "《爆款文案》",
+      "purpose": "用可核实参照表达价格价值。",
+      "path": "skills/marketing-copywriting/price-anchor"
+    },
+    {
+      "id": "sensory-occupation",
+      "title": "感官占领写作法",
+      "source": "《爆款文案》",
+      "purpose": "用感官描写帮助读者想象产品体验。",
+      "path": "skills/marketing-copywriting/sensory-occupation"
+    },
+    {
+      "id": "usage-scenario",
+      "title": "使用场景设计法",
+      "source": "《爆款文案》",
+      "purpose": "用具体使用场景说明什么时候需要产品。",
+      "path": "skills/marketing-copywriting/usage-scenario"
+    },
+    {
+      "id": "authority",
+      "title": "权威原理识别与防御",
+      "source": "《影响力》",
+      "purpose": "识别权威身份对判断的影响，检查专业依据。",
+      "path": "skills/marketing-copywriting/authority"
+    },
+    {
+      "id": "click-whirr",
+      "title": "自动反应模式识别（Click-Whirr）",
+      "source": "《影响力》",
+      "purpose": "识别由习惯和线索触发的自动决策。",
+      "path": "skills/marketing-copywriting/click-whirr"
+    },
+    {
+      "id": "commitment-consistency",
+      "title": "承诺和一致原理识别与防御",
+      "source": "《影响力》",
+      "purpose": "检查是否因过去承诺而被迫维持不合理选择。",
+      "path": "skills/marketing-copywriting/commitment-consistency"
+    },
+    {
+      "id": "contrast-principle",
+      "title": "对比原理识别与应用",
+      "source": "《影响力》",
+      "purpose": "识别前置参照如何影响价格和请求的感受。",
+      "path": "skills/marketing-copywriting/contrast-principle"
+    },
+    {
+      "id": "liking",
+      "title": "喜好原理识别与防御",
+      "source": "《影响力》",
+      "purpose": "识别好感、相似性和恭维对判断的影响。",
+      "path": "skills/marketing-copywriting/liking"
+    },
+    {
+      "id": "lowball",
+      "title": "抛低球/承诺自生长识别与防御",
+      "source": "《影响力》",
+      "purpose": "最初条件被撤回后，重新评估已作出的承诺。",
+      "path": "skills/marketing-copywriting/lowball"
+    },
+    {
+      "id": "pluralistic-ignorance",
+      "title": "多元无知破解",
+      "source": "《影响力》",
+      "purpose": "识别人们互相观望造成的集体误判。",
+      "path": "skills/marketing-copywriting/pluralistic-ignorance"
+    },
+    {
+      "id": "reciprocation",
+      "title": "互惠原理识别与防御",
+      "source": "《影响力》",
+      "purpose": "识别接受小恩惠后产生的过度回报压力。",
+      "path": "skills/marketing-copywriting/reciprocation"
+    },
+    {
+      "id": "rejection-then-retreat",
+      "title": "拒绝-后撤策略识别与应对",
+      "source": "《影响力》",
+      "purpose": "识别先提大要求、再退到小要求的策略。",
+      "path": "skills/marketing-copywriting/rejection-then-retreat"
+    },
+    {
+      "id": "scarcity",
+      "title": "稀缺原理识别与防御",
+      "source": "《影响力》",
+      "purpose": "检查限量、限时等稀缺线索是否扭曲选择。",
+      "path": "skills/marketing-copywriting/scarcity"
+    },
+    {
+      "id": "shortcut-defense",
+      "title": "捷径反应系统性防御",
+      "source": "《影响力》",
+      "purpose": "多个说服线索叠加时进行系统性复核。",
+      "path": "skills/marketing-copywriting/shortcut-defense"
+    },
+    {
+      "id": "social-proof",
+      "title": "社会认同原理识别与防御",
+      "source": "《影响力》",
+      "purpose": "检查跟随他人行为的依据是否可靠。",
+      "path": "skills/marketing-copywriting/social-proof"
+    },
+    {
+      "id": "emotion-arousal-model",
+      "title": "情绪唤醒二维分类模型（效价 x 唤醒度）",
+      "source": "《疯传》",
+      "purpose": "按情绪效价和唤醒程度选择传播情绪。",
+      "path": "skills/marketing-copywriting/emotion-arousal-model"
+    },
+    {
+      "id": "emotion-injection",
+      "title": "情绪注入传播加速法",
+      "source": "《疯传》",
+      "purpose": "为已有内容设计有助分享的情绪表达。",
+      "path": "skills/marketing-copywriting/emotion-injection"
+    },
+    {
+      "id": "message-over-messenger",
+      "title": "信息特性决定传播",
+      "source": "《疯传》",
+      "purpose": "比较内容特性与传播者身份的作用。",
+      "path": "skills/marketing-copywriting/message-over-messenger"
+    },
+    {
+      "id": "motivation-crowding",
+      "title": "金钱激励排挤内在动机",
+      "source": "《疯传》",
+      "purpose": "检查金钱奖励是否削弱自发分享动机。",
+      "path": "skills/marketing-copywriting/motivation-crowding"
+    },
+    {
+      "id": "prospect-theory-packaging",
+      "title": "交易包装的前景理论框架",
+      "source": "《疯传》",
+      "purpose": "从得失感知角度组织优惠表达。",
+      "path": "skills/marketing-copywriting/prospect-theory-packaging"
+    },
+    {
+      "id": "publicity-backfire",
+      "title": "公共性反噬效应（禁止行为的公共化陷阱）",
+      "source": "《疯传》",
+      "purpose": "避免宣传坏行为时反而强化其普遍印象。",
+      "path": "skills/marketing-copywriting/publicity-backfire"
+    },
+    {
+      "id": "rule-of-100",
+      "title": "折扣呈现的100规则",
+      "source": "《疯传》",
+      "purpose": "比较百分比折扣与绝对金额的呈现方式。",
+      "path": "skills/marketing-copywriting/rule-of-100"
+    },
+    {
+      "id": "social-currency",
+      "title": "社交货币铸造三法",
+      "source": "《疯传》",
+      "purpose": "寻找让用户愿意讨论和分享的谈资。",
+      "path": "skills/marketing-copywriting/social-currency"
+    },
+    {
+      "id": "stepps-diagnostic",
+      "title": "STEPPS传播力诊断框架",
+      "source": "《疯传》",
+      "purpose": "按STEPPS六要素检查内容传播策略。",
+      "path": "skills/marketing-copywriting/stepps-diagnostic"
+    },
+    {
+      "id": "toxic-parasite",
+      "title": "毒性寄生虫竞争战略",
+      "source": "《疯传》",
+      "purpose": "研究借助竞品曝光传播自身信息的策略。",
+      "path": "skills/marketing-copywriting/toxic-parasite"
+    },
+    {
+      "id": "trigger-evaluation",
+      "title": "有效诱因评估矩阵",
+      "source": "《疯传》",
+      "purpose": "评价某个场景线索能否有效唤起产品联想。",
+      "path": "skills/marketing-copywriting/trigger-evaluation"
+    },
+    {
+      "id": "trigger-habitat",
+      "title": "诱因栖息地开发模型",
+      "source": "《疯传》",
+      "purpose": "寻找能长期提醒用户想到产品的日常场景。",
+      "path": "skills/marketing-copywriting/trigger-habitat"
+    },
+    {
+      "id": "trojan-horse",
+      "title": "特洛伊木马故事构建法",
+      "source": "《疯传》",
+      "purpose": "让品牌信息随有吸引力的故事一起传播。",
+      "path": "skills/marketing-copywriting/trojan-horse"
+    },
+    {
+      "id": "visibility-design",
+      "title": "可视性转化方法（自我广告 + 行为剩余）",
+      "source": "《疯传》",
+      "purpose": "提高产品使用和行为痕迹的可见性。",
+      "path": "skills/marketing-copywriting/visibility-design"
+    },
+    {
+      "id": "wom-diagnosis",
+      "title": "临时口碑vs持续口碑诊断法",
+      "source": "《疯传》",
+      "purpose": "区分短期热度与可持续口碑的原因。",
+      "path": "skills/marketing-copywriting/wom-diagnosis"
+    }
+  ],
+  "report": "reports/book-method-retirement-20261124.md",
+  "knowledge_kind": "retirement-audit-only"
+}

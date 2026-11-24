@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "records": 229,
+  "low_impression_results": 13,
+  "private_files": 102,
+  "checks": [
+    "search",
+    "type filter",
+    "scenario filter",
+    "full-content modal",
+    "retired methods absent",
+    "desktop layout",
+    "mobile layout",
+    "local-only inventory",
+    "offline file open"
+  ],
+  "page_errors": []
+}

@@ -19,3 +19,8 @@
 本轮另合并5项亚马逊重复入口并恢复两套运行资源。合并后亚马逊Skill34项、全库已收录709项、物理包1,282个；11项公众号知识保持单列。[本轮说明](reports/amazon-skill-consolidation-2026-11-13.md)。
 
 本轮三组亚马逊Skill合并后，当前亚马逊34项、全库709个正式入口、1,282个物理包；Bundle两项保持独立。搜索词采用用户确认的统一CPA预算和逐词证据规则。[合并与验证](reports/amazon-skill-consolidation-round2-2026-11-13.md)。
+
+
+## 2026-11-24 知识统一与旧方法移除
+
+[亚马逊运营统一知识库](knowledge/amazon-operations/README.md)：按经营任务搜索核心卡、知识资料与Skill，来源与验证状态分别保留。按用户要求移除四组53个旧书籍方法，[逐项名称和用途](reports/book-method-retirement-20261124.md)。当前正式入口679项；文件包1,263个。旧文中的阶段数量属于历史记录。
