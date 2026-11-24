@@ -1,5 +1,5 @@
 import os
-import uuid
+import hashlib
 import tempfile
 import urllib.request
 import urllib.parse
@@ -146,7 +146,9 @@ def load_reviews_from_file(file_path: str) -> Tuple[List[Dict], pd.DataFrame]:
                 return col
         return None
 
-    body_col = find_column(body_keywords)
+    body_col = next((col for key in ("评论正文", "body", "review body", "review text", "review_text", "review", "正文", "text", "content") for col in df.columns if str(col).strip().casefold() == key), None)
+    if body_col is None:
+        body_col = next((col for col in df.columns if any(k in str(col).casefold() for k in ["正文", "内容", "body", "content", "text"]) and "id" not in str(col).casefold()), None)
     if not body_col:
         raise Exception(f"❌ 解析失败：表头中找不到包含以下关键词的评论主体列: {body_keywords}")
 
@@ -187,7 +189,7 @@ def load_reviews_from_file(file_path: str) -> Tuple[List[Dict], pd.DataFrame]:
         )
         review_item = {
             "_original_data": dict(row),  # 保存原始数据的完整副本
-            "review_id": source_review_id or str(uuid.uuid4())[:12],
+            "review_id": source_review_id or "local-" + hashlib.sha256(f"{Path(file_path).name}:{idx}:{body_text}".encode()).hexdigest()[:20],
             "title": str(row[title_col]).strip() if title_col and pd.notna(row[title_col]) else "",
             "body": body_text,
             "rating": rating_val,

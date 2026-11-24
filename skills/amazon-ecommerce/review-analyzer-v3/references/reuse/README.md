@@ -15,19 +15,9 @@
 | 文件与数组 | 每条记录需要的内容 |
 |---|---|
 | review_evidence.json 的 reviews | evidence_id、review_id、text（原文）、source（文件/Sheet/行或飞书记录）、asins（原始映射列表）、role（own、competitor 或 unknown）。有证据时保留星级、场景、任务、结果和失败原因，缺失就留空。 |
-| voc_findings_reuse.json 的 findings | finding_id、observation、sample_basis（统计或深读分母）、uncertainty、support 和 counterevidence（证据 ID 数组）。listing 和 development 按用途选填。 |
+| voc_findings_reuse.json 的 findings | finding_id、observation、sample_basis（统计或深读分母）、uncertainty、support 和 counterevidence（证据 ID 数组）。新增发现只保存中性观察。旧表中的用途字段读取时忽略。 |
 
 按 review_id 与正文去重，同一父体下重复映射的子 ASIN 收入同一条 asins。相同 ID 出现不同正文时保留可区分的 evidence_id 并核对版本，不静默丢弃。缺平台 ID 可用稳定的来源记录键作本地 ID，并在 source 注明。为发现分配产品内稳定编号，更新时保留原编号。重用时固定样本版本，新旧不同比例分别列出。无反证时填空数组，并说明检索范围。
 
-## 分别交给两个用途
 
-在本 Skill 的根目录运行，参数为产品证据文件夹。默认只读，JSON 输出到标准输出。可重复传入 --finding 筛选已有编号。
-
-```sh
-python -X utf8 scripts/voc_handoff.py "<产品证据文件夹>" listing
-python -X utf8 scripts/voc_handoff.py "<产品证据文件夹>" development
-```
-
-- 进入 Codex 项目「listing优化」时传 listing 结果。每项含 sku、fact、fact_source 和 decision，说明核实的现售规格、日期或快照、可改哪个页面字段。用户只改标题时，只交标题及取舍理由。仅有评论、缺规格的发现，先作为待核实问题保留，不生成事实型卖点。
-- 拓品时传 development 结果。每项含 hypothesis 和 validation，将未满足的任务交给规格、样品或需求验证。涉及定位、SKU、组件数量、供应商验证时进入 voc-product-strategist；已有明确产品定义即可接后续测算或试样。
-- 两个分支都引用相同 finding_id、支持原文及反例。选错样本版本、ID 缺失或来源不全时脚本报错。确认陈述有原文支持、产品规格仍有效、候选是否值得行动，由分析者复核。
+在本 Skill 根目录运行 python -X utf8 scripts/voc_handoff.py "<产品证据目录>" --finding "<发现编号>"，读取该发现的原文及反例。省略 --finding 可读取全部发现。分析者补齐已逐条核实的发现；空数组表示尚待语义复核。

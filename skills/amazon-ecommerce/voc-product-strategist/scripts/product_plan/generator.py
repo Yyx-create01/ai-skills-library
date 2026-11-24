@@ -218,3 +218,15 @@ def save_product_development_outputs(plan: Dict[str, Any], output_dir: Path) -> 
         "prototype_validation_plan": validation_path,
         "markdown": markdown_path,
     }
+
+if __name__ == "__main__":
+    import argparse
+    parser = argparse.ArgumentParser(description="Validate and export a product development plan")
+    parser.add_argument("plan", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    plan = parse_product_development_plan(args.plan.read_text(encoding="utf-8-sig"))
+    result = run_plan_integrity_check(plan)
+    if not result["passed"]:
+        parser.exit(2, json.dumps(result, ensure_ascii=False) + "\n")
+    save_product_development_outputs(plan, args.output)

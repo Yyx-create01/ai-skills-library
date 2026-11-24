@@ -4,7 +4,7 @@
     "scope": "保留电商、办公、设计、数据与通用开发；移出六类非工作用途275项，并清理专用开发工具67项。",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 676,
+    "curated_entries": 677,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
@@ -12,7 +12,7 @@
     "historical_bundles_retained": 573,
     "dependency_review_entries": 78,
     "categories": {
-      "amazon-ecommerce": 54,
+      "amazon-ecommerce": 55,
       "apps-integrations": 91,
       "development-automation": 124,
       "documents-data": 38,
@@ -279,7 +279,7 @@
     },
     {
       "name": "review-analyzer-v3",
-      "description": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。",
+      "description": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/review-analyzer-v3",
       "original_archive_path": "skills/amazon-ecommerce/review-analyzer-v3",
@@ -314,7 +314,7 @@
     },
     {
       "name": "voc-product-strategist",
-      "description": "Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes, product-positioning opportunities, SKU definitions, component needs, bundle architectures, and prototype validation plans. Trigger when the user asks to use reviews for 新品开发、产品定位、 重新定位、重新组套、套装设计、规格配比、SKU规划、产品定义、用户任务分析，或想判断评论能否支持 某个产品/组套机会. Do not use as the primary skill for Listing copy, image, or A+ optimization.\n",
+      "description": "用已有 VOC 发现或产品证据评估拓品、SKU 定义、规格配比、组件与组套机会，形成产品方案及验证计划。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/voc-product-strategist",
       "original_archive_path": "skills/amazon-ecommerce/voc-product-strategist",
@@ -11957,6 +11957,21 @@
         "scope": "离线作者自检/合成样例试跑；未做真实业务验收"
       },
       "installed_in_codex": false
+    },
+    {
+      "name": "amazon-listing-title",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/amazon-listing-title",
+      "original_archive_path": "skills/amazon-ecommerce/amazon-listing-title",
+      "selection": "user-workflow",
+      "description": "在「listing优化」项目为指定站点和现售子 SKU 修改或比较 Amazon 商品标题。根据商品事实、买家决策依据及适用类目要求交付标题；用户只改标题时使用。",
+      "dependency_review": false,
+      "static_frontmatter_valid": true,
+      "runtime_verified": false,
+      "unresolved_explicit_links": [],
+      "source_classes": [
+        "user-workflow"
+      ]
     }
   ],
   "excluded_from_production_index": [

@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
   "updated": "2026-11-24",
-  "total": 54,
-  "scope": "54 个正式入口，按 8 类运营业务与 1 类流程工具导航。阿波罗 22 个来源包保留 17 个独立入口、4 个内置工具和 1 份参考资料。",
+  "total": 55,
+  "scope": "55 个正式入口，按 8 类运营业务与 1 类流程工具导航。阿波罗 22 个来源包保留 17 个独立入口、4 个内置工具和 1 份参考资料。",
   "validation_scope": "阿波罗22项入口/资源检查；离线合成样例和作者检查见报告。未做真实在线采集、JEV调用或广告操作；PD仅部分Notebook。",
   "path_base": "repository_root",
   "categories": [
@@ -108,7 +108,7 @@
     {
       "id": "listing",
       "name_zh": "Listing制作、审计与本地化",
-      "count": 6,
+      "count": 7,
       "summary": "从零规划内容、优化现有页面、检查问答和搜索意图，或跨市场改写。",
       "kind": "business",
       "sections": [
@@ -116,7 +116,8 @@
           "name_zh": "生成与优化",
           "skill_ids": [
             "amazon-listing-generator",
-            "listing-optimizer"
+            "listing-optimizer",
+            "amazon-listing-title"
           ]
         },
         {
@@ -360,10 +361,10 @@
     },
     {
       "id": "voc-product-strategist",
-      "name_zh": "从评论到产品定位与组套开发",
-      "function": "从真实用户任务与失败机制推导定位、SKU、组件和组套候选，并设计验证门。",
-      "inputs": "任一现有VOC的有效证据、产品任务与范围；原始评论预处理为可选外部项目。",
-      "outputs": "评论证据台账、失败矩阵、定位候选、组套架构与原型验证计划。",
+      "name_zh": "从证据到新品、SKU 与组套决策",
+      "function": "用已有 VOC 发现或产品证据评估拓品、SKU 定义、规格配比、组件与组套机会，形成产品方案及验证计划。",
+      "inputs": "已有 VOC 证据、产品事实、目标约束或待验证假设。",
+      "outputs": "拓品候选、SKU 与组套定义、规格及样品验证计划。",
       "example": "从这批竞品评论中判断，是否值得做端子加压接工具套装，哪些规格还需要验证。",
       "boundary": "仅需重新决定定位、SKU或组套时使用；不设必经步骤，不内置自动评论分析引擎。",
       "category": "selection",
@@ -377,11 +378,11 @@
     },
     {
       "id": "review-analyzer-v3",
-      "name_zh": "评论分析与 VOC 证据复用",
-      "function": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。",
-      "inputs": "原始评论、飞书表或已有评论证据；页面表达另核对目标 SKU 规格。",
-      "outputs": "按需交付逐条 Excel、证据明细、可复用发现及 Listing 或拓品交接。",
-      "example": "沿用上次 VOC，只给 listing优化 项目提供有原文支持的标题依据。",
+      "name_zh": "评论分析与 VOC 证据",
+      "function": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。",
+      "inputs": "评论原文、Excel、飞书表或已有的证据与发现台账。",
+      "outputs": "逐条评论证据、场景与痛点、支持原文与反例、样本分母和待核实问题。",
+      "example": "沿用上次 VOC，核对买家在选型时遇到什么困难，把原评和反例列出来。",
       "boundary": "可复用代码、规则与模板已恢复并完成离线合成测试。仍需本次资料和模型环境；在线采集、飞书及完整业务产出未验证。历史字符政策需按站点类目核实。",
       "category": "voc",
       "category_zh": "评论分析与买家洞察",
@@ -390,7 +391,7 @@
       "dependency_review": false,
       "origin_type": "existing-local-or-project-skill",
       "task_group": "深度洞察与运营方案",
-      "use_when": "需要做 VOC，或希望把已有发现交给页面优化和产品开发。"
+      "use_when": "只分析或复用买家评论证据。"
     },
     {
       "id": "keyword-asset-library",
@@ -460,6 +461,23 @@
       "origin_type": "existing-local-or-project-skill",
       "task_group": "生成与优化",
       "use_when": "新产品需要从关键词和属性规划完整上架内容。"
+    },
+    {
+      "id": "amazon-listing-title",
+      "name_zh": "修改现售 Listing 标题",
+      "function": "在「listing优化」项目为指定站点和现售子 SKU 修改或比较 Amazon 商品标题。根据商品事实、买家决策依据及适用类目要求交付标题；用户只改标题时使用。",
+      "inputs": "站点、现售子 SKU、现用标题和已确认规格；可提供 VOC 买家用语。",
+      "outputs": "修改后的标题、字符数、取舍依据及需核实的规格。",
+      "example": "只改这个 SKU 的标题，明确套装包含的端子类型。",
+      "boundary": "产品事实按目标子体核实，站点类目要求单独核查。",
+      "category": "listing",
+      "category_zh": "Listing制作、审计与本地化",
+      "preferred_path": "skills/amazon-ecommerce/amazon-listing-title",
+      "original_path": "skills/amazon-ecommerce/amazon-listing-title",
+      "dependency_review": false,
+      "origin_type": "user-workflow",
+      "task_group": "生成与优化",
+      "use_when": "在 listing优化 项目改标题或比较标题版本。"
     },
     {
       "id": "listing-optimizer",

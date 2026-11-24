@@ -1,6 +1,6 @@
 # 亚马逊运营Skill：按任务找入口
 
-当前 **54 项：8类运营业务＋1类流程工具**。每项列出中文功能、所需资料、交付与边界。原有五项已并入主入口，可按下表查找。
+当前 **55 项：8类运营业务＋1类流程工具**。每项列出中文功能、所需资料、交付与边界。原有五项已并入主入口，可按下表查找。
 
 [逐项功能卡](USE-CASES.md) · [阿波罗22项与文章对照](APOLLO-GUIDE.md) · [机器目录](catalog.zh-CN.json) · [导入与验证报告](../../reports/apollo-import-20261124.md)
 
@@ -8,7 +8,7 @@
 
 | 想做什么 | 从哪里开始 | 保留的资源 |
 |---|---|---|
-| 修改 Listing 标题 | Codex 项目「listing优化」 | 如需按规则比较多版标题，可选用[标题候选脚本](listing-optimizer/references/title-candidates/usage.md) |
+| 修改 Listing 标题 | 「listing优化」项目的 [amazon-listing-title](amazon-listing-title/SKILL.md) | 如需按规则比较多版标题，可选用[标题候选脚本](listing-optimizer/references/title-candidates/usage.md) |
 | 检查页面承接了哪些搜索意图 | [amazon-ai-listing-auditor](amazon-ai-listing-auditor/SKILL.md) | [脚本与使用说明](amazon-ai-listing-auditor/references/a9-intent-check/usage.md) |
 | 估算新品首轮开几个广告活动 | [hanna-new-product-launch](hanna-new-product-launch/SKILL.md) | [脚本与使用说明](hanna-new-product-launch/references/campaign-count/usage.md) |
 | 区分搜索词中的购买和浏览意图 | [zach-search-term-report-analyzer](zach-search-term-report-analyzer/SKILL.md) | [脚本与使用说明](zach-search-term-report-analyzer/references/search-intent/usage.md) |
@@ -19,7 +19,7 @@
 | [选品与产品开发](#selection) | 9 | 决定做什么产品、怎么切入，以及哪些功能值得开发。 |
 | [评论分析与买家洞察](#voc) | 2 | 翻译和统计评论、追踪痛点，或把证据转成内容方案。 |
 | [关键词资产与搜索数据](#search) | 6 | 维护关键词资产，分别分析BA热门搜索词和SQP品牌搜索漏斗。 |
-| [Listing制作、审计与本地化](#listing) | 6 | 从零规划内容、优化现有页面、检查问答和搜索意图，或跨市场改写。 |
+| [Listing制作、审计与本地化](#listing) | 7 | 从零规划内容、优化现有页面、检查问答和搜索意图，或跨市场改写。 |
 | [广告投放与优化](#ads) | 20 | 按广告运营环节选入口，区分报表处理、成本诊断、测试与扩量。 |
 | [商品图片、Bundle与站外内容](#creative) | 4 | 将确定的产品与卖点制作成组合主图、组套文案、视频或达人素材。 |
 | [经营计划、库存与合规](#planning) | 4 | 安排业绩和活动、比较库存清退方案，并梳理跨境准入与履约风险。 |
@@ -50,7 +50,7 @@
 | 中文用途 / Skill | 需要什么 | 交付什么 |
 |---|---|---|
 | [新功能需求验证：评论、搜索与社区](USE-CASES.md#zach-feature-demand-validator) · [zach-feature-demand-validator](zach-feature-demand-validator/SKILL.md) | 品类或ASIN、待验证功能、站点；Sorftime数据或可追溯评论证据包及公开搜索资料。 | 需求判断报告和五份来源CSV，含支持、反对、信号强弱与数据缺口。 |
-| [从评论到产品定位与组套开发](USE-CASES.md#voc-product-strategist) · [voc-product-strategist](voc-product-strategist/SKILL.md) | 任一现有VOC的有效证据、产品任务与范围；原始评论预处理为可选外部项目。 | 评论证据台账、失败矩阵、定位候选、组套架构与原型验证计划。 |
+| [从证据到新品、SKU 与组套决策](USE-CASES.md#voc-product-strategist) · [voc-product-strategist](voc-product-strategist/SKILL.md) | 已有 VOC 证据、产品事实、目标约束或待验证假设。 | 拓品候选、SKU 与组套定义、规格及样品验证计划。 |
 
 ### 经济性与首批投资
 
@@ -81,7 +81,7 @@
 
 | 中文用途 / Skill | 需要什么 | 交付什么 |
 |---|---|---|
-| [评论分析与 VOC 证据复用](USE-CASES.md#review-analyzer-v3) · [review-analyzer-v3](review-analyzer-v3/SKILL.md) | 原始评论、飞书表或已有评论证据；页面表达另核对目标 SKU 规格。 | 按需交付逐条 Excel、证据明细、可复用发现及 Listing 或拓品交接。 |
+| [评论分析与 VOC 证据](USE-CASES.md#review-analyzer-v3) · [review-analyzer-v3](review-analyzer-v3/SKILL.md) | 评论原文、Excel、飞书表或已有的证据与发现台账。 | 逐条评论证据、场景与痛点、支持原文与反例、样本分母和待核实问题。 |
 
 ### 阿波罗方法与工具
 
@@ -118,7 +118,7 @@
 
 <a id="listing"></a>
 
-## Listing制作、审计与本地化（6项）
+## Listing制作、审计与本地化（7项）
 
 从零规划内容、优化现有页面、检查问答和搜索意图，或跨市场改写。
 
@@ -126,6 +126,7 @@
 
 | 中文用途 / Skill | 需要什么 | 交付什么 |
 |---|---|---|
+| [修改现售 Listing 标题](USE-CASES.md#amazon-listing-title) · [amazon-listing-title](amazon-listing-title/SKILL.md) | 站点、现售子 SKU、现用标题和已确认规格；可提供 VOC 买家用语。 | 修改后的标题、字符数、取舍依据及需核实的规格。 |
 | [从关键词到完整上架内容包](USE-CASES.md#amazon-listing-generator) · [amazon-listing-generator](amazon-listing-generator/SKILL.md) | 关键词/ASIN、真实产品规格与市场资料；完整流程依赖项目资源和相关数据接口。 | 标题、Item Highlights、五点、图片脚本、A+、长描述和后台搜索词等内容包。 |
 | [已有Listing诊断与重写](USE-CASES.md#listing-optimizer) · [listing-optimizer](listing-optimizer/SKILL.md) | 已有Listing文本/链接/ASIN，产品事实与目标关键词；竞品数据按需补充。 | 英文优化文案、中文逐模块诊断和HTML汇总。 |
 
@@ -288,7 +289,7 @@
 | BA热词 / SQP / SP搜索词 / Prompts / IS / 路径 | 分别是市场Top3份额、品牌搜索漏斗、实际付费词、AI购物提问、广告曝光份额、触点路径六种数据；不能替换输入或混算分母。 |
 | 两套SQP | `sqp-brand-analysis` 保留既有周报；Apollo版本输出核心/机会/失守/进出列，代码机会比值为品牌购买份额÷曝光份额，和其文章的大盘Purchase Rate÷曝光份额不同。 |
 | Reddit需求 / Reddit→A+ | 前者采集和统计讨论；后者读取已有语料加产品事实，生成卖点、视觉令牌及图片方案。后者不含绘图引擎；真实图需另用绘图工具和验收。 |
-| 标题生成 / Listing审核 / 意图覆盖 / 关联位 | 日常改标题进入 Codex 项目「listing优化」。需要按阿波罗规则比较候选时，可选用[标题候选脚本](listing-optimizer/references/title-candidates/usage.md)。规则与 JEV 审核用 [apollo-skill-listing-jev-audit-v1](apollo-skill-listing-jev-audit-v1/SKILL.md)。词面意图和页面证据用 [amazon-ai-listing-auditor](amazon-ai-listing-auditor/SKILL.md)。推荐位检查用 [apollo-skill-related-traffic](apollo-skill-related-traffic/SKILL.md)。 |
+| 标题生成 / Listing审核 / 意图覆盖 / 关联位 | 日常改标题进入「listing优化」项目的 [amazon-listing-title](amazon-listing-title/SKILL.md)。需要按阿波罗规则比较候选时，可选用[标题候选脚本](listing-optimizer/references/title-candidates/usage.md)。规则与 JEV 审核用 [apollo-skill-listing-jev-audit-v1](apollo-skill-listing-jev-audit-v1/SKILL.md)。词面意图和页面证据用 [amazon-ai-listing-auditor](amazon-ai-listing-auditor/SKILL.md)。推荐位检查用 [apollo-skill-related-traffic](apollo-skill-related-traffic/SKILL.md)。 |
 | 广告综合复盘 / 九规则诊断 / 账户结构 / PD | 综合复盘及 Prime Day 按日汇总参考用 [apollo-skill-adreview-auto](apollo-skill-adreview-auto/SKILL.md)。按待办优先级筛查用 [amazon-report-diagnosis](amazon-report-diagnosis/SKILL.md)。检查花费结构用 [amazon-ad-account-structure](amazon-ad-account-structure/SKILL.md)。 |
 | 三步降费 / AI候选价 / 领星执行 | `apollo-skill-bid-3step` 排先调谁，`apollo-ai-bid-algorithm` 算多窗口CVR与候选值，`lingxing-bid-review` 按当前授权预检执行回查。前两项不是可直接导入的改价指令。 |
 | 意图分层 / 逐词否定 | 在 [zach-search-term-report-analyzer](zach-search-term-report-analyzer/SKILL.md) 内选买逛分层。标签只提供线索，否定仍需逐词证据与命中范围复核。 |

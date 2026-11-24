@@ -2,7 +2,7 @@
 
 本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-已收录入口 **676 项**；文件包目录收录 **1,260 项**（含保留技能的不同版本）。已删除包不在此表中。
+已收录入口 **677 项**；文件包目录收录 **1,261 项**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
@@ -980,7 +980,8 @@
 | [review](<variants/review/b16466610599/SKILL.md>) | 其他保留版本 | Pre-landing PR review. Analyzes diff against the base branch for SQL safety, LLM trust boundary violations, conditional side effects, and other structural issue |
 | [review-agent](<skills/development-automation/review-agent/SKILL.md>) | 首选 | Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted  |
 | [review-analyzer-skill](<skills/development-automation/review-analyzer-skill/SKILL.md>) | 首选 | Agent 原生的电商评论深度分析工具。 支持22维度智能标签、14章深度洞察报告、简约可视化看板。 Phase 3 双模式：CLI 自动生成 / AI 深度分析（按模型能力自动适配）。 用户只需将评论数据文件放入 data/ 文件夹即可开始分析。 当用户需要以下功能时触发： - 分析电商产品评论（Amazon等平台） |
-| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | 首选 | 分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。 |
+| [amazon-listing-title](skills/amazon-ecommerce/amazon-listing-title/SKILL.md) | 首选 | 在「listing优化」项目为指定站点和现售子 SKU 修改或比较 Amazon 商品标题。根据商品事实、买家决策依据及适用类目要求交付标题；用户只改标题时使用。 |
+| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | 首选 | 分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。 |
 | [review-analyzer-v3](<variants/review-analyzer-v3/2ad547109037/SKILL.md>) | 其他保留版本 | Amazon VOC deep analysis skill. Produces a 19-chapter (〇~十八) interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competito |
 | [review-analyzer-v3](<variants/review-analyzer-v3/360b009ee397/SKILL.md>) | 其他保留版本 | Amazon VOC deep analysis skill. Produces a 19-chapter (〇~十八) interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competito |
 | [revision-quality](<skills/general/revision-quality/SKILL.md>) | 首选 | Doubao Book Writer 的质检与修订方法论。负责句、段、章、篇四个层级的质量检查、跨章节一致性、全书级一致性、去 AI 味和终稿清洁。用户说"质量检查、去 AI 味、质检、定稿检查"时参考此方法论。 |

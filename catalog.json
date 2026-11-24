@@ -1,17 +1,17 @@
 {
   "summary": {
     "scan_date": "2026-11-11",
-    "current_bundles": 1260,
-    "bundles": 1260,
-    "current_formal_entries": 676,
-    "distinct_skill_names": 679,
-    "preferred": 688,
+    "current_bundles": 1261,
+    "bundles": 1261,
+    "current_formal_entries": 677,
+    "distinct_skill_names": 680,
+    "preferred": 689,
     "variants": 572,
     "packaged_bytes": 256881459,
     "archive_packages_deleted": 385,
     "scope_removed_entries": 342,
     "categories": {
-      "amazon-ecommerce": 54,
+      "amazon-ecommerce": 55,
       "apps-integrations": 91,
       "development-automation": 124,
       "documents-data": 38,
@@ -9181,10 +9181,10 @@
       "path": "skills/amazon-ecommerce/doubao-product-selection",
       "preferred": true,
       "description": "电商选品与品类机会分析技能。根据商家的预算、目标平台、货源优势，按\"市场需求×竞争度×利润空间×季节性×复购率\"五维打分，输出3-5个候选品类及切入建议。适用于新手不知道卖什么、老商家想拓新品类、想判断某个品值不值得进货的场景。",
-      "bundle_sha256": "cf4b95f898b37c1f644397a6a9f03bbd02b16dd8b766d6c51d73b89ff6db9b84",
-      "entry_sha256": "3555b11e030b6abee48814f97cc2d6c6c75ec05236a874c188208b788da58c09",
-      "file_count": 1,
-      "bytes": 2761,
+      "bundle_sha256": "9a6dbf099e2b9b9702a1f63554e4d1db45c54583a400e356c417e2aecde328d2",
+      "entry_sha256": "3e27a85f265078d14d31f2b29f78740049855206a66b378ccd4184362c36f3fc",
+      "file_count": 2,
+      "bytes": 7067,
       "sources": [
         {
           "path": "C:\\Users\\Administrator\\AppData\\Roaming\\LarkShell\\aha\\users\\06e3e0abe6dc2b30f645267fa31e392d\\doubao\\.doubao\\agent_mode\\workspace\\.skills\\doubao-product-selection\\SKILL.md",
@@ -20412,11 +20412,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/review-analyzer-v3",
       "preferred": true,
-      "description": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。",
-      "bundle_sha256": "af1756924dcb68b24c05484d3474976835e5d057a2125ed82739cecc249c4e98",
-      "entry_sha256": "40bc338902369d18c0a0035d90a3eeebb6233f52b4cf9869f65afd932cfbbb8a",
-      "file_count": 134,
-      "bytes": 1245053,
+      "description": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。",
+      "bundle_sha256": "48619dc08302d4f4456816ca2b3d6c4556789333c2b52d6c93ed4249b47bdc9a",
+      "entry_sha256": "c8cd1c5c964426b1f84d6cedbb43494f453a5b9a031ec7ef0681d268a7081c0d",
+      "file_count": 131,
+      "bytes": 1142699,
       "sources": [
         {
           "path": "D:\\DesktopStorage\\项目文件\\.claude\\skills\\review-analyzer-v3\\SKILL.md",
@@ -25953,11 +25953,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/voc-product-strategist",
       "preferred": true,
-      "description": "Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes, product-positioning opportunities, SKU definitions, component needs, bundle architectures, and prototype validation plans. Trigger when the user asks to use reviews for 新品开发、产品定位、 重新定位、重新组套、套装设计、规格配比、SKU规划、产品定义、用户任务分析，或想判断评论能否支持 某个产品/组套机会. Do not use as the primary skill for Listing copy, image, or A+ optimization.\n",
-      "bundle_sha256": "8999c67d55f179869f1eac6e0987836069d2b06e95a533f5928cb9273a7112c1",
-      "entry_sha256": "0eda05e7af1c32b817503a66161c87d00e7f879c2e4453e30a4381ada0d53b36",
-      "file_count": 6,
-      "bytes": 12491,
+      "description": "用已有 VOC 发现或产品证据评估拓品、SKU 定义、规格配比、组件与组套机会，形成产品方案及验证计划。",
+      "bundle_sha256": "b0ff197aaaf2f6998e7f03696df682ee8ecff8ddcd943eb1258411bdc842d76e",
+      "entry_sha256": "9550a6ea50335b1726f6773c6b4229664d3df2c5e7ab29045a813c8547c7671b",
+      "file_count": 8,
+      "bytes": 27066,
       "sources": [
         {
           "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\amazon-project-skills\\voc-product-strategist\\SKILL.md",
@@ -25980,7 +25980,8 @@
           "origin": ""
         }
       ],
-      "frontmatter_warning": null
+      "frontmatter_warning": null,
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)"
     },
     {
       "name": "voice-note-ingest",
@@ -26703,10 +26704,10 @@
       "status": "upstream-original",
       "description": "基于Sorftime MCP的选品分析，发现高潜力市场机会、多维度属性标注与交叉分析、验证竞争格局、测算投入产出、输出Go/No-Go决策与选品报告。\n使用时机：选品立项前的市场调研。新品上架工作流第一步。\n触发词：/zach-product-research",
       "runtime_verified": false,
-      "bundle_sha256": "9a7d677fb2fd524e0a06cdf9c93d0c67831b88f3bb6de74cb48470898b01df42",
-      "entry_sha256": "5221ae48773213a2ac2436ee280e322f6211c3a082f499097da7d047cfe42c6a",
-      "file_count": 22,
-      "bytes": 252040,
+      "bundle_sha256": "447e3bbe2b3a14760926154bbb0c86a0348372e78ccc1ad195cbea723edc9657",
+      "entry_sha256": "8dfb784cd65d575da57359c0c3a19b0ea9848a63fc32f34e3afb5f30397c79db",
+      "file_count": 24,
+      "bytes": 275305,
       "sources": [
         {
           "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-product-research",
@@ -26724,10 +26725,10 @@
       "status": "upstream-original",
       "description": "功能需求真伪验证器。用三维数据（Review/关键词/社区）验证微创新是否真实需求。\n使用时机：品类选定后评估微创新、竞品分析发现差异点后判断要不要跟进。\n触发词：/zach-feature-demand-validator",
       "runtime_verified": false,
-      "bundle_sha256": "5f0f5237c06c8c946768e8b8d1059cac759396ffe4905313e54fbd1a7725e6dc",
-      "entry_sha256": "e166fd46745a758a066091d40324f2b2b04c3514a3422f081584da24f8cb5832",
-      "file_count": 21,
-      "bytes": 88588,
+      "bundle_sha256": "25d8ca228ed425579e796baa044f3c172adbeab43ec9d2b05d1855777de2c463",
+      "entry_sha256": "df571fa1b3abfebfde4c529ac5d03f03918425e8ac170afdc03d9076e8e4c1e9",
+      "file_count": 22,
+      "bytes": 90689,
       "sources": [
         {
           "path": "https://github.com/zach22-1999/amazon-skills/tree/db1f7d108eb8c43b6de36c6a3e230ebff107e227/skills/zach-feature-demand-validator",
@@ -27002,7 +27003,11 @@
       "source_classes": [
         "existing-tracked-package"
       ],
-      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "bundle_sha256": "3dc63d452f7fe09fabf6d3a6642f2275ff67c29e8f2527f26f7b882cdc5af7d8",
+      "file_count": 7,
+      "bytes": 39552,
+      "entry_sha256": "0a49efea3515b4305991c970ef7d63243975a357944b6e93f124c8bb6e516052"
     },
     {
       "name": "amazon-product-sample-validation",
@@ -27013,7 +27018,11 @@
       "source_classes": [
         "existing-tracked-package"
       ],
-      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "bundle_sha256": "1cc49b37a15364f357ea0e6827cafe89a52fae78932daaf0d180092d185e199e",
+      "file_count": 7,
+      "bytes": 25385,
+      "entry_sha256": "1e880990d7d96f90badd29a0dbd9510b77f4de75c5c0414a0b628fcb727d7c3b"
     },
     {
       "name": "amazon-report-diagnosis",
@@ -27303,6 +27312,24 @@
       "entry_sha256": "d2939949a834cec5b123b61526d96289ad7179af937da8182edfdb633a487bb8",
       "file_count": 17,
       "bytes": 93071
+    },
+    {
+      "name": "amazon-listing-title",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/amazon-listing-title",
+      "preferred": true,
+      "sources": [
+        {
+          "origin": "listing优化 workflow",
+          "class": "user-workflow"
+        }
+      ],
+      "description": "在「listing优化」项目为指定站点和现售子 SKU 修改或比较 Amazon 商品标题。根据商品事实、买家决策依据及适用类目要求交付标题；用户只改标题时使用。",
+      "file_count": 1,
+      "bytes": 1495,
+      "entry_sha256": "ec18d59f1c243efcbf15244fe0584e41102c494136bdffed089981508a2f7788",
+      "bundle_sha256": "f8c1f1fd38813adc10e4d3c039ca8346d0eb59f6ada06738fd8f0ce75fee4b4c",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)"
     }
   ],
   "original_scan_snapshot": {

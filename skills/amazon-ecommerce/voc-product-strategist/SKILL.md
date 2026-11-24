@@ -1,11 +1,6 @@
 ---
 name: voc-product-strategist
-description: >
-  Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes,
-  product-positioning opportunities, SKU definitions, component needs, bundle architectures,
-  and prototype validation plans. Trigger when the user asks to use reviews for 新品开发、产品定位、
-  重新定位、重新组套、套装设计、规格配比、SKU规划、产品定义、用户任务分析，或想判断评论能否支持
-  某个产品/组套机会. Do not use as the primary skill for Listing copy, image, or A+ optimization.
+description: 用已有 VOC 发现或产品证据评估拓品、SKU 定义、规格配比、组件与组套机会，形成产品方案及验证计划。
 ---
 
 # VOC Product Strategist
@@ -17,16 +12,9 @@ description: >
 ## 工作流
 
 1. 确认评论库范围：全集、随机样本、星级分层样本或定向样本。
-2. 优先接收 review-analyzer-v3 的 development 交接，按 finding_id 追溯任务失败、支持原文、反例及待验证点。已有历史飞书发现、Excel 和行为证据表也可直接映射。此处处理定位、SKU、组件数量和原型决策；只有新增证据才需要补做评论分析。
+2. 优先接收 review-analyzer-v3 的中性发现表与评论证据，按 finding_id 追溯任务失败、支持原文、反例及待验证点。已有历史飞书发现、Excel 和行为证据表也可直接映射。此处处理定位、SKU、组件数量和原型决策；优先按编号回查原文及反证。已有 development-handoff.json 可作为历史假设引用。
 
-   本技能是产品决策方法，**不内置自动评论分析引擎**，无需运行脚本即可开展分析。旧版 `main.py` 预处理器属于外部项目；仅在该项目已安装且确需预处理时使用：
-
-   ```bash
-   python scripts/run_project.py --check
-   python scripts/run_project.py --project-root /absolute/path/to/project -- data/reviews.xlsx --product-name "品类名称"
-   ```
-
-   也可显式设置 `VOC_PRODUCT_STRATEGIST_PROJECT`。没有外部项目时复用已有VOC产物，不另建评论分析器，不假称预处理成功。
+   如已有结构化产品计划，可用本包 scripts/product_plan/generator.py 的 命令（python scripts/product_plan/generator.py plan.json 输出目录） 检查并保存概念、SKU 与验证计划。只需评估产品方向时直接给出候选、证据强弱和下一步验证。
 
 3. 阅读已有证据台账（或映射为 `review_evidence_ledger.json`），再回到评论原文补全本次决策所需的：人物、时刻、环境、约束、行为、任务、结果和根因。规则标签不是最终结论。
 4. 区分本品与竞品；同一父体评论按 `review_id + 正文` 去重。正文未说明变体时，不要强归因到某个子体。
