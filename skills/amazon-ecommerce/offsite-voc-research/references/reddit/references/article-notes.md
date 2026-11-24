@@ -4,7 +4,7 @@
 
 介绍来源：[[附送Skills]亚马逊没告诉你的用户需求，Reddit里全有](https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w)。阅读状态：已读对应文章正文。
 
-原包目录：`apollo-skill-reddit-demand-v1`；原调用名：`apollo-skill-reddit-demand`；本库调用名：`apollo-skill-reddit-demand`。
+原包目录：`apollo-skill-reddit-demand-v1`；原调用名：`apollo-skill-reddit-demand`；当前主入口：[站外 VOC](../../../SKILL.md)。
 
 输入：品类词与社区列表，或已有本地讨论JSON。
 

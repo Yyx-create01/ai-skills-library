@@ -2,7 +2,7 @@
   "schema_version": 2,
   "updated": "2026-11-24",
   "total": 55,
-  "scope": "55 个正式入口，按 8 类运营业务与 1 类流程工具导航。阿波罗 22 个来源包保留 17 个独立入口、4 个内置工具和 1 份参考资料。",
+  "scope": "55 个正式入口，按 8 类运营业务与 1 类流程工具导航。阿波罗 22 个来源包保留 16 个独立入口、5 个内置工具和 1 份参考资料。",
   "validation_scope": "阿波罗22项入口/资源检查；离线合成样例和作者检查见报告。未做真实在线采集、JEV调用或广告操作；PD仅部分Notebook。",
   "path_base": "repository_root",
   "categories": [
@@ -58,19 +58,19 @@
       "id": "voc",
       "name_zh": "评论分析与买家洞察",
       "count": 2,
-      "summary": "翻译和统计评论、追踪痛点，或把证据转成内容方案。",
+      "summary": "日常说“做 VOC”或“分析评论”，默认分析亚马逊商品评论。指定站外时按平台取证。要求站内外对照时，按买家任务对照发现，分别保留证据编号和分母。",
       "kind": "business",
       "sections": [
         {
-          "name_zh": "深度洞察与运营方案",
+          "name_zh": "亚马逊站内评论（默认）",
           "skill_ids": [
             "review-analyzer-v3"
           ]
         },
         {
-          "name_zh": "阿波罗方法与工具",
+          "name_zh": "站外视频与社区",
           "skill_ids": [
-            "apollo-skill-reddit-demand"
+            "offsite-voc-research"
           ]
         }
       ]
@@ -378,9 +378,9 @@
     },
     {
       "id": "review-analyzer-v3",
-      "name_zh": "评论分析与 VOC 证据",
-      "function": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。",
-      "inputs": "评论原文、Excel、飞书表或已有的证据与发现台账。",
+      "name_zh": "亚马逊站内评论与 VOC",
+      "function": "仅分析亚马逊商品详情页的买家评论。用户只说“做 VOC”或“分析评论”时默认使用；支持 Excel、飞书或既有台账中的亚马逊评论，输出有原文锚点的任务、痛点、反例和样本分母。",
+      "inputs": "亚马逊商品评论原文、飞书表、Excel 或已核对的站内台账。",
       "outputs": "逐条评论证据、场景与痛点、支持原文与反例、样本分母和待核实问题。",
       "example": "沿用上次 VOC，核对买家在选型时遇到什么困难，把原评和反例列出来。",
       "boundary": "可复用代码、规则与模板已恢复并完成离线合成测试。仍需本次资料和模型环境；在线采集、飞书及完整业务产出未验证。历史字符政策需按站点类目核实。",
@@ -390,8 +390,8 @@
       "original_path": "skills/amazon-ecommerce/review-analyzer-v3",
       "dependency_review": false,
       "origin_type": "existing-local-or-project-skill",
-      "task_group": "深度洞察与运营方案",
-      "use_when": "只分析或复用买家评论证据。"
+      "task_group": "亚马逊站内评论（默认）",
+      "use_when": "未指定站外，分析亚马逊商品评论。"
     },
     {
       "id": "keyword-asset-library",
@@ -1120,25 +1120,21 @@
       ]
     },
     {
-      "id": "apollo-skill-reddit-demand",
-      "name_zh": "Reddit品类讨论采集与统计",
-      "function": "Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
-      "inputs": "品类词与社区列表，或已有本地讨论JSON",
-      "outputs": "社区/评论长尾/词频统计、5张图和数据报告",
-      "example": "用 $apollo-skill-reddit-demand 处理本次对应资料，先核来源和口径，再输出社区/评论长尾/词频统计、5张图和数据报告。",
-      "boundary": "collect.py用公开归档和搜索；analyze.py只统计词频/社区/评论等，深度张力与机会判断仍由模型结合原文完成。；原包demo/data.json为真实公开讨论全文，本维护版不上传该语料、对应成品及绑定它的自检；另附4帖合成fixture和--data离线入口。；统计热度≠市场规模，子串词频不等于需求文档数。先核采集范围、去重和评论覆盖；本轮未运行在线采集。",
-      "task_group": "阿波罗方法与工具",
-      "use_when": "品类词与社区列表，或已有本地讨论JSON",
+      "id": "offsite-voc-research",
+      "name_zh": "站外 VOC：视频、帖子与评论",
+      "function": "分析明确指定的站外消费者声音，例如 YouTube 演示、字幕及观众评论，Reddit 帖子、回复，百度贴吧主题和楼层。提取真实使用任务、失败、替代办法、疑问与反例，交付可回查的发现。日常未指定站外的亚马逊评论分析或 VOC 由 review-analyzer-v3 承接。",
+      "inputs": "品类与调研问题，或 YouTube、Reddit、贴吧链接、字幕、帖子及评论导出。",
+      "outputs": "可回查的视频时间点、原帖或楼层，使用任务、失败与替代办法、反例及样本覆盖。",
+      "example": "看这些 YouTube 视频和贴吧讨论，用户安装时卡在哪里？请附时间点或楼层。",
+      "boundary": "实际取得的字幕、画面、评论和帖子分别标注；平台分母分开，转载共用来源编号。",
       "category": "voc",
       "category_zh": "评论分析与买家洞察",
-      "preferred_path": "skills/amazon-ecommerce/apollo-skill-reddit-demand",
-      "original_path": "apollo-skill-reddit-demand-v1",
-      "dependency_review": true,
-      "origin_type": "apollo-maintained-private-import",
-      "installed_in_codex": false,
-      "article_url": "https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w",
-      "article_status": "read",
-      "validation": "离线作者自检/合成样例试跑；未做真实业务验收"
+      "preferred_path": "skills/amazon-ecommerce/offsite-voc-research",
+      "original_path": "skills/amazon-ecommerce/offsite-voc-research",
+      "origin_type": "user-workflow-with-apollo-reddit-module",
+      "dependency_review": false,
+      "task_group": "站外视频与社区",
+      "use_when": "明确要求站外调研，或输入为外部平台视频或帖子。"
     },
     {
       "id": "apollo-skill-sqp-analysis",
@@ -1441,6 +1437,12 @@
       "kind": "method",
       "task": "买前疑虑与使用失败复核",
       "usage": "skills/amazon-ecommerce/review-analyzer-v3/references/reuse/insight/method.md"
+    },
+    "apollo-skill-reddit-demand": {
+      "parent_skill": "offsite-voc-research",
+      "kind": "tool",
+      "task": "Reddit品类讨论采集与统计",
+      "usage": "skills/amazon-ecommerce/offsite-voc-research/references/reddit/usage.md"
     }
   }
 }

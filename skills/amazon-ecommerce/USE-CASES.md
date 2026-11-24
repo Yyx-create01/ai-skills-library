@@ -10,7 +10,7 @@
 |---|---|---|
 | 选品方向 / 市场进入 / 已有竞品表 | [doubao-product-selection](<doubao-product-selection/SKILL.md>) / [zach-product-research](<zach-product-research/SKILL.md>) / [competitive-analysis](<competitive-analysis/SKILL.md>) | 分别对应方向初筛、Sorftime深度调研、已有Excel对比；按已有资料选择，不强制串行。 |
 | 功能要不要做 / 产品该怎么定义 | [zach-feature-demand-validator](<zach-feature-demand-validator/SKILL.md>) / [voc-product-strategist](<voc-product-strategist/SKILL.md>) | 前者验证一个功能需求；后者用评论证据形成定位、SKU和组套候选。 |
-| 评论明细、飞书、买前疑虑、历史 VOC 复用 | [review-analyzer-v3](review-analyzer-v3/SKILL.md) | 按输入和用途选择方法，共用评论原文与发现编号。 |
+| 做 VOC / 明确查站外 | [review-analyzer-v3](review-analyzer-v3/SKILL.md) / [offsite-voc-research](offsite-voc-research/SKILL.md) | 日常说“做 VOC”或“分析评论”，默认分析亚马逊商品评论。指定站外时按平台取证。要求站内外对照时，按买家任务对照发现，分别保留证据编号和分母。 |
 | 产品线词库 / 广告测试词库 | [keyword-asset-library](<keyword-asset-library/SKILL.md>) / [hanna-keyword-research](<hanna-keyword-research/SKILL.md>) | 前者维护跨ASIN长期资产和分工；后者为本次广告探索安排词与词根测试。 |
 | BA / SQP / 广告搜索词报表 | [zach-search-term-analyzer](<zach-search-term-analyzer/SKILL.md>) / [sqp-brand-analysis](<sqp-brand-analysis/SKILL.md>) / [zach-search-term-report-analyzer](<zach-search-term-report-analyzer/SKILL.md>) | 分别看市场热门词份额、品牌搜索漏斗、实际付费投放；不能互换报表。 |
 | 从零做页面 / 优化旧页面 / 只做内容审计 / 本地化 | [amazon-listing-generator](<amazon-listing-generator/SKILL.md>) / [listing-optimizer](<listing-optimizer/SKILL.md>) / [amazon-ai-listing-auditor](<amazon-ai-listing-auditor/SKILL.md>) / [doubao-listing-localization](<doubao-listing-localization/SKILL.md>) | 分别负责内容规划、改写、证据与意图检查、跨语言/市场适配。日常标题修改在 Codex 项目「listing优化」中完成。 |
@@ -40,7 +40,7 @@
 | 活动数量 / 新品架构 / SP创建 | 用 [hanna-new-product-launch](hanna-new-product-launch/SKILL.md) 估算活动数量并规划首轮测试。需要实际创建和回查时进入 [lingxing-sp-test-launch](lingxing-sp-test-launch/SKILL.md)。 |
 | 竞品建库 / 竞品对比 / 市场进入 | Apollo建库提供ASIN/搜索/BSR原料，`competitive-analysis` 读已有表做对比，`zach-product-research` 做完整市场进入评估。 |
 
-22 个阿波罗来源包中，17 项保留独立入口，4 项作为主 Skill 内的工具，1 项作为复盘参考。广告原脚本未接统一策略引擎，动作字段只能作待复核草稿；用户确认的累计CPA规则优先。
+22 个阿波罗来源包中，16 项保留独立入口，5 项作为主 Skill 内的工具，1 项作为复盘参考。广告原脚本未接统一策略引擎，动作字段只能作待复核草稿；用户确认的累计CPA规则优先。
 
 
 <a id="selection"></a>
@@ -166,9 +166,9 @@ ASIN与搜索结果竞品库采集。输入：自家ASIN、核心词、公开搜
 <a id="voc-insight"></a>
 <a id="review-analyzer-v3"></a>
 
-### 评论分析与 VOC 证据 · `review-analyzer-v3`
+### 亚马逊站内评论与 VOC · `review-analyzer-v3`
 
-分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。
+仅分析亚马逊商品详情页的买家评论。用户只说“做 VOC”或“分析评论”时默认使用；支持 Excel、飞书或既有台账中的亚马逊评论，输出有原文锚点的任务、痛点、反例和样本分母。
 
 - 输入：评论原文、Excel、飞书表或已有的证据与发现台账。
 - 输出：逐条评论证据、场景与痛点、支持原文与反例、样本分母和待核实问题。
@@ -176,17 +176,15 @@ ASIN与搜索结果竞品库采集。输入：自家ASIN、核心词、公开搜
 - [技能入口](review-analyzer-v3/SKILL.md) · [证据与用途交接](review-analyzer-v3/references/reuse/README.md)
 
 <a id="apollo-skill-reddit-demand"></a>
+<a id="offsite-voc-research"></a>
 
-### Reddit品类讨论采集与统计 · `apollo-skill-reddit-demand`
+### 站外 VOC：视频、帖子与评论
 
-Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。
+分析明确指定的站外消费者声音，例如 YouTube 演示、字幕及观众评论，Reddit 帖子、回复，百度贴吧主题和楼层。提取真实使用任务、失败、替代办法、疑问与反例，交付可回查的发现。日常未指定站外的亚马逊评论分析或 VOC 由 review-analyzer-v3 承接。
 
-- 输入：品类词与社区列表，或已有本地讨论JSON
-- 输出：社区/评论长尾/词频统计、5张图和数据报告
-- 调用例：用 $apollo-skill-reddit-demand 处理本次对应资料，先核来源和口径，再输出社区/评论长尾/词频统计、5张图和数据报告。
-- 边界：collect.py用公开归档和搜索；analyze.py只统计词频/社区/评论等，深度张力与机会判断仍由模型结合原文完成。；原包demo/data.json为真实公开讨论全文，本维护版不上传该语料、对应成品及绑定它的自检；另附4帖合成fixture和--data离线入口。；统计热度≠市场规模，子串词频不等于需求文档数。先核采集范围、去重和评论覆盖；本轮未运行在线采集。
-- [技能入口](apollo-skill-reddit-demand/SKILL.md)
-- [文章、实现差异与资源说明](apollo-skill-reddit-demand/references/article-notes.md)；验证：离线作者自检/合成样例试跑；未做真实业务验收。
+- 输入：品类与调研问题，或 YouTube、Reddit、贴吧链接、字幕、帖子及评论导出。
+- 输出：可回查的视频时间点、原帖或楼层，使用任务、失败与替代办法、反例及样本覆盖。
+- [技能入口](offsite-voc-research/SKILL.md) · [原 Reddit 模块](offsite-voc-research/references/reddit/usage.md)
 
 <a id="search"></a>
 

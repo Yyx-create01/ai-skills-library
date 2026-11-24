@@ -23,7 +23,7 @@
 | [apollo-skill-listing-jev-audit-v1](skills/amazon-ecommerce/apollo-skill-listing-jev-audit-v1/SKILL.md) | amazon-ecommerce | Listing规则与JEV语义审核：12项规则读数、语义置信度、修改优先级与审核JSON。 |
 | [apollo-skill-related-traffic](skills/amazon-ecommerce/apollo-skill-related-traffic/SKILL.md) | amazon-ecommerce | Listing关联推荐位与内容缺口：推荐位状态、三层配置检查、场景人群语义线索和建议。 |
 | [apollo-skill-reddit-aplus-v1](skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/SKILL.md) | amazon-ecommerce | 结合阿波罗上下篇，将已有Reddit讨论与产品事实转成问题面、卖点人群、视觉令牌、A+模块方案、出图提示词及验收清单。适用于从消费者证据规划A+或检查图片任务重复；成品图生成与文字合成需另接工具，包内不含绘图引擎。 |
-| [apollo-skill-reddit-demand](skills/amazon-ecommerce/apollo-skill-reddit-demand/SKILL.md) | amazon-ecommerce | Reddit品类讨论采集与统计：社区/评论长尾/词频统计、5张图和数据报告。 |
+| [offsite-voc-research](skills/amazon-ecommerce/offsite-voc-research/SKILL.md) | amazon-ecommerce | 分析明确指定的站外消费者声音，例如 YouTube 演示、字幕及观众评论，Reddit 帖子、回复，百度贴吧主题和楼层。提取真实使用任务、失败、替代办法、疑问与反例，交付可回查的发现。日常未指定站外的亚马逊评论分析或 VOC 由 review-analyzer-v3 承接。 |
 | [apollo-skill-sqp-analysis](skills/amazon-ecommerce/apollo-skill-sqp-analysis/SKILL.md) | amazon-ecommerce | SQP核心词、份额与周漏斗：核心/机会/失守/进出列清单、Top5和漏斗Markdown。 |
 | [apollo-skill-adreview-auto](skills/amazon-ecommerce/apollo-skill-adreview-auto/SKILL.md) | amazon-ecommerce | 搜索词与活动报表快速复盘：战况、词机会、活动/匹配/时段和预算候选Markdown。 |
 | [amazon-ad-account-structure](skills/amazon-ecommerce/amazon-ad-account-structure/SKILL.md) | amazon-ecommerce | 账户探索承接防守结构透视：三层活动/账户透视、主导层、命名偏离表。 |
@@ -58,7 +58,7 @@
 | [keyword-asset-library](<skills/amazon-ecommerce/keyword-asset-library/SKILL.md>) | amazon-ecommerce | 为亚马逊产品线构建关键词资产库，融合产品、Listing、广告、搜索词与卖家精灵数据，做分类分级和机会分析。也用于多ASIN词群领地、覆盖重叠、互补流量与主承接分工，可单独交付矩阵；完整词库模式输出13-Sheet工作簿。 |
 | [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | amazon-ecommerce | 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、规则生成标题候选、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有UR |
 | [amazon-listing-title](skills/amazon-ecommerce/amazon-listing-title/SKILL.md) | amazon-ecommerce | 在「listing优化」项目为指定站点和现售子 SKU 修改或比较 Amazon 商品标题。根据商品事实、买家决策依据及适用类目要求交付标题；用户只改标题时使用。 |
-| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | amazon-ecommerce | 分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。 |
+| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | amazon-ecommerce | 仅分析亚马逊商品详情页的买家评论。用户只说“做 VOC”或“分析评论”时默认使用；支持 Excel、飞书或既有台账中的亚马逊评论，输出有原文锚点的任务、痛点、反例和样本分母。 |
 | [sqp-brand-analysis](<skills/amazon-ecommerce/sqp-brand-analysis/SKILL.md>) | amazon-ecommerce | Generates a full Amazon SQP (Search Query Performance) brand analysis from weekly CSV exports. Produces CSV files, a PNG trend chart, and a complete M |
 | [voc-product-strategist](<skills/amazon-ecommerce/voc-product-strategist/SKILL.md>) | amazon-ecommerce | Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes, product-positioning opportunities, SKU definitions, componen |
 | [doubao-app-builder](<skills/apps-integrations/doubao-app-builder/SKILL.md>) | apps-integrations | 统一处理应用级和工程级产品的设计、开发、编辑及产物问答（单页html和h5的开发和设计不要使用这个skill）。当用户明确点名「妙搭」时请使用本技能。适用于全栈应用，包括多页面或多文件工程、前端框架、后端服务、API、数据库、登录权限、业务逻辑、构建运行和发布部署。也支持基于 PRD、文档、截图或素 |

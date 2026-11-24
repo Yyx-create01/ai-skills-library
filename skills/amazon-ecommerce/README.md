@@ -17,7 +17,7 @@
 | 分类 | 数量 | 用途 |
 |---|---:|---|
 | [选品与产品开发](#selection) | 9 | 决定做什么产品、怎么切入，以及哪些功能值得开发。 |
-| [评论分析与买家洞察](#voc) | 2 | 翻译和统计评论、追踪痛点，或把证据转成内容方案。 |
+| [评论分析与买家洞察](#voc) | 2 | 按来源选择亚马逊商品评论或站外视频、社区。 |
 | [关键词资产与搜索数据](#search) | 6 | 维护关键词资产，分别分析BA热门搜索词和SQP品牌搜索漏斗。 |
 | [Listing制作、审计与本地化](#listing) | 7 | 从零规划内容、优化现有页面、检查问答和搜索意图，或跨市场改写。 |
 | [广告投放与优化](#ads) | 20 | 按广告运营环节选入口，区分报表处理、成本诊断、测试与扩量。 |
@@ -75,19 +75,12 @@
 
 ## 评论分析与买家洞察（2项）
 
-翻译和统计评论、追踪痛点，或把证据转成内容方案。
+日常说“做 VOC”或“分析评论”，默认分析亚马逊商品评论。指定站外时按平台取证。要求站内外对照时，按买家任务对照发现，分别保留证据编号和分母。
 
-### 深度洞察与运营方案
-
-| 中文用途 / Skill | 需要什么 | 交付什么 |
+| 要做什么 | 使用入口 | 证据 |
 |---|---|---|
-| [评论分析与 VOC 证据](USE-CASES.md#review-analyzer-v3) · [review-analyzer-v3](review-analyzer-v3/SKILL.md) | 评论原文、Excel、飞书表或已有的证据与发现台账。 | 逐条评论证据、场景与痛点、支持原文与反例、样本分母和待核实问题。 |
-
-### 阿波罗方法与工具
-
-| 中文用途 / Skill | 需要什么 | 交付什么 |
-|---|---|---|
-| [Reddit品类讨论采集与统计](USE-CASES.md#apollo-skill-reddit-demand) · [apollo-skill-reddit-demand](apollo-skill-reddit-demand/SKILL.md) | 品类词与社区列表，或已有本地讨论JSON | 社区/评论长尾/词频统计、5张图和数据报告 |
+| 亚马逊站内评论（默认） | [review-analyzer-v3](review-analyzer-v3/SKILL.md) | review ID、ASIN、本品或竞品、样本分母 |
+| 站外视频与社区 | [offsite-voc-research](offsite-voc-research/SKILL.md) | YouTube 时间点或评论 ID、Reddit 帖子及回复、贴吧楼层 |
 
 <a id="search"></a>
 
@@ -296,7 +289,7 @@
 | 活动数量 / 新品架构 / SP创建 | 用 [hanna-new-product-launch](hanna-new-product-launch/SKILL.md) 估算活动数量并规划首轮测试。需要实际创建和回查时进入 [lingxing-sp-test-launch](lingxing-sp-test-launch/SKILL.md)。 |
 | 竞品建库 / 竞品对比 / 市场进入 | Apollo建库提供ASIN/搜索/BSR原料，`competitive-analysis` 读已有表做对比，`zach-product-research` 做完整市场进入评估。 |
 
-22 个阿波罗来源包中，17 项保留独立入口，4 项作为主 Skill 内的工具，1 项作为复盘参考。广告原脚本未接统一策略引擎，动作字段只能作待复核草稿；用户确认的累计CPA规则优先。
+22 个阿波罗来源包中，16 项保留独立入口，5 项作为主 Skill 内的工具，1 项作为复盘参考。广告原脚本未接统一策略引擎，动作字段只能作待复核草稿；用户确认的累计CPA规则优先。
 
 
 来源许可仍适用。原包限制自用的内容仅作本私有仓库个人备份；未上传公众号全文、真实业务报表、Reddit原语料或历史案例成品。

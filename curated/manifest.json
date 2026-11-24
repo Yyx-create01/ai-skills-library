@@ -279,7 +279,7 @@
     },
     {
       "name": "review-analyzer-v3",
-      "description": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。",
+      "description": "仅分析亚马逊商品详情页的买家评论。用户只说“做 VOC”或“分析评论”时默认使用；支持 Excel、飞书或既有台账中的亚马逊评论，输出有原文锚点的任务、痛点、反例和样本分母。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/review-analyzer-v3",
       "original_archive_path": "skills/amazon-ecommerce/review-analyzer-v3",
@@ -11749,25 +11749,24 @@
       }
     },
     {
-      "name": "apollo-skill-reddit-demand",
-      "description": "Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "name": "offsite-voc-research",
+      "description": "分析明确指定的站外消费者声音，例如 YouTube 演示、字幕及观众评论，Reddit 帖子、回复，百度贴吧主题和楼层。提取真实使用任务、失败、替代办法、疑问与反例，交付可回查的发现。日常未指定站外的亚马逊评论分析或 VOC 由 review-analyzer-v3 承接。",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/apollo-skill-reddit-demand",
-      "original_archive_path": "apollo-skill-reddit-demand-v1",
-      "selection": "apollo-maintained-private-import",
+      "path": "skills/amazon-ecommerce/offsite-voc-research",
+      "original_archive_path": "skills/amazon-ecommerce/offsite-voc-research",
+      "selection": "maintained-consolidation",
       "static_frontmatter_valid": true,
       "runtime_verified": false,
-      "dependency_review": true,
+      "dependency_review": false,
       "unresolved_explicit_links": [],
       "source_classes": [
-        "user-supplied-archive"
+        "user-workflow",
+        "user-supplied-reddit-module"
       ],
       "offline_task_validation": {
-        "date": "2026-11-24",
-        "report": "reports/apollo-import-20261124.md",
-        "scope": "离线作者自检/合成样例试跑；未做真实业务验收"
+        "scope": "三平台合成证据校验与原 Reddit 离线样例；未进行在线全量采集。"
       },
-      "installed_in_codex": false
+      "installed_in_codex": true
     },
     {
       "name": "apollo-skill-sqp-analysis",

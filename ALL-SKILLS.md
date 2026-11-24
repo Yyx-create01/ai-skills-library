@@ -34,7 +34,7 @@
 | [apollo-skill-competitor-lib](<skills/amazon-ecommerce/apollo-skill-competitor-lib/SKILL.md>) | 首选 | ASIN与搜索结果竞品库采集。输入：自家ASIN、核心词、公开搜索/BSR/详情页、JEV key（在线打分）；输出：保留来源与位次频次的去重竞品库、语义评分分类、Excel。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-listing-jev-audit-v1](<skills/amazon-ecommerce/apollo-skill-listing-jev-audit-v1/SKILL.md>) | 首选 | Listing规则与JEV语义审核。输入：手工Listing JSON或可访问公开ASIN；在线语义层需JEV；输出：12项规则读数、语义置信度、修改优先级与审核JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-reddit-aplus-v1](<skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/SKILL.md>) | 首选 | 结合阿波罗上下篇，将已有Reddit讨论与产品事实转成问题面、卖点人群、视觉令牌、A+模块方案、出图提示词及验收清单。适用于从消费者证据规划A+或检查图片任务重复；成品图生成与文字合成需另接工具，包内不含绘图引擎。 |
-| [apollo-skill-reddit-demand](<skills/amazon-ecommerce/apollo-skill-reddit-demand/SKILL.md>) | 首选 | Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [offsite-voc-research](skills/amazon-ecommerce/offsite-voc-research/SKILL.md) | 首选 | 分析明确指定的站外消费者声音，例如 YouTube 演示、字幕及观众评论，Reddit 帖子、回复，百度贴吧主题和楼层。提取真实使用任务、失败、替代办法、疑问与反例，交付可回查的发现。日常未指定站外的亚马逊评论分析或 VOC 由 review-analyzer-v3 承接。 |
 | [apollo-skill-related-traffic](<skills/amazon-ecommerce/apollo-skill-related-traffic/SKILL.md>) | 首选 | Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7类推荐位、广告与品牌设置；输出：推荐位状态、三层配置检查、场景人群语义线索和建议。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-sqp-analysis](<skills/amazon-ecommerce/apollo-skill-sqp-analysis/SKILL.md>) | 首选 | SQP核心词、份额与周漏斗。输入：已整理week/search_query及大盘/品牌各漏斗计数的CSV；输出：核心/机会/失守/进出列清单、Top5和漏斗Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [lingxing-bid-review](<skills/amazon-ecommerce/lingxing-bid-review/SKILL.md>) | 首选 | 用领星 MCP 对已有 SP 广告做小步降价、调整后复盘、恢复原价或明确授权的加价试验，联看订单成本与广告位，生成逐项计划并实时预检、执行回查。适用于预算不增加时保护有效流量和控制成本；不用于新建活动或直接批量否词。 |
@@ -981,7 +981,7 @@
 | [review-agent](<skills/development-automation/review-agent/SKILL.md>) | 首选 | Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted  |
 | [review-analyzer-skill](<skills/development-automation/review-analyzer-skill/SKILL.md>) | 首选 | Agent 原生的电商评论深度分析工具。 支持22维度智能标签、14章深度洞察报告、简约可视化看板。 Phase 3 双模式：CLI 自动生成 / AI 深度分析（按模型能力自动适配）。 用户只需将评论数据文件放入 data/ 文件夹即可开始分析。 当用户需要以下功能时触发： - 分析电商产品评论（Amazon等平台） |
 | [amazon-listing-title](skills/amazon-ecommerce/amazon-listing-title/SKILL.md) | 首选 | 在「listing优化」项目为指定站点和现售子 SKU 修改或比较 Amazon 商品标题。根据商品事实、买家决策依据及适用类目要求交付标题；用户只改标题时使用。 |
-| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | 首选 | 分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。 |
+| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | 首选 | 仅分析亚马逊商品详情页的买家评论。用户只说“做 VOC”或“分析评论”时默认使用；支持 Excel、飞书或既有台账中的亚马逊评论，输出有原文锚点的任务、痛点、反例和样本分母。 |
 | [review-analyzer-v3](<variants/review-analyzer-v3/2ad547109037/SKILL.md>) | 其他保留版本 | Amazon VOC deep analysis skill. Produces a 19-chapter (〇~十八) interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competito |
 | [review-analyzer-v3](<variants/review-analyzer-v3/360b009ee397/SKILL.md>) | 其他保留版本 | Amazon VOC deep analysis skill. Produces a 19-chapter (〇~十八) interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competito |
 | [revision-quality](<skills/general/revision-quality/SKILL.md>) | 首选 | Doubao Book Writer 的质检与修订方法论。负责句、段、章、篇四个层级的质量检查、跨章节一致性、全书级一致性、去 AI 味和终稿清洁。用户说"质量检查、去 AI 味、质检、定稿检查"时参考此方法论。 |

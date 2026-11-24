@@ -20412,11 +20412,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/review-analyzer-v3",
       "preferred": true,
-      "description": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。",
-      "bundle_sha256": "48619dc08302d4f4456816ca2b3d6c4556789333c2b52d6c93ed4249b47bdc9a",
-      "entry_sha256": "c8cd1c5c964426b1f84d6cedbb43494f453a5b9a031ec7ef0681d268a7081c0d",
+      "description": "仅分析亚马逊商品详情页的买家评论。用户只说“做 VOC”或“分析评论”时默认使用；支持 Excel、飞书或既有台账中的亚马逊评论，输出有原文锚点的任务、痛点、反例和样本分母。",
+      "bundle_sha256": "5fadb70b7420d82f82096e85438b881a05565e6ba6752e2c8f6940cf0b7bf377",
+      "entry_sha256": "d3116a86c13cc69ccb80fde9e183ee9aaf24c469d0fc221cad151922fb53cfe8",
       "file_count": 131,
-      "bytes": 1142699,
+      "bytes": 1143036,
       "sources": [
         {
           "path": "D:\\DesktopStorage\\项目文件\\.claude\\skills\\review-analyzer-v3\\SKILL.md",
@@ -27202,18 +27202,20 @@
       ]
     },
     {
-      "name": "apollo-skill-reddit-demand",
+      "name": "offsite-voc-research",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/apollo-skill-reddit-demand",
+      "path": "skills/amazon-ecommerce/offsite-voc-research",
       "preferred": true,
-      "description": "Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "description": "分析明确指定的站外消费者声音，例如 YouTube 演示、字幕及观众评论，Reddit 帖子、回复，百度贴吧主题和楼层。提取真实使用任务、失败、替代办法、疑问与反例，交付可回查的发现。日常未指定站外的亚马逊评论分析或 VOC 由 review-analyzer-v3 承接。",
       "source_classes": [
         "existing-tracked-package"
       ],
       "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
-      "entry_sha256": "e8635e1856d04dfcbaa318423094a88f3e15ff74bc908be304cd6bc19d4fe231",
-      "file_count": 14,
-      "bytes": 51118
+      "entry_sha256": "3327da60a641ebacff5acbeed729ae4685dfab08b8025884760f19e187fae086",
+      "file_count": 17,
+      "bytes": 59060,
+      "bundle_sha256": "8d49be888463f9d1a14d747266431aa5b85ad75f696dc60c8dab82a637ade38b",
+      "bundle_hash_method": "sha256(sorted relative path + NUL + file SHA256 + newline)"
     },
     {
       "name": "apollo-skill-related-traffic",

@@ -17,7 +17,7 @@
 | Listing关联推荐位与内容缺口 | [apollo-skill-related-traffic](apollo-skill-related-traffic/SKILL.md) · [核对笔记](apollo-skill-related-traffic/references/article-notes.md) | [亚马逊AI推荐流量占比突破30%：关联流量布局正在重塑关键词权重（附AI优化Skills）](https://mp.weixin.qq.com/s/v6tO2FHUFP-dtCEH0o17Hw) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | 规则生成标题候选与词位分配 | [listing-optimizer](listing-optimizer/SKILL.md) · [模块用法](listing-optimizer/references/title-candidates/usage.md) · [核对笔记](listing-optimizer/references/title-candidates/references/article-notes.md) | [[送Skills]75字符标题新规后，AI一键生成Listing优化](https://mp.weixin.qq.com/s/hS6vIKHrBIsn1UgRdnCzMQ) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | Reddit调研到A+图片方案与验收 | [apollo-skill-reddit-aplus-v1](apollo-skill-reddit-aplus-v1/SKILL.md) · [核对笔记](apollo-skill-reddit-aplus-v1/references/article-notes.md) | [上篇：步骤1—3](https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ) → [下篇：步骤4—5](https://mp.weixin.qq.com/s/NEVwgac8TFBrgsgDK4QqDQ) · [整合说明](apollo-skill-reddit-aplus-v1/references/article-notes.md) | 离线作者自检/合成样例试跑；未做真实业务验收 |
-| Reddit品类讨论采集与统计 | [apollo-skill-reddit-demand](apollo-skill-reddit-demand/SKILL.md) · [核对笔记](apollo-skill-reddit-demand/references/article-notes.md) | [[附送Skills]亚马逊没告诉你的用户需求，Reddit里全有](https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w) | 离线作者自检/合成样例试跑；未做真实业务验收 |
+| Reddit品类讨论采集与统计 | [站外 VOC 内的 Reddit 工具](offsite-voc-research/references/reddit/usage.md) · [核对笔记](offsite-voc-research/references/reddit/references/article-notes.md) | [[附送Skills]亚马逊没告诉你的用户需求，Reddit里全有](https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | SQP核心词、份额与周漏斗 | [apollo-skill-sqp-analysis](apollo-skill-sqp-analysis/SKILL.md) · [核对笔记](apollo-skill-sqp-analysis/references/article-notes.md) | [[附送小龙虾Skills]万字解读SQP品牌搜索和自然流量分析](https://mp.weixin.qq.com/s/-fQBGRZIcDBylblp7UJxhg) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | 搜索词与活动报表快速复盘 | [apollo-skill-adreview-auto](apollo-skill-adreview-auto/SKILL.md) · [核对笔记](apollo-skill-adreview-auto/references/article-notes.md) | [亚马逊广告复盘Skills，报表自动生成分析](https://mp.weixin.qq.com/s/vvfK3ANdktq_nZApdwJx2w) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | Prime Day前后复盘参考与Notebook | [apollo-skill-adreview-auto](apollo-skill-adreview-auto/SKILL.md) · [模块用法](apollo-skill-adreview-auto/references/prime-day/usage.md) · [核对笔记](apollo-skill-adreview-auto/references/prime-day/references/article-notes.md) | [[送PD复盘Skills]Prime Day战况数据复盘:下一轮广告该怎么投？](https://mp.weixin.qq.com/s/M697q8D7GzhOkL4WBsPW4w) | 部分Notebook日聚合合成数据验证；完整大促管线缺失 |
@@ -47,7 +47,7 @@
 | 活动数量 / 新品架构 / SP创建 | 用 [hanna-new-product-launch](hanna-new-product-launch/SKILL.md) 估算活动数量并规划首轮测试。需要实际创建和回查时进入 [lingxing-sp-test-launch](lingxing-sp-test-launch/SKILL.md)。 |
 | 竞品建库 / 竞品对比 / 市场进入 | Apollo建库提供ASIN/搜索/BSR原料，`competitive-analysis` 读已有表做对比，`zach-product-research` 做完整市场进入评估。 |
 
-22 个阿波罗来源包中，17 项保留独立入口，4 项作为主 Skill 内的工具，1 项作为复盘参考。广告原脚本未接统一策略引擎，动作字段只能作待复核草稿；用户确认的累计CPA规则优先。
+22 个阿波罗来源包中，16 项保留独立入口，5 项作为主 Skill 内的工具，1 项作为复盘参考。广告原脚本未接统一策略引擎，动作字段只能作待复核草稿；用户确认的累计CPA规则优先。
 
 
 ## 先核对的差异
