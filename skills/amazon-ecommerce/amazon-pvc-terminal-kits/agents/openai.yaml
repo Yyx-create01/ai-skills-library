@@ -1,0 +1,4 @@
+interface:
+  display_name: "美国站PVC绝缘端子拓品"
+  short_description: "按PVC子体需求配置各格端子，核对混盒备料、价格与FBA利润"
+  default_prompt: "请用 $amazon-pvc-terminal-kits 评估这批美国站PVC端子，给出需求依据、逐格配置和单套利润。"
