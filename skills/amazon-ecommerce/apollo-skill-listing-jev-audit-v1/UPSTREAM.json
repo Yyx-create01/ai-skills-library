@@ -1,0 +1,88 @@
+{
+  "id": "apollo-skill-listing-jev-audit-v1",
+  "name_zh": "Listing规则与JEV语义审核",
+  "category": "listing",
+  "inputs": "手工Listing JSON或可访问公开ASIN；在线语义层需JEV",
+  "outputs": "12项规则读数、语义置信度、修改优先级与审核JSON",
+  "command": "python scripts/audit_listing.py --demo --no-jev",
+  "dependencies": "离线标准库；抓取httpx、beautifulsoup4；浏览器/JEV另需环境",
+  "article_url": "https://mp.weixin.qq.com/s/X-uJm9l02c6gjF-oMfMMzQ",
+  "article_title": "[Codex + JEV] 基于亚马逊官方研究，搭建Listing自动审核Skills",
+  "article_status": "read",
+  "notes": [
+    "字符/图片数/属性数的代码检查与冗余/堆砌/宣称语义判断分开，无key不应编造语义分。",
+    "75字符、7图、8属性及0.6/6.5等含作者经验默认，本轮未核实现行站点类目政策；fail/A/C/D只表示该规则结果，不能直接称官方违规或质量分。",
+    "缺字段≠实际缺失，抓取失败不判页面不合格；JEV置信度非现实正确率。与通用问答审计相比，本项侧重字段规则与语义冗余。"
+  ],
+  "archive": "apollo-skill-listing-jev-audit-v1.zip",
+  "archive_sha256": "37bb3da1fae03667590c5d4ade44dd1c67475a9c72cb7bb302a6b5d4db194b48",
+  "upstream_directory": "apollo-skill-listing-jev-audit-v1",
+  "upstream_name": "apollo-skill-listing-jev-audit-v1",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-listing-jev-audit-v1",
+    "title": "Listing 自动审核（硬规则 + JEV 判定）",
+    "description": "用「代码判死结论 + JEV 判语义」的分工审计 Amazon Listing：抓前台页面拿真实数据 → 12 项硬规则由代码判定（标题字符数/emoji/大写喊话/同词重复/五点条数/图片数/A+/属性项/违禁词/ 五点互重/变体覆盖）→ 冗余度、属性堆砌、宣称风险三项交 JEV 打分并给置信度 → 输出红线 / 该改的 / 不用管三张清单。不合成加权总分。适用于新规上线后体检老 Listing、 批量筛出最该改的 ASIN、判断标题是否在重复说同一件事。",
+    "version": "1.0.0",
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ]
+  },
+  "excluded_files": [
+    "audit_results.json"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-listing-jev-audit-v1/PACK.json",
+      "bytes": 560,
+      "sha256": "991ee13d3ae53301f480fa8cc8153f70940c11485e97633fb00dc7818750d62a"
+    },
+    {
+      "path": "apollo-skill-listing-jev-audit-v1/README.md",
+      "bytes": 3832,
+      "sha256": "afd976bd81c6bc2850811482b8efad127c995fa741dfe4558b98e49bc78f2466"
+    },
+    {
+      "path": "apollo-skill-listing-jev-audit-v1/SKILL.md",
+      "bytes": 5578,
+      "sha256": "f6ad81f43dca063df1b7b9312a6a5f1498cc5137568703bc91dcbfcf4fe93c44"
+    },
+    {
+      "path": "apollo-skill-listing-jev-audit-v1/audit_results.json",
+      "bytes": 2558,
+      "sha256": "fdd172e054de68adb4ff262d941eb585a0025ead8b7b6fd79c9d124fbf5d7852"
+    },
+    {
+      "path": "apollo-skill-listing-jev-audit-v1/demo/demo_listing.json",
+      "bytes": 2132,
+      "sha256": "3abe4f561ef88c9f7883cb89f99daea4019653c3b4e02ca1fb967c74db7dfd53"
+    },
+    {
+      "path": "apollo-skill-listing-jev-audit-v1/references/method.md",
+      "bytes": 4455,
+      "sha256": "41a9acbaf7b3c897e575512d31203afecd95153335bf13b46f8556cf56c897e7"
+    },
+    {
+      "path": "apollo-skill-listing-jev-audit-v1/requirements.txt",
+      "bytes": 43,
+      "sha256": "0f3250e5f0695c5838f7ea38c3f807a373297a410bbee959b0b3505fd7d30587"
+    },
+    {
+      "path": "apollo-skill-listing-jev-audit-v1/scripts/audit_listing.py",
+      "bytes": 14592,
+      "sha256": "383a0f2632196e3f27fb3d9e270f66b96af0945c1cbeebaff942e2cfb45c96a2"
+    },
+    {
+      "path": "apollo-skill-listing-jev-audit-v1/scripts/fetch_listing.py",
+      "bytes": 6674,
+      "sha256": "66ece27c544a28246b7a52729e04eb8c1d1154aacf8a379b8c9794543e2c9c36"
+    }
+  ]
+}

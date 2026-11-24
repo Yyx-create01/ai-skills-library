@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "note": "演示用配置。客户拿到自己的报告后，把 brand_words 换成自己的品牌词。",
+  "layers": {
+    "explore": "探索层",
+    "convert": "承接层",
+    "defend": "防守层",
+    "unknown": "未判定"
+  },
+  "brand_words": ["ToyZone", "Toy Zone"],
+  "brand_words_note": "演示里用 ToyZone；客户务必换成自己的品牌词，否则品牌词会被当成普通精准匹配计入承接层。",
+  "columns": {
+    "campaign": ["广告活动", "广告活动名称", "活动名称", "campaign", "campaign name", "campaign_name"],
+    "targeting_type": ["投放类型", "投放方式", "targeting type", "targeting_type", "targetingtype"],
+    "match_type": ["匹配方式", "匹配类型", "match type", "match_type", "matchtype"],
+    "targeting": ["投放对象", "关键词", "关键词文本", "投放", "targeting", "keyword", "targeting text"],
+    "spend": ["花费", "花费(USD)", "花费（USD）", "spend", "spend(usd)", "cost", "cost(usd)"],
+    "sales": ["销售额", "销售额(USD)", "销售额（USD）", "sales", "sales(usd)", "7 day total sales", "14 day total sales", "attributed sales"],
+    "orders": ["订单量", "订单", "订单数", "orders", "7 day total orders", "14 day total orders", "purchases", "units ordered"],
+    "level": ["实体层级", "层级", "level", "entity level"]
+  },
+  "value_map": {
+    "auto": ["自动", "auto", "automatic", "自动投放"],
+    "product": ["商品定向", "商品投放", "product targeting", "asin", "product", "商品定位"],
+    "keyword": ["关键词", "keyword", "手动", "manual", "手动关键词"],
+    "exact": ["精准", "精确", "exact", "exact match"],
+    "broad": ["广泛", "broad", "broad match"],
+    "phrase": ["词组", "短语", "phrase", "phrase match"]
+  },
+  "thresholds": {
+    "explore_healthy_min": 0.60,
+    "explore_healthy_max": 0.85,
+    "convert_low": 0.15,
+    "defend_high": 0.20
+  },
+  "name_tags": {
+    "explore": ["RES", "RESEARCH", "EXP", "EXPLORE", "探索", "测试", "拓词"],
+    "convert": ["PER", "PERF", "PERFORMANCE", "EXACT", "承接", "精准", "转化"],
+    "defend": ["BRAND", "ASIN", "DEF", "DEFEND", "防守", "品牌", "竞品"]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "_说明": "演示用配置：只在演示数据下生效。真实使用时改 rules/config.json。",
+  "min_weight": 2,
+  "brand_words": ["apollo", "apolloice"],
+  "min_impressions": 50,
+  "observation_days": 14,
+  "aov": 30,
+  "stop_loss_spend_multiple": 1.0,
+  "stop_loss_min_clicks": 15,
+  "scale_up_cvr_multiple": 1.3,
+  "scale_up_min_clicks": 15,
+  "target_acos": 0.3,
+  "budget_buy_ratio": [0.7, 0.8]
+}

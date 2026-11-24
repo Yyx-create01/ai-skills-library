@@ -1,0 +1,15 @@
+{
+  "pack": "apollo-skill-listing-jev-audit-v1",
+  "title": "Listing 自动审核（JEV）",
+  "short": "listing-jev-audit",
+  "rows": "25",
+  "version": "v1",
+  "source": "amazon-listing-jev-audit",
+  "files": 7,
+  "demo": "python3 scripts/audit_listing.py --demo --no-jev",
+  "needs_key": "可选：TYPESAFE_API_KEY（不给则自动降级为只跑硬规则层）",
+  "desens": {
+    "removed": ["内部技能库路径", "内部文档 token", "本机 .env 路径"],
+    "kept": ["12 项判据阈值", "4 个 JEV 问题原文", "实测区分度数据"]
+  }
+}

@@ -2,12 +2,51 @@
 
 本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-已收录入口 **709 项**；仓库共保留 **1,282 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
+已收录入口 **737 项**；仓库共保留 **1,321 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
 | 名称 | 版本 | 说明 |
 |---|---|---|
+| [audit](<curated/overrides/audit/SKILL.md>) | 首选 | Audit or critique a product flow, journey, workflow, funnel, onboarding path, checkout path, settings path, screen, or multi-step product experience by capturing screenshots first, then reporting UX,  |
+| [brain-ingest-gate](<curated/overrides/brain-ingest-gate/SKILL.md>) | 首选 | Pre-write quality gate for content entering the brain. No raw copies: a bare cp/mv into the brain repo is a bug. Before any new page lands, resolve named entities registry-first (a vector score is a f |
+| [cangjie-skill](<curated/overrides/cangjie-skill/SKILL.md>) | 首选 | Distill a book, long-video transcript, podcast, course, or interview into a coherent set of executable skills. Use when the user asks to "拆书" / "蒸馏一本书" / "把 XX 书做成 skill" / "把这个视频/播客/课程蒸馏成 skill" / "t |
+| [conversation-archive](<curated/overrides/conversation-archive/SKILL.md>) | 首选 | Import AI-assistant chat exports (ChatGPT, Claude, Perplexity) and agent session transcripts into the brain as one dated page per conversation under conversations/, validate each page against the nati |
+| [doubao-critical-reading-companion](<curated/overrides/doubao-critical-reading-companion/SKILL.md>) | 首选 | 深度解读文章，把新闻、长评或宣传文案等非学术公共文本转成便于理解、可追溯的阅读地图；用于重建论证链、评价证据与推理、识别隐藏前提、补充替代解释、核查关键事实，并输出可追溯的阅读地图。适用于可信度判断、论证拆解、宣传分析、作者自检和行动决策。 |
+| [get-context](<curated/overrides/get-context/SKILL.md>) | 首选 | Mandatory design-brief gate for clarifying the product and outcome. Use before ideation, image-to-code builds, redesigns, or product UI work to clarify missing product information and play back the br |
+| [ideate](<curated/overrides/ideate/SKILL.md>) | 首选 | Generate image-based alternatives, remixes, or new design directions from a Product Design brief. Use when the user asks for design variants, visual exploration, remixes, or image-generated approaches |
+| [judgment-training](<curated/overrides/judgment-training/SKILL.md>) | 首选 | 当用户需要做方向性判断、评估「该往哪走/这事靠谱吗」、或想提升决策能力时调用。 核心理念: 判断力(知道行为长期后果)比努力重要; 清晰思考=从基础学科重建推理; 收集心智模型(复利/委托代理/可证伪性/基础数学)。 不适用于: 需要立即执行的具体任务步骤。 Triggers: 判断力/方向/第一性原理/心智模型/思维模型/判断靠不靠谱/judgment/mental model/first pr |
+| [research](<curated/overrides/research/SKILL.md>) | 首选 | Run fast, source-grounded UX research on the highest-signal problems users are experiencing with a user-specified digital product. Use when the user asks to research user pain, UX friction, onboarding |
+| [setup](<curated/overrides/setup/SKILL.md>) | 首选 | Add keyless GBrain memory to an existing agent, or connect a hosted brain while preserving identity and configuration |
+| [share](<curated/overrides/share/SKILL.md>) | 首选 | Share a runnable prototype using the user's preferred deployment tool. |
+| [amazon-ad-account-structure](<skills/amazon-ecommerce/amazon-ad-account-structure/SKILL.md>) | 首选 | 账户探索承接防守结构透视。输入：Targeting/Campaign/Bulk CSV或XLSX、品牌词与名称规则；输出：三层活动/账户透视、主导层、命名偏离表。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [amazon-conversion-path-budget](<skills/amazon-ecommerce/amazon-conversion-path-budget/SKILL.md>) | 首选 | 转化路径结构与预算假设。输入：Conversion Path CSV/XLSX，路径级汇总、销售订单与可选新客字段；输出：集中度、首触点、首→次转移、触点层、产品参与和候选假设。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [amazon-product-economics](<skills/amazon-ecommerce/amazon-product-economics/SKILL.md>) | 首选 | 亚马逊新品立项与首批投资测算。用报价、履约费用和广告假设计算广告前贡献利润、盈亏平衡ACoS、目标CPA、允许CPC与首批现金占用，比较保守、基准、乐观情景。适用于选品投入判断和产品方案成本比较。 |
+| [amazon-product-sample-validation](<skills/amazon-ecommerce/amazon-product-sample-validation/SKILL.md>) | 首选 | 把已确认的产品需求或VOC产品定义转成可询价规格、供应商报价对比、样品对照测试与小批量验收。适用于新品打样、改款、组套兼容性与供应商选择；不负责重新采集和分析评论。 |
+| [amazon-report-diagnosis](<skills/amazon-ecommerce/amazon-report-diagnosis/SKILL.md>) | 首选 | 搜索词九规则异常与待办筛查。输入：搜索词CSV/XLSX及可用的ASIN/广告位维度、实际经营参数；输出：排序待办、全部命中、观察池与缺失规则清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-ai-bid-algorithm](<skills/amazon-ecommerce/apollo-ai-bid-algorithm/SKILL.md>) | 首选 | 多窗口CVR与调价候选测算。输入：投放×日CSV，日期/点击/订单/订单客单价price/当前bid及目标ACoS；输出：CVR收缩估计、建议价CSV、参数摘要JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-campaign-count](<skills/amazon-ecommerce/apollo-campaign-count/SKILL.md>) | 首选 | 广告首轮活动数量情景测算。输入：标品类型或类目词数、词储备、ASIN数、日预算；输出：关键词/ASIN/自动活动数量区间与结构参数JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-prompts-report](<skills/amazon-ecommerce/apollo-prompts-report/SKILL.md>) | 首选 | Alexa购物Prompts报表分析。输入：SP Prompts CSV/XLSX，含Prompt details及花费点击销售；输出：体检、集中度、意图、四象限、文本特征JSON/CSV/MD，可选图。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-a9-conversion](<skills/amazon-ecommerce/apollo-skill-a9-conversion/SKILL.md>) | 首选 | A9六意图与Listing承接检查。输入：Listing JSON：标题、五点、后台词、A+模块及真实属性；输出：意图覆盖矩阵、后台词分类、路径草案和动作清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-aba-attr-accel](<skills/amazon-ecommerce/apollo-skill-aba-attr-accel/SKILL.md>) | 首选 | ABA属性词广度与旺季节奏。输入：连续ABA周报、品类词、属性词根规则JSON；输出：种子ASIN、关联词、属性周矩阵、一阶差分与节奏报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-aba-peak-pick](<skills/amazon-ecommerce/apollo-skill-aba-peak-pick/SKILL.md>) | 首选 | ABA季节品方向与机会筛选。输入：连续ABA周报、节日规则包与方向词；输出：产品实体聚类、周节奏、半衰期、尾周与机会报告MD/XLSX/JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-aba-wordlist](<skills/amazon-ecommerce/apollo-skill-aba-wordlist/SKILL.md>) | 首选 | ABA反查ASIN建立相关词库。输入：ABA Top Search Terms CSV、多周竞品ASIN、目标Listing JSON；输出：最近/最佳排名、命中ASIN、相关性与分类Excel。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-adreview-auto](<skills/amazon-ecommerce/apollo-skill-adreview-auto/SKILL.md>) | 首选 | 搜索词与活动报表快速复盘。输入：同窗口Search Term和Campaign CSV，可选匹配与小时字段；输出：战况、词机会、活动/匹配/时段和预算候选Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-bid-3step](<skills/amazon-ecommerce/apollo-skill-bid-3step/SKILL.md>) | 首选 | ACoS降费分层与调整顺序。输入：同层级投放CSV、目标ACoS、稳定订单及贡献约束；输出：无单/非核心高ACoS/核心/健康分层及调整影响情景。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-competitor-lib](<skills/amazon-ecommerce/apollo-skill-competitor-lib/SKILL.md>) | 首选 | ASIN与搜索结果竞品库采集。输入：自家ASIN、核心词、公开搜索/BSR/详情页、JEV key（在线打分）；输出：保留来源与位次频次的去重竞品库、语义评分分类、Excel。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-listing-jev-audit-v1](<skills/amazon-ecommerce/apollo-skill-listing-jev-audit-v1/SKILL.md>) | 首选 | Listing规则与JEV语义审核。输入：手工Listing JSON或可访问公开ASIN；在线语义层需JEV；输出：12项规则读数、语义置信度、修改优先级与审核JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-listing-title](<skills/amazon-ecommerce/apollo-skill-listing-title/SKILL.md>) | 首选 | 规则生成标题候选与词位分配。输入：真实产品属性JSON、核心词、场景与有依据的卖点；输出：3个标题方向、字符/禁词检查、Highlights与词位分配。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-pd-review](<skills/amazon-ecommerce/apollo-skill-pd-review/SKILL.md>) | 首选 | Prime Day前后复盘参考与Notebook。输入：大促日期、前14天/促中同口径搜索词与活动数据；输出：人工复盘方案；Notebook仅日聚合CTR/CPC/CVR/ACoS片段。本项保留部分Notebook与人工方法，不是完整自动分析管线。 |
+| [apollo-skill-reddit-aplus-v1](<skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/SKILL.md>) | 首选 | Reddit证据转A+图片方案。输入：已采集帖子/评论JSON、产品事实、反证、品牌brief；输出：问题面、卖点证据、设计令牌、模块分工、出图提示词和质检清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-reddit-demand](<skills/amazon-ecommerce/apollo-skill-reddit-demand/SKILL.md>) | 首选 | Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-related-traffic](<skills/amazon-ecommerce/apollo-skill-related-traffic/SKILL.md>) | 首选 | Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7类推荐位、广告与品牌设置；输出：推荐位状态、三层配置检查、场景人群语义线索和建议。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-sqp-analysis](<skills/amazon-ecommerce/apollo-skill-sqp-analysis/SKILL.md>) | 首选 | SQP核心词、份额与周漏斗。输入：已整理week/search_query及大盘/品牌各漏斗计数的CSV；输出：核心/机会/失守/进出列清单、Top5和漏斗Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [lingxing-bid-review](<skills/amazon-ecommerce/lingxing-bid-review/SKILL.md>) | 首选 | 用领星 MCP 对已有 SP 广告做小步降价、调整后复盘、恢复原价或明确授权的加价试验，联看订单成本与广告位，生成逐项计划并实时预检、执行回查。适用于预算不增加时保护有效流量和控制成本；不用于新建活动或直接批量否词。 |
+| [lingxing-keyword-coverage](<skills/amazon-ecommerce/lingxing-keyword-coverage/SKILL.md>) | 首选 | 用领星 MCP 核对亚马逊 SP 拓词词池、已有精准覆盖及启用词的实际表现，检查分页与 SKU 归属，输出逐词去向和补投队列。适用于拓词后的查漏、重复投放审计和已启用关键词复核；新建广告或实际改价沿用对应执行技能。 |
+| [lingxing-search-term-roots](<skills/amazon-ecommerce/lingxing-search-term-roots/SKILL.md>) | 首选 | 用领星 MCP 的完整搜索词报表，为指定子体清洗完整搜索词及双词、三词词根，核分页、SKU归属、CVR完整分母和低样本，输出可复核词池。适用于60/90天出单词挖掘和海铺前选词；广告创建交给执行技能，单独否词不走本入口。 |
+| [lingxing-sp-test-launch](<skills/amazon-ecommerce/lingxing-sp-test-launch/SKILL.md>) | 首选 | 通过领星 MCP 为审核后的词池分组创建或复核 SP 测试广告，区分词数与活动数、每日与累计预算，生成分批参数、保存逐项回执及成功ID，完成配置回查。适用于低价海铺、小预算关键词试投和中断续建；单独选词或否词使用对应技能。 |
+| [search-term-intent-split](<skills/amazon-ecommerce/search-term-intent-split/SKILL.md>) | 首选 | 搜索词买逛待定意图分层。输入：搜索词CSV/XLSX、品类买/逛词根、品牌与经营参数；输出：意图标签、命中词根、投放/否定候选/观察清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [sp-impression-share-report](<skills/amazon-ecommerce/sp-impression-share-report/SKILL.md>) | 首选 | SP搜索词曝光份额体检。输入：同站点同窗口SP搜索词曝光份额CSV，含IS/ISR与表现列；输出：词级汇总、份额分档、SP广告曝光池估计与竞争位置读数。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [academic-verify](<skills/general/academic-verify/SKILL.md>) | 首选 | Verify a research claim or academic citation by tracing it through publication → methodology → raw data → independent replication. Routes through perplexity-res |
 | [accessibility-and-inclusive-visualization](<skills/general/accessibility-and-inclusive-visualization/SKILL.md>) | 首选 | Make data visualizations accessible and inclusive. Use when the user needs chart or diagram accessibility guidance, text alternatives for complex visuals, color |
 | [act-on-feedback](<skills/general/act-on-feedback/SKILL.md>) | 首选 | Act on user feedback attached to the current session. Use when the user submits feedback on the session's changes via the Submit Feedback button. |

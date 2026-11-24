@@ -1,0 +1,116 @@
+{
+  "id": "apollo-skill-pd-review",
+  "name_zh": "Prime Day前后复盘参考与Notebook",
+  "category": "ads",
+  "inputs": "大促日期、前14天/促中同口径搜索词与活动数据",
+  "outputs": "人工复盘方案；Notebook仅日聚合CTR/CPC/CVR/ACoS片段",
+  "command": "手动编辑 PD_Analysis_2026-06-23.ipynb 的路径与日期后逐格运行",
+  "dependencies": "pandas、numpy、matplotlib；XLSX另需openpyxl",
+  "article_url": "https://mp.weixin.qq.com/s/M697q8D7GzhOkL4WBsPW4w",
+  "article_title": "[送PD复盘Skills]Prime Day战况数据复盘:下一轮广告该怎么投？",
+  "article_status": "read",
+  "notes": [
+    "包内Notebook仅读ST并日聚合，campaign路径未被使用；没有完整新词/消失词、小时、匹配迁移及出图自动管线。不得称已验证全流程。",
+    "保留空输出Notebook并补import os；原历史PNG与报告不作为可复用输入上传。日期为示例，须换本次活动，不当真实Prime Day日历。",
+    "按文章人工比较新增/消失成交词、长尾、匹配与时段；固定19点、2单20%是案例经验。缺源数据不能从历史成品倒推当前结论。"
+  ],
+  "archive": "广告数据复盘_apollo-skill-pd-review.zip",
+  "archive_sha256": "7080d1f94f4e1a63e39bd30a7c4bcc5b27ad2fc8fdbe4578109e84a35b28f0ed",
+  "upstream_directory": "apollo-skill-pd-review-v1",
+  "upstream_name": "apollo-skill-pd-review",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-pd-review",
+    "description": "阿波罗客户 Skills · v1。领取方式：转发对应公众号文章，把截图发给销售即可获取。 - `PD_Analysis_2026-06-23.ipynb`",
+    "version": "v1"
+  },
+  "excluded_files": [
+    "PD_analysis_report.txt",
+    "PD_converting_terms_comparison.png",
+    "PD_converting_terms_overview.png",
+    "PD_daily_metrics_trend.png",
+    "PD_hourly_comparison.png",
+    "PD_hourly_lift_heatmap.png",
+    "PD_match_type_comparison.png",
+    "PD_match_type_lift_heatmap.png",
+    "PD_match_type_orders_pie.png",
+    "PD_new_terms_characteristics.png"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data",
+    "Notebook: add missing import os; partial daily aggregation only"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-pd-review-v1/PACK.json",
+      "bytes": 220,
+      "sha256": "978c3955269767647520bb676f8a4651572b46a381f980472c20dbfdb4678bc0"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_hourly_lift_heatmap.png",
+      "bytes": 141930,
+      "sha256": "837232d134f458d111490992d0960acea49e5e84f8177f9abf3b15be79d85f43"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_converting_terms_overview.png",
+      "bytes": 65339,
+      "sha256": "48eed25ddc48bdd67aa2c5223b5398dfa18751a4f7206755d592ffbbff78baf3"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_converting_terms_comparison.png",
+      "bytes": 98431,
+      "sha256": "29a16b28a813316579e738670a44ab1d1dddd37457b605a8221a56549afab809"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_hourly_comparison.png",
+      "bytes": 379703,
+      "sha256": "a96dc02d3cc69f951fc15c6450a997fad4e771aae1dab21b94c9e03db83d829d"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_new_terms_characteristics.png",
+      "bytes": 112967,
+      "sha256": "286c710c4b6c48efbe441002565957e690028a93d6055264d121741c3afff6e4"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_match_type_comparison.png",
+      "bytes": 69883,
+      "sha256": "45b00f32a22028bcd8d2a8e18719dfaebaaf665ae9a6418ad69efc771d50c2b8"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_daily_metrics_trend.png",
+      "bytes": 322025,
+      "sha256": "c594e40f389aca6146d017264d529155d23ea731b94c0c4692a87539030f3115"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/README.md",
+      "bytes": 895,
+      "sha256": "fd20e9d1868563532768199995d6b97c6167be0b5af255d2bbefff9041fd2cd9"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_match_type_orders_pie.png",
+      "bytes": 56761,
+      "sha256": "f84d0e8b93955f93fa5bb8aa900258f2162c809118b8031d14e3d5364b673f6b"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_match_type_lift_heatmap.png",
+      "bytes": 62069,
+      "sha256": "6eef78a51fffa8e0a1105a53a51bc1d545049b7e9f797aedbb857fd37218b3a3"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_Analysis_2026-06-23.ipynb",
+      "bytes": 2338,
+      "sha256": "762261103e98a4d5e97d585f3e714faec0b9a87cc4472cafa462362f0ecd911a"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/SKILL.md",
+      "bytes": 1303,
+      "sha256": "90814f18ef75d9bbdfbbcc66ff43dcc073a247001e98420ec636431245ef640f"
+    },
+    {
+      "path": "apollo-skill-pd-review-v1/PD_analysis_report.txt",
+      "bytes": 2334,
+      "sha256": "25a0836885097ede191a2dd2de6ef128b9ba4e06dad510a2ccb93ad0cf7eabb9"
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "pack": "apollo-skill-aba-wordlist-v1",
+  "title": "ABA 自动词库",
+  "short": "aba-wordlist",
+  "rows": "10",
+  "version": "v1",
+  "source": "ABA自动词库Skills",
+  "files": 19,
+  "desens": {}
+}

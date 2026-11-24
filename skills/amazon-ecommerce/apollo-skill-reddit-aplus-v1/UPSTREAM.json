@@ -1,0 +1,189 @@
+{
+  "id": "apollo-skill-reddit-aplus-v1",
+  "name_zh": "Reddit证据转A+图片方案",
+  "category": "creative",
+  "inputs": "已采集帖子/评论JSON、产品事实、反证、品牌brief",
+  "outputs": "问题面、卖点证据、设计令牌、模块分工、出图提示词和质检清单",
+  "command": "python run_all.py --demo",
+  "dependencies": "离线标准库；验色Pillow；JEV可选",
+  "article_url": "https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ",
+  "article_title": "[附送Skills] 81万字Reddit调研，如何一步步变成亚马逊A+图片？（上）",
+  "article_status": "read",
+  "notes": [
+    "五步脚本输出方案与提示词，不含绘图引擎，不自动生成或上传A+成品图。上篇文章主讲前3步，后2步以包内实现为准。",
+    "去重文档数不是人数或需求规模；12—16条交叉讨论不足证明蓝海，原文回查与反证不能省。",
+    "产品事实决定可说内容；猫粮例的无鸡、单蛋白、78%和健康表达不能移植到真实产品。默认词表/模块需按品类和实际A+规格改。"
+  ],
+  "archive": "Reddit调研变A+图片_apollo-skill-reddit-aplus.zip",
+  "archive_sha256": "2a90a25ef537f50b9dee518a746bedc7a68ee335bdc8a23778de97a4415e3ea4",
+  "upstream_directory": "apollo-skill-reddit-aplus-v1",
+  "upstream_name": "apollo-skill-reddit-aplus-v1",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-reddit-aplus-v1",
+    "description": "把一批 Reddit 讨论数据，经五个步骤走成可用于亚马逊 A+ 的图片方案：①整理消费者问题面（不是词表）②定卖点与人群（含回原文找反证）③建立视觉系统与设计令牌 ④规划 A+ 图片内容与模块分工 ⑤生成出图提示词并逐张质检。当用户说「Reddit 调研怎么变成 A+ 图片」「从消费者讨论做视觉系统」「A+ 图片先回答哪个问题」「设计令牌」「A+ 五张图怎么分配卖点」时使用。无 JEV / 无绘图 API key 也能跑通全流程（降级并明确说明哪些结论没有产生）。"
+  },
+  "excluded_files": [
+    "demo/output/01_questions.json",
+    "demo/output/01_questions.md",
+    "demo/output/02_positioning.json",
+    "demo/output/02_positioning.md",
+    "demo/output/03_visual_system.md",
+    "demo/output/04_aplus_plan.json",
+    "demo/output/04_aplus_plan.md",
+    "demo/output/05_image_prompts.md",
+    "demo/output/05_qa_checklist.md",
+    "demo/output/design_tokens.json"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-reddit-aplus-v1/requirements.txt",
+      "bytes": 153,
+      "sha256": "5fc13c39a481220cabc55d34c8e39c219b88d775dd02b4c7b6f1441f50bec957"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/README.md",
+      "bytes": 4312,
+      "sha256": "007e29c3cec13896cf25d2ccacffe06cac09fca878395680464be74f2d621025"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/SKILL.md",
+      "bytes": 6538,
+      "sha256": "5fe2d3780a23d3554fd9f04b87ed16cc989dc524cac821faaef46c8aa2a92509"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/run_all.py",
+      "bytes": 2507,
+      "sha256": "1518332d4767f76af179f81bfa691b2bc3a7afab750be27446d386adc7f4c1cd"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/input/product_facts.json",
+      "bytes": 801,
+      "sha256": "47bb03eb76ab119b76772f3c33c7f7e78113f951ff61a1212cf670c0c85a68ab"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/input/reddit_posts.json",
+      "bytes": 19264,
+      "sha256": "98ae7b3be5a335d257489dbced72f11522905a15c4dd01139f50bad12b92ffce"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/input/brand_brief.json",
+      "bytes": 222,
+      "sha256": "b3e3187e5509555c435b2ce5904f571d74b199b4d0db984c1c27ba64818658bf"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/input/reddit_comments.json",
+      "bytes": 33891,
+      "sha256": "336a5c9d0b8b313230590af46c95d2b56bfe8665e98516b2c95cca9b60d5cd64"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/input/counter_evidence.json",
+      "bytes": 976,
+      "sha256": "fcd73d56a06509812336ac60fed0ea7b162f2767de0715e1a45f8ca267ae138c"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/01_questions.json",
+      "bytes": 7888,
+      "sha256": "4437877e2935ac22fd649f09be972c0b84931595aedb24467441fe9af2b1abce"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/design_tokens.json",
+      "bytes": 1883,
+      "sha256": "6b7586986a0a94f9948c77a490060b79b262ef94ebae58ee2d5dc43a4543feb4"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/01_questions.md",
+      "bytes": 4932,
+      "sha256": "7632d7498ec713240cb14ee0872c9a36852bd17f752e7efaf4d8c2285c8c53d9"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/05_qa_checklist.md",
+      "bytes": 5314,
+      "sha256": "1f13b37ac02a8a1fe5419d7afeaefff7f881425594e9cdb9b9326a7c349753c8"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/04_aplus_plan.json",
+      "bytes": 5748,
+      "sha256": "215ce3d0ae25db36f036b55edd4dd8fe25edee5959a9117073de077f4e2dc1b3"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/05_image_prompts.md",
+      "bytes": 5990,
+      "sha256": "64ffd20cdafbb09cb779fb2211ce333125e50d3e4cefd403f3498a41f1e59e64"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/03_visual_system.md",
+      "bytes": 2390,
+      "sha256": "a058e944ba25a65150d63980b0bc3438b8c25f23f8b041e8173a992c8c52bae9"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/04_aplus_plan.md",
+      "bytes": 5361,
+      "sha256": "d9f87290f968f57d6323149366420dc83657713ace14ff45fe94bbffe89857a1"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/02_positioning.md",
+      "bytes": 6586,
+      "sha256": "5a636f5b8e610cd1d095bb9be0b2f0b4b770a5f22176d05d0fe2fcdde6d527d5"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/demo/output/02_positioning.json",
+      "bytes": 7786,
+      "sha256": "e7015293112b893553dffcbb74da3b299dc08f020c6aa8d43ba6141e89c4bfeb"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/config/taxonomy.json",
+      "bytes": 3394,
+      "sha256": "df7aa838e28dabaf3624e32a19c841920603f2f0062c5134d7f876791d6b2be7"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/config/aplus_modules.json",
+      "bytes": 2695,
+      "sha256": "ba89d5e3c707bace8a13fc006df38194ba707c1d9e28100eb421797666d1672c"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/references/method.md",
+      "bytes": 9006,
+      "sha256": "b0715e3e1740c2304e3fe38d17c1e62930dade538a5b7e405c4fe34e87d94a96"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/references/qa-checklist.md",
+      "bytes": 3039,
+      "sha256": "ef291a418b5ee9e071cc32ae126a080dff7ed4ff78cbf3e83f6149d8e0e7723b"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/scripts/step3_visual.py",
+      "bytes": 10397,
+      "sha256": "24e88468a42f7fe36f3d5400a6cf58b228130205c844f1db3c75761e69b6a902"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/scripts/step4_aplus_plan.py",
+      "bytes": 13682,
+      "sha256": "bfa7ecf8f348168abdd95a185e44fd4d931275ba9edc5958c1c4d4d297ba6269"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/scripts/step5_image_qa.py",
+      "bytes": 9599,
+      "sha256": "a1d59f6b7e58cdc6c3d93715dd8b5d732e5af00edd82b0ba9184e09cb479e723"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/scripts/common.py",
+      "bytes": 3903,
+      "sha256": "da735414396192d16d583c880fd4e2d9d556c8187cd4283980b03d2131cb30b0"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/scripts/step2_positioning.py",
+      "bytes": 15457,
+      "sha256": "11a692eaf7c2d635bafbd1971d3ead7d3b89d6588833f78e924ba2defb0b660b"
+    },
+    {
+      "path": "apollo-skill-reddit-aplus-v1/scripts/step1_questions.py",
+      "bytes": 15965,
+      "sha256": "738a7c6aee159c2b4d1122a3811664c112c25866a065f3f61e1f7ffdec50b3b1"
+    }
+  ]
+}

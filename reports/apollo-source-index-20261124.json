@@ -1,0 +1,371 @@
+[
+  {
+    "id": "apollo-skill-a9-conversion",
+    "name_zh": "A9六意图与Listing承接检查",
+    "archive": "A9转化能力评估_apollo-skill-a9-conversion.zip",
+    "archive_sha256": "60983b3c658b65a26dc9066ad9bfbbed18cb71cf13657c82f2beb37e220287f7",
+    "upstream_directory": "apollo-skill-a9-conversion-v1",
+    "upstream_name": "apollo-skill-a9-conversion",
+    "article_url": "https://mp.weixin.qq.com/s/UsItPjG0G3V-gudWLO-ayw",
+    "article_title": "[万字解读] A9算法最新专利: 从搜索到流量操作系统的亚马逊算法之路",
+    "article_status": "read",
+    "excluded_files": [
+      "out/a9_audit_report.md"
+    ]
+  },
+  {
+    "id": "apollo-skill-aba-wordlist",
+    "name_zh": "ABA反查ASIN建立相关词库",
+    "archive": "ABA关键词词库_apollo-skill-aba-wordlist.zip",
+    "archive_sha256": "6eb877a7e46bba1dc734ce4e86bcd99645b62a66ee4c65b4000be8cc1240ed61",
+    "upstream_directory": "apollo-skill-aba-wordlist-v1",
+    "upstream_name": "apollo-skill-aba-wordlist",
+    "article_url": "https://mp.weixin.qq.com/s/GpCamTnp1n38oenGAnUWBA",
+    "article_title": "[附送Skills] JEV+ABA秒级别搭建亚马逊词库，本地就能跑！",
+    "article_status": "read",
+    "excluded_files": [
+      "成品_演示词表.xlsx"
+    ]
+  },
+  {
+    "id": "apollo-skill-aba-attr-accel",
+    "name_zh": "ABA属性词广度与旺季节奏",
+    "archive": "ABA属性加速度_apollo-skill-aba-attr-accel.zip",
+    "archive_sha256": "46d28a10ea99aae7d74accf203aa866c32532311a97f9a24ca0e8c52e7692a83",
+    "upstream_directory": "apollo-skill-aba-attr-accel-v1",
+    "upstream_name": "apollo-skill-aba-attr-accel",
+    "article_url": "https://mp.weixin.qq.com/s/CwSDRofNa3O8-KaxjihQdg",
+    "article_title": "[附送Skills] 如何使用 ABA 判断旺季起量和属性增长",
+    "article_status": "read",
+    "excluded_files": [
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_10_18.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_10_25.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_01.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_08.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_15.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_22.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_29.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_12_06.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_12_13.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_12_20.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2025_12_27.csv",
+      "demo/data/US_Top_Search_Terms_Simple_Week_2026_01_03.csv"
+    ]
+  },
+  {
+    "id": "apollo-skill-aba-peak-pick",
+    "name_zh": "ABA季节品方向与机会筛选",
+    "archive": "ABA旺季选品_apollo-skill-aba-peak-pick.zip",
+    "archive_sha256": "e79d689dc26b7ced32e41844834db24b7deb07429e32c65e6aca90720b52815e",
+    "upstream_directory": "apollo-skill-aba-peak-pick-v1",
+    "upstream_name": "apollo-skill-aba-peak-pick",
+    "article_url": "https://mp.weixin.qq.com/s/jljv1o5eFW1dKaLfel7qLg",
+    "article_title": "[附送Skills] ABA挖旺季选品机会：一个方向词拆出20个品类",
+    "article_status": "read",
+    "excluded_files": [
+      "demo/成品_演示报告.md",
+      "demo/成品_演示报告.xlsx",
+      "demo/成品_真实数据验证报告.md",
+      "demo/成品_真实数据验证报告.xlsx"
+    ]
+  },
+  {
+    "id": "apollo-ai-bid-algorithm",
+    "name_zh": "多窗口CVR与调价候选测算",
+    "archive": "AI调价算法_apollo-skill-bid-algorithm.zip",
+    "archive_sha256": "8bcaeda8d2dc44dacca720bf405e395f582c2345401060b7504b5dc380aa84fc",
+    "upstream_directory": "apollo-skill-bid-algorithm-v1",
+    "upstream_name": "apollo-ai-bid-algorithm",
+    "article_url": "https://mp.weixin.qq.com/s/e19ESkLFalTxczkTOSYOog",
+    "article_title": "[Codex Skills] 阿波罗开源调价算法: 用 AI 预测转化率，把 ACoS 降下来",
+    "article_status": "read",
+    "excluded_files": []
+  },
+  {
+    "id": "apollo-skill-listing-jev-audit-v1",
+    "name_zh": "Listing规则与JEV语义审核",
+    "archive": "apollo-skill-listing-jev-audit-v1.zip",
+    "archive_sha256": "37bb3da1fae03667590c5d4ade44dd1c67475a9c72cb7bb302a6b5d4db194b48",
+    "upstream_directory": "apollo-skill-listing-jev-audit-v1",
+    "upstream_name": "apollo-skill-listing-jev-audit-v1",
+    "article_url": "https://mp.weixin.qq.com/s/X-uJm9l02c6gjF-oMfMMzQ",
+    "article_title": "[Codex + JEV] 基于亚马逊官方研究，搭建Listing自动审核Skills",
+    "article_status": "read",
+    "excluded_files": [
+      "audit_results.json"
+    ]
+  },
+  {
+    "id": "apollo-skill-related-traffic",
+    "name_zh": "Listing关联推荐位与内容缺口",
+    "archive": "Listing关联流量_apollo-skill-related-traffic.zip",
+    "archive_sha256": "5207467b895c15d453b41129f22117d239f0c26e78214029df1a070f8d380655",
+    "upstream_directory": "apollo-skill-related-traffic-v1",
+    "upstream_name": "apollo-skill-related-traffic",
+    "article_url": "https://mp.weixin.qq.com/s/v6tO2FHUFP-dtCEH0o17Hw",
+    "article_title": "亚马逊AI推荐流量占比突破30%：关联流量布局正在重塑关键词权重（附AI优化Skills）",
+    "article_status": "read",
+    "excluded_files": [
+      "out/related_traffic_report.md"
+    ]
+  },
+  {
+    "id": "apollo-skill-listing-title",
+    "name_zh": "规则生成标题候选与词位分配",
+    "archive": "Listing标题优化_apollo-skill-listing-title.zip",
+    "archive_sha256": "eb1d4ac917b1fb6345d58d44ea6fefb7f0e8978a01ddb03138c53adafca3995b",
+    "upstream_directory": "apollo-skill-listing-title-v1",
+    "upstream_name": "apollo-skill-listing-title",
+    "article_url": "https://mp.weixin.qq.com/s/hS6vIKHrBIsn1UgRdnCzMQ",
+    "article_title": "[送Skills]75字符标题新规后，AI一键生成Listing优化",
+    "article_status": "read",
+    "excluded_files": [
+      "out/listing_report.md"
+    ]
+  },
+  {
+    "id": "apollo-skill-reddit-aplus-v1",
+    "name_zh": "Reddit证据转A+图片方案",
+    "archive": "Reddit调研变A+图片_apollo-skill-reddit-aplus.zip",
+    "archive_sha256": "2a90a25ef537f50b9dee518a746bedc7a68ee335bdc8a23778de97a4415e3ea4",
+    "upstream_directory": "apollo-skill-reddit-aplus-v1",
+    "upstream_name": "apollo-skill-reddit-aplus-v1",
+    "article_url": "https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ",
+    "article_title": "[附送Skills] 81万字Reddit调研，如何一步步变成亚马逊A+图片？（上）",
+    "article_status": "read",
+    "excluded_files": [
+      "demo/output/01_questions.json",
+      "demo/output/01_questions.md",
+      "demo/output/02_positioning.json",
+      "demo/output/02_positioning.md",
+      "demo/output/03_visual_system.md",
+      "demo/output/04_aplus_plan.json",
+      "demo/output/04_aplus_plan.md",
+      "demo/output/05_image_prompts.md",
+      "demo/output/05_qa_checklist.md",
+      "demo/output/design_tokens.json"
+    ]
+  },
+  {
+    "id": "apollo-skill-reddit-demand",
+    "name_zh": "Reddit品类讨论采集与统计",
+    "archive": "Reddit需求挖掘_apollo-skill-reddit-demand.zip",
+    "archive_sha256": "8b24b57f4806c614a7bb1c6b40201660e9c16e32e30441809b3bfc6aa4c7fc6e",
+    "upstream_directory": "apollo-skill-reddit-demand-v1",
+    "upstream_name": "apollo-skill-reddit-demand",
+    "article_url": "https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w",
+    "article_title": "[附送Skills]亚马逊没告诉你的用户需求，Reddit里全有",
+    "article_status": "read",
+    "excluded_files": [
+      "自检.py",
+      "demo/data.json",
+      "demo/成品_stats.json",
+      "demo/成品_示例报告.md",
+      "demo/charts/01_data_scale.png",
+      "demo/charts/02_subreddit.png",
+      "demo/charts/03_comments.png",
+      "demo/charts/04_keywords.png",
+      "demo/charts/05_score.png"
+    ]
+  },
+  {
+    "id": "apollo-skill-sqp-analysis",
+    "name_zh": "SQP核心词、份额与周漏斗",
+    "archive": "SQP品牌搜索与自然流量分析_apollo-skill-sqp-analysis.zip",
+    "archive_sha256": "b0ce183590e5d010236ec59a8d0682807edf820ef8b5b30cfa7764a0454920e7",
+    "upstream_directory": "apollo-skill-sqp-analysis-v1",
+    "upstream_name": "apollo-skill-sqp-analysis",
+    "article_url": "https://mp.weixin.qq.com/s/-fQBGRZIcDBylblp7UJxhg",
+    "article_title": "[附送小龙虾Skills]万字解读SQP品牌搜索和自然流量分析",
+    "article_status": "read",
+    "excluded_files": [
+      "out/sqp_report.md"
+    ],
+    "additional_articles": [
+      {
+        "url": "https://mp.weixin.qq.com/s/dZVxPAnwl1-_IgrG6_0V0g",
+        "status": "read",
+        "kind": "short introduction"
+      }
+    ]
+  },
+  {
+    "id": "apollo-skill-adreview-auto",
+    "name_zh": "搜索词与活动报表快速复盘",
+    "archive": "广告复盘自动生成_apollo-skill-adreview-auto.zip",
+    "archive_sha256": "880bb46731a66554165615a273804d2d4c517846651cb798d95d2ff703f3ea93",
+    "upstream_directory": "apollo-skill-adreview-auto-v1",
+    "upstream_name": "apollo-skill-adreview-auto",
+    "article_url": "https://mp.weixin.qq.com/s/vvfK3ANdktq_nZApdwJx2w",
+    "article_title": "亚马逊广告复盘Skills，报表自动生成分析",
+    "article_status": "read",
+    "excluded_files": [
+      "out/review.md"
+    ]
+  },
+  {
+    "id": "apollo-skill-pd-review",
+    "name_zh": "Prime Day前后复盘参考与Notebook",
+    "archive": "广告数据复盘_apollo-skill-pd-review.zip",
+    "archive_sha256": "7080d1f94f4e1a63e39bd30a7c4bcc5b27ad2fc8fdbe4578109e84a35b28f0ed",
+    "upstream_directory": "apollo-skill-pd-review-v1",
+    "upstream_name": "apollo-skill-pd-review",
+    "article_url": "https://mp.weixin.qq.com/s/M697q8D7GzhOkL4WBsPW4w",
+    "article_title": "[送PD复盘Skills]Prime Day战况数据复盘:下一轮广告该怎么投？",
+    "article_status": "read",
+    "excluded_files": [
+      "PD_analysis_report.txt",
+      "PD_converting_terms_comparison.png",
+      "PD_converting_terms_overview.png",
+      "PD_daily_metrics_trend.png",
+      "PD_hourly_comparison.png",
+      "PD_hourly_lift_heatmap.png",
+      "PD_match_type_comparison.png",
+      "PD_match_type_lift_heatmap.png",
+      "PD_match_type_orders_pie.png",
+      "PD_new_terms_characteristics.png"
+    ]
+  },
+  {
+    "id": "apollo-campaign-count",
+    "name_zh": "广告首轮活动数量情景测算",
+    "archive": "广告活动数量测算_apollo-campaign-count.zip",
+    "archive_sha256": "c7cc83cb8aad58f14af7c5a95a9574d1029a2f5768beb1804c6b2005558dc382",
+    "upstream_directory": "apollo-campaign-count",
+    "upstream_name": "apollo-campaign-count",
+    "article_url": null,
+    "article_title": "包内README：广告活动开多少个，目标预算类目三变量",
+    "article_status": "readme_only",
+    "excluded_files": []
+  },
+  {
+    "id": "amazon-ad-account-structure",
+    "name_zh": "账户探索承接防守结构透视",
+    "archive": "广告账户结构透视_amazon-ad-account-structure.zip",
+    "archive_sha256": "67d8fbd1e7fcada432466972f63e471da064a8f8b46f780f2851cead1eeee511",
+    "upstream_directory": "amazon-ad-account-structure",
+    "upstream_name": "amazon-ad-account-structure",
+    "article_url": "https://mp.weixin.qq.com/s/uvV2CxbHkgE32CuQa47cuA",
+    "article_title": "[附送 Skills] 广告活动越多，越看不懂账户？三层透视法，解决上千广告复盘难题",
+    "article_status": "read",
+    "excluded_files": [
+      "out_demo/00_summary.md",
+      "out_demo/01_campaign_view.csv",
+      "out_demo/02_account_view.csv",
+      "out_demo/03_dominant_layer.csv",
+      "out_demo/04_name_mismatch.csv",
+      "out_demo/05_structure_pivot.xlsx"
+    ]
+  },
+  {
+    "id": "amazon-report-diagnosis",
+    "name_zh": "搜索词九规则异常与待办筛查",
+    "archive": "报表诊断_amazon-report-diagnosis.zip",
+    "archive_sha256": "994b669e8f2d84924288b210c9a329cb8741d74b5e95fb0f92cb248b148c2a9b",
+    "upstream_directory": "amazon-report-diagnosis",
+    "upstream_name": "amazon-report-diagnosis",
+    "article_url": "https://mp.weixin.qq.com/s/-Cs7ttQ7VjhQk3ECmG-d0Q",
+    "article_title": "[附送Skills] 3800行广告报表，3分钟筛出12条优化动作",
+    "article_status": "read",
+    "excluded_files": [
+      "out_demo/00_summary.md",
+      "out_demo/01_todo_list.csv",
+      "out_demo/02_all_hits.csv",
+      "out_demo/03_watchlist.csv",
+      "out_demo/04_todo_list.xlsx",
+      "out_demo_3800/00_summary.md",
+      "out_demo_3800/01_todo_list.csv",
+      "out_demo_3800/02_all_hits.csv",
+      "out_demo_3800/03_watchlist.csv",
+      "out_demo_3800/04_todo_list.xlsx"
+    ]
+  },
+  {
+    "id": "apollo-prompts-report",
+    "name_zh": "Alexa购物Prompts报表分析",
+    "archive": "提示词报告解读_apollo-skill-prompts-report.zip",
+    "archive_sha256": "584eecd9ac8b165274329d29cf3fa3004e518a83805b4eb248ae0aac1156096b",
+    "upstream_directory": "apollo-skill-prompts-report-v1",
+    "upstream_name": "apollo-skill",
+    "article_url": "https://mp.weixin.qq.com/s/xjW2AovPUVmIgxpTnRmnsQ",
+    "article_title": "[Codex Skills] 挖掘 Alexa/Rufus 广告数据报告的价值 - 提示词报告",
+    "article_status": "read",
+    "excluded_files": [
+      "examples/figures/fig01_rows_vs_prompts.png",
+      "examples/figures/fig02_concentration.png",
+      "examples/figures/fig03_intent.png",
+      "examples/figures/fig04_quadrant.png",
+      "examples/figures/fig05_features.png",
+      "examples/figures/fig06_quadrant_sales.png",
+      "examples/figures/fig07_pipeline.png"
+    ]
+  },
+  {
+    "id": "search-term-intent-split",
+    "name_zh": "搜索词买逛待定意图分层",
+    "archive": "搜索词意图拆分_search-term-intent-split.zip",
+    "archive_sha256": "863c597fb95a79fc44cbff43fa4589bdc92a71549f22e7a5a4a7f69609f07db7",
+    "upstream_directory": "search-term-intent-split",
+    "upstream_name": "search-term-intent-split",
+    "article_url": null,
+    "article_title": "包内README：搜索词意图拆分",
+    "article_status": "readme_only",
+    "excluded_files": [
+      "out_demo/00_summary.md",
+      "out_demo/01_target_words.csv",
+      "out_demo/02_negative_words.csv",
+      "out_demo/03_watchlist.csv",
+      "out_demo/intent_split_three_lists.xlsx"
+    ]
+  },
+  {
+    "id": "sp-impression-share-report",
+    "name_zh": "SP搜索词曝光份额体检",
+    "archive": "曝光份额体检_apollo-skill-impression-share.zip",
+    "archive_sha256": "fa8daf60aa713765a5c78db6b3f7386438f230b4d1b375f6333ee38e8f10d60b",
+    "upstream_directory": "apollo-skill-impression-share-v1",
+    "upstream_name": "sp-impression-share-report",
+    "article_url": "https://mp.weixin.qq.com/s/25RM_u8R9wa_SnMAwiVEog",
+    "article_title": "介绍文章已被发布者删除",
+    "article_status": "publisher_deleted",
+    "excluded_files": []
+  },
+  {
+    "id": "apollo-skill-competitor-lib",
+    "name_zh": "ASIN与搜索结果竞品库采集",
+    "archive": "竞品库挖掘_apollo-skill-competitor-lib.zip",
+    "archive_sha256": "3c969326c693a9965c06fa751188a4ed305c9d974d496fb5855058e80c717e1f",
+    "upstream_directory": "apollo-skill-competitor-lib-v1",
+    "upstream_name": "apollo-skill-competitor-lib",
+    "article_url": "https://mp.weixin.qq.com/s/nQjWjtd2OjkEW25duhwh8Q",
+    "article_title": "[Codex Skill] 只花1秒：丢1个ASIN，自动筛出同赛道竞品库",
+    "article_status": "read",
+    "excluded_files": []
+  },
+  {
+    "id": "apollo-skill-bid-3step",
+    "name_zh": "ACoS降费分层与调整顺序",
+    "archive": "调价控ACoS三步法_apollo-skill-bid-3step.zip",
+    "archive_sha256": "6892427df30fef9e5f71ea3ee3f8deccab9595b2420a5906979b2e9bcd304de5",
+    "upstream_directory": "apollo-skill-bid-3step-v1",
+    "upstream_name": "apollo-skill-bid-3step",
+    "article_url": "https://mp.weixin.qq.com/s/4ePdi-I9nZ3rfbhxy-QC5g",
+    "article_title": "[送小龙虾调价Skills] 三步减少调价控ACoS对订单影响",
+    "article_status": "read",
+    "excluded_files": [
+      "out/bid_report.md"
+    ]
+  },
+  {
+    "id": "amazon-conversion-path-budget",
+    "name_zh": "转化路径结构与预算假设",
+    "archive": "转化路径与预算分配_apollo-skill-conversion-budget.zip",
+    "archive_sha256": "c158ae9f3c57a8ed8818ed7632c3e18be2f15d531661604dcf7337b051e79154",
+    "upstream_directory": "apollo-skill-conversion-budget-v1",
+    "upstream_name": "amazon-conversion-path-budget",
+    "article_url": "https://mp.weixin.qq.com/s/4VxodyQFajqKcm-IPR3ziA",
+    "article_title": "[Codex Skills] 转化路径报告与预算分配：SP/SB/SD/DSP 各分多少",
+    "article_status": "read",
+    "excluded_files": []
+  }
+]

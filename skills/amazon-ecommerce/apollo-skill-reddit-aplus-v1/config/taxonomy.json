@@ -1,0 +1,84 @@
+{
+  "_note": "问题面词表（宠物食品示例）。换品类请整体替换本文件：issues 里每项 = 一个问题面，patterns 用不区分大小写的子串匹配。kind=problem 表示「买家在提问题/顾虑」，kind=ingredient_neutral 表示中性成分提及（用于算问题性占比），kind=barrier 表示购买障碍（用于和张力求交叉）。",
+  "issues": [
+    {
+      "id": "vet",
+      "name": "兽医 / 求助终点",
+      "kind": "problem",
+      "patterns": ["vet", "veterinar", "our doctor", "took him to the", "took her to the", "bloodwork"]
+    },
+    {
+      "id": "urinary",
+      "name": "泌尿问题（结晶、堵塞、膀胱）",
+      "kind": "problem",
+      "patterns": ["urinary", "crystal", "blockage", "blocked", "bladder", "uti", "struvite", "flutd", "peeing outside", "straining to pee"]
+    },
+    {
+      "id": "chicken_avoid",
+      "name": "鸡过敏 / 回避",
+      "kind": "problem",
+      "patterns": ["allergic to chicken", "chicken allergy", "no chicken", "chicken-free", "chicken free", "avoid chicken", "chicken intolerance", "reaction to chicken", "elimination diet"]
+    },
+    {
+      "id": "chicken_neutral",
+      "name": "鸡肉（中性提及）",
+      "kind": "ingredient_neutral",
+      "pairs_with": "chicken_avoid",
+      "patterns": ["contains chicken", "chicken is the first ingredient", "chicken meal", "chicken based", "with chicken", "chicken broth"]
+    },
+    {
+      "id": "picky",
+      "name": "挑食 / 拒食",
+      "kind": "problem",
+      "patterns": ["picky", "won't eat", "wont eat", "refuses", "refused", "stopped eating", "snubs", "turns his nose"]
+    },
+    {
+      "id": "prescription",
+      "name": "处方粮",
+      "kind": "problem",
+      "patterns": ["prescription", "rx diet", "prescription diet", "vet diet", "hills c/d", "royal canin urinary", "hydrolyzed"]
+    },
+    {
+      "id": "phosphorus",
+      "name": "磷 / 肾",
+      "kind": "problem",
+      "patterns": ["phosphorus", "phosphorous", "kidney", "renal", "creatinine", "sdma"]
+    },
+    {
+      "id": "transition",
+      "name": "换粮过渡",
+      "kind": "problem",
+      "patterns": ["transition", "switch food", "switching food", "gradual", "mix with the old food", "slowly introduce"]
+    },
+    {
+      "id": "moisture",
+      "name": "高含水量 / 湿粮",
+      "kind": "problem",
+      "patterns": ["wet food", "canned", "pate", "gravy", "moisture", "hydration", "water intake", "broth", "stew"]
+    },
+    {
+      "id": "price_high",
+      "name": "价格偏高",
+      "kind": "barrier",
+      "patterns": ["expensive", "pricey", "costs a lot", "too much money", "price went up", "overpriced"]
+    },
+    {
+      "id": "price_low",
+      "name": "价格敏感 / 求平价",
+      "kind": "barrier",
+      "patterns": ["cheap", "affordable", "on a budget", "budget", "cheaper", "value for money"]
+    },
+    {
+      "id": "storage",
+      "name": "开封后保存",
+      "kind": "problem",
+      "patterns": ["fridge", "refrigerat", "leftover", "cover the can", "goes bad", "spoils", "storage", "silicone lid"]
+    },
+    {
+      "id": "trust_info",
+      "name": "信息不透明 / 查不到",
+      "kind": "barrier",
+      "patterns": ["can't find", "cant find", "conflicting", "not transparent", "doesn't say", "does not say", "customer service couldn't", "no data", "never published"]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "pack": "apollo-skill-adreview-auto-v1",
+  "title": "广告复盘自动生成",
+  "short": "adreview-auto",
+  "rows": "5",
+  "version": "v1",
+  "source": "亚马逊广告复盘Skills，报表自动生成分析",
+  "article": "https://mp.weixin.qq.com/s/vvfK3ANdktq_nZApdwJx2w",
+  "files": 7,
+  "entry": "adreview_auto.py",
+  "deps": "无（纯标准库）",
+  "desens": {
+    "note": "包内不含公司名、内部路径、飞书 token、客户数据；demo 为虚构数据",
+    "checked": "2026-11-16"
+  }
+}

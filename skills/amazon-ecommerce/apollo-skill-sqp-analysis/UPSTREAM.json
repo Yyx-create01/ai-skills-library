@@ -1,0 +1,79 @@
+{
+  "id": "apollo-skill-sqp-analysis",
+  "name_zh": "SQP核心词、份额与周漏斗",
+  "category": "search",
+  "inputs": "已整理week/search_query及大盘/品牌各漏斗计数的CSV",
+  "outputs": "核心/机会/失守/进出列清单、Top5和漏斗Markdown",
+  "command": "python sqp_flow.py --demo",
+  "dependencies": "Python标准库",
+  "article_url": "https://mp.weixin.qq.com/s/-fQBGRZIcDBylblp7UJxhg",
+  "article_title": "[附送小龙虾Skills]万字解读SQP品牌搜索和自然流量分析",
+  "article_status": "read",
+  "notes": [
+    "文章conv_ratio=大盘Purchase Rate%/品牌曝光份额；sqp_flow.py实际=品牌购买份额/品牌曝光份额，两者不同，报告必须明确采用后者。",
+    "脚本不支持原生多文件自动拼周、也不分离自然与广告订单。SQP漏斗不是会话路径；不能从整体增长证明自然增量。",
+    "同一week/query须唯一，先去重聚合，week须可排序且连续；缺计数与0必须人工区分，原脚本部分缺值按0处理。跨周变词池会影响总盘环比。与sqp-brand-analysis并列，按所需口径选择。"
+  ],
+  "archive": "SQP品牌搜索与自然流量分析_apollo-skill-sqp-analysis.zip",
+  "archive_sha256": "b0ce183590e5d010236ec59a8d0682807edf820ef8b5b30cfa7764a0454920e7",
+  "upstream_directory": "apollo-skill-sqp-analysis-v1",
+  "upstream_name": "apollo-skill-sqp-analysis",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-sqp-analysis",
+    "title": "SQP 品牌搜索与自然流量分析",
+    "description": "把每周 SQP（Search Query Performance）导出压成四张清单：核心词（品牌购买占比）、增量机会词（购买份额÷曝光份额 ≥ 1）、失守词（大盘涨而你跌）、新入列/跌出列；再给 Top5 稳定高价值词、四层漏斗诊断（曝光→点击→加购→购买）和按优先级排的动作清单。只吃本地 CSV，纯标准库，不联网、不上传。领取方式：转发对应公众号文章，把截图发给销售即可获取。",
+    "version": "1.0.0"
+  },
+  "excluded_files": [
+    "out/sqp_report.md"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "additional_articles": [
+    {
+      "url": "https://mp.weixin.qq.com/s/dZVxPAnwl1-_IgrG6_0V0g",
+      "status": "read",
+      "kind": "short introduction"
+    }
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-sqp-analysis-v1/PACK.json",
+      "bytes": 701,
+      "sha256": "7eae2e5e2bb155979c3356b137852af42e8a5e194904081bab5ffa4a61c86784"
+    },
+    {
+      "path": "apollo-skill-sqp-analysis-v1/out/sqp_report.md",
+      "bytes": 5368,
+      "sha256": "1d89c69490ed6f1a098d604d9359196a0c9f3410ea68898ce7b22985d9166f2f"
+    },
+    {
+      "path": "apollo-skill-sqp-analysis-v1/sqp_flow.py",
+      "bytes": 18348,
+      "sha256": "6e30d72ce598102ba742a836dc608dbb6970991d784815a068548f94ac6e7480"
+    },
+    {
+      "path": "apollo-skill-sqp-analysis-v1/README.md",
+      "bytes": 3594,
+      "sha256": "74d5377d3d7d9c8f88e8a663f4ce14797e745e470fe1dce382dcc3fc6183a1fb"
+    },
+    {
+      "path": "apollo-skill-sqp-analysis-v1/examples/sqp_demo.csv",
+      "bytes": 3924,
+      "sha256": "b4b399ababfbb0c971e0ecfb0147700c655605b20928fc55c7289334286765a3"
+    },
+    {
+      "path": "apollo-skill-sqp-analysis-v1/rules.json",
+      "bytes": 1872,
+      "sha256": "5ecd95e66410a28cab94b98bbd669df8e7d355c44427fb21bc221144d572b854"
+    },
+    {
+      "path": "apollo-skill-sqp-analysis-v1/SKILL.md",
+      "bytes": 3999,
+      "sha256": "e5b9eb14a10c2b8d89f657371c7a1056eb127b17e222bc15c52079ff66603f17"
+    }
+  ]
+}

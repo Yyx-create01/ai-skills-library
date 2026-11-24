@@ -1,0 +1,12 @@
+{
+  "pack": "apollo-skill-pd-review-v1",
+  "title": "Prime Day 复盘",
+  "short": "pd-review",
+  "rows": "4",
+  "version": "v1",
+  "source": "pd-analysis-output",
+  "files": 11,
+  "desens": {
+    "<workspace>/": 3
+  }
+}

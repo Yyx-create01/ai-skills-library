@@ -1,0 +1,72 @@
+{
+  "id": "apollo-skill-bid-3step",
+  "name_zh": "ACoS降费分层与调整顺序",
+  "category": "ads",
+  "inputs": "同层级投放CSV、目标ACoS、稳定订单及贡献约束",
+  "outputs": "无单/非核心高ACoS/核心/健康分层及调整影响情景",
+  "command": "python bid_3step.py --demo",
+  "dependencies": "Python标准库",
+  "article_url": "https://mp.weixin.qq.com/s/4ePdi-I9nZ3rfbhxy-QC5g",
+  "article_title": "[送小龙虾调价Skills] 三步减少调价控ACoS对订单影响",
+  "article_status": "read",
+  "notes": [
+    "先检查稳定订单与主力贡献，再排低影响调整；60%核心、15%无单占比、20%影响上限是作者参数，不是本账户已验证约束。",
+    "脚本线性弹性影响仅情景，不保证销量损失上限；无单流量也可能有归因延迟/辅助作用，不能称砍了不影响订单。",
+    "核心是渐进调整优先保护，不是无限预算豁免；累计测试触限仍暂停。与AI调价区别：本项选择先调谁，AI项估候选值；真实执行用领星对应技能。"
+  ],
+  "archive": "调价控ACoS三步法_apollo-skill-bid-3step.zip",
+  "archive_sha256": "6892427df30fef9e5f71ea3ee3f8deccab9595b2420a5906979b2e9bcd304de5",
+  "upstream_directory": "apollo-skill-bid-3step-v1",
+  "upstream_name": "apollo-skill-bid-3step",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-bid-3step",
+    "title": "调价控 ACoS 三步法",
+    "description": "ACoS 偏高但不敢乱调价时用的分层工具。输入投放层级报表（花费/销售额/订单）与目标 ACoS，先判断「这一轮到底能不能调」，再把钱分成不出单 / 高 ACoS 有效流量 / 核心流量 / 健康投放四层，按「先动不出单 → 再动低影响 → 核心不碰」给出带幅度上限的调价清单，并估算整轮销量影响（默认上限 20%）。纯标准库、本地运行、不联网。领取方式：转发对应公众号文章，把截图发给销售即可获取。",
+    "version": "1.0.0"
+  },
+  "excluded_files": [
+    "out/bid_report.md"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-bid-3step-v1/PACK.json",
+      "bytes": 516,
+      "sha256": "e9ef3995696f10e3edfdd62ee94e502d1b0291145d028141f71280f227b53a96"
+    },
+    {
+      "path": "apollo-skill-bid-3step-v1/out/bid_report.md",
+      "bytes": 4277,
+      "sha256": "ecbd0d6519509212ef842e78dd2a398346ddcafa62761da2793633aeaee3b8cc"
+    },
+    {
+      "path": "apollo-skill-bid-3step-v1/README.md",
+      "bytes": 2955,
+      "sha256": "9d23fae1a92b6b924e1e8100d71563154a87daf742c4e856ed779e0ec159fb92"
+    },
+    {
+      "path": "apollo-skill-bid-3step-v1/examples/campaigns_demo.csv",
+      "bytes": 991,
+      "sha256": "9ed6a48696c89070df1fd38214f681eccea9d5efc64a7bf802e7ee5d9d487b0e"
+    },
+    {
+      "path": "apollo-skill-bid-3step-v1/rules.json",
+      "bytes": 1344,
+      "sha256": "1f0bb25936c360ee0c813015c8a9c94881df961a85f3b60d7d45e2d791de71fe"
+    },
+    {
+      "path": "apollo-skill-bid-3step-v1/SKILL.md",
+      "bytes": 3086,
+      "sha256": "587ec60d7729797e07917f4cd2317a154947edf87e156a666f5d1681acc913b8"
+    },
+    {
+      "path": "apollo-skill-bid-3step-v1/bid_3step.py",
+      "bytes": 13324,
+      "sha256": "f09ca709d7f78dfba87df2c3743116cf95e0c5f68dd1a43c6be5b6718200dbf7"
+    }
+  ]
+}

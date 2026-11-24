@@ -1,0 +1,112 @@
+{
+  "_说明": "关联流量的判定词表与动作库。改这个文件就能改口径，不用动代码。",
+
+  "positions": [
+    "Frequently Bought Together",
+    "Compare with Similar Items",
+    "Customers Also Bought",
+    "Customers Also Viewed",
+    "Sponsored Products related to this item",
+    "Related Videos",
+    "Brand Recommendation"
+  ],
+
+  "paid_positions": [
+    "Sponsored Products related to this item"
+  ],
+
+  "feature_lexicon": {
+    "scenario": [
+      "for office", "for home", "for travel", "for outdoor", "for small apartment",
+      "for small space", "under desk", "for long hours", "for sitting", "for study",
+      "for camping", "for gym", "for running", "for marathon", "for work from home",
+      "for bedroom", "for kitchen", "for car", "for desk"
+    ],
+    "audience": [
+      "men", "women", "kids", "children", "seniors", "elderly", "adults",
+      "for gamers", "for moms", "for nurses", "for students", "for runners",
+      "for beginners", "for professionals", "for pets", "for dogs", "for cats",
+      "for adhd", "for anxiety", "pregnant", "plus size"
+    ],
+    "problem": [
+      "back pain", "neck pain", "shoulder pain", "fatigue", "sore", "stress",
+      "leak", "leak proof", "slip", "non slip", "noise", "quiet", "stain",
+      "odor", "clutter", "tangle", "overheat", "sagging", "crack", "rust",
+      "easy to clean", "space saving", "storage", "portable", "foldable"
+    ],
+    "semantic": [
+      "ergonomic", "breathable", "lightweight", "durable", "adjustable",
+      "waterproof", "insulated", "rechargeable", "cordless", "sustainable",
+      "hypoallergenic", "non toxic", "calming", "minimalist", "heavy duty",
+      "memory foam", "wide seat", "high back", "swivel", "reclining"
+    ]
+  },
+
+  "backend_loop": {
+    "bundle": "Make it a bundle（组合装）",
+    "new_model": "New Model（新版关联，把旧款流量接住）",
+    "promotion": "Promotion（搭配折扣）",
+    "brand_story": "Brand Story（品牌店铺模块）",
+    "a_plus_compare": "A+ 对比表（自比自，把流量留在自己矩阵里）",
+    "add_accessory": "Add an Accessory（配件位）"
+  },
+
+  "ads_layers": {
+    "SP_ASIN_targeting": "SP 商品投放（ASIN 定投）",
+    "SD_competitor": "SD 商品投放（竞品拦截）",
+    "SB_collection": "SB 商品集（品牌头部）",
+    "SBV_video": "SBV 视频（详情页视频位）"
+  },
+
+  "actions": {
+    "sp_asin": {
+      "what": "开一个 SP 商品投放广告活动，只投 ASIN，不投词",
+      "where": "广告后台 → 创建广告活动 → 商品推广 → 商品投放",
+      "how": "对手 BSR 头部竞品 + 高流量新品 + 互补品，每个活动 20–50 个 ASIN，单独给预算（不跟出单词混在一起）",
+      "verify": "7 天后看「广告位报告」里的商品页面（Product pages）曝光是否起来；起来但不出单，先查详情页承接，不要先加价"
+    },
+    "sd_competitor": {
+      "what": "开 SD 商品投放，专门拦住竞品详情页",
+      "where": "广告后台 → 创建广告活动 → 展示型推广 → 商品投放",
+      "how": "定投 3–5 个直接对手 ASIN；素材用场景图不用白底图；预算独立，跟 SP 不共用",
+      "verify": "看 SD 的 CTR 与 ACOS 分开记；CTR 低于 0.3% 通常是素材问题，不是出价问题"
+    },
+    "sb_header": {
+      "what": "用 SB / SBV 占品牌头部与详情页视频位",
+      "where": "广告后台 → 品牌推广",
+      "how": "SB 商品集绑 3 个主推 ASIN；SBV 用 15 秒场景视频，落地页指到自己的组合装",
+      "verify": "看新品与品牌词的成交构成，不看单品 ACOS"
+    },
+    "behave_attach": {
+      "what": "把「联合购买」做成可以自然发生的事",
+      "where": "后台组合装 + 页面模块",
+      "how": "做 Make it a bundle 把主品 + 互补品打包；A+ 里加「搭配使用」场景图；五点里写兼容对象",
+      "verify": "看 FBT / Customers Also Bought 位里是否开始出现自己的 ASIN（这是行为养起来的信号）"
+    },
+    "backend_loop": {
+      "what": "用后台工具把自己的流量圈住，别让详情页把用户送给竞品",
+      "where": "品牌分析 / A+ / 品牌店铺",
+      "how": "Make it a bundle、Add an Accessory、A+ 对比表、Brand Story 四件至少上两件",
+      "verify": "看详情页「来自本品牌的流量」占比是否上升，以及自己的 ASIN 是否开始互相出现在关联位"
+    },
+    "semantic_fill": {
+      "what": "补齐语义标签（系统要知道你属于什么场景、解决什么问题）",
+      "where": "标题 / 五点 / A+ / 后台词",
+      "how": "每个标签都要落到具体位置：场景词进标题后半段，问题词进五点第二点，人群词进五点第四点，材质属性进 A+ 规格模块",
+      "verify": "改完 2 周看 SQP 里新出现的搜索词是否开始带上这些修饰词"
+    },
+    "complement_chain": {
+      "what": "顺着互补品往回找主品流量",
+      "where": "广告后台 + Listing 交叉",
+      "how": "列出「用户买了什么主品之后会需要我」，对主品的 ASIN 做商品投放；同时在自己的五点写清「适配哪些主品型号」",
+      "verify": "看商品投放的成交里，是否出现主品 ASIN 带来的订单"
+    }
+  },
+
+  "limits": [
+    "这个工具只看你自己填的现状，不去抓后台真实数据——现状填错，结论就错。",
+    "它不给排名预测，也不保证开了商品投放就一定进关联位。",
+    "关联位的真实曝光只能靠广告位报告 / 品牌分析看，工具不代查。",
+    "不代改后台设置，所有动作你自己在后台点。"
+  ]
+}

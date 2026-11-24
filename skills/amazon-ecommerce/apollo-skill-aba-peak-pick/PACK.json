@@ -1,0 +1,10 @@
+{
+  "pack": "apollo-skill-aba-peak-pick-v1",
+  "title": "ABA 旺季选品",
+  "short": "aba-peak-pick",
+  "rows": "11",
+  "version": "v1",
+  "source": "ABA旺季选品Skills",
+  "files": 25,
+  "desens": {}
+}

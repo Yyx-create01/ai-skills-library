@@ -1,0 +1,55 @@
+{
+  "id": "apollo-campaign-count",
+  "name_zh": "广告首轮活动数量情景测算",
+  "category": "ads",
+  "inputs": "标品类型或类目词数、词储备、ASIN数、日预算",
+  "outputs": "关键词/ASIN/自动活动数量区间与结构参数JSON",
+  "command": "python scripts/campaign_count.py --type 标品 --words 10 --asins 20 --budget 30 --json",
+  "dependencies": "Python标准库",
+  "article_url": null,
+  "article_title": "包内README：广告活动开多少个，目标预算类目三变量",
+  "article_status": "readme_only",
+  "notes": [
+    "脚本按组容量取ceil，标品额外给头部2词独立活动；结果不等于一个词一个活动，也不保证每个活动吃够点击。",
+    "50美元及150/500词是作者经验，预算币种不可直接迁移；半标品当前走标品分支，须人工确认。",
+    "本地合集未给可核对的独立介绍文章链接，已读README和代码；不补猜链接。与新品架构技能区别：本项仅数量情景测算。"
+  ],
+  "archive": "广告活动数量测算_apollo-campaign-count.zip",
+  "archive_sha256": "c7cc83cb8aad58f14af7c5a95a9574d1029a2f5768beb1804c6b2005558dc382",
+  "upstream_directory": "apollo-campaign-count",
+  "upstream_name": "apollo-campaign-count",
+  "upstream_frontmatter": {
+    "name": "apollo-campaign-count",
+    "title": "广告活动数量测算",
+    "description": "算亚马逊广告该开多少个活动。用三个变量（目标 / 日预算 / 类目词量）定出活动数量：活动数 = ceil(词储备 ÷ 每组词数) + ceil(ASIN 数 ÷ 每波 ASIN) + 自动活动。纯标准库，一条命令出结果，不需要任何 key。当用户问「我这个类目该开几个活动」「要不要拆结构」「日预算 30 美金怎么搭」时使用。",
+    "version": "1.0.0"
+  },
+  "excluded_files": [],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-campaign-count/PACK.json",
+      "bytes": 309,
+      "sha256": "f524fbbddd2910e55b3c7234417048ab9d30e956627e76c56b99c48a51542c03"
+    },
+    {
+      "path": "apollo-campaign-count/README.md",
+      "bytes": 5247,
+      "sha256": "e70f715bbd5b5286766394d68100e661e3b2b176d4ab5280c1b06bbf4404181d"
+    },
+    {
+      "path": "apollo-campaign-count/SKILL.md",
+      "bytes": 2388,
+      "sha256": "c97ce48bcacd744d015c450a6baa54108f16024a1463c422fde45ef8d54a5fa0"
+    },
+    {
+      "path": "apollo-campaign-count/scripts/campaign_count.py",
+      "bytes": 6250,
+      "sha256": "bc0414f4aa135384ca9b37b7349731e61eeb520b2fc481a4b32d7ec1d49f95e6"
+    }
+  ]
+}

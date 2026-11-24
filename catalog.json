@@ -1,26 +1,26 @@
 {
   "summary": {
     "scan_date": "2026-11-11",
-    "current_bundles": 1282,
-    "bundles": 1282,
-    "current_formal_entries": 709,
-    "distinct_skill_names": 711,
-    "preferred": 710,
+    "current_bundles": 1321,
+    "bundles": 1321,
+    "current_formal_entries": 737,
+    "distinct_skill_names": 739,
+    "preferred": 749,
     "variants": 574,
     "packaged_bytes": 257555320,
     "archive_packages_deleted": 385,
     "scope_removed_entries": 342,
     "categories": {
-      "amazon-ecommerce": 34,
-      "general": 363,
-      "development-automation": 123,
+      "amazon-ecommerce": 62,
+      "apps-integrations": 91,
+      "development-automation": 124,
       "documents-data": 38,
-      "marketing-copywriting": 58,
+      "general": 361,
       "learning-life": 3,
-      "apps-integrations": 91
+      "marketing-copywriting": 58
     },
     "note": "当前Skill文件包统计；公众号蒸馏知识单列knowledge/，不计入Skill。收录不等于真实业务验收或全部已安装。",
-    "last_updated": "2026-11-13",
+    "last_updated": "2026-11-24",
     "draft_bundles": 0,
     "rufus_retirement": {
       "removed_packages": 5,
@@ -43,7 +43,15 @@
       },
       "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
       "amazon_formal_entries": 34
-    }
+    },
+    "apollo_import": {
+      "report": "reports/apollo-import-20261124.md",
+      "added_packages": 22,
+      "indexed_existing_amazon": 4
+    },
+    "packaged_bytes_snapshot_date": "2026-11-11; historical scan, not refreshed by Apollo import",
+    "package_count_definition": "All tracked directories containing a SKILL.md, including variants and curated references; formal entries are a separate manifest.",
+    "preferred_note": "Legacy package preference preserved; formal entry count is independently737 from manifest."
   },
   "skills": [
     {
@@ -28427,6 +28435,513 @@
         }
       ],
       "provenance_file": "skills/development-automation/zach-term-miner/UPSTREAM.json"
+    },
+    {
+      "name": "audit",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/audit",
+      "preferred": true,
+      "description": "Audit or critique a product flow, journey, workflow, funnel, onboarding path, checkout path, settings path, screen, or multi-step product experience by capturing screenshots first, then reporting UX, design, and accessibility findings inline from that evidence. Use Figma only when the user explicitly asks for a board. Use when the user asks to audit, review, critique, inspect, assess, analyze, evaluate, or give feedback on a product experience.",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "brain-ingest-gate",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/brain-ingest-gate",
+      "preferred": true,
+      "description": "Pre-write quality gate for content entering the brain. No raw copies: a bare cp/mv into the brain repo is a bug. Before any new page lands, resolve named entities registry-first (a vector score is a floor for prose, never a gate for named things), then run the read-the-top-hit dedup decision tree (clear-dup / plausible-dup / clear). Owns dedup; delegates enrichment to the shipped ingestion skills. Routing convention, not an operation-boundary enforcement.\n",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "cangjie-skill",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/cangjie-skill",
+      "preferred": true,
+      "description": "Distill a book, long-video transcript, podcast, course, or interview into a coherent set of executable skills. Use when the user asks to \"拆书\" / \"蒸馏一本书\" / \"把 XX 书做成 skill\" / \"把这个视频/播客/课程蒸馏成 skill\" / \"turn a book or video into skills\" — i.e. wants the frameworks, principles, and methodologies in long-form content extracted into atomic, reusable Claude skills that an agent can invoke in real-world situations. NOT for simple summarization, book reviews, or role-playing as the author (that is nuwa-skill's job).",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "conversation-archive",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/conversation-archive",
+      "preferred": true,
+      "description": "Import AI-assistant chat exports (ChatGPT, Claude, Perplexity) and agent session transcripts into the brain as one dated page per conversation under conversations/, validate each page against the native conversation parser, extract facts via the native conversation-facts flow, and keep the archive gap-free with a detect-and-backfill loop. Then answer archive questions: \"when did I first discuss X\", trace how an idea evolved across past conversations, pull a specific thread.\n",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "doubao-critical-reading-companion",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/doubao-critical-reading-companion",
+      "preferred": true,
+      "description": "深度解读文章，把新闻、长评或宣传文案等非学术公共文本转成便于理解、可追溯的阅读地图；用于重建论证链、评价证据与推理、识别隐藏前提、补充替代解释、核查关键事实，并输出可追溯的阅读地图。适用于可信度判断、论证拆解、宣传分析、作者自检和行动决策。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "get-context",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/get-context",
+      "preferred": true,
+      "description": "Mandatory design-brief gate for clarifying the product and outcome. Use before ideation, image-to-code builds, redesigns, or product UI work to clarify missing product information and play back the brief before proceeding.",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "ideate",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/ideate",
+      "preferred": true,
+      "description": "Generate image-based alternatives, remixes, or new design directions from a Product Design brief. Use when the user asks for design variants, visual exploration, remixes, or image-generated approaches from provided context.",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "judgment-training",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/judgment-training",
+      "preferred": true,
+      "description": "当用户需要做方向性判断、评估「该往哪走/这事靠谱吗」、或想提升决策能力时调用。\n核心理念: 判断力(知道行为长期后果)比努力重要; 清晰思考=从基础学科重建推理; 收集心智模型(复利/委托代理/可证伪性/基础数学)。\n不适用于: 需要立即执行的具体任务步骤。\nTriggers: 判断力/方向/第一性原理/心智模型/思维模型/判断靠不靠谱/judgment/mental model/first principles\n",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "research",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/research",
+      "preferred": true,
+      "description": "Run fast, source-grounded UX research on the highest-signal problems users are experiencing with a user-specified digital product. Use when the user asks to research user pain, UX friction, onboarding issues, docs/help problems, developer experience friction, support pain, product workflow issues, or current user complaints for a named product.",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "setup",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/setup",
+      "preferred": true,
+      "description": "Add keyless GBrain memory to an existing agent, or connect a hosted brain while preserving identity and configuration",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "share",
+      "category": "retained-reference-or-variant",
+      "path": "curated/overrides/share",
+      "preferred": true,
+      "description": "Share a runnable prototype using the user's preferred deployment tool.",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "amazon-ad-account-structure",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/amazon-ad-account-structure",
+      "preferred": true,
+      "description": "账户探索承接防守结构透视。输入：Targeting/Campaign/Bulk CSV或XLSX、品牌词与名称规则；输出：三层活动/账户透视、主导层、命名偏离表。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "198eecd1127eec79d400f614605b226f48b32ed3f921070f1b289bd6ae475f3b",
+      "file_count": 14,
+      "bytes": 95801
+    },
+    {
+      "name": "amazon-conversion-path-budget",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/amazon-conversion-path-budget",
+      "preferred": true,
+      "description": "转化路径结构与预算假设。输入：Conversion Path CSV/XLSX，路径级汇总、销售订单与可选新客字段；输出：集中度、首触点、首→次转移、触点层、产品参与和候选假设。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "c400fb215155a82e44ab08000f496a1ba17a9e35b46d3fba22422c6cbea03e0b",
+      "file_count": 10,
+      "bytes": 56175
+    },
+    {
+      "name": "amazon-product-economics",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/amazon-product-economics",
+      "preferred": true,
+      "description": "亚马逊新品立项与首批投资测算。用报价、履约费用和广告假设计算广告前贡献利润、盈亏平衡ACoS、目标CPA、允许CPC与首批现金占用，比较保守、基准、乐观情景。适用于选品投入判断和产品方案成本比较。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "amazon-product-sample-validation",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/amazon-product-sample-validation",
+      "preferred": true,
+      "description": "把已确认的产品需求或VOC产品定义转成可询价规格、供应商报价对比、样品对照测试与小批量验收。适用于新品打样、改款、组套兼容性与供应商选择；不负责重新采集和分析评论。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json."
+    },
+    {
+      "name": "amazon-report-diagnosis",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/amazon-report-diagnosis",
+      "preferred": true,
+      "description": "搜索词九规则异常与待办筛查。输入：搜索词CSV/XLSX及可用的ASIN/广告位维度、实际经营参数；输出：排序待办、全部命中、观察池与缺失规则清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "68ef1bc22359a7be1b58c395c01c07c4a769581b7add2cf409e1379a59b92f9a",
+      "file_count": 16,
+      "bytes": 433274
+    },
+    {
+      "name": "apollo-ai-bid-algorithm",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-ai-bid-algorithm",
+      "preferred": true,
+      "description": "多窗口CVR与调价候选测算。输入：投放×日CSV，日期/点击/订单/订单客单价price/当前bid及目标ACoS；输出：CVR收缩估计、建议价CSV、参数摘要JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "6e8ae9de73525ee6a47544263ea9e1e7dc194b887af48664d60720c7ddadbde3",
+      "file_count": 11,
+      "bytes": 47430
+    },
+    {
+      "name": "apollo-campaign-count",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-campaign-count",
+      "preferred": true,
+      "description": "广告首轮活动数量情景测算。输入：标品类型或类目词数、词储备、ASIN数、日预算；输出：关键词/ASIN/自动活动数量区间与结构参数JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "4be1e02596fc723760a53ef956ef3856725231b286c29d875c8d79150f80ed7d",
+      "file_count": 7,
+      "bytes": 22083
+    },
+    {
+      "name": "apollo-prompts-report",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-prompts-report",
+      "preferred": true,
+      "description": "Alexa购物Prompts报表分析。输入：SP Prompts CSV/XLSX，含Prompt details及花费点击销售；输出：体检、集中度、意图、四象限、文本特征JSON/CSV/MD，可选图。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "be6e8c0103ddf8a1fc5a31cd25e47b70a4659d4a22a944c287f75980c15c47d9",
+      "file_count": 17,
+      "bytes": 157990
+    },
+    {
+      "name": "apollo-skill-a9-conversion",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-a9-conversion",
+      "preferred": true,
+      "description": "A9六意图与Listing承接检查。输入：Listing JSON：标题、五点、后台词、A+模块及真实属性；输出：意图覆盖矩阵、后台词分类、路径草案和动作清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "102fec744e1f20e4511f94ef6a83552f5408b209fd4b00205b3a3a5aa92e48bc",
+      "file_count": 9,
+      "bytes": 43243
+    },
+    {
+      "name": "apollo-skill-aba-attr-accel",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-aba-attr-accel",
+      "preferred": true,
+      "description": "ABA属性词广度与旺季节奏。输入：连续ABA周报、品类词、属性词根规则JSON；输出：种子ASIN、关联词、属性周矩阵、一阶差分与节奏报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "e6ae43569e596e4144e11021fd5998c732eb9f48053bc1aa7e2b46466f7853a9",
+      "file_count": 18,
+      "bytes": 55741
+    },
+    {
+      "name": "apollo-skill-aba-peak-pick",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-aba-peak-pick",
+      "preferred": true,
+      "description": "ABA季节品方向与机会筛选。输入：连续ABA周报、节日规则包与方向词；输出：产品实体聚类、周节奏、半衰期、尾周与机会报告MD/XLSX/JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "febf1212ad9e192a3ddec67bb456b8a5860a7534bbf621dad387278c8a164c72",
+      "file_count": 26,
+      "bytes": 185855
+    },
+    {
+      "name": "apollo-skill-aba-wordlist",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-aba-wordlist",
+      "preferred": true,
+      "description": "ABA反查ASIN建立相关词库。输入：ABA Top Search Terms CSV、多周竞品ASIN、目标Listing JSON；输出：最近/最佳排名、命中ASIN、相关性与分类Excel。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "60384bb9554b48aa474cd65c67cb09b8f621d8d7935c83a6e8a5ebf9ae9b465d",
+      "file_count": 23,
+      "bytes": 106483
+    },
+    {
+      "name": "apollo-skill-adreview-auto",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-adreview-auto",
+      "preferred": true,
+      "description": "搜索词与活动报表快速复盘。输入：同窗口Search Term和Campaign CSV，可选匹配与小时字段；输出：战况、词机会、活动/匹配/时段和预算候选Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "b1c6e038bab037ce8c567e1a923a889e79853afda45e1d3bc3d776e50cfeb7df",
+      "file_count": 10,
+      "bytes": 32125
+    },
+    {
+      "name": "apollo-skill-bid-3step",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-bid-3step",
+      "preferred": true,
+      "description": "ACoS降费分层与调整顺序。输入：同层级投放CSV、目标ACoS、稳定订单及贡献约束；输出：无单/非核心高ACoS/核心/健康分层及调整影响情景。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "031f4192aa3480deec10966c87bb64372a9374d807e1ac85adcf5a4785d07d7a",
+      "file_count": 9,
+      "bytes": 31001
+    },
+    {
+      "name": "apollo-skill-competitor-lib",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-competitor-lib",
+      "preferred": true,
+      "description": "ASIN与搜索结果竞品库采集。输入：自家ASIN、核心词、公开搜索/BSR/详情页、JEV key（在线打分）；输出：保留来源与位次频次的去重竞品库、语义评分分类、Excel。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "45fc53f223a16f20d2560d953739d5cb002eb1b529d9bb4b6b0ed3465ea8102a",
+      "file_count": 14,
+      "bytes": 49606
+    },
+    {
+      "name": "apollo-skill-listing-jev-audit-v1",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-listing-jev-audit-v1",
+      "preferred": true,
+      "description": "Listing规则与JEV语义审核。输入：手工Listing JSON或可访问公开ASIN；在线语义层需JEV；输出：12项规则读数、语义置信度、修改优先级与审核JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "2cc691344c8474aa0a066690e0cdfaf87dbc2fd175d32ad505327291675f9d03",
+      "file_count": 11,
+      "bytes": 47041
+    },
+    {
+      "name": "apollo-skill-listing-title",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-listing-title",
+      "preferred": true,
+      "description": "规则生成标题候选与词位分配。输入：真实产品属性JSON、核心词、场景与有依据的卖点；输出：3个标题方向、字符/禁词检查、Highlights与词位分配。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "223f1573d3d1aa90878c598e41d5a525e8ee7daca8fb13639177b57f1032b725",
+      "file_count": 9,
+      "bytes": 27617
+    },
+    {
+      "name": "apollo-skill-pd-review",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-pd-review",
+      "preferred": true,
+      "description": "Prime Day前后复盘参考与Notebook。输入：大促日期、前14天/促中同口径搜索词与活动数据；输出：人工复盘方案；Notebook仅日聚合CTR/CPC/CVR/ACoS片段。本项保留部分Notebook与人工方法，不是完整自动分析管线。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "ac720183e614419343847819c1431e980e023ec82b93c5214e0fdbf693c666b1",
+      "file_count": 7,
+      "bytes": 15179
+    },
+    {
+      "name": "apollo-skill-reddit-aplus-v1",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1",
+      "preferred": true,
+      "description": "Reddit证据转A+图片方案。输入：已采集帖子/评论JSON、产品事实、反证、品牌brief；输出：问题面、卖点证据、设计令牌、模块分工、出图提示词和质检清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "8403b4b5d96d8d9988af117081167044c04006332a24a482a745b6706bc7378d",
+      "file_count": 22,
+      "bytes": 168778
+    },
+    {
+      "name": "apollo-skill-reddit-demand",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-reddit-demand",
+      "preferred": true,
+      "description": "Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "e8635e1856d04dfcbaa318423094a88f3e15ff74bc908be304cd6bc19d4fe231",
+      "file_count": 14,
+      "bytes": 51118
+    },
+    {
+      "name": "apollo-skill-related-traffic",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-related-traffic",
+      "preferred": true,
+      "description": "Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7类推荐位、广告与品牌设置；输出：推荐位状态、三层配置检查、场景人群语义线索和建议。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "9f9e9c2b13880aab6ed3e9dc980c5f97552b6f3247e5610c6175b5fcae44e799",
+      "file_count": 9,
+      "bytes": 37317
+    },
+    {
+      "name": "apollo-skill-sqp-analysis",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/apollo-skill-sqp-analysis",
+      "preferred": true,
+      "description": "SQP核心词、份额与周漏斗。输入：已整理week/search_query及大盘/品牌各漏斗计数的CSV；输出：核心/机会/失守/进出列清单、Top5和漏斗Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "b48214c29055e9a29d90f1add1f05354815ca1498a1186c23b6ffae8e411596b",
+      "file_count": 9,
+      "bytes": 41336
+    },
+    {
+      "name": "lingxing-bid-review",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/lingxing-bid-review",
+      "preferred": true,
+      "description": "用领星 MCP 对已有 SP 广告做小步降价、调整后复盘、恢复原价或明确授权的加价试验，联看订单成本与广告位，生成逐项计划并实时预检、执行回查。适用于预算不增加时保护有效流量和控制成本；不用于新建活动或直接批量否词。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "78cd5cfb0ffef4bb241450ff62063a08176af6f07d97d6c1e1170944bb3290f7",
+      "file_count": 8,
+      "bytes": 89544
+    },
+    {
+      "name": "lingxing-keyword-coverage",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/lingxing-keyword-coverage",
+      "preferred": true,
+      "description": "用领星 MCP 核对亚马逊 SP 拓词词池、已有精准覆盖及启用词的实际表现，检查分页与 SKU 归属，输出逐词去向和补投队列。适用于拓词后的查漏、重复投放审计和已启用关键词复核；新建广告或实际改价沿用对应执行技能。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "996c8d97f3432df104c8ed14351b63ffb02b8737a01f8c0ddcf5acda03b3ca22",
+      "file_count": 7,
+      "bytes": 38377
+    },
+    {
+      "name": "lingxing-search-term-roots",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/lingxing-search-term-roots",
+      "preferred": true,
+      "description": "用领星 MCP 的完整搜索词报表，为指定子体清洗完整搜索词及双词、三词词根，核分页、SKU归属、CVR完整分母和低样本，输出可复核词池。适用于60/90天出单词挖掘和海铺前选词；广告创建交给执行技能，单独否词不走本入口。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "b9d00c71811918bc917b05820b071db332eb68f52c407d56f3658b1e308d8279",
+      "file_count": 7,
+      "bytes": 28806
+    },
+    {
+      "name": "lingxing-sp-test-launch",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/lingxing-sp-test-launch",
+      "preferred": true,
+      "description": "通过领星 MCP 为审核后的词池分组创建或复核 SP 测试广告，区分词数与活动数、每日与累计预算，生成分批参数、保存逐项回执及成功ID，完成配置回查。适用于低价海铺、小预算关键词试投和中断续建；单独选词或否词使用对应技能。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "09d742939be93efb4a525327758fbb9fd7755595cdff579d81a5cc47e434888c",
+      "file_count": 10,
+      "bytes": 73644
+    },
+    {
+      "name": "search-term-intent-split",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/search-term-intent-split",
+      "preferred": true,
+      "description": "搜索词买逛待定意图分层。输入：搜索词CSV/XLSX、品类买/逛词根、品牌与经营参数；输出：意图标签、命中词根、投放/否定候选/观察清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "ccaee3ceed2b5c5356db4d14a01b782ac44fc0ac4256fa5ac375ff33f38fbcd3",
+      "file_count": 16,
+      "bytes": 81617
+    },
+    {
+      "name": "sp-impression-share-report",
+      "category": "amazon-ecommerce",
+      "path": "skills/amazon-ecommerce/sp-impression-share-report",
+      "preferred": true,
+      "description": "SP搜索词曝光份额体检。输入：同站点同窗口SP搜索词曝光份额CSV，含IS/ISR与表现列；输出：词级汇总、份额分档、SP广告曝光池估计与竞争位置读数。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "source_classes": [
+        "existing-tracked-package"
+      ],
+      "note": "Package record refreshed; formal selection remains defined by curated/manifest.json.",
+      "entry_sha256": "d2939949a834cec5b123b61526d96289ad7179af937da8182edfdb633a487bb8",
+      "file_count": 17,
+      "bytes": 93071
     }
   ],
   "original_scan_snapshot": {

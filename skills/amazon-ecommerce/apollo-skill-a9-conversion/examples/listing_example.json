@@ -1,0 +1,40 @@
+{
+  "_说明": "内置案例：一双跑鞋。字段怎么填照着改。backend_keywords 从后台 Search Terms 里抄，一行一个。",
+
+  "product_name": "STRIDEX Marathon Pro 男款路跑鞋",
+  "brand": "STRIDEX",
+  "model": "Marathon Pro",
+  "category_keyword": "running shoes",
+  "competitor_brand": "PACERACE",
+
+  "title": "STRIDEX Marathon Pro Men's Running Shoes - Lightweight Breathable Marathon Training Sneakers for Long Distance Road Running",
+  "bullets": [
+    "STRIDEX Marathon Pro is a lightweight road running shoe built for marathon training and long distance racing",
+    "MARATHON READY: responsive foam midsole reduces fatigue in the last 10 km, keeps your pace steady",
+    "SPEC: 8.1 oz (size 9), 8 mm heel to toe drop, breathable engineered mesh upper, rubber outsole",
+    "PERFECT FOR road running, marathon training, daily 5K to half marathon, fits runners from beginner to sub-3 finishers",
+    "TRUE TO SIZE, 60 day return and 1 year warranty, works with most running socks and insoles"
+  ],
+  "backend_keywords": [
+    "running shoes",
+    "mens running shoes",
+    "marathon running shoes",
+    "lightweight running shoes",
+    "breathable running sneakers",
+    "long distance running shoes",
+    "road running shoes for men",
+    "running shoes for marathon training",
+    "running shoes for flat feet",
+    "trail running shoes",
+    "pacerace running shoes",
+    "running shoes alternative",
+    "replacement for pacerace",
+    "stridex marathon pro",
+    "running socks",
+    "hydration belt for runners"
+  ],
+
+  "complements": ["running socks", "hydration belt", "insoles"],
+
+  "a_plus_modules": ["quick_position", "key_benefits", "specs"]
+}

@@ -1,0 +1,8 @@
+{
+  "promo": ["free shipping", "best seller", "bestseller", "sale", "hot sale",
+            "discount", "cheap", "100% guaranteed", "new arrival", "top rated",
+            "lowest price", "clearance"],
+  "medical": ["cure", "treat", "prevent", "heal", "therapy", "medical grade",
+              "fda", "antibacterial", "sterilize", "anti-virus", "clinical"],
+  "banned_chars": ["!", "?", "$", "~", "#", "*", "{"]
+}

@@ -1,0 +1,72 @@
+{
+  "id": "apollo-skill-related-traffic",
+  "name_zh": "Listing关联推荐位与内容缺口",
+  "category": "listing",
+  "inputs": "产品JSON、人工观测的7类推荐位、广告与品牌设置",
+  "outputs": "推荐位状态、三层配置检查、场景人群语义线索和建议",
+  "command": "python related_traffic.py --demo",
+  "dependencies": "Python标准库",
+  "article_url": "https://mp.weixin.qq.com/s/v6tO2FHUFP-dtCEH0o17Hw",
+  "article_title": "亚马逊AI推荐流量占比突破30%：关联流量布局正在重塑关键词权重（附AI优化Skills）",
+  "article_status": "read",
+  "notes": [
+    "脚本不采集实际推荐位，只处理人工输入。已占/7是确认覆盖下限；unknown必须单列，不能据此证明未占。",
+    "文章30%及关联提升自然权重是作者论点，本轮没有独立验证；自有ASIN配置不保证流量闭环。",
+    "只考虑真实相关商品、真实使用场景与合资格品牌功能，不把行为养关联解释成刷点击、刷购买或人为操纵信号。"
+  ],
+  "archive": "Listing关联流量_apollo-skill-related-traffic.zip",
+  "archive_sha256": "5207467b895c15d453b41129f22117d239f0c26e78214029df1a070f8d380655",
+  "upstream_directory": "apollo-skill-related-traffic-v1",
+  "upstream_name": "apollo-skill-related-traffic",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-related-traffic",
+    "title": "Listing 关联流量",
+    "description": "亚马逊详情页关联流量（AI 推荐位）体检工具。输入产品信息、标题五点、7 个关联位的现状、投放与后台设置情况，输出关联位占据率、三层打法（广告抢入口 / 行为养关联 / 后台闭环）缺口清单、四特征自检（强场景 / 强人群 / 强问题解决 / 强语义标签）、以及按优先级排序的动作清单。纯标准库、本地运行、不上传数据。领取方式：转发对应公众号文章，把截图发给销售即可获取。",
+    "version": "1.0.0"
+  },
+  "excluded_files": [
+    "out/related_traffic_report.md"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-related-traffic-v1/related_traffic.py",
+      "bytes": 12462,
+      "sha256": "1e2b0146cbfdeb557d07be6ec4bcd513b6c9b5a77bd2b9422b6b36beff044a29"
+    },
+    {
+      "path": "apollo-skill-related-traffic-v1/PACK.json",
+      "bytes": 532,
+      "sha256": "9595dd2d2d4abd22b1bded4ae295dbb63fa71436271bf450185ef27bb9b26f2d"
+    },
+    {
+      "path": "apollo-skill-related-traffic-v1/out/related_traffic_report.md",
+      "bytes": 5784,
+      "sha256": "f5224ce58feb8792ededb7cad6aa4b5d274215b65890d53c5f6cfda203e63312"
+    },
+    {
+      "path": "apollo-skill-related-traffic-v1/README.md",
+      "bytes": 3527,
+      "sha256": "9d9f8d3b9c634e213d4633e8c9a934b42b27535456b848aee37edfcc3ecd27dc"
+    },
+    {
+      "path": "apollo-skill-related-traffic-v1/examples/product_example.json",
+      "bytes": 2028,
+      "sha256": "6dafe0bc8b0e4f863d687f4533c7906effe4ff65f7512981d4442640dfb33a0a"
+    },
+    {
+      "path": "apollo-skill-related-traffic-v1/rules.json",
+      "bytes": 5735,
+      "sha256": "7bb6effbd1ebfbfe848ec2c29c8b02dad241dca78b33893d7dc7277b1bbee821"
+    },
+    {
+      "path": "apollo-skill-related-traffic-v1/SKILL.md",
+      "bytes": 4255,
+      "sha256": "fd2f038038674b9c8ee680b17cf2327444e43519cd22e019ae9e57721b1f40e4"
+    }
+  ]
+}

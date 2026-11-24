@@ -1,0 +1,77 @@
+{
+  "id": "apollo-skill-adreview-auto",
+  "name_zh": "搜索词与活动报表快速复盘",
+  "category": "ads",
+  "inputs": "同窗口Search Term和Campaign CSV，可选匹配与小时字段",
+  "outputs": "战况、词机会、活动/匹配/时段和预算候选Markdown",
+  "command": "python adreview_auto.py --demo",
+  "dependencies": "Python标准库",
+  "article_url": "https://mp.weixin.qq.com/s/vvfK3ANdktq_nZApdwJx2w",
+  "article_title": "亚马逊广告复盘Skills，报表自动生成分析",
+  "article_status": "read",
+  "notes": [
+    "多维汇总后重算比率；搜索词明细需先核跨行聚合粒度。缺小时不推时段、跨报表同笔总计不重复相加。",
+    "原代码花费5、2单/20%和无销售暂停等为粗筛候选，并未执行用户统一CPA政策；运行结果须二次审核，不能直接执行。",
+    "与报表诊断区别：本项给全局多维复盘，诊断项按规则压成待办；与PD项区别：本项无需节日前后双窗口。"
+  ],
+  "archive": "广告复盘自动生成_apollo-skill-adreview-auto.zip",
+  "archive_sha256": "880bb46731a66554165615a273804d2d4c517846651cb798d95d2ff703f3ea93",
+  "upstream_directory": "apollo-skill-adreview-auto-v1",
+  "upstream_name": "apollo-skill-adreview-auto",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-adreview-auto",
+    "title": "广告复盘自动生成",
+    "description": "上传 Search Term 报表与 Campaign 报表两份导出，自动生成五块复盘：广告战况（花费/销售额/ACoS/CTR/CVR/CPC）、搜索词机会（可放大词 / 浪费词 / 观察名单）、匹配方式对比、时段表现、下一轮预算配置建议。缺列会自动跳过对应小节并说明。纯标准库、本地运行、不联网、不改后台。领取方式：转发对应公众号文章，把截图发给销售即可获取。",
+    "version": "1.0.0"
+  },
+  "excluded_files": [
+    "out/review.md"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-adreview-auto-v1/PACK.json",
+      "bytes": 515,
+      "sha256": "2a4831413ced18f81fba19bd2cd79d42064f65c79a4e6b346f815307081ef553"
+    },
+    {
+      "path": "apollo-skill-adreview-auto-v1/out/review.md",
+      "bytes": 6988,
+      "sha256": "88cc5fb6cf98a96d7344702830c521275de99bb98493886740dc4dcdc530cf6a"
+    },
+    {
+      "path": "apollo-skill-adreview-auto-v1/README.md",
+      "bytes": 2601,
+      "sha256": "a9cb9de9721353182772a34ab89f98f58a003043a2f6a179c61b11566b0f28fe"
+    },
+    {
+      "path": "apollo-skill-adreview-auto-v1/adreview_auto.py",
+      "bytes": 13770,
+      "sha256": "9d0b9b97fe9180d29d23824e3a885ecb7168f36185cef8fc7c86fe8fb88aa8d6"
+    },
+    {
+      "path": "apollo-skill-adreview-auto-v1/examples/search_terms_demo.csv",
+      "bytes": 1429,
+      "sha256": "64589cd9683906096930a241fba6338c28de928c0f2de20f05973950e2015a11"
+    },
+    {
+      "path": "apollo-skill-adreview-auto-v1/examples/campaigns_demo.csv",
+      "bytes": 991,
+      "sha256": "9ed6a48696c89070df1fd38214f681eccea9d5efc64a7bf802e7ee5d9d487b0e"
+    },
+    {
+      "path": "apollo-skill-adreview-auto-v1/rules.json",
+      "bytes": 809,
+      "sha256": "8762d49de5e203ba0790eba4b6430f2e8107da5b3e50c277e76902b72179004d"
+    },
+    {
+      "path": "apollo-skill-adreview-auto-v1/SKILL.md",
+      "bytes": 3245,
+      "sha256": "3eb9e852975b0b8c89d8f9c7656621fbe105e9850e3992050dab0829fbfe6f4b"
+    }
+  ]
+}

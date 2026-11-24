@@ -1,0 +1,10 @@
+{
+  "pack": "apollo-skill-impression-share-v1",
+  "title": "曝光份额四层读法",
+  "short": "impression-share",
+  "rows": "8,9",
+  "version": "v1",
+  "source": "SP曝光份额Skill包",
+  "files": 11,
+  "desens": {}
+}

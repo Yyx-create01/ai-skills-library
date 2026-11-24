@@ -1,0 +1,128 @@
+{
+  "id": "amazon-ad-account-structure",
+  "name_zh": "账户探索承接防守结构透视",
+  "category": "ads",
+  "inputs": "Targeting/Campaign/Bulk CSV或XLSX、品牌词与名称规则",
+  "outputs": "三层活动/账户透视、主导层、命名偏离表",
+  "command": "python scripts/account_structure.py --demo --outdir out",
+  "dependencies": "CSV标准库；XLSX用openpyxl",
+  "article_url": "https://mp.weixin.qq.com/s/uvV2CxbHkgE32CuQa47cuA",
+  "article_title": "[附送 Skills] 广告活动越多，越看不懂账户？三层透视法，解决上千广告复盘难题",
+  "article_status": "read",
+  "notes": [
+    "按实际花费主导层对照名称标签；Bulk多层先去重，但要确认每个活动都有叶级记录，不能全局丢掉仅有汇总层的活动。",
+    "原代码所有商品定向归防守，并不代表业务上全是品牌防守；竞品攻打、互补探索须人工改类。",
+    "60—85%探索只适用作者拓词情景，不是成熟利润型标准；本项诊断结构，不执行调价或预算。"
+  ],
+  "archive": "广告账户结构透视_amazon-ad-account-structure.zip",
+  "archive_sha256": "67d8fbd1e7fcada432466972f63e471da064a8f8b46f780f2851cead1eeee511",
+  "upstream_directory": "amazon-ad-account-structure",
+  "upstream_name": "amazon-ad-account-structure",
+  "upstream_frontmatter": {
+    "name": "amazon-ad-account-structure",
+    "title": "广告账户结构三层透视",
+    "description": "把亚马逊广告投放报告按「钱实际花在哪一层」归成探索 / 承接 / 防守三层， 输出活动视角与账户视角两张透视，并交叉校验「活动名称暗示的角色」与「实际花费主导层」。 触发词：账户结构 / 三层透视 / 探索层 承接层 防守层 / 广告活动太多看不清 / 广告复盘结构 / 活动名称与实际投放不一致 / 结构诊断。\n",
+    "version": "1.0.0",
+    "license": "MIT"
+  },
+  "excluded_files": [
+    "out_demo/00_summary.md",
+    "out_demo/01_campaign_view.csv",
+    "out_demo/02_account_view.csv",
+    "out_demo/03_dominant_layer.csv",
+    "out_demo/04_name_mismatch.csv",
+    "out_demo/05_structure_pivot.xlsx"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "amazon-ad-account-structure/README.md",
+      "bytes": 4474,
+      "sha256": "335f096b78183a534b4bee20d901a3fcee0b6453d5eb97008f87220e13b8cc2d"
+    },
+    {
+      "path": "amazon-ad-account-structure/SKILL.md",
+      "bytes": 6932,
+      "sha256": "78571519aaf7577fdfd60a6cf7929873cf996aeb827b17c5ad1812a9de7d00ad"
+    },
+    {
+      "path": "amazon-ad-account-structure/demo/demo_config.json",
+      "bytes": 2217,
+      "sha256": "7dc62e1b70a88b6323467352914ea5c4dbac87911d2d28d861a1f9bcbb144c77"
+    },
+    {
+      "path": "amazon-ad-account-structure/demo/make_demo.py",
+      "bytes": 8104,
+      "sha256": "a03fc2ed7e8b875c71896271563df89a5321baec566d7a4ba71fe6ad648474e1"
+    },
+    {
+      "path": "amazon-ad-account-structure/demo/demo_campaigns.csv",
+      "bytes": 21966,
+      "sha256": "a3907bc2312bc3eb664eb3d63854e528ad97ec44ff52e7029500107e86946ce8"
+    },
+    {
+      "path": "amazon-ad-account-structure/out_demo/03_dominant_layer.csv",
+      "bytes": 7164,
+      "sha256": "259c77f825d8512e2309273c037240e44b4f166972b6d2ad4d7746e5bbb07ada"
+    },
+    {
+      "path": "amazon-ad-account-structure/out_demo/00_summary.md",
+      "bytes": 2376,
+      "sha256": "32506c533dada49fd48a96fec37799c055b09f8fff07731d52a6b50a961a1247"
+    },
+    {
+      "path": "amazon-ad-account-structure/out_demo/05_structure_pivot.xlsx",
+      "bytes": 31194,
+      "sha256": "3967fc61e838a59bdb9e7c19748879048291c950c8fb98db49b25acafcabeb38"
+    },
+    {
+      "path": "amazon-ad-account-structure/out_demo/01_campaign_view.csv",
+      "bytes": 26521,
+      "sha256": "dc554f842f1aeba30f935646a49cfad91bc4e5f2f09e9a43110a3ee1183f006c"
+    },
+    {
+      "path": "amazon-ad-account-structure/out_demo/04_name_mismatch.csv",
+      "bytes": 2076,
+      "sha256": "88f9cb45c8d13016a13a9cb4284ff7132bfc6ae01024720b52369ca7576b38ec"
+    },
+    {
+      "path": "amazon-ad-account-structure/out_demo/02_account_view.csv",
+      "bytes": 189,
+      "sha256": "6d860de29fedea5d6b48f081486a55ca91d3a02753c903335b6a2f75850284a6"
+    },
+    {
+      "path": "amazon-ad-account-structure/references/pitfalls.md",
+      "bytes": 3845,
+      "sha256": "efe29227e2a7846d12a17776794c7022418136f907837dabf5ea3ee68d002ab6"
+    },
+    {
+      "path": "amazon-ad-account-structure/references/methodology.md",
+      "bytes": 5858,
+      "sha256": "e986c429a61bd5dde5e58a76a679c7d598fc39dc79a13115347f1aed2541bcc0"
+    },
+    {
+      "path": "amazon-ad-account-structure/references/input-columns.md",
+      "bytes": 2763,
+      "sha256": "f7c998469945882839c6eb96c5780b54f90d877e5b1735dadd6779ff84c8ca44"
+    },
+    {
+      "path": "amazon-ad-account-structure/tests/test_pipeline.py",
+      "bytes": 7740,
+      "sha256": "faecfab509086cafac3017d545e1144723ba67626299457bee5f5a2926b75c32"
+    },
+    {
+      "path": "amazon-ad-account-structure/scripts/account_structure.py",
+      "bytes": 19157,
+      "sha256": "da6510e46de3a7c8913504f1002aa2b70ab40e37cd4feda292812ff272a2f5ac"
+    },
+    {
+      "path": "amazon-ad-account-structure/rules/config.json",
+      "bytes": 2380,
+      "sha256": "f55da77a10ba26dc4db202bce72729dc1c3df00f447be2154c94ce609f7727ad"
+    }
+  ]
+}

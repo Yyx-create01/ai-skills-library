@@ -1,0 +1,10 @@
+{
+  "pack": "apollo-skill-bid-algorithm-v1",
+  "title": "开源调价算法",
+  "short": "bid-algorithm",
+  "rows": "14",
+  "version": "v1",
+  "source": "apollo-ai-bid-skill",
+  "files": 7,
+  "desens": {}
+}

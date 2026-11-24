@@ -1,0 +1,84 @@
+{
+  "_说明": "A9 转化能力评估的判定词表与口径。改这个文件就能改尺子，不用动代码。",
+
+  "intent_types": [
+    {"key": "generalization", "cn": "泛化意图", "what": "用户从具体词退回大词，说明前面结果不满意"},
+    {"key": "specification", "cn": "细化意图", "what": "越搜越具体，是转化率最高的一段"},
+    {"key": "substitution", "cn": "替代意图", "what": "用户在比较竞品，是抢流量的窗口"},
+    {"key": "equivalence", "cn": "精准查找意图", "what": "直接搜品牌型号，来了就是要买"},
+    {"key": "complement", "cn": "补充意图", "what": "主品买完买配件，配件卖家的黄金位"},
+    {"key": "irrelevant", "cn": "无关意图", "what": "跳出类目，说明你吸引了错误流量"}
+  ],
+
+  "spec_lexicon": {
+    "场景": ["for office", "for home", "for travel", "for outdoor", "for gym", "for running",
+             "for marathon", "for camping", "for kitchen", "for car", "for work"],
+    "材质": ["silicone", "stainless steel", "glass", "bamboo", "leather", "mesh", "cotton",
+             "memory foam", "aluminum", "plastic free"],
+    "尺寸": ["inch", "cm", "ml", "oz", "lbs", "kg", "large", "small", "mini", "xl", "size"],
+    "功能": ["insulated", "rechargeable", "cordless", "foldable", "collapsible", "adjustable",
+             "waterproof", "leak proof", "non slip", "breathable", "washable", "quiet"],
+    "人群": ["men", "women", "kids", "seniors", "adults", "for gamers", "for moms",
+             "for runners", "for beginners", "for students", "plus size", "pet"],
+    "颜色": ["black", "white", "blue", "pink", "green", "beige", "grey", "gray", "red"],
+    "价格": ["under", "cheap", "affordable", "budget", "premium"],
+    "型号": ["pro", "max", "plus", "v2", "gen 2", "2nd gen", "series"]
+  },
+
+  "substitution_phrases": [
+    "alternative", "alternatives", "replacement", "similar to", "instead of", "vs",
+    "compared to", "other than", "like but"
+  ],
+
+  "complement_phrases": [
+    "compatible with", "works with", "fits", "for use with", "replacement for", "add on"
+  ],
+
+  "complement_products": [
+    "case", "cover", "sleeve", "stand", "mount", "cable", "charger", "filter", "refill",
+    "cleaning", "tablet", "pad", "cushion", "mat", "strap", "bag", "bundle", "kit",
+    "accessory", "accessories", "replacement part", "spare",
+    "socks", "belt", "insole", "insoles", "liner", "towel", "brush", "pouch", "clip"
+  ],
+
+  "irrelevant_risk_phrases": [
+    "for all", "universal", "multi purpose", "multipurpose", "for everyone", "any",
+    "one size fits all"
+  ],
+
+  "backend_mix": {
+    "_说明": "后台搜索词按意图分配的建议比例（文章给的是实操建议，不是专利规定）",
+    "specification": 60,
+    "generalization": 15,
+    "precise": 15,
+    "complement": 10
+  },
+
+  "bullet_order": [
+    {"key": "position", "cn": "第一点：快速确认产品定位", "cues": ["is a", "designed for", "made for", "this is", "high back", "collapsible"]},
+    {"key": "benefit", "cn": "第二点：核心功能 / 核心利益", "cues": ["relieves", "keeps", "helps", "reduces", "no more", "so you", "save"]},
+    {"key": "spec", "cn": "第三点：关键规格 / 材质 / 参数", "cues": ["inch", "cm", "ml", "oz", "lbs", "kg", "material", "capacity", "adjustable"]},
+    {"key": "scene", "cn": "第四点：使用场景 / 人群", "cues": ["for office", "for home", "for travel", "for kids", "for runners", "fits", "perfect for"]},
+    {"key": "compat", "cn": "第五点：兼容 / 搭配 / 售后", "cues": ["compatible", "works with", "warranty", "support", "assembly", "refund", "includes"]}
+  ],
+
+  "title_rules": {
+    "max_chars": 200,
+    "first_block": 80,
+    "_说明": "亚马逊标题上限 200 字符；前 80 字符是最重要的信息位（手机端只显示到这里）"
+  },
+
+  "aplus_four": [
+    {"key": "confirm", "cn": "确认：适合谁", "cues": ["who", "适合", "ideal for", "perfect for", "quick_position", "positioning", "confirm"]},
+    {"key": "detail", "cn": "细化：关键规格与优势", "cues": ["spec", "size", "material", "feature", "parameter"]},
+    {"key": "substitute", "cn": "替代：为什么不是竞品", "cues": ["compare", "vs", "difference", "better than", "对比"]},
+    {"key": "complement", "cn": "补充：还能一起用什么", "cues": ["bundle", "pair", "with", "accessor", "搭配"]}
+  ],
+
+  "limits": [
+    "这是规则工具：它按词表和结构判断，不预测排名、不预测转化率。",
+    "搜索数据只有你知道，SQP / 搜索词报告要你自己导出来看，工具不代查。",
+    "六意图分类是启发式的（靠词表），不是专利里的官方实现——专利只公开了意图类型，没公开判定阈值。",
+    "不代改后台，所有改法你自己操作。"
+  ]
+}

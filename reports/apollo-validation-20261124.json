@@ -1,0 +1,324 @@
+{
+  "date": "2026-11-24",
+  "scope": "offline synthetic data only; sockets disabled; no live Amazon/Reddit/JEV/account mutation",
+  "entries": [
+    {
+      "id": "apollo-skill-a9-conversion",
+      "frontmatter": "Skill is valid!",
+      "file_count": 9
+    },
+    {
+      "id": "apollo-skill-aba-wordlist",
+      "frontmatter": "Skill is valid!",
+      "file_count": 23
+    },
+    {
+      "id": "apollo-skill-aba-attr-accel",
+      "frontmatter": "Skill is valid!",
+      "file_count": 18
+    },
+    {
+      "id": "apollo-skill-aba-peak-pick",
+      "frontmatter": "Skill is valid!",
+      "file_count": 26
+    },
+    {
+      "id": "apollo-ai-bid-algorithm",
+      "frontmatter": "Skill is valid!",
+      "file_count": 11
+    },
+    {
+      "id": "apollo-skill-listing-jev-audit-v1",
+      "frontmatter": "Skill is valid!",
+      "file_count": 11
+    },
+    {
+      "id": "apollo-skill-related-traffic",
+      "frontmatter": "Skill is valid!",
+      "file_count": 9
+    },
+    {
+      "id": "apollo-skill-listing-title",
+      "frontmatter": "Skill is valid!",
+      "file_count": 9
+    },
+    {
+      "id": "apollo-skill-reddit-aplus-v1",
+      "frontmatter": "Skill is valid!",
+      "file_count": 22
+    },
+    {
+      "id": "apollo-skill-reddit-demand",
+      "frontmatter": "Skill is valid!",
+      "file_count": 14
+    },
+    {
+      "id": "apollo-skill-sqp-analysis",
+      "frontmatter": "Skill is valid!",
+      "file_count": 9
+    },
+    {
+      "id": "apollo-skill-adreview-auto",
+      "frontmatter": "Skill is valid!",
+      "file_count": 10
+    },
+    {
+      "id": "apollo-skill-pd-review",
+      "frontmatter": "Skill is valid!",
+      "file_count": 7
+    },
+    {
+      "id": "apollo-campaign-count",
+      "frontmatter": "Skill is valid!",
+      "file_count": 7
+    },
+    {
+      "id": "amazon-ad-account-structure",
+      "frontmatter": "Skill is valid!",
+      "file_count": 14
+    },
+    {
+      "id": "amazon-report-diagnosis",
+      "frontmatter": "Skill is valid!",
+      "file_count": 16
+    },
+    {
+      "id": "apollo-prompts-report",
+      "frontmatter": "Skill is valid!",
+      "file_count": 17
+    },
+    {
+      "id": "search-term-intent-split",
+      "frontmatter": "Skill is valid!",
+      "file_count": 16
+    },
+    {
+      "id": "sp-impression-share-report",
+      "frontmatter": "Skill is valid!",
+      "file_count": 15
+    },
+    {
+      "id": "apollo-skill-competitor-lib",
+      "frontmatter": "Skill is valid!",
+      "file_count": 14
+    },
+    {
+      "id": "apollo-skill-bid-3step",
+      "frontmatter": "Skill is valid!",
+      "file_count": 9
+    },
+    {
+      "id": "amazon-conversion-path-budget",
+      "frontmatter": "Skill is valid!",
+      "file_count": 10
+    }
+  ],
+  "commands": [
+    {
+      "id": "apollo-skill-aba-wordlist",
+      "command": "python tests/test_pipeline.py",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-aba-attr-accel",
+      "command": "python tests/test_pipeline.py",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-aba-peak-pick",
+      "command": "python tests/test_pipeline.py",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-ai-bid-algorithm",
+      "command": "python scripts/selftest.py",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "amazon-ad-account-structure",
+      "command": "python tests/test_pipeline.py",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "amazon-report-diagnosis",
+      "command": "python tests/test_rules.py",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "search-term-intent-split",
+      "command": "python tests/test_pipeline.py",
+      "label": "author-test-or-demo",
+      "exit_code": 1
+    },
+    {
+      "id": "apollo-prompts-report",
+      "command": "python scripts/analyze_prompts_report.py --self-test",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-a9-conversion",
+      "command": "python a9_audit.py --demo",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-related-traffic",
+      "command": "python related_traffic.py --demo",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-listing-title",
+      "command": "python listing_opt.py --demo",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-sqp-analysis",
+      "command": "python sqp_flow.py --demo",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-adreview-auto",
+      "command": "python adreview_auto.py --demo",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-bid-3step",
+      "command": "python bid_3step.py --demo",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-listing-jev-audit-v1",
+      "command": "python scripts/audit_listing.py --demo --no-jev",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-reddit-aplus-v1",
+      "command": "python run_all.py --demo",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-reddit-demand",
+      "command": "python run.py --data demo/synthetic_data.json --out out",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-campaign-count",
+      "command": "python scripts/campaign_count.py --type 标品 --words 10 --asins 20 --budget 30 --json",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-competitor-lib",
+      "command": "python run_pipeline.py --help",
+      "label": "CLI only, online pipeline not run",
+      "exit_code": 0
+    },
+    {
+      "id": "amazon-conversion-path-budget",
+      "command": "python scripts/analyze_conversion_path.py synthetic.csv --out out.xlsx",
+      "label": "author-test-or-demo",
+      "exit_code": 0
+    },
+    {
+      "id": "sp-impression-share-report",
+      "command": "python scripts/sp_search_term_is_analyze.py synthetic.csv --check",
+      "label": "author-test-or-demo",
+      "exit_code": 1
+    },
+    {
+      "id": "sp-impression-share-report",
+      "command": "python scripts/sp_search_term_is_analyze.py synthetic.csv --out out",
+      "label": "author-test-or-demo",
+      "exit_code": 1
+    },
+    {
+      "id": "apollo-skill-pd-review",
+      "command": "python verify_notebook.py",
+      "label": "partial daily aggregation only",
+      "exit_code": 0
+    },
+    {
+      "id": "search-term-intent-split",
+      "command": "python tests/test_pipeline.py",
+      "label": "rerun after portable temp path repair",
+      "exit_code": 0
+    },
+    {
+      "id": "sp-impression-share-report",
+      "command": "python scripts/sp_search_term_is_analyze.py synthetic.csv --check",
+      "label": "rerun portable read-only preflight",
+      "exit_code": 0
+    },
+    {
+      "id": "sp-impression-share-report",
+      "command": "python scripts/sp_search_term_is_analyze.py synthetic.csv --out out",
+      "label": "rerun full synthetic analysis",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-aba-attr-accel",
+      "command": "python run.py demo",
+      "label": "full attribute pipeline; previous unit check skipped file discovery",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-aba-attr-accel",
+      "command": "python tests/test_pipeline.py",
+      "label": "repeat now generated week files available",
+      "exit_code": 0
+    },
+    {
+      "id": "amazon-conversion-path-budget",
+      "command": "python scripts/analyze_conversion_path.py synthetic.csv --out out.xlsx",
+      "label": "correct native Purchases header; synthetic orders must total20",
+      "exit_code": 0
+    },
+    {
+      "id": "amazon-conversion-path-budget",
+      "command": "python verify_metrics.py",
+      "label": "assert native conversion-path aggregate totals",
+      "exit_code": 0
+    },
+    {
+      "id": "apollo-skill-competitor-lib",
+      "command": "python verify_parsers.py",
+      "label": "synthetic parser assertions, not live collection",
+      "exit_code": 0
+    }
+  ],
+  "static_python_files": 80,
+  "credential_pattern_scan": "No candidate credential values matched; not an exhaustive secret audit",
+  "raw_logs": "Kept in local task deliverables, not uploaded",
+  "runtime_verified": false,
+  "final_checks": {
+    "new_skills": 22,
+    "amazon_skills": 62,
+    "formal_entries": 737,
+    "new_files": 298,
+    "python_ast_files": 81,
+    "entrypoints_valid": true,
+    "primary_and_navigation_links_valid": true,
+    "category_coverage_exact": true,
+    "credential_pattern_candidates": 0,
+    "live_runtime_verified": false
+  },
+  "maintenance_preflight_checks": {
+    "passed": 5,
+    "scope": "synthetic valid/empty/negative/missing/inconsistent IS; no online calls"
+  }
+}

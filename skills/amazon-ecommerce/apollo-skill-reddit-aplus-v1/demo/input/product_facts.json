@@ -1,0 +1,20 @@
+{
+  "brand": "Felinea",
+  "category": "猫用湿粮（85g 铝箔袋，兔肉单一蛋白）",
+  "moisture_pct": 78,
+  "protein_sources": ["rabbit"],
+  "chicken_free": true,
+  "mineral_disclosure": {
+    "phosphorus_pct": 0.22,
+    "sodium_pct": 0.18,
+    "source": "2026-08 批次第三方检测"
+  },
+  "urinary_support": {
+    "claim_allowed": false,
+    "rationale": "本产品为 OTC 日常营养湿粮，未取得功效宣称依据，不得表达为处方粮替代"
+  },
+  "storage_note": "开封后冷藏，48 小时内吃完",
+  "transition_guide": "7 天过渡：1:3 → 1:1 → 3:1 → 全换",
+  "palatability_evidence": "",
+  "_note": "palatability_evidence 故意留空，用来演示「缺产品事实 → 卖点自动降级为需补证据」。真实项目请填实测喂养反馈。"
+}

@@ -1,0 +1,29 @@
+{
+  "_说明": "调价三步法的判定口径。改这里就是改尺子。",
+
+  "thresholds": {
+    "target_acos": 0.20,
+    "no_order_spend_cap": 0.15,
+    "core_cum_sales": 0.60,
+    "core_top_n": 5,
+    "step_min": 0.10,
+    "step_max": 0.20,
+    "order_elasticity": 0.5,
+    "max_volume_impact": 0.20,
+    "stable_min_orders": 50,
+    "stable_core_share": 0.50,
+    "_comment": "no_order_spend_cap=不出单花费占比上限；core_cum_sales=核心层按销售额累计到这里；step_min/max=单次调价幅度；order_elasticity=调价对订单影响的保守弹性（降 10% 价，预估掉 5% 单）；max_volume_impact=整轮允许的最大预估销量影响"
+  },
+
+  "phases": {
+    "test": "测试期／结构未稳定：**这一轮不要调价**。先把单量跑稳、把出单词找出来，再谈效率。",
+    "stable": "结构已稳定：可以优化效率，但顺序必须是「先动不出单 → 再动低影响 → 核心流量不碰」。"
+  },
+
+  "limits": [
+    "先决条件只有一个：结构已经稳定。没有稳定单量的账户，任何调价都在放大不确定性。",
+    "这是规则工具，不给涨跌预测，也不算平台可能给你的流量补偿。",
+    "订单影响是保守估算（调价幅度 × 弹性），不是保证值。",
+    "不代改后台，也不批量写价。"
+  ]
+}

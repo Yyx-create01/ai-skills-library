@@ -1,0 +1,169 @@
+{
+  "id": "apollo-prompts-report",
+  "name_zh": "Alexa购物Prompts报表分析",
+  "category": "ads",
+  "inputs": "SP Prompts CSV/XLSX，含Prompt details及花费点击销售",
+  "outputs": "体检、集中度、意图、四象限、文本特征JSON/CSV/MD，可选图",
+  "command": "python scripts/analyze_prompts_report.py --self-test",
+  "dependencies": "CSV标准库；XLSX用openpyxl；图用matplotlib",
+  "article_url": "https://mp.weixin.qq.com/s/xjW2AovPUVmIgxpTnRmnsQ",
+  "article_title": "[Codex Skills] 挖掘 Alexa/Rufus 广告数据报告的价值 - 提示词报告",
+  "article_status": "read",
+  "notes": [
+    "先按Prompt聚合重算CTR/ACoS，再比较意图和特征；促销/ASIN/市场变化仍会混淆，文本相关不证明改字能提高匹配或销售。",
+    "本项分析实际Prompts报告，非旧Rufus聊天/自动提问流程；是否存在、归因窗口和字段以用户当前导出为准。文章出现有点击/有曝光两种口径，不自造报告覆盖范围。",
+    "组内20条是经验筛查非成熟证明；不要求默认写公众号或模仿作者口吻，文章/飞书发布仅在用户要求时另做。"
+  ],
+  "archive": "提示词报告解读_apollo-skill-prompts-report.zip",
+  "archive_sha256": "584eecd9ac8b165274329d29cf3fa3004e518a83805b4eb248ae0aac1156096b",
+  "upstream_directory": "apollo-skill-prompts-report-v1",
+  "upstream_name": "apollo-skill",
+  "upstream_frontmatter": {
+    "name": "apollo-skill",
+    "description": "把亚马逊 Sponsored Products Prompts 报表（Alexa / Rufus / AI 购物提问报告）算成结论，再写成一篇能发的公众号文章。 触发：用户甩来 Prompts report / 提示词报告 / Alexa 广告数据报告 / AI 购物提问报表，说「分析一下」「拆一下这张表」 「写篇公众号」「这个报表怎么看」；或提到「五把刀」五步分析法。含可跑的分析引擎（体检 / 集中度 / 意图分层 / 四象限 / 文本特征）、出图脚本（Apollo 白底极简 10.5pt 口径）、文章骨架模板、凌飞口吻规则与成稿结构提要。 一句话：报表进，五把刀 + 一份名单 + 一篇能发的文章出。",
+    "version": "1.0.0",
+    "author": "hermes",
+    "license": "MIT",
+    "platforms": [
+      "macos",
+      "linux",
+      "windows"
+    ],
+    "metadata": {
+      "hermes": {
+        "tags": [
+          "amazon",
+          "sponsored-products",
+          "prompts-report",
+          "alexa",
+          "rufus",
+          "报表分析",
+          "公众号",
+          "五把刀"
+        ]
+      }
+    }
+  },
+  "excluded_files": [
+    "examples/figures/fig01_rows_vs_prompts.png",
+    "examples/figures/fig02_concentration.png",
+    "examples/figures/fig03_intent.png",
+    "examples/figures/fig04_quadrant.png",
+    "examples/figures/fig05_features.png",
+    "examples/figures/fig06_quadrant_sales.png",
+    "examples/figures/fig07_pipeline.png"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data",
+    "rename generic upstream apollo-skill to apollo-prompts-report"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-prompts-report-v1/PACK.json",
+      "bytes": 227,
+      "sha256": "160a97da18414503ed4c78fc7d62baa2e675bfaadf3eeb03f2df41af6ed77a0a"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/references/article-skeleton.md",
+      "bytes": 5853,
+      "sha256": "76e1d2084a688b2fe92016d633afebf55d417eb0843454a01b0e9b97d7d75f86"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/references/intent-taxonomy.md",
+      "bytes": 5843,
+      "sha256": "27ad19e5976c1dffb26184e0e8925ab69529f86a8b688798e968665589e233d0"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/references/judgment-rules.md",
+      "bytes": 8127,
+      "sha256": "6d2adc02fc5ba49d4d510132aabd6f226f23a4a7bc97801b6f46bc44d082b407"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/references/voice-lingfei.md",
+      "bytes": 3339,
+      "sha256": "86b9a8ffeb759f5738108c61807053e147247762d908aa29aa89972ffac680e2"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/references/worked-example.md",
+      "bytes": 6228,
+      "sha256": "093eb48f9033cc3f9da99ac58c06d89bb8c2ac683f1945ca31e1c5792d0f26b7"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/README.md",
+      "bytes": 5733,
+      "sha256": "aa4089df2e25c05a3fc5819476faaa299741b920c712f6244100fafa77b736ad"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/examples/report.md",
+      "bytes": 4646,
+      "sha256": "cd887c4bf688e096a841151db8d929b45a6da838895902e2c2810c7be9742265"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/examples/prompts.csv",
+      "bytes": 30553,
+      "sha256": "5c1d72ebe3eabb86d3a373fbacb061d1d647ed231615f00b6ecd613c46ffa4ef"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/examples/figures/fig01_rows_vs_prompts.png",
+      "bytes": 92795,
+      "sha256": "edda2cfc1995444e956c91668d1bc962219f7716ba948a02b86810468116f59b"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/examples/figures/fig05_features.png",
+      "bytes": 92105,
+      "sha256": "65410afbfbd431a79b7f7477faf33fb63ea353636da17eb66dd543e68b5878a6"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/examples/figures/fig06_quadrant_sales.png",
+      "bytes": 101985,
+      "sha256": "5cc2d05eceffaf125340f800b2b831d6a420f6c2fe45368310b7a524c9ac1163"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/examples/figures/fig07_pipeline.png",
+      "bytes": 147201,
+      "sha256": "9d6e463dc57e400cba15d42ead2599db00ce0425f465575d78b7635e5a052d3b"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/examples/figures/fig02_concentration.png",
+      "bytes": 204574,
+      "sha256": "b8fefa15a3bb6513de8a15786cc32713fdf49e2f1e49056ab7820d312ec6040e"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/examples/figures/fig03_intent.png",
+      "bytes": 116067,
+      "sha256": "baf49061e5d4a94e4463fa088872c86445ac98ead849f5d6e3798ffd7e78f300"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/examples/figures/fig04_quadrant.png",
+      "bytes": 159639,
+      "sha256": "da3548523b73c1d83dce3829ce31505182c233511ba16ccaa60f07cee503923b"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/scripts/make_demo_report.py",
+      "bytes": 9322,
+      "sha256": "2b100f903f10ba9bb0078f68bcdea0a71895cc762ae84c8c01add9c9521b3969"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/scripts/analyze_prompts_report.py",
+      "bytes": 34338,
+      "sha256": "18cc3c1c1e9c921f9a428742488b061035a8b214cf8c5e96741f7d1ddd803330"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/scripts/build_figures.py",
+      "bytes": 14211,
+      "sha256": "a2bc0b7bfc4d2cbba7d6e1e9f1f1443e939339cefbe8b247715f53c7f0199173"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/SKILL.md",
+      "bytes": 9723,
+      "sha256": "f76423f5d08760ae7a830b555d4a618fd0fef270d570478c2ea8ef3a36b3df7f"
+    },
+    {
+      "path": "apollo-skill-prompts-report-v1/templates/article-template.md",
+      "bytes": 7218,
+      "sha256": "51d409c36fbcdcaa300e21b1e3e53d65d6be1b4ffa74ef45dd5ec5458888b5e5"
+    }
+  ]
+}

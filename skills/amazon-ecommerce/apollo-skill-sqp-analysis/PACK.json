@@ -1,0 +1,17 @@
+{
+  "pack": "apollo-skill-sqp-analysis-v1",
+  "title": "SQP 品牌搜索与自然流量分析",
+  "short": "sqp-analysis",
+  "rows": "1,7",
+  "version": "v1",
+  "source": "[附送小龙虾Skills]万字解读SQP品牌搜索和自然流量分析（2026-04-07）+ 附送skills万字拆SQP看懂品牌搜索流量密码（2026-08-02）",
+  "article": "https://mp.weixin.qq.com/s/-fQBGRZIcDBylblp7UJxhg",
+  "article2": "https://mp.weixin.qq.com/s/dZVxPAnwl1-_IgrG6_0V0g",
+  "files": 6,
+  "entry": "sqp_flow.py",
+  "deps": "无（纯标准库）",
+  "desens": {
+    "note": "包内不含公司名、内部路径、飞书 token、客户数据；demo 为虚构品牌数据",
+    "checked": "2026-11-16"
+  }
+}

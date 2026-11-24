@@ -1,0 +1,10 @@
+{
+  "pack": "apollo-skill-aba-attr-accel-v1",
+  "title": "ABA 属性加速度",
+  "short": "aba-attr-accel",
+  "rows": "15",
+  "version": "v1",
+  "source": "ABA旺季预判Skills",
+  "files": 25,
+  "desens": {}
+}

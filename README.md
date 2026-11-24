@@ -2,15 +2,16 @@
 
 先前导入记录（本轮维护合并见文末）：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-面向个人亚马逊业务与相关工作的私有技能库。当前已收录入口 **711 项**，保留电商、办公、设计、数据分析及通用开发。
+面向个人亚马逊业务与相关工作的私有技能库。当前已收录入口 **737 项**，保留电商、办公、设计、数据分析及通用开发。
 
 ## 从这里开始
 
+- [阿波罗22项Skill：功能、文章与实现差异](skills/amazon-ecommerce/APOLLO-GUIDE.md) · [导入校验](reports/apollo-import-20261124.md)
 - [作者原版Skill：8项安装、功能与验证情况](reports/zach-original-skills-20261113.md)
 - [公众号知识库：11项方法参考](knowledge/README.md)
 - [Hanna课程知识精华](knowledge/hanna/README.md) · [GBrain知识检索与核验记录](knowledge/gbrain/README.md)
 
-- [亚马逊技能任务导航：36项功能与调用示例](skills/amazon-ecommerce/README.md)
+- [亚马逊技能任务导航：62项功能与调用示例](skills/amazon-ecommerce/README.md)
 - [已收录Skill目录](INDEX.md)
 - [中文领域和工具用途](reports/domain-guide-zh.md)
 - [用途清单CSV（此前快照）](reports/domain-catalog.csv)
@@ -27,7 +28,7 @@
 
 同时删除上一轮275项的原始归档及不同版本，以及此前排除的测试/示例包；当前分支共删除385个文件包、3,410个文件，不再只隐藏索引。保留的知识库与产品设计同名实现不受影响，8处旧归档链接已修正。
 
-仓库当前还保留 **1,284 个文件包**，包含保留技能的不同版本。日常安装使用711项正式索引指向的路径；[总表](ALL-SKILLS.md)和[catalog.json](catalog.json)用于查找保留版本。
+当前正式入口数量以 [manifest](curated/manifest.json) 为准；不同版本与保留文件包在 catalog.json 单独统计，不能当作已安装数量。
 
 ## 使用条件
 

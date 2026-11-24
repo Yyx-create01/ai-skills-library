@@ -1,0 +1,72 @@
+{
+  "id": "apollo-skill-listing-title",
+  "name_zh": "规则生成标题候选与词位分配",
+  "category": "listing",
+  "inputs": "真实产品属性JSON、核心词、场景与有依据的卖点",
+  "outputs": "3个标题方向、字符/禁词检查、Highlights与词位分配",
+  "command": "python listing_opt.py --demo",
+  "dependencies": "Python标准库",
+  "article_url": "https://mp.weixin.qq.com/s/hS6vIKHrBIsn1UgRdnCzMQ",
+  "article_title": "[送Skills]75字符标题新规后，AI一键生成Listing优化",
+  "article_status": "read",
+  "notes": [
+    "代码是拼接与词面启发式，不调用生成模型；建议需人工审读。标题核心本身过长时仍可能超限。",
+    "MAX_TITLE=75为作者硬编码默认，本轮未验证为现行全站规则；按目标站点类目核实后再使用，不能把扫描命中直接叫违规。",
+    "与listing-optimizer区别：本项提供可复现规则候选和字符复查，前者承接已有页面诊断重写；与Listing审核项区别：本项负责生成。"
+  ],
+  "archive": "Listing标题优化_apollo-skill-listing-title.zip",
+  "archive_sha256": "eb1d4ac917b1fb6345d58d44ea6fefb7f0e8978a01ddb03138c53adafca3995b",
+  "upstream_directory": "apollo-skill-listing-title-v1",
+  "upstream_name": "apollo-skill-listing-title",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-listing-title",
+    "title": "Listing 标题优化",
+    "description": "75 字符标题新规下的 Listing 优化工具。输入产品信息、核心关键词与卖点，输出三个方向的标题候选（全部按 75 字符硬校验）、关键词分配表（Title / Product Highlights / Bullet / Search Terms 各放什么）、以及合规检查（超长、词根堆砌、促销语、高风险宣称词）。领取方式：转发对应公众号文章，把截图发给销售即可获取。",
+    "version": "1.0.0"
+  },
+  "excluded_files": [
+    "out/listing_report.md"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-listing-title-v1/PACK.json",
+      "bytes": 348,
+      "sha256": "ab022c618d150cafd5bfbd2ddfca9aeb91e9c986fd51c7c5ce8fd57436d79559"
+    },
+    {
+      "path": "apollo-skill-listing-title-v1/listing_opt.py",
+      "bytes": 10325,
+      "sha256": "e36218840d42be9482a69780e6b448226edcf3d1ca80269513a5c55639fc6bab"
+    },
+    {
+      "path": "apollo-skill-listing-title-v1/out/listing_report.md",
+      "bytes": 1774,
+      "sha256": "ca4cb881808839ab6bfb247dd5c270240addb708e5012188b743dd048e1ed64e"
+    },
+    {
+      "path": "apollo-skill-listing-title-v1/README.md",
+      "bytes": 4292,
+      "sha256": "a3810d8dc87c92c35fa072972be415343c974fdce2c368974e9058de393367bd"
+    },
+    {
+      "path": "apollo-skill-listing-title-v1/examples/product_example.json",
+      "bytes": 613,
+      "sha256": "d2d3d85f9121af37bc102fa580cdd94ac666aaf24c99760f5eeee48b0acaf48e"
+    },
+    {
+      "path": "apollo-skill-listing-title-v1/rules.json",
+      "bytes": 414,
+      "sha256": "9349f1bae995f889ef128f12ae400f63f4a7e1548ef0fb5b031b476c47a77524"
+    },
+    {
+      "path": "apollo-skill-listing-title-v1/SKILL.md",
+      "bytes": 3418,
+      "sha256": "cba59e46662fd67979e61dcd0a1d9b0378fcec97bf07a8e91163a7919d7eec46"
+    }
+  ]
+}

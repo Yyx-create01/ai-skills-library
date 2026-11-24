@@ -1,0 +1,174 @@
+{
+  "id": "apollo-skill-aba-peak-pick",
+  "name_zh": "ABA季节品方向与机会筛选",
+  "category": "selection",
+  "inputs": "连续ABA周报、节日规则包与方向词",
+  "outputs": "产品实体聚类、周节奏、半衰期、尾周与机会报告MD/XLSX/JSON",
+  "command": "python run.py demo",
+  "dependencies": "duckdb、openpyxl",
+  "article_url": "https://mp.weixin.qq.com/s/jljv1o5eFW1dKaLfel7qLg",
+  "article_title": "[附送Skills] ABA挖旺季选品机会：一个方向词拆出20个品类",
+  "article_status": "read",
+  "notes": [
+    "用词根、子类守卫、同形词排除分产品，内置圣诞/万圣节/情人节；默认rank≤5000是经验筛查。",
+    "词条记录数、跨周去重词数、单周词数要分开；历史最大增量不能证明今年进场日期。七要素评分/供给核查需人工补证。",
+    "与属性加速度区别：本项先决定候选产品方向，属性项细看选定品类内的属性节奏；与zach-product-research相比不包含完整利润与准入决策。"
+  ],
+  "archive": "ABA旺季选品_apollo-skill-aba-peak-pick.zip",
+  "archive_sha256": "e79d689dc26b7ced32e41844834db24b7deb07429e32c65e6aca90720b52815e",
+  "upstream_directory": "apollo-skill-aba-peak-pick-v1",
+  "upstream_name": "apollo-skill-aba-peak-pick",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-aba-peak-pick",
+    "description": "解决的问题**：把「**一个方向词 → 20 个产品 → 进场时点 + 备货打法**」这套分析， 从手工跑变成**一条命令**。",
+    "version": "v1"
+  },
+  "excluded_files": [
+    "demo/成品_演示报告.md",
+    "demo/成品_演示报告.xlsx",
+    "demo/成品_真实数据验证报告.md",
+    "demo/成品_真实数据验证报告.xlsx"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/demo/成品_演示报告.md",
+      "bytes": 3615,
+      "sha256": "a6a9eb9c8598b7a0865eb63d57aaba4550be5c04cf9b236ff09fa59dd5054264"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/demo/成品_演示报告.xlsx",
+      "bytes": 7855,
+      "sha256": "d1a483d7cae32854cb0ec088b445e7d609ca545cdbb791f8880baf7a9b857c95"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/demo/make_demo_aba.py",
+      "bytes": 10383,
+      "sha256": "45698b9bcb3aa71bea7d35c948b7d8c1794e797fac87d3e1f24f542c7ae8ecb2"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/demo/aba/ABA_demo_week_2025_11_08.csv",
+      "bytes": 18133,
+      "sha256": "134eee98a33d358a641bda37c5401e820bf1e24a639d21ee035e6c0d0af75322"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/demo/aba/ABA_demo_week_2025_11_22.csv",
+      "bytes": 18135,
+      "sha256": "1eb91e9429a99a837b2d94011e8cd9fa016562a76a4cf7f9cb2117a1cd673c42"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/demo/aba/ABA_demo_week_2025_11_15.csv",
+      "bytes": 27996,
+      "sha256": "61d6c69092a987283def84a3088ee682f20abee2a47e00103961607feea74ed1"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/demo/aba/ABA_demo_week_2025_11_01.csv",
+      "bytes": 6949,
+      "sha256": "b66fb6478d4396b61fff2861fa852e985bfc3369ad40d2558ef40d64ba9afb24"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/demo/成品_真实数据验证报告.md",
+      "bytes": 4622,
+      "sha256": "fadf5c60c88ea06c5b05af31ab9fb52529d1a7de542c0b007d25db1235909b58"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/demo/成品_真实数据验证报告.xlsx",
+      "bytes": 8649,
+      "sha256": "2c8845f40efbcbfd9aefaaa5118b3751e2261d3d5decc4c70645d5a481763c25"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/PACK.json",
+      "bytes": 207,
+      "sha256": "1aa08543e382652c38db8d01783fe66c455d44210137137a534e954ccedad6ae"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/run.py",
+      "bytes": 852,
+      "sha256": "1ccf168665c63450ed70eb97a5389934ab190568c600d26289f291d0609561f3"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/requirements.txt",
+      "bytes": 26,
+      "sha256": "4e97f3c1d27c8f72f49d8ca53c808d532d982325da383cecc2c835cb9c510efb"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/tests/test_pipeline.py",
+      "bytes": 13322,
+      "sha256": "66076f4abafeea93f0840b0804a05af6762c0438e9752042ad79f998ef41acc2"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/README.md",
+      "bytes": 10969,
+      "sha256": "3c86e866c2dec5e332b84b62c590a3f7a8f7887e407b071ede6c6ee07d9d0936"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/__init__.py",
+      "bytes": 901,
+      "sha256": "18421075989a47826ed064803e9e1cef537719d5c126b05e405b8c502ed1057e"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/export.py",
+      "bytes": 7075,
+      "sha256": "26864a1f44e7b7896cea984e246ac5006812de5ff7b49cf7cbfe48acd6200876"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/cli.py",
+      "bytes": 9943,
+      "sha256": "afee9e12f59784b0740b2fb7d9d5c3f1c4ad7b15b71afbec10c062bcef105910"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/cluster.py",
+      "bytes": 3906,
+      "sha256": "cbe53a60570294db1f18c8e53dab1f15f08d060f108b07132338820631be5c2d"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/pipeline.py",
+      "bytes": 9019,
+      "sha256": "d1aaa04b205c0ef384d734f8ea1e0079d345a1226f12d4692c37605a50532a19"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/rules/christmas.json",
+      "bytes": 4575,
+      "sha256": "c2d5c54e023663a25327d2ad656d7baa87c304133aef8ebd80a1168756644a9b"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/rules/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/rules/valentine.json",
+      "bytes": 8284,
+      "sha256": "37264fa959cb3b9496e5e331bb31119bea02fb5dd41d063062d45b81ab91bce2"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/rules/halloween.json",
+      "bytes": 9224,
+      "sha256": "9a65fad8a1f983d57c9431f859443045b0074ba558e9fb3b5478176cadbd9e37"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/roots.py",
+      "bytes": 5212,
+      "sha256": "ca6d61a7ded5bd47dc81ec6f1153eff1dd173fc8b9c200675db6390b6bbc83f6"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/rhythm.py",
+      "bytes": 5236,
+      "sha256": "f6ad19cb5d9b2f67cc4058a278fcb4b60f70a628b5d139b7a3107996e529af5f"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/abapeak/schema.py",
+      "bytes": 2407,
+      "sha256": "e692e27d741a37539bae79e02d7490a644dc8bad289a41874f9a5744dc4648a3"
+    },
+    {
+      "path": "apollo-skill-aba-peak-pick-v1/SKILL.md",
+      "bytes": 1318,
+      "sha256": "47d97725a1a30fa638a84e913f15753a8e1e66d096b87c7ee0ade6100748587e"
+    }
+  ]
+}

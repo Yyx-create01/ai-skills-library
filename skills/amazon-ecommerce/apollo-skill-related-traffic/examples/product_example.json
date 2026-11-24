@@ -1,0 +1,47 @@
+{
+  "_说明": "内置案例：一把人体工学办公椅。字段怎么填，照着这个改就行。positions / campaigns / backend_closed_loop 三个块请你按自己后台的真实情况填 yes / no，不知道就写 unknown。",
+
+  "asin": "B0DEMOCHAIR",
+  "category": "Ergonomic Office Chair",
+  "main_product": "High Back Ergonomic Office Chair with Lumbar Support, Breathable Mesh Desk Chair",
+  "complements": ["lumbar cushion", "footrest", "monitor arm", "seat cushion"],
+  "competitors": ["B0COMP001", "B0COMP002", "B0COMP003"],
+
+  "title": "High Back Ergonomic Office Chair with Lumbar Support, Breathable Mesh Desk Chair for Long Hours Sitting, Adjustable Armrests, Swivel Home Office Chair",
+  "bullets": [
+    "ERGONOMIC BACK SUPPORT: high back design with adjustable lumbar support relieves back pain during long hours sitting",
+    "BREATHABLE MESH: keeps you cool and dry, no more sweat on the back in summer",
+    "ADJUSTABLE EVERYTHING: seat height, armrests and headrest adjust to your body, fits office workers from 5'1\" to 6'3\"",
+    "HEAVY DUTY: 300 lbs capacity, quiet swivel wheels that will not scratch the floor",
+    "EASY ASSEMBLY: tools included, 20 minutes setup, 2 year warranty and responsive support"
+  ],
+  "semantic_tags": ["ergonomic", "breathable", "adjustable", "heavy duty", "swivel"],
+  "scenario": "for long hours sitting",
+  "audience": "for office workers",
+
+  "positions": {
+    "Frequently Bought Together": "no",
+    "Compare with Similar Items": "yes",
+    "Customers Also Bought": "unknown",
+    "Customers Also Viewed": "unknown",
+    "Sponsored Products related to this item": "no",
+    "Related Videos": "unknown",
+    "Brand Recommendation": "no"
+  },
+
+  "campaigns": {
+    "SP_ASIN_targeting": false,
+    "SD_competitor": false,
+    "SB_collection": false,
+    "SBV_video": false
+  },
+
+  "backend_closed_loop": {
+    "bundle": false,
+    "new_model": false,
+    "promotion": true,
+    "brand_story": false,
+    "a_plus_compare": false,
+    "add_accessory": false
+  }
+}

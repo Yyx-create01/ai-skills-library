@@ -1,0 +1,10 @@
+{
+  "pack": "apollo-skill-competitor-lib-v1",
+  "title": "竞品库一键建",
+  "short": "competitor-lib",
+  "rows": "13",
+  "version": "v1",
+  "source": "竞品库工具",
+  "files": 7,
+  "desens": {}
+}

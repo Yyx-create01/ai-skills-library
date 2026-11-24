@@ -1,0 +1,85 @@
+{
+  "id": "apollo-skill-competitor-lib",
+  "name_zh": "ASIN与搜索结果竞品库采集",
+  "category": "selection",
+  "inputs": "自家ASIN、核心词、公开搜索/BSR/详情页、JEV key（在线打分）",
+  "outputs": "保留来源与位次频次的去重竞品库、语义评分分类、Excel",
+  "command": "python run_pipeline.py --help",
+  "dependencies": "httpx、beautifulsoup4、openpyxl；JEV在线",
+  "article_url": "https://mp.weixin.qq.com/s/nQjWjtd2OjkEW25duhwh8Q",
+  "article_title": "[Codex Skill] 只花1秒：丢1个ASIN，自动筛出同赛道竞品库",
+  "article_status": "read",
+  "notes": [
+    "脚本真实输入是ASIN和核心词，非README泛称的后台报表；按BSR/搜索结果建库并抓详情。与competitive-analysis区别：本项产出竞品数据原料。",
+    "目前代码固定amazon.com且BSR路径有appliances，不能直接泛化所有站点类目。价格无小数≥3位除100的启发式可能把$999误读成9.99，价格和币种必须人工核。",
+    "JEV是同赛道相关性，非竞争威胁/利润评分；未做真实抓取或JEV调用。遇验证码/拒绝访问停止，改用户合法提供快照，不切出口规避限制。"
+  ],
+  "archive": "竞品库挖掘_apollo-skill-competitor-lib.zip",
+  "archive_sha256": "3c969326c693a9965c06fa751188a4ed305c9d974d496fb5855058e80c717e1f",
+  "upstream_directory": "apollo-skill-competitor-lib-v1",
+  "upstream_name": "apollo-skill-competitor-lib",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-competitor-lib",
+    "description": "阿波罗客户 Skills · v1。领取方式：转发对应公众号文章，把截图发给销售即可获取。 - `build_competitor_lib.py`",
+    "version": "v1"
+  },
+  "excluded_files": [],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data",
+    "add explicit requirements.txt; no live collection run"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-competitor-lib-v1/PACK.json",
+      "bytes": 204,
+      "sha256": "21117eb81fc7db55f9cb78a45905efdc4e926ff806729261d58e63af78824168"
+    },
+    {
+      "path": "apollo-skill-competitor-lib-v1/pilot.py",
+      "bytes": 1543,
+      "sha256": "1dd97bf0ef2806ddd5dc3ebdc04ccc01906b6f3e787993fc40695f875c03a095"
+    },
+    {
+      "path": "apollo-skill-competitor-lib-v1/build_competitor_lib.py",
+      "bytes": 8258,
+      "sha256": "54f0d8a009e4cfdaf19033bbcdf104b4c4beb8063335402ea86e6b4a7840e224"
+    },
+    {
+      "path": "apollo-skill-competitor-lib-v1/export_table.py",
+      "bytes": 3620,
+      "sha256": "bbc778fccf03c69b71cc09f16e561224b40bc92caf3d41c74838a2b589ba673e"
+    },
+    {
+      "path": "apollo-skill-competitor-lib-v1/README.md",
+      "bytes": 677,
+      "sha256": "de439627780628fade647e92a4e3a3bbb7df50316faf14453b6ce84dab72c52f"
+    },
+    {
+      "path": "apollo-skill-competitor-lib-v1/run_pipeline.py",
+      "bytes": 1840,
+      "sha256": "7f33be2be59346ba3e994e82943987d872c11287de22d73d1f8ed1a426031f37"
+    },
+    {
+      "path": "apollo-skill-competitor-lib-v1/stats.py",
+      "bytes": 2431,
+      "sha256": "98234a5e2b2880990545485fe76a800bdb13a2994d1836b943cbeafa93d73ce7"
+    },
+    {
+      "path": "apollo-skill-competitor-lib-v1/SKILL.md",
+      "bytes": 1301,
+      "sha256": "ad3bef284dab8fd5feda8c67f06c3e0e4d10945db79386655a74791e8ce5b185"
+    },
+    {
+      "path": "apollo-skill-competitor-lib-v1/score_competitors.py",
+      "bytes": 8890,
+      "sha256": "64208c91fcaa7b40d8af14181fd32a2091c37b7188503cae3b8d63ca0cad85c0"
+    },
+    {
+      "path": "apollo-skill-competitor-lib-v1/crawl_amazon.py",
+      "bytes": 11937,
+      "sha256": "deca43b5e0c8297bf4b0b8898f30b8d39af037f2423d08fd3ee85d6984c6bdd7"
+    }
+  ]
+}

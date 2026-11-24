@@ -1,0 +1,167 @@
+{
+  "id": "amazon-report-diagnosis",
+  "name_zh": "搜索词九规则异常与待办筛查",
+  "category": "ads",
+  "inputs": "搜索词CSV/XLSX及可用的ASIN/广告位维度、实际经营参数",
+  "outputs": "排序待办、全部命中、观察池与缺失规则清单",
+  "command": "python scripts/report_diag.py --demo --outdir out",
+  "dependencies": "CSV标准库；XLSX用openpyxl",
+  "article_url": "https://mp.weixin.qq.com/s/-Cs7ttQ7VjhQk3ECmG-d0Q",
+  "article_title": "[附送Skills] 3800行广告报表，3分钟筛出12条优化动作",
+  "article_status": "read",
+  "notes": [
+    "预算浪费/放量/结构九规则；top12是工作量上限，其他命中保留。R5代码只有缺列提示，未实现位置靠后诊断，即使有placement也不称已执行R5。",
+    "R8/R9需对应粒度数据；活动广告位报表不提供搜索词级位次，不能混表拼出虚构词位次。",
+    "AOV倍数、15点击、毛利率近似保本均为作者默认；必须用完整贡献利润和用户CPA规则复审。与Zach搜索词分析区别：本项规则粗筛，无逐词否定范围审核。"
+  ],
+  "archive": "报表诊断_amazon-report-diagnosis.zip",
+  "archive_sha256": "994b669e8f2d84924288b210c9a329cb8741d74b5e95fb0f92cb248b148c2a9b",
+  "upstream_directory": "amazon-report-diagnosis",
+  "upstream_name": "amazon-report-diagnosis",
+  "upstream_frontmatter": {
+    "name": "amazon-report-diagnosis",
+    "title": "报表诊断：3800 行筛出 12 条",
+    "description": "把几千行亚马逊搜索词报告压成一张能照着做的待办清单。九条判据分三组（预算浪费 / 放量机会 / 结构问题）， 按「涉及花费 × 严重程度」排序，上限 12 条，缺数据源的规则明确跳过。只发现异常、整理依据、建议动作， 不改出价、不自动否词。适用于周会前筛报表、接手账户体检、给客户出诊断清单。",
+    "version": "1.0.0",
+    "license": "MIT",
+    "platforms": [
+      "linux",
+      "macos",
+      "windows"
+    ]
+  },
+  "excluded_files": [
+    "out_demo/00_summary.md",
+    "out_demo/01_todo_list.csv",
+    "out_demo/02_all_hits.csv",
+    "out_demo/03_watchlist.csv",
+    "out_demo/04_todo_list.xlsx",
+    "out_demo_3800/00_summary.md",
+    "out_demo_3800/01_todo_list.csv",
+    "out_demo_3800/02_all_hits.csv",
+    "out_demo_3800/03_watchlist.csv",
+    "out_demo_3800/04_todo_list.xlsx"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "amazon-report-diagnosis/README.md",
+      "bytes": 5521,
+      "sha256": "8abab0969f8d0427a7c859115125462dfe6820234b8d207b4330d80540452b2f"
+    },
+    {
+      "path": "amazon-report-diagnosis/SKILL.md",
+      "bytes": 5356,
+      "sha256": "e8ef5299e3dbcfc222db55a037d22523ba98f9af5bc4479e3be34af8c5d027aa"
+    },
+    {
+      "path": "amazon-report-diagnosis/demo/demo_large_3800.csv",
+      "bytes": 339366,
+      "sha256": "9f8f043397997e8f9b8ba3dfc956ecbe278604923315f5b72b0d4f9769e0e636"
+    },
+    {
+      "path": "amazon-report-diagnosis/demo/demo_config.json",
+      "bytes": 663,
+      "sha256": "c5e61143ff61684179a2c67e3651dc22c6c1b7e2d7cf8ec45fe47c2c011f68b7"
+    },
+    {
+      "path": "amazon-report-diagnosis/demo/demo_search_terms.csv",
+      "bytes": 5400,
+      "sha256": "9df94349e724d343c27f14d29ac27013783bed4da7c03af5db79ddfcad916264"
+    },
+    {
+      "path": "amazon-report-diagnosis/demo/make_demo.py",
+      "bytes": 11098,
+      "sha256": "399206dec7c8baeab0495041c84ce0fc62020b1213128a9f3ca2a9c9207cdd17"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo/03_watchlist.csv",
+      "bytes": 6377,
+      "sha256": "0649e0fb4d8496dddef8250b83808cebfaa16925a73ea65e2b134e197595c795"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo/00_summary.md",
+      "bytes": 2249,
+      "sha256": "bf7249363b922b79297e48ac72f0b5414f8a43695e0e83290cc8ea9dc28ec397"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo/01_todo_list.csv",
+      "bytes": 3328,
+      "sha256": "eed6a9c731da5f5c07296693fdfe31dbe41b6576423b270d7f21ce0ab9c9b0df"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo/02_all_hits.csv",
+      "bytes": 3328,
+      "sha256": "eed6a9c731da5f5c07296693fdfe31dbe41b6576423b270d7f21ce0ab9c9b0df"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo/04_todo_list.xlsx",
+      "bytes": 13082,
+      "sha256": "24a1d5201dc9d66c1656888c016fcf4b165b5b5608469f5fb77caadc2c21e8ba"
+    },
+    {
+      "path": "amazon-report-diagnosis/references/pitfalls.md",
+      "bytes": 3907,
+      "sha256": "6f76f427e5b973fdec3f0959180de77c146735f40fc226c2f5a971cad43f1e43"
+    },
+    {
+      "path": "amazon-report-diagnosis/references/methodology.md",
+      "bytes": 7295,
+      "sha256": "4d3b5eff63632f0525041e719dabe6f3bd0e4afefe67c4e3209fbda2cebcc709"
+    },
+    {
+      "path": "amazon-report-diagnosis/references/input-columns.md",
+      "bytes": 3418,
+      "sha256": "2bf6eaf887f112de2dd1e04160142c1511b2fc18c11b9049082492468069e7c4"
+    },
+    {
+      "path": "amazon-report-diagnosis/tests/test_rules.py",
+      "bytes": 6431,
+      "sha256": "5e028cf46879b8888ab99a0c343514837ae2387eb41f7364f736b8402ed02504"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo_3800/03_watchlist.csv",
+      "bytes": 172,
+      "sha256": "7b93f93c2fdafb5bf19fc123ca6d7c7befda1f2f9933f60bbe20f8de01eeaf4c"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo_3800/00_summary.md",
+      "bytes": 2376,
+      "sha256": "ea5706e1385756010903a2fff6cc1fd79770d8bdc159e3c441a92fcb272b3af1"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo_3800/01_todo_list.csv",
+      "bytes": 7514,
+      "sha256": "6d81e2578004b2410d74e063abced6092f6e1cd7d28709e28a3f2798c086acb0"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo_3800/02_all_hits.csv",
+      "bytes": 35711,
+      "sha256": "f454316e9ba8132167f374023ae8fefd1cb8cc317935404e598ad9eec27eb845"
+    },
+    {
+      "path": "amazon-report-diagnosis/out_demo_3800/04_todo_list.xlsx",
+      "bytes": 19620,
+      "sha256": "99dcefa6ccf8f8d2d8632d67cca33884b16e1733cb74498defcf59cd6ab279a2"
+    },
+    {
+      "path": "amazon-report-diagnosis/scripts/report_diag.py",
+      "bytes": 32645,
+      "sha256": "d5eb859b83ec6f362be829c245508af1e08d8bda60f8b48def46cd7bd47221d1"
+    },
+    {
+      "path": "amazon-report-diagnosis/rules/config.json",
+      "bytes": 3340,
+      "sha256": "74d7d046ed7739c62e23649e95c86e622e2c7b0713b4946c9bf76021ae66ad3e"
+    },
+    {
+      "path": "amazon-report-diagnosis/templates/todo_template.csv",
+      "bytes": 432,
+      "sha256": "61dc6ada4fac8ba5de445926645d6222e16ebf8eb144e684478cac99fafeb03a"
+    }
+  ]
+}

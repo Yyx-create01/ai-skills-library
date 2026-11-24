@@ -1,0 +1,16 @@
+{
+  "pack": "apollo-skill-related-traffic-v1",
+  "title": "Listing 关联流量",
+  "short": "related-traffic",
+  "rows": "5",
+  "version": "v1",
+  "source": "亚马逊AI推荐流量占比突破30%：关联流量布局正在重塑关键词权重",
+  "article": "https://mp.weixin.qq.com/s/v6tO2FHUFP-dtCEH0o17Hw",
+  "files": 6,
+  "entry": "related_traffic.py",
+  "deps": "无（纯标准库）",
+  "desens": {
+    "note": "包内不含任何公司名、内部路径、飞书 token、客户数据",
+    "checked": "2026-11-16"
+  }
+}

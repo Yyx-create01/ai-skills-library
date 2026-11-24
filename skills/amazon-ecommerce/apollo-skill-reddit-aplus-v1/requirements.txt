@@ -1,0 +1,3 @@
+# 运行本包只需要 Python 3.8+ 标准库。
+# Pillow 为可选项：只有 step5 加 --images 对成品图抽样验色时才用到。
+# pillow>=9.0

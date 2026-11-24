@@ -1,0 +1,95 @@
+{
+  "id": "sp-impression-share-report",
+  "name_zh": "SP搜索词曝光份额体检",
+  "category": "ads",
+  "inputs": "同站点同窗口SP搜索词曝光份额CSV，含IS/ISR与表现列",
+  "outputs": "词级汇总、份额分档、SP广告曝光池估计与竞争位置读数",
+  "command": "python scripts/sp_search_term_is_analyze.py report.csv --check",
+  "dependencies": "pandas、numpy；配图另需Playwright环境",
+  "article_url": "https://mp.weixin.qq.com/s/25RM_u8R9wa_SnMAwiVEog",
+  "article_title": "介绍文章已被发布者删除",
+  "article_status": "publisher_deleted",
+  "notes": [
+    "文章链接页面明确已删除，本轮未读到正文；理解基于SKILL/README/方法文档和脚本。",
+    "每词IS/ISR唯一且窗口一致后才反推SP广告曝光池；不是搜索量或全站规模。跨日/活动原生口径需以报表定义核对，不强称品牌级。",
+    "TARGET_ACOS=35是占位非用户目标；卡方p值不能把观察性差异变成因果/业务已证实，同词行数不能证明自我抬价或无损合并。",
+    "图表模板含作者固定案例数字，必须全部替换；飞书助手是原环境说明，本轮未验证可用连接器，不默认建文档或发送消息。"
+  ],
+  "archive": "曝光份额体检_apollo-skill-impression-share.zip",
+  "archive_sha256": "fa8daf60aa713765a5c78db6b3f7386438f230b4d1b375f6333ee38e8f10d60b",
+  "upstream_directory": "apollo-skill-impression-share-v1",
+  "upstream_name": "sp-impression-share-report",
+  "upstream_frontmatter": {
+    "name": "sp-impression-share-report",
+    "description": "把 Amazon SP「搜索词曝光份额报表」(Sponsored Products Search Term Impression Share Report) 自动处理成完整分析报告 —— 词级透视、反推曝光池、覆盖率体检、四原型分组、证据分级，并产出可发布的公众号文章 + 白底极简配图 + 飞书文档。触发词：曝光份额报表 / impression share report / IS 报告 / 话语权体检 / 反推大盘 / Search Term Impression Share。"
+  },
+  "excluded_files": [],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data",
+    "current-directory output, no writes on --check, enforced preflight, missing metadata unknown, empty significance pairs skipped, observation wording, figure template output local"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-impression-share-v1/PACK.json",
+      "bytes": 223,
+      "sha256": "1d597492d72d8a0f79e359441b00c5eb059ac8e111d1b3d3b2ed04440a0bb9dd"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/references/pitfalls.md",
+      "bytes": 4406,
+      "sha256": "4b7706e731c127ba37ef76e5f4bc22f46caf51333538db7e7d3d0592d0464260"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/references/feishu-delivery.md",
+      "bytes": 5742,
+      "sha256": "ba742b6bc75d212b89efc69f118f68bf596b9a85268e5baff57e406e4f2b476c"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/references/methodology.md",
+      "bytes": 5627,
+      "sha256": "ea3084dce31c7472edef33082b4ee615a2417585f64718b11d52fe951fd49a84"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/references/report-and-writing.md",
+      "bytes": 4748,
+      "sha256": "98ae7bab3550cf0f7b2a148fa9d6740d43d6cb905d0146c90481691082d81988"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/README.md",
+      "bytes": 3734,
+      "sha256": "374d472879b38043f32e5b14005776761360b91745cad06ac866c43d10ad9767"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/scripts/sp_search_term_is_analyze.py",
+      "bytes": 17999,
+      "sha256": "84eb6bcecf21f9bee837a92928673dff6608936f833cc2ba6163d89cb958b9a5"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/SKILL.md",
+      "bytes": 10161,
+      "sha256": "06f17cdb890645218f864f29ef66a3e2fc79f2801c0f6aa7c0c965ebbbb544e7"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/templates/rebuild_all.sh",
+      "bytes": 125,
+      "sha256": "51018bb08d39977ef47b6e044c68c4773cc0a201c994012fca8a758e39ec057b"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/templates/report_template.md",
+      "bytes": 5219,
+      "sha256": "949e62846b5a76f814973c6346f46e0ad99d72d0ee3ab8d75ae83173d692d76b"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/templates/qa_render.py",
+      "bytes": 3808,
+      "sha256": "e293610bcc0fec51c0729303293ca0b2df8c875ef892668b033f90da631b1439"
+    },
+    {
+      "path": "apollo-skill-impression-share-v1/templates/build_figures.example.py",
+      "bytes": 18486,
+      "sha256": "adfd9e9d81f0dfb38f282bcfee99fda654836bd53076a1db9d74674ef15d0f4e"
+    }
+  ]
+}

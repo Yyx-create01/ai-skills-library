@@ -1,0 +1,16 @@
+{
+  "pack": "apollo-skill-a9-conversion-v1",
+  "title": "A9 转化能力评估",
+  "short": "a9-conversion",
+  "rows": "7",
+  "version": "v1",
+  "source": "[万字解读] A9算法最新专利: 从搜索到流量操作系统的亚马逊算法之路",
+  "article": "https://mp.weixin.qq.com/s/UsItPjG0G3V-gudWLO-ayw",
+  "files": 6,
+  "entry": "a9_audit.py",
+  "deps": "无（纯标准库）",
+  "desens": {
+    "note": "包内不含任何公司名、内部路径、飞书 token、客户数据",
+    "checked": "2026-11-16"
+  }
+}

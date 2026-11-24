@@ -1,0 +1,72 @@
+{
+  "id": "apollo-skill-a9-conversion",
+  "name_zh": "A9六意图与Listing承接检查",
+  "category": "listing",
+  "inputs": "Listing JSON：标题、五点、后台词、A+模块及真实属性",
+  "outputs": "意图覆盖矩阵、后台词分类、路径草案和动作清单",
+  "command": "python a9_audit.py --demo",
+  "dependencies": "Python标准库",
+  "article_url": "https://mp.weixin.qq.com/s/UsItPjG0G3V-gudWLO-ayw",
+  "article_title": "[万字解读] A9算法最新专利: 从搜索到流量操作系统的亚马逊算法之路",
+  "article_status": "read",
+  "notes": [
+    "脚本用词面和模块标签启发式检查5种意图×3个位置，另列无关风险；不测真实CVR、不还原官方排名算法。",
+    "60/15/15/10是作者后台词配比建议，非专利权重；前80字符也是作者检查口径。竞品研究词不能直接写进自家后台词。",
+    "文章讨论查询改写路径；SQP聚合漏斗不能还原单个顾客会话。与amazon-ai-listing-auditor相比，本项更偏确定性词面检查。"
+  ],
+  "archive": "A9转化能力评估_apollo-skill-a9-conversion.zip",
+  "archive_sha256": "60983b3c658b65a26dc9066ad9bfbbed18cb71cf13657c82f2beb37e220287f7",
+  "upstream_directory": "apollo-skill-a9-conversion-v1",
+  "upstream_name": "apollo-skill-a9-conversion",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-a9-conversion",
+    "title": "A9 转化能力评估",
+    "description": "按 A9 专利里的六种搜索意图（泛化/细化/替代/精准/补充/无关）评估一条 Listing 的承接能力。输入标题、五点、后台词、A+ 模块，输出意图覆盖矩阵（5 意图 × 3 位置）、后台词意图配比检查（细化 60 / 大词 15 / 精准替代 15 / 配件 10）、五点决策顺序判定、标题入口检查、A+ 四类信息体检、三条用户搜索路径图，以及按优先级排序的动作清单。纯标准库、本地运行、不上传数据。领取方式：转发对应公众号文章，把截图发给销售即可获取。",
+    "version": "1.0.0"
+  },
+  "excluded_files": [
+    "out/a9_audit_report.md"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-a9-conversion-v1/PACK.json",
+      "bytes": 527,
+      "sha256": "5550fa5e9d856f26daea134391b499dfab81e1ceefe3315903a5fae7ebb3ac03"
+    },
+    {
+      "path": "apollo-skill-a9-conversion-v1/out/a9_audit_report.md",
+      "bytes": 4773,
+      "sha256": "2cf8481ce0ac0ce82748ca9c49523160d5f68c604b58ce2916d11d0a894e8e34"
+    },
+    {
+      "path": "apollo-skill-a9-conversion-v1/a9_audit.py",
+      "bytes": 19750,
+      "sha256": "bc1ef33e23ce955351b3cda30c22185b8726bdea036399044d27382a7b774f47"
+    },
+    {
+      "path": "apollo-skill-a9-conversion-v1/README.md",
+      "bytes": 4042,
+      "sha256": "7cd80ff5209596ff367a9e15077fed845978bbdd3d4595b7f723cba293cdaee8"
+    },
+    {
+      "path": "apollo-skill-a9-conversion-v1/examples/listing_example.json",
+      "bytes": 1683,
+      "sha256": "e8b956423b9117d1f2799307e19354cf2726168626c7cd8333d823e410dead68"
+    },
+    {
+      "path": "apollo-skill-a9-conversion-v1/rules.json",
+      "bytes": 4862,
+      "sha256": "964e25f62106d1ab0f4a981cf888b98e063b6a353888b2a161ac8329ee2a9811"
+    },
+    {
+      "path": "apollo-skill-a9-conversion-v1/SKILL.md",
+      "bytes": 4001,
+      "sha256": "0dc23999fcc1e5fc0b0dc2b988c257002012fb6bdb3d61350a9de489be4b1be9"
+    }
+  ]
+}

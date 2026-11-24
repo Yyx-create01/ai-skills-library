@@ -1,0 +1,93 @@
+{
+  "keyword": "synthetic kitchen container",
+  "collected_at": "2026-11-24 synthetic fixture",
+  "query_meta": {
+    "source": "synthetic; no actual Reddit content"
+  },
+  "posts": [
+    {
+      "id": "synthetic0",
+      "subreddit": "DemoCommunity0",
+      "title": "Which container is worth the money?",
+      "selftext": "I compare price and quality for a small kitchen.",
+      "score": 18,
+      "num_comments": 3,
+      "created_utc": 0,
+      "comments": [
+        {
+          "id": "synthetic0c0",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        },
+        {
+          "id": "synthetic0c1",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        }
+      ]
+    },
+    {
+      "id": "synthetic1",
+      "subreddit": "DemoCommunity1",
+      "title": "A lid problem",
+      "selftext": "The lid broke after washing; I regret this purchase.",
+      "score": 3,
+      "num_comments": 1,
+      "created_utc": 0,
+      "comments": []
+    },
+    {
+      "id": "synthetic2",
+      "subreddit": "DemoCommunity0",
+      "title": "Looking for reliable storage",
+      "selftext": "Would recommend a durable container that lasted years.",
+      "score": 115,
+      "num_comments": 8,
+      "created_utc": 0,
+      "comments": [
+        {
+          "id": "synthetic2c0",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        },
+        {
+          "id": "synthetic2c1",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        },
+        {
+          "id": "synthetic2c2",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        },
+        {
+          "id": "synthetic2c3",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        },
+        {
+          "id": "synthetic2c4",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        },
+        {
+          "id": "synthetic2c5",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        },
+        {
+          "id": "synthetic2c6",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        }
+      ]
+    },
+    {
+      "id": "synthetic3",
+      "subreddit": "DemoCommunity1",
+      "title": "Budget versus premium",
+      "selftext": "Expensive is not always better quality or worth the money.",
+      "score": 32,
+      "num_comments": 2,
+      "created_utc": 0,
+      "comments": [
+        {
+          "id": "synthetic3c0",
+          "body": "My synthetic example: compare durable quality and price before deciding."
+        }
+      ]
+    }
+  ],
+  "search_results": []
+}

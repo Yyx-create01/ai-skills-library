@@ -1,0 +1,12 @@
+{
+  "pack": "apollo-skill-prompts-report-v1",
+  "title": "Rufus 报告挖掘",
+  "short": "prompts-report",
+  "rows": "17",
+  "version": "v1",
+  "source": "内部技能",
+  "files": 20,
+  "desens": {
+    "apollo-skill": 2
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": "apollo-ai-bid-algorithm",
+  "name_zh": "多窗口CVR与调价候选测算",
+  "category": "ads",
+  "inputs": "投放×日CSV，日期/点击/订单/订单客单价price/当前bid及目标ACoS",
+  "outputs": "CVR收缩估计、建议价CSV、参数摘要JSON",
+  "command": "python scripts/bid_model.py --in data/sample_targeting_30d.csv --target-acos 0.25 --out out",
+  "dependencies": "Python标准库",
+  "article_url": "https://mp.weixin.qq.com/s/e19ESkLFalTxczkTOSYOog",
+  "article_title": "[Codex Skills] 阿波罗开源调价算法: 用 AI 预测转化率，把 ACoS 降下来",
+  "article_status": "read",
+  "notes": [
+    "多窗口和贝叶斯收缩估CVR；目标ACoS×CVR×订单AOV得到允许CPC，不能证明等于拍卖bid。脚本把它当bid候选，需另做受控实验。",
+    "price优先于销售/订单回退，须填同口径订单AOV，不能把商品标价直接代入。原代码current_bid取最后输入行，输入须按日期排序并核当前原值。",
+    "30点击、±15%、0.1—5是作者默认；低样本观察不免除累计CPA预算止损。与三步法区别：本项算逐投放候选，三步法排调整顺序。"
+  ],
+  "archive": "AI调价算法_apollo-skill-bid-algorithm.zip",
+  "archive_sha256": "8bcaeda8d2dc44dacca720bf405e395f582c2345401060b7504b5dc380aa84fc",
+  "upstream_directory": "apollo-skill-bid-algorithm-v1",
+  "upstream_name": "apollo-ai-bid-algorithm",
+  "upstream_frontmatter": {
+    "name": "apollo-ai-bid-algorithm",
+    "description": "用「滑动窗口预测转化率 + 出价公式」算出亚马逊 SP 广告每个投放该出多少钱。当你需要批量给关键词/ASIN 投放定价、控制 ACoS、或给客户做调价方案时使用。零依赖，一条命令出建议价。"
+  },
+  "excluded_files": [],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-bid-algorithm-v1/PACK.json",
+      "bytes": 206,
+      "sha256": "aad7a4bf7a029739a7d8238190c9aaf2395854acfe4a8ed104346b854dab8a06"
+    },
+    {
+      "path": "apollo-skill-bid-algorithm-v1/references/formula.md",
+      "bytes": 4253,
+      "sha256": "2de63802fb263c5322d9477a55040550813cb2002842c5f2eea9fc2e621fa447"
+    },
+    {
+      "path": "apollo-skill-bid-algorithm-v1/README.md",
+      "bytes": 2372,
+      "sha256": "c877e1da1103612469334921a9fa2bb6a815d79c438b3b9434614ab77d50f8a6"
+    },
+    {
+      "path": "apollo-skill-bid-algorithm-v1/scripts/bid_model.py",
+      "bytes": 9526,
+      "sha256": "b4b810cfcd1d983950e63070539f910e35a1cb6a400ecd483c35c0f8068ffafb"
+    },
+    {
+      "path": "apollo-skill-bid-algorithm-v1/scripts/selftest.py",
+      "bytes": 4856,
+      "sha256": "4edc1c185929ba04b11232713f09ceea51bc674db9583e9aa3c1a5e5088a5a59"
+    },
+    {
+      "path": "apollo-skill-bid-algorithm-v1/scripts/make_sample_data.py",
+      "bytes": 2201,
+      "sha256": "efb219a7bb7221c7cb5dd48d156129f756267caa754b592bd4611fa4c70a2a4f"
+    },
+    {
+      "path": "apollo-skill-bid-algorithm-v1/SKILL.md",
+      "bytes": 5665,
+      "sha256": "6f7258407be427bae5263324726050df627f91e85906310adb9c2aa29081a827"
+    },
+    {
+      "path": "apollo-skill-bid-algorithm-v1/data/sample_targeting_30d.csv",
+      "bytes": 9661,
+      "sha256": "56dd6e8e650c4ecbb20d6eaa0b1269856348b1eea09a16cab097595dc72f8f31"
+    }
+  ]
+}

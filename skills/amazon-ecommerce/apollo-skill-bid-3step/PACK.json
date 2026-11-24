@@ -1,0 +1,16 @@
+{
+  "pack": "apollo-skill-bid-3step-v1",
+  "title": "调价控 ACoS 三步法",
+  "short": "bid-3step",
+  "rows": "2",
+  "version": "v1",
+  "source": "[送小龙虾调价Skills] 三步减少调价控ACoS对订单影响",
+  "article": "https://mp.weixin.qq.com/s/4ePdi-I9nZ3rfbhxy-QC5g",
+  "files": 6,
+  "entry": "bid_3step.py",
+  "deps": "无（纯标准库）",
+  "desens": {
+    "note": "包内不含公司名、内部路径、飞书 token、客户数据；demo 为虚构数据",
+    "checked": "2026-11-16"
+  }
+}

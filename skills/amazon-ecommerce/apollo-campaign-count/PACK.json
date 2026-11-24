@@ -1,0 +1,9 @@
+{
+  "pack": "apollo-skill-campaign-count-v1",
+  "title": "广告活动数量测算",
+  "short": "campaign-count",
+  "version": "v1",
+  "source": "公众号 2026-11-09 [方法论] 广告活动开多少个：目标预算类目三变量，一套算法定数量",
+  "needs_key": false,
+  "needs_network": false
+}

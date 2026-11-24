@@ -1,0 +1,140 @@
+{
+  "id": "apollo-skill-reddit-demand",
+  "name_zh": "Reddit品类讨论采集与统计",
+  "category": "voc",
+  "inputs": "品类词与社区列表，或已有本地讨论JSON",
+  "outputs": "社区/评论长尾/词频统计、5张图和数据报告",
+  "command": "python run.py --data demo/synthetic_data.json --out out",
+  "dependencies": "matplotlib、numpy、Pillow；在线搜索ddgs",
+  "article_url": "https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w",
+  "article_title": "[附送Skills]亚马逊没告诉你的用户需求，Reddit里全有",
+  "article_status": "read",
+  "notes": [
+    "collect.py用公开归档和搜索；analyze.py只统计词频/社区/评论等，深度张力与机会判断仍由模型结合原文完成。",
+    "原包demo/data.json为真实公开讨论全文，本维护版不上传该语料、对应成品及绑定它的自检；另附4帖合成fixture和--data离线入口。",
+    "统计热度≠市场规模，子串词频不等于需求文档数。先核采集范围、去重和评论覆盖；本轮未运行在线采集。"
+  ],
+  "archive": "Reddit需求挖掘_apollo-skill-reddit-demand.zip",
+  "archive_sha256": "8b24b57f4806c614a7bb1c6b40201660e9c16e32e30441809b3bfc6aa4c7fc6e",
+  "upstream_directory": "apollo-skill-reddit-demand-v1",
+  "upstream_name": "apollo-skill-reddit-demand",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-reddit-demand",
+    "description": "解决的问题**：把「**一个品类词 → 消费者原话 → 痛点和机会**」这套调研，从手工扒帖变成**一条命令**。 给一个品类词（`cat food` / `air fryer` / `electric toothbrush` …），它去 Reddit 公开归档拉真实讨论，",
+    "version": "v1"
+  },
+  "excluded_files": [
+    "自检.py",
+    "demo/data.json",
+    "demo/成品_stats.json",
+    "demo/成品_示例报告.md",
+    "demo/charts/01_data_scale.png",
+    "demo/charts/02_subreddit.png",
+    "demo/charts/03_comments.png",
+    "demo/charts/04_keywords.png",
+    "demo/charts/05_score.png"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data",
+    "run.py: local --data, synthetic demo; real raw corpus and corpus-bound selftest excluded"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-reddit-demand-v1/demo/成品_示例报告.md",
+      "bytes": 1975,
+      "sha256": "80aab9ce4433024be1f946a240d5bc21eba86545177ccf54b75e4a21d822bdda"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/demo/charts/04_keywords.png",
+      "bytes": 66273,
+      "sha256": "d7804bcbbe4f9446efa8df4ddf7c4b0a8d50f50f7b7f127927a3858de7015dda"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/demo/charts/02_subreddit.png",
+      "bytes": 32213,
+      "sha256": "2a47c46b6e11529ac6bb8a98b878c9f7126e8178fffe22c6ce0c8ba4ec1e02d1"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/demo/charts/03_comments.png",
+      "bytes": 43300,
+      "sha256": "fce00256baed47ae46f5c94774a6ae596f16ab5f3bb61c38c2d0c40e6c54227e"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/demo/charts/05_score.png",
+      "bytes": 41949,
+      "sha256": "14afabf5793e1802a3b3d2748be9b95eccd2dfd42ed055553908b81124147394"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/demo/charts/01_data_scale.png",
+      "bytes": 47418,
+      "sha256": "227d980ae2209fa44dfd9ec60a52964f888c7c3e57b2db9f3ebc11a1c58b308d"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/demo/成品_stats.json",
+      "bytes": 1729,
+      "sha256": "0b33d444d59f3c5b07d713084343a12943b925b6f8fbe0baa3ab3a081e3c0772"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/demo/data.json",
+      "bytes": 1048779,
+      "sha256": "d7006bbbb407936196881e1f25b13bff7e5d3d5b9f80d7ac36b8ba0e257ec3c5"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/PACK.json",
+      "bytes": 213,
+      "sha256": "9df876cd73a7f69f665eea363489a2f3ba3c38fc752f23f6b06e1c98d51c9a54"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/collect.py",
+      "bytes": 5805,
+      "sha256": "d7db98b2336593195b259493efbb4b150d813e1eab35a7ea34db2a7798d4d1e1"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/run.py",
+      "bytes": 3658,
+      "sha256": "f3c26da74f626448e70b05d02482d167d6c6ce9fe916a4f44428c256a01f999f"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/requirements.txt",
+      "bytes": 50,
+      "sha256": "f5fad70b212d9e8920bf4d920b52c5e4404789f12ce53406108c7edb615d3b55"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/charts.py",
+      "bytes": 8906,
+      "sha256": "be2993113ad0f3d16d2c3c683bd48ea4e80f7cbd3154b8c63f1bde6d83d66d58"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/自检.py",
+      "bytes": 5673,
+      "sha256": "5216389725580f1da76094a7a23b73c6275074c2a75149081e9a00de49a3d700"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/README.md",
+      "bytes": 7592,
+      "sha256": "d9160be1e5e0b562a1987602641949f99f5461326cdb77e8788b96bccc96e3eb"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/SKILL.md",
+      "bytes": 1555,
+      "sha256": "b6dfab9c0ab8b7a41c686266ba547b0a433c4b31ca4747d20a5e33b87ba08cb9"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/main.py",
+      "bytes": 2148,
+      "sha256": "5921b573e013e85182a22a9db7e567dcfdcb904f83141e0e62e55307ed5859ec"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/report.py",
+      "bytes": 3371,
+      "sha256": "081177c83634eef45d0cb5bf211e3abb502adb3e2b0dcec79a38b374550cbce2"
+    },
+    {
+      "path": "apollo-skill-reddit-demand-v1/analyze.py",
+      "bytes": 4239,
+      "sha256": "a60febb1d33547d1cbdde978a72ff7ee7a8fd2b3e3354012daf3d0ad4310540c"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "_note": "亚马逊 A+ 常见内容模块库。step4 按卖点类型从本文件挑模块并分配图片任务。platform 字段说明该模块只在对应位置可用：main_image 主图 / gallery 副图 / aplus A+ 模块。",
+  "modules": [
+    {"id": "hero_product", "name": "产品本位展示", "platform": "main_image",
+     "answers": "这是什么、长什么样", "rules": "纯白底、无文字、无角标、无道具、产品占画面 85%" },
+    {"id": "core_claim", "name": "核心卖点主张图", "platform": "gallery",
+     "answers": "第一眼最该知道的一件事", "best_for": ["urinary", "moisture", "picky"]},
+    {"id": "data_proof", "name": "检测数据/参数说明", "platform": "aplus",
+     "answers": "凭什么这么说", "best_for": ["phosphorus", "moisture", "trust_info"],
+     "requires_facts": ["mineral_disclosure", "moisture_pct"]},
+    {"id": "ingredient_source", "name": "成分来源与配方透明", "platform": "aplus",
+     "answers": "里面到底有什么、有没有我不想要的", "best_for": ["chicken_avoid", "trust_info"],
+     "requires_facts": ["protein_sources", "chicken_free"]},
+    {"id": "usage_scene", "name": "使用场景/喂养方式", "platform": "gallery",
+     "answers": "我在什么情况下用它", "best_for": ["transition", "storage"]},
+    {"id": "faq_block", "name": "高频疑问问答", "platform": "aplus",
+     "answers": "评论区最常问的那几个问题", "best_for": ["picky", "transition", "trust_info", "prescription"]},
+    {"id": "comparison_table", "name": "同类对比表", "platform": "aplus",
+     "answers": "和别的选择比差在哪", "best_for": ["price_high", "phosphorus"]},
+    {"id": "badge_numbers", "name": "数字徽章", "platform": "gallery",
+     "answers": "能不能一眼记住关键数字", "best_for": ["moisture", "chicken_avoid"],
+     "rules": "每个数字都必须有真实检测/配方依据，没有依据不许上徽章"},
+    {"id": "storage_guide", "name": "开封与保存说明", "platform": "aplus",
+     "answers": "开了之后怎么放", "best_for": ["storage"], "requires_facts": ["storage_note"]},
+    {"id": "lifestyle_trust", "name": "长期喂养/陪伴场景", "platform": "aplus",
+     "answers": "适合长期吃吗", "best_for": ["urinary"], "rules": "不得出现医疗场景、药品、白大褂暗示疗效"},
+    {"id": "review_wall", "name": "评价墙", "platform": "aplus",
+     "answers": "别人怎么说", "best_for": ["trust_info"], "rules": "需真实评价授权，不得编造"},
+    {"id": "brand_story", "name": "品牌故事", "platform": "aplus",
+     "answers": "这个牌子靠不靠得住", "best_for": ["trust_info"]}
+  ]
+}

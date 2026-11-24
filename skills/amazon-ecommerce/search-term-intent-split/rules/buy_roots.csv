@@ -1,0 +1,68 @@
+root,weight,note
+replacement,3,替换件=明确配件需求
+compatible with,3,兼容型号
+fits,3,适配某型号
+for,1,弱信号：用于…（场景或机型，冲突时让位于强关键词）
+refill,3,补充装
+spare,3,备件
+part,2,零件
+filter,2,滤芯类配件
+blade,2,刀片类配件
+battery,2,电池型号
+charger,2,充电器
+case,1,保护套（也可能是品类词，弱信号）
+kit,2,套装
+pack of,3,数量规格
+set of,3,数量规格
+count,2,件数
+pcs,2,件数
+inch,3,尺寸
+inches,3,尺寸
+cm,2,尺寸
+mm,2,尺寸
+quart,3,容量
+gallon,3,容量
+liter,2,容量
+liters,2,容量
+oz,2,容量
+ml,2,容量
+xl,1,尺码
+xxl,1,尺码
+size,2,尺寸
+stainless steel,2,材质=产品限定
+aluminum,2,材质
+silicone,2,材质
+glass,1,材质
+ceramic,1,材质
+wooden,1,材质
+leather,1,材质
+cotton,1,材质
+polyester,1,材质
+black,1,颜色
+white,1,颜色
+blue,1,颜色
+red,1,颜色
+grey,1,颜色
+gray,1,颜色
+buy,2,交易词
+price,1,交易词
+cheap,1,交易词
+near me,2,到店/就近
+pickup,2,到店
+deal,1,交易词
+gift,1,礼物场景，接近交易
+lb,3,重量规格
+per day,3,日产量规格
+daily,2,日产量规格
+cartridge,3,滤芯型号
+tablet,2,清洁片规格
+scoop,2,配件
+basket,2,配件
+bin,2,储冰仓规格
+built in,3,安装方式
+under counter,3,安装方式
+uv,1,功能限定
+pump,2,配件
+drain,2,配件
+wide,2,尺寸
+commercial,1,场景偏商用（弱信号）

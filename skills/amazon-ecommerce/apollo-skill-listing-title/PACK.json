@@ -1,0 +1,12 @@
+{
+  "pack": "apollo-skill-listing-title-v1",
+  "title": "Listing 标题优化",
+  "short": "listing-title",
+  "rows": "6",
+  "version": "v1",
+  "source": "[送Skills]75字符标题新规后，AI一键生成Listing优化",
+  "article": "https://mp.weixin.qq.com/s/hS6vIKHrBIsn1UgRdnCzMQ",
+  "files": 6,
+  "entry": "listing_opt.py",
+  "desens": {}
+}

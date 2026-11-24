@@ -1,0 +1,69 @@
+{
+  "_说明": "所有阈值都可改。默认值是文章里的初始参考口径，不是通用最优值；第一次用请按自己的历史数据校准一遍（见 references/methodology.md 第六节）。",
+
+  "observation_days": 14,
+  "_observation_days": "主要诊断周期。14 天既能减少过短窗口的波动，也方便回看上一次调整的效果。归因窗口必须和报表一致。",
+
+  "aov": 30,
+  "_aov": "客单价（美元）。止损门槛按客单价折算，不同品类不要共用同一个金额门槛。",
+
+  "gross_margin": 0.35,
+  "_gross_margin": "毛利率（0.35 = 35%），用作保本 ACoS 的近似值。填不准，R2 整条规则都会失真。",
+
+  "acos_warn_multiple": 1.0,
+  "_acos_warn_multiple": "保本 ACoS 的 1.0—1.5 倍为预警区间。",
+
+  "acos_high_multiple": 1.5,
+  "_acos_high_multiple": "超过保本 ACoS 的该倍数 → 高风险。",
+
+  "waste_spend_multiple": 1.0,
+  "_waste_spend_multiple": "R1 高花费零订单：花费 ≥ 客单价 × 该倍数 且 0 订单。点击不足门槛也照常检查。",
+
+  "concentration_share": 0.20,
+  "_concentration_share": "R3 预算集中度：单个搜索词占活动总花费 ≥ 该比例。",
+
+  "concentration_acos_multiple": 1.8,
+  "_concentration_acos_multiple": "R3 同时要求该词 ACoS ≥ 活动 ACoS × 该倍数。",
+
+  "scale_up_cvr_multiple": 1.3,
+  "_scale_up_cvr_multiple": "R4 被埋没的好词：CVR ≥ 活动均值 × 该倍数。",
+
+  "scale_up_impression_share": 0.10,
+  "_scale_up_impression_share": "R4 同时要求该词曝光占活动总曝光 < 该比例。",
+
+  "min_clicks": 15,
+  "_min_clicks": "样本门槛。点击 < 该值的搜索词不参与常规转化率比较，也不建议直接否定。",
+
+  "broad_top3_share": 0.60,
+  "_broad_top3_share": "R7 广泛匹配探索失效：花费 Top3 的搜索词合计占活动花费 ≥ 该比例。",
+
+  "broad_match_words": ["broad", "广泛"],
+  "_broad_match_words": "活动名或匹配方式里出现这些字样，才当作「探索型活动」检查 R7。",
+
+  "asin_share": 0.70,
+  "_asin_share": "R8 单个 ASIN 占广告组花费 ≥ 该比例 → 建议拆组。需要报表带 ASIN 维度。",
+
+  "placement_cpc_multiple": 1.5,
+  "_placement_cpc_multiple": "R9 某广告位 CPC 高于其他位置该倍数，且转化率无优势 → 溢价待评估。需要广告位报告。",
+
+  "max_actions": 12,
+  "_max_actions": "每次清单上限。不是账户最多只有 12 个问题，而是限制一次需要人工优先处理的数量；超出的进全部命中表，按序排队。",
+
+  "watch_cap": 20,
+  "_watch_cap": "观察表最多列几条（按花费降序）。它本来就是「先别动」的池子，不必全量铺开。",
+
+  "level_weight": {
+    "高风险": 3.0,
+    "预警": 2.0,
+    "机会": 1.5,
+    "观察": 1.0
+  },
+  "_level_weight": "排序用：优先级分数 = 涉及花费 × 该权重。先看问题影响多少钱，再看指标偏离多少。",
+
+  "brand_words": [],
+  "_brand_words": "自有品牌词（小写）。命中品牌词的搜索词不参与 R1/R2 的止损判断，单独进观察表——品牌词常常承担防守任务。",
+
+  "verify_short_days": 7,
+  "verify_long_days": 14,
+  "_verify": "清单每条都带验证时点：7 天看趋势，14 天结合样本量再决定是否继续。"
+}

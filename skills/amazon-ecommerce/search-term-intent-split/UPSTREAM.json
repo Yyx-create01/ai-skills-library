@@ -1,0 +1,131 @@
+{
+  "id": "search-term-intent-split",
+  "name_zh": "搜索词买逛待定意图分层",
+  "category": "ads",
+  "inputs": "搜索词CSV/XLSX、品类买/逛词根、品牌与经营参数",
+  "outputs": "意图标签、命中词根、投放/否定候选/观察清单",
+  "command": "python scripts/intent_split.py --demo --outdir out",
+  "dependencies": "CSV标准库；XLSX用openpyxl",
+  "article_url": null,
+  "article_title": "包内README：搜索词意图拆分",
+  "article_status": "readme_only",
+  "notes": [
+    "买/逛由词形线索而非CVR决定；冲突买优先、未命中待定只是可调规则，需按语言/品类复核。",
+    "原脚本建议先词组否定、买词超限仍观察、默认客单价止损均与已确认政策不一致；输出全部视为草稿，不直接执行或自动续测。",
+    "应先用统一规则做累计CPA预算状态，再按逐词不匹配证据及完整命中范围审核否定；只因逛、待定或零单不能永久否词。合集未给独立文章链接。"
+  ],
+  "archive": "搜索词意图拆分_search-term-intent-split.zip",
+  "archive_sha256": "863c597fb95a79fc44cbff43fa4589bdc92a71549f22e7a5a4a7f69609f07db7",
+  "upstream_directory": "search-term-intent-split",
+  "upstream_name": "search-term-intent-split",
+  "upstream_frontmatter": {
+    "name": "search-term-intent-split",
+    "title": "搜索词意图拆分（买意图／逛意图）",
+    "description": "把亚马逊搜索词报告拆成「买意图 / 逛意图 / 待定」三堆，并导出投放词表、否定词表、观察表三张可执行清单。用于「越优化能投的词越少」「不知道哪些没出单的词该不该否」「买意图和逛意图混在一套出价里」这类账户问题。输入=搜索词报告 CSV/XLSX，输出=三张带判据的清单 + 诊断摘要。不自动改价、不自动否词。"
+  },
+  "excluded_files": [
+    "out_demo/00_summary.md",
+    "out_demo/01_target_words.csv",
+    "out_demo/02_negative_words.csv",
+    "out_demo/03_watchlist.csv",
+    "out_demo/intent_split_three_lists.xlsx"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data",
+    "test_pipeline.py: portable unique tempfile directory instead of /tmp"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "search-term-intent-split/README.md",
+      "bytes": 3603,
+      "sha256": "be7fba0a268621134a1f0dea2f1fa5e89ffa986f4be1b8a7b42dccb82842ea9c"
+    },
+    {
+      "path": "search-term-intent-split/SKILL.md",
+      "bytes": 5697,
+      "sha256": "271cd600b4f45ddfb9f06cc193916d35347bc025d9c11144329d44d15335a6d2"
+    },
+    {
+      "path": "search-term-intent-split/demo/demo_config.json",
+      "bytes": 414,
+      "sha256": "4fc0021568e59df6cea03fd66db3eeaa36e7b97fc612fed393dcccce1b3dca31"
+    },
+    {
+      "path": "search-term-intent-split/demo/demo_search_terms.csv",
+      "bytes": 14374,
+      "sha256": "4b5baf16b8fa7cc5c7fbf8fac909452e468c1251ec42f29c4c857d526c3f53bd"
+    },
+    {
+      "path": "search-term-intent-split/demo/make_demo.py",
+      "bytes": 7666,
+      "sha256": "fef6cc95518df35706afc4fe8fb0c11d48ce40a7e213538412b70a7f5bc9ec8d"
+    },
+    {
+      "path": "search-term-intent-split/out_demo/01_target_words.csv",
+      "bytes": 5747,
+      "sha256": "34d2475eb96fdbf07074219c549671cd8d0674d75cec422fd52705ab1d9a7bd8"
+    },
+    {
+      "path": "search-term-intent-split/out_demo/03_watchlist.csv",
+      "bytes": 14880,
+      "sha256": "21b8b2b2a9d50fb7298b0f99988999af7721ccee5d0fd67e399d85b9cea9a3dd"
+    },
+    {
+      "path": "search-term-intent-split/out_demo/00_summary.md",
+      "bytes": 1353,
+      "sha256": "3712feed50033fa2d21a4df70f55e627bb37f28a28a520356869e346a2313891"
+    },
+    {
+      "path": "search-term-intent-split/out_demo/intent_split_three_lists.xlsx",
+      "bytes": 17333,
+      "sha256": "7021a3399a30087e0a0e0c86c498f326c631926a9f0e825c758331bc3d971cc2"
+    },
+    {
+      "path": "search-term-intent-split/out_demo/02_negative_words.csv",
+      "bytes": 2923,
+      "sha256": "fbff5cb7706fd677b91ff99886d376773544009c60e9ff3d3d7e4902ba01bdf5"
+    },
+    {
+      "path": "search-term-intent-split/references/pitfalls.md",
+      "bytes": 2827,
+      "sha256": "d37f95faa31e85110d7173c9067cbd78135b02d04be1ded22581309f4e318f90"
+    },
+    {
+      "path": "search-term-intent-split/references/methodology.md",
+      "bytes": 4326,
+      "sha256": "58c63c223d9a64b53578a898ff6c391c79b720d349be66a7efccd67315eb48ac"
+    },
+    {
+      "path": "search-term-intent-split/references/input-columns.md",
+      "bytes": 2011,
+      "sha256": "487d135c48f14b358aab7cc92d79c816bd2d1fe0ef82fdd62d1b40c1d0444cb1"
+    },
+    {
+      "path": "search-term-intent-split/tests/test_pipeline.py",
+      "bytes": 5461,
+      "sha256": "59f6bc4e4b92e00c37076445dcff5a117dd5c7a3de850620ba109a1f5c43af22"
+    },
+    {
+      "path": "search-term-intent-split/scripts/intent_split.py",
+      "bytes": 20302,
+      "sha256": "2f599f731c7a5e6d40e57cd0accf421e88b1cdbf38233d466361beec8203c254"
+    },
+    {
+      "path": "search-term-intent-split/rules/buy_roots.csv",
+      "bytes": 1389,
+      "sha256": "14ab156be71a3f9afd71e872c899185daf9370f819be934697afdff0b82406ea"
+    },
+    {
+      "path": "search-term-intent-split/rules/config.json",
+      "bytes": 1688,
+      "sha256": "ca71f864614e1fb27260368b2aa8a324f611a0fb192b466dce1ca9d2ac200d2c"
+    },
+    {
+      "path": "search-term-intent-split/rules/browse_roots.csv",
+      "bytes": 930,
+      "sha256": "a602882975a26497a6652069d9322cda661c81342a88d6cce1d7b2f3725384d4"
+    }
+  ]
+}

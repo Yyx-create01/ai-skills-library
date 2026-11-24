@@ -1,0 +1,182 @@
+{
+  "id": "apollo-skill-aba-attr-accel",
+  "name_zh": "ABA属性词广度与旺季节奏",
+  "category": "search",
+  "inputs": "连续ABA周报、品类词、属性词根规则JSON",
+  "outputs": "种子ASIN、关联词、属性周矩阵、一阶差分与节奏报告",
+  "command": "python run.py demo",
+  "dependencies": "duckdb",
+  "article_url": "https://mp.weixin.qq.com/s/CwSDRofNa3O8-KaxjihQdg",
+  "article_title": "[附送Skills] 如何使用 ABA 判断旺季起量和属性增长",
+  "article_status": "read",
+  "notes": [
+    "先取种子ASIN再反查词，用属性内去重词数形成周序列；跨属性可能重叠，不能求和当市场规模。",
+    "作者称加速度，代码实际是词数一阶差分；峰值是窗口内事后极值，不是提前预测。gift未命中只说明样本/词表没覆盖。",
+    "默认睡衣词根需按品类改；词数反映需求表达广度，不代表搜索量、销量或可直接采用的补货量。"
+  ],
+  "archive": "ABA属性加速度_apollo-skill-aba-attr-accel.zip",
+  "archive_sha256": "46d28a10ea99aae7d74accf203aa866c32532311a97f9a24ca0e8c52e7692a83",
+  "upstream_directory": "apollo-skill-aba-attr-accel-v1",
+  "upstream_name": "apollo-skill-aba-attr-accel",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-aba-attr-accel",
+    "description": "解决的问题**：让「一个品类什么时候起量、什么时候见顶、什么时候该撤」这件事， 从「凭经验猜」变成**一条命令跑出来的三个时间点**。",
+    "version": "v1"
+  },
+  "excluded_files": [
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_10_18.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_10_25.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_01.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_08.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_15.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_22.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_11_29.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_12_06.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_12_13.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_12_20.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2025_12_27.csv",
+    "demo/data/US_Top_Search_Terms_Simple_Week_2026_01_03.csv"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/make_demo.py",
+      "bytes": 5212,
+      "sha256": "16b3085ff8734c4ca5f09376b38024440fd3763441069bbd5d0e7e9f936dc822"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_11_22.csv",
+      "bytes": 683107,
+      "sha256": "772b2a9fe61439f05c60e694ac1ec8ccaa2f91a721bb0fbe27ccbe782fa3afd8"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_11_08.csv",
+      "bytes": 413255,
+      "sha256": "1d7462f33df104c3ae234bda5075bb3ebcb664cfeb98f19e09c78ff44e467e4d"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2026_01_03.csv",
+      "bytes": 177206,
+      "sha256": "e3304b2c3fdf4fb9a89bb83ad7e031bf7695b674ebe303882c461b7ed649fc3c"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_12_13.csv",
+      "bytes": 762367,
+      "sha256": "46521f685939825a2091bd447b0b2862b2310f4529256cae412f127cae2583f9"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_12_06.csv",
+      "bytes": 785003,
+      "sha256": "a221dbb357842b7b33202f39fbcc32948e862ff6684c72cfd1f910816cb2fa2f"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_12_27.csv",
+      "bytes": 333712,
+      "sha256": "5620c8112390a3918c10f64400a15f982eb0d27fb9a9947c441ec64d6c88a259"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_10_25.csv",
+      "bytes": 83547,
+      "sha256": "b8feac5577b9369de54c5528f9b6f07a4a29307559242bba75939f4acfc7149f"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_12_20.csv",
+      "bytes": 632184,
+      "sha256": "80eb13b638128af6d0acc5d979f59e57852eae6d44bb1c6979d9fdc995cb49b0"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_10_18.csv",
+      "bytes": 23676,
+      "sha256": "74274b86e4c6a6eca2255afea97c3b65bb4aef8283f65efd42e40ecd69510723"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_11_29.csv",
+      "bytes": 770679,
+      "sha256": "043332a89f5715eab79ae56b78bc56d8095e285c74e1f75f84422c97927b81c0"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_11_01.csv",
+      "bytes": 215847,
+      "sha256": "f8104222c9d4c301f2752ef9b416bdf0f176cdc5aa32e00eb36c2f929ab3b347"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/data/US_Top_Search_Terms_Simple_Week_2025_11_15.csv",
+      "bytes": 579118,
+      "sha256": "d96f2174a2d9ab5c54f982fe9b216c509e385f90ea667e71d76ebb4d70ef66ec"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/demo/demo_rules.json",
+      "bytes": 781,
+      "sha256": "2c2d4b5cbb7d0cfcf2a6883f3f5788651c3bfe16bf1075976a202615092ce479"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/PACK.json",
+      "bytes": 212,
+      "sha256": "38c1840d169f77a37deec534555c61b54fcdb7a6efead2e9443a863300b3b162"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/run.py",
+      "bytes": 507,
+      "sha256": "a49634d21b2a64f27a8cd75ee04093421761e3517a5bbe900d26c677389ffa27"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/requirements.txt",
+      "bytes": 12,
+      "sha256": "addddbe669d82b3e577d9854a59a0b9093aa13493a5a16f3703d6bfdc0c588b9"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/abagrow/__init__.py",
+      "bytes": 321,
+      "sha256": "48f943966d319261630588d290e1b24f0b7c136c0a1276c66e6fa349b95d63d5"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/abagrow/cli.py",
+      "bytes": 5784,
+      "sha256": "50d6be8d3f1adc1cff1ae7703972aa913ed84616ed3868d7551ec8ecc084a48c"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/abagrow/pipeline.py",
+      "bytes": 7575,
+      "sha256": "0e366c0f539b01e95f30bfe32a2a7c59eacf52b6a920f2e96bf022ba1d4e376d"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/abagrow/report.py",
+      "bytes": 6314,
+      "sha256": "09117231f811c975e2abaef27ccac475b00f949c39570f0804b7bfbaf1342193"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/abagrow/schema.py",
+      "bytes": 4565,
+      "sha256": "47a44146481a471adfa6be25ad1ab2bba85d777a48c329afae14b8f11939d422"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/tests/test_pipeline.py",
+      "bytes": 3898,
+      "sha256": "431974551b8a820259b31fbf1ba29ba4380339718ee20f38c2a1832af095da8c"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/README.md",
+      "bytes": 5230,
+      "sha256": "468e91c381715893f3fd045277def90633b97bb72b072382901ffcb90b22ca23"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/SKILL.md",
+      "bytes": 1396,
+      "sha256": "568ba83fc9ec0618fa20301bfdffffe2e6d18a4d56a032b7790aea9b8f64777f"
+    },
+    {
+      "path": "apollo-skill-aba-attr-accel-v1/rules/pajama_winter.json",
+      "bytes": 1361,
+      "sha256": "2e3104646dddab8714c463c2220a8ec3c4ef9a7a2282b391b62cc29b37aa8390"
+    }
+  ]
+}

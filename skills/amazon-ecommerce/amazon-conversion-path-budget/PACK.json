@@ -1,0 +1,10 @@
+{
+  "pack": "apollo-skill-conversion-budget-v1",
+  "title": "转化路径预算分配",
+  "short": "conversion-budget",
+  "rows": "18",
+  "version": "v1",
+  "source": "amazon-conversion-path-budget",
+  "files": 6,
+  "desens": {}
+}

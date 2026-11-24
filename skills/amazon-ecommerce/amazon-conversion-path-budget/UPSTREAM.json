@@ -1,0 +1,68 @@
+{
+  "id": "amazon-conversion-path-budget",
+  "name_zh": "转化路径结构与预算假设",
+  "category": "ads",
+  "inputs": "Conversion Path CSV/XLSX，路径级汇总、销售订单与可选新客字段",
+  "outputs": "集中度、首触点、首→次转移、触点层、产品参与和候选假设",
+  "command": "python scripts/analyze_conversion_path.py --help",
+  "dependencies": "CSV标准库；XLSX用openpyxl",
+  "article_url": "https://mp.weixin.qq.com/s/4VxodyQFajqKcm-IPR3ziA",
+  "article_title": "[Codex Skills] 转化路径报告与预算分配：SP/SB/SD/DSP 各分多少",
+  "article_status": "read",
+  "notes": [
+    "一行是窗口内路径汇总，不是一笔订单；参与销售份额可重叠，不能跨广告类型相加。路径数量覆盖与销售份额分母不同。",
+    "路径非因果，无花费/毛利不能计算增量ROI、预算比例；首→次关系不能直接证明下一笔预算该给谁。",
+    "长链≠耗时长或复购，需新客/时间证据；30天是作者建议非固定官方窗口。先核归因与观察窗口，再把预算方向转受控实验。"
+  ],
+  "archive": "转化路径与预算分配_apollo-skill-conversion-budget.zip",
+  "archive_sha256": "c158ae9f3c57a8ed8818ed7632c3e18be2f15d531661604dcf7337b051e79154",
+  "upstream_directory": "apollo-skill-conversion-budget-v1",
+  "upstream_name": "amazon-conversion-path-budget",
+  "upstream_frontmatter": {
+    "name": "amazon-conversion-path-budget",
+    "description": "用亚马逊「转化路径报告」(Conversion Path Report) 算广告预算该怎么分——集中度、谁在开场、A 之后该接谁、触点数量分层、伴随型广告识别，输出判断与动作。当用户拿到转化路径报表要分析、要判断 SP/SB/SD/DSP 各分多少预算、或问「我的钱压在谁身上 / 打了什么广告之后该多打哪些」时用。"
+  },
+  "excluded_files": [],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-conversion-budget-v1/PACK.json",
+      "bytes": 230,
+      "sha256": "d873ade58712155441b3d5049a3ce08b4614848de042918e3d110841f7e00165"
+    },
+    {
+      "path": "apollo-skill-conversion-budget-v1/references/judgment-rules.md",
+      "bytes": 6844,
+      "sha256": "041bb70e5517930751038a389fe18776442f8f0d51098212479a9f1932658d91"
+    },
+    {
+      "path": "apollo-skill-conversion-budget-v1/references/sample-output.md",
+      "bytes": 4622,
+      "sha256": "8f767dfc397b66f8d9fee9e5c1dbbee51083eee72c819d3cda12b9775e4d3151"
+    },
+    {
+      "path": "apollo-skill-conversion-budget-v1/references/report-columns.md",
+      "bytes": 3494,
+      "sha256": "9e3c879e591ad811c1ee7c8eb80ac9eb2aa62ebd5c4d82b3a4b3131be99ea8d3"
+    },
+    {
+      "path": "apollo-skill-conversion-budget-v1/README.md",
+      "bytes": 4054,
+      "sha256": "40ed79d2eaf8f80eba9d981e27520241b1a8ea1de2bbecfd42a33a276fb8de8e"
+    },
+    {
+      "path": "apollo-skill-conversion-budget-v1/scripts/analyze_conversion_path.py",
+      "bytes": 21901,
+      "sha256": "46d00f6fbb13b781ba52054d4dc70ecc0af52a59cb4d0b301307ea4fb81eabeb"
+    },
+    {
+      "path": "apollo-skill-conversion-budget-v1/SKILL.md",
+      "bytes": 6247,
+      "sha256": "95c8fa72578e9b4802017982ce4ff3fc1b7428da5a72874dc498a51104dc1f2d"
+    }
+  ]
+}

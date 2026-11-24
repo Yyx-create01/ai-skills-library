@@ -1,0 +1,10 @@
+{
+  "pack": "apollo-skill-reddit-demand-v1",
+  "title": "Reddit 需求挖掘",
+  "short": "reddit-demand",
+  "rows": "12",
+  "version": "v1",
+  "source": "Reddit品类调研Skills",
+  "files": 17,
+  "desens": {}
+}

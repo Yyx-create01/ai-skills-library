@@ -1,0 +1,141 @@
+{
+  "id": "apollo-skill-aba-wordlist",
+  "name_zh": "ABA反查ASIN建立相关词库",
+  "category": "search",
+  "inputs": "ABA Top Search Terms CSV、多周竞品ASIN、目标Listing JSON",
+  "outputs": "最近/最佳排名、命中ASIN、相关性与分类Excel",
+  "command": "python run.py --aba-dir demo/aba --asins demo/asins.txt --target B0DEMOTGT1 --listing-json demo/listing.json --provider mock --out out/wordlist.xlsx",
+  "dependencies": "duckdb、openpyxl、requests、beautifulsoup4；JEV在线可选",
+  "article_url": "https://mp.weixin.qq.com/s/GpCamTnp1n38oenGAnUWBA",
+  "article_title": "[附送Skills] JEV+ABA秒级别搭建亚马逊词库，本地就能跑！",
+  "article_status": "read",
+  "notes": [
+    "从Top3点击ASIN反查真实词；最近排名是最近一次命中周，不保证是整个数据集最新周。排名不是搜索次数。",
+    "mock仅离线流程替身；JEV概率与1—10分是语义相关性判断，非回报保证。竞品品牌词不自动否定，高分不直接开投。",
+    "本地JSON可跳过Amazon抓取；在线JEV会发送Listing及词到所选服务。与keyword-asset-library相比，本项是建库前的ABA原料处理。"
+  ],
+  "archive": "ABA关键词词库_apollo-skill-aba-wordlist.zip",
+  "archive_sha256": "6eb877a7e46bba1dc734ce4e86bcd99645b62a66ee4c65b4000be8cc1240ed61",
+  "upstream_directory": "apollo-skill-aba-wordlist-v1",
+  "upstream_name": "apollo-skill-aba-wordlist",
+  "upstream_frontmatter": {
+    "name": "apollo-skill-aba-wordlist",
+    "description": "给你 ABA 数据 + 一组 ASIN，一键产出「高相关关键词词表」。 词库不是手动堆出来的，是「ABA 数据反向命中 ASIN + 决策模型 Jev 打分」自动挖出来的。",
+    "version": "v1"
+  },
+  "excluded_files": [
+    "成品_演示词表.xlsx"
+  ],
+  "maintenance_changes": [
+    "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
+    "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+  ],
+  "upstream_file_hashes": [
+    {
+      "path": "apollo-skill-aba-wordlist-v1/demo/make_demo_aba.py",
+      "bytes": 8513,
+      "sha256": "edbdd1a28255416b733e7a5928dc9403fd5df6c02eed7d6a0c5a1314a5810546"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/demo/aba/ABA_US_20260814.csv",
+      "bytes": 6582,
+      "sha256": "a6bbc01b08381e86568a652bf79ed5e59e1c6afb9a5ce495be406b7828dbad96"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/demo/aba/ABA_US_20260807.csv",
+      "bytes": 6591,
+      "sha256": "7557ad5c7d771de88476957c52bc94ad44c7b66cf1d8389ebce9268b9af68c04"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/demo/aba/ABA_US_20260821.csv",
+      "bytes": 6633,
+      "sha256": "ca9a3190fbb8cf12248f4b6d2e85f77d7bad9c11c9ffa566c21d8d8ba88d3f62"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/demo/listing.json",
+      "bytes": 1213,
+      "sha256": "f65fe1dc5e0a1e67e89111fa5f70b370a6e0bba2931a7a9c3d48d193a95e941b"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/demo/asins.txt",
+      "bytes": 33,
+      "sha256": "9e4cd20ed5ebd4d923879af75beef0634d6cb2670f9507e6594112541f12ca58"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/PACK.json",
+      "bytes": 205,
+      "sha256": "3197f1460bc6260f8f77015a90f89d60e497a4ebb695a50e10bb505f61007564"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/run.py",
+      "bytes": 660,
+      "sha256": "95314c3b2d723bb3510a07388321c1263ceb2e5b4a352d218a6ad1d20b2c517c"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/成品_演示词表.xlsx",
+      "bytes": 9012,
+      "sha256": "0a0c732a9b24269624b2b584fc23186b3a92e2c37a8d4bd801ec9dcef2715b55"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/requirements.txt",
+      "bytes": 129,
+      "sha256": "a3171731ba7886b6400aea39e72147702edc16a2c05aeb9f7c7b3016437a498e"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/tests/test_pipeline.py",
+      "bytes": 5777,
+      "sha256": "1d25295aa1329bea53d6f8cede34273c9935f75412a2449dbf2f5aa9ddc14d3a"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/README.md",
+      "bytes": 10975,
+      "sha256": "93d93fa86370e263dfb86337ac78e481af955d6f6114c2dcfedfede02e8484af"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/abaword/s1_load.py",
+      "bytes": 5686,
+      "sha256": "a34ae3b92cf2e130134eaf125b7224a612622a2f45f7f25aa26ff5119901c891"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/abaword/__init__.py",
+      "bytes": 166,
+      "sha256": "ed8525907ac5a9727904ecebc3d62081cc0b56bdb980cc71f6280a8ebb291f03"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/abaword/s3_listing.py",
+      "bytes": 7914,
+      "sha256": "9fa187ac7ae6b5d1df7c3753d8db1d18076ab335810b651c75917b147bddbce8"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/abaword/export.py",
+      "bytes": 4379,
+      "sha256": "bd994fe5460407e0e7fb4fd1f414939e44a6d3fc9e5cecc89e066b554c4d8111"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/abaword/cli.py",
+      "bytes": 7875,
+      "sha256": "35cd867e547df755966ed05f7ed859e76c7e000f2c880eef3c829f6227c73d59"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/abaword/s4_jev.py",
+      "bytes": 11762,
+      "sha256": "29987b537adbe980f7459d2a31835d49af4b8f509b4c0c6a3100a000a23cd806"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/abaword/s2_match.py",
+      "bytes": 4019,
+      "sha256": "118f0656991f7f92a3d165d2f16d6a3c7dc71e8b11c8cef3106ffaf2e30a1ba7"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/abaword/schema.py",
+      "bytes": 4798,
+      "sha256": "d61d322bc0dae521cbda7d1db91827c1fc488364718338226dd64b4c73674c41"
+    },
+    {
+      "path": "apollo-skill-aba-wordlist-v1/SKILL.md",
+      "bytes": 1409,
+      "sha256": "b22b69bee12369b2b9dbacbfaeb46cfe7d70994989737ede53054a1332633dcb"
+    }
+  ]
+}

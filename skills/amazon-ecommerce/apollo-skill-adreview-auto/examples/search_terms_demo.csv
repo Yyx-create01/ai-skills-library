@@ -1,0 +1,27 @@
+search term,match type,hour,impressions,clicks,spend,sales,orders
+marathon running shoes,exact,9,5200,180,86.40,432.00,12
+marathon running shoes,phrase,15,3800,120,57.60,288.00,8
+lightweight running shoes,exact,9,4600,150,72.00,360.00,10
+lightweight running shoes,broad,21,3200,96,46.08,180.00,5
+running shoes for flat feet,exact,12,2800,110,52.80,264.00,7
+mens running shoes,phrase,18,6100,160,76.80,336.00,9
+waterproof running shoes,phrase,12,2400,88,42.24,168.00,4
+trail running shoes,exact,6,1800,60,28.80,104.00,3
+running socks,broad,21,2200,90,27.00,90.00,3
+hydration belt,exact,15,900,32,15.36,48.00,2
+running shoes,broad,3,8200,210,126.00,252.00,6
+walking shoes for men,broad,18,3400,70,33.60,42.00,1
+running shoes for women,phrase,12,2900,84,40.32,50.40,1
+cheap running shoes,broad,0,3100,120,43.20,0.00,0
+running shoes sale,broad,0,2600,96,34.56,0.00,0
+free running shoes,broad,3,1900,72,25.92,0.00,0
+running shoes near me,broad,6,1500,54,19.44,0.00,0
+kids running shoes,phrase,9,1700,45,16.20,0.00,0
+nike running shoes,exact,15,4400,132,47.52,0.00,0
+adidas running shoes,exact,18,3900,120,43.20,0.00,0
+hoka running shoes,exact,12,2600,78,28.08,0.00,0
+running shoes for plantar fasciitis,phrase,21,2100,62,22.32,60.00,1
+best running shoes 2026,broad,21,2800,88,31.68,0.00,0
+running sneakers,phrase,9,2400,66,23.76,57.60,1
+men athletic shoes,broad,15,1600,40,14.40,28.80,1
+running shoe laces,exact,18,700,28,6.72,0.00,0

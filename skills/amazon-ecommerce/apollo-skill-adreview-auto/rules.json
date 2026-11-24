@@ -1,0 +1,20 @@
+{
+  "_说明": "广告复盘自动生成的判定口径。",
+
+  "thresholds": {
+    "target_acos": 0.25,
+    "min_clicks_to_judge": 15,
+    "scale_min_orders": 2,
+    "scale_max_acos": 0.20,
+    "waste_spend_min": 5.0,
+    "budget_step": 0.20,
+    "_comment": "min_clicks_to_judge=少于这个点击不下判断（样本太小）；scale_min_orders/scale_max_acos=可放大词的门槛；waste_spend_min=判浪费词的最低花费；budget_step=预算调整步长"
+  },
+
+  "limits": [
+    "只吃你导出的本地报表，不抓后台、不代改。",
+    "时段分析需要报表里有 hour / 时段 列；没有就跳过这一节，不会瞎猜。",
+    "匹配方式分析需要 search term 报表带 match type / 匹配方式 列。",
+    "所有结论都是规则判断，不下销量预测。"
+  ]
+}
