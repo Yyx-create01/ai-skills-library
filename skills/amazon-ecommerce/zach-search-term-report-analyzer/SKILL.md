@@ -1,9 +1,11 @@
 ---
 name: zach-search-term-report-analyzer
-description: 分析亚马逊SP/SB/SD广告搜索词与ASIN报告，清洗聚合、词根分类、受限测试、目标CPA预警与暂停、逐词否定范围审计，输出CSV、Markdown和HTML。适用于搜索词分析、否词和商品否定；BA热门搜索词、SQP和纯ACoS来源诊断分别使用对应技能。
+description: 分析亚马逊SP/SB/SD广告搜索词与ASIN报告，清洗聚合、词根分类、买逛意图分层、受限测试、目标CPA预警与暂停、逐词否定范围审计，输出CSV、Markdown和HTML。适用于搜索词分析、否词和商品否定；BA热门搜索词、SQP和纯ACoS来源诊断分别使用对应技能。
 ---
 
 # 广告搜索词分析与否词审计
+
+用搜索词报表和品类词根标出买、逛、待定及命中依据。仅取意图线索，投放、暂停及否定按主流程的累计 CPA、逐词证据和命中范围复核。 [区分搜索词中的购买和浏览意图](references/search-intent/usage.md)
 
 本入口已吸收 `negative-keyword-optimizer`。保留 Zach 的清洗、7/14/30天聚合、模板和输出能力；执行统一规则，不再使用旧固定金额、点击门槛证明无效或核心词无限保护。
 

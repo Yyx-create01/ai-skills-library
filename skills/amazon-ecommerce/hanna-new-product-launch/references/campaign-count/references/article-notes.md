@@ -4,7 +4,7 @@
 
 介绍来源：包内README：广告活动开多少个，目标预算类目三变量。合集未列独立文章URL，已读包内README和实现。
 
-原包目录：`apollo-campaign-count`；原调用名：`apollo-campaign-count`；本库调用名：`apollo-campaign-count`。
+原包目录：`apollo-campaign-count`；原调用名：`apollo-campaign-count`；当前主入口：[hanna-new-product-launch](../../../SKILL.md)。
 
 输入：标品类型或类目词数、词储备、ASIN数、日预算。
 

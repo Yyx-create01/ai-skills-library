@@ -1,4 +1,4 @@
-> 本库维护说明：请先读 [文章与代码核对](references/article-notes.md) 和 [当前调用入口](SKILL.md)。下文保留作者原说明，历史成品/部分原始语料已排除，旧阈值与环境约定不直接用于本账户。
+> 本库维护说明：请先读 [文章与代码核对](references/article-notes.md) 和 [模块用法](usage.md)。下文保留作者原说明，历史成品/部分原始语料已排除，旧阈值与环境约定不直接用于本账户。
 
 # 搜索词意图拆分 Skills
 
@@ -61,7 +61,7 @@ python3 scripts/intent_split.py --input 你的搜索词报告.csv --outdir out
 
 ```
 搜索词意图拆分/
-├── SKILL.md                     给 AI agent 读的操作说明（含边界）
+├── usage.md                     给 AI agent 读的操作说明（含边界）
 ├── README.md                    本文件
 ├── scripts/intent_split.py      主脚本（纯标准库）
 ├── rules/buy_roots.csv          买意图词根（带权重和备注）

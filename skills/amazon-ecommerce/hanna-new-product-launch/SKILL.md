@@ -1,7 +1,7 @@
 ---
 name: hanna-new-product-launch
 description: |
-  用于亚马逊广告新品或订单尚不稳定商品的首轮架构、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。
+  用于亚马逊广告新品或订单尚不稳定商品的首轮架构、活动数量测算、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。
 metadata:
   cangjie.generated-by: cangjie-tools v2.5.0
   cangjie.capability-id: cap.hanna.new-product-launch
@@ -11,6 +11,8 @@ metadata:
   cangjie.tags: amazon-advertising, hanna
 ---
 # 亚马逊广告新品测试架构与进度自查
+
+用类目类型、候选词数、ASIN 数和日预算算活动数量情景，再用单活动能获得的点击量和测试预算决定拆组。 [估算新品首轮开几个广告活动](references/campaign-count/usage.md)
 
 ## R — 原文
 

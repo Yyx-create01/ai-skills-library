@@ -1,9 +1,11 @@
 ---
 name: amazon-ai-listing-auditor
-description: 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。
+description: 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖及 A9 词面线索，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。
 ---
 
 # AI购物与搜索意图统一审计
+
+用标题、五点、后台词和 A+ 模块做词面检查。脚本覆盖五种意图及无关风险，把缺口带回页面证据台账，再核实实际表述。 [检查页面承接了哪些搜索意图](references/a9-intent-check/usage.md)
 
 已吸收amazon-listing-intent-auditor。默认综合审计，也可只检查问答或搜索意图；同一问题共用一个证据条目，避免两份重复报告。
 

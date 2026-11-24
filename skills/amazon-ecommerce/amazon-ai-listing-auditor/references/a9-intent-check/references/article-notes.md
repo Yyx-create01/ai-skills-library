@@ -4,7 +4,7 @@
 
 介绍来源：[[万字解读] A9算法最新专利: 从搜索到流量操作系统的亚马逊算法之路](https://mp.weixin.qq.com/s/UsItPjG0G3V-gudWLO-ayw)。阅读状态：已读对应文章正文。
 
-原包目录：`apollo-skill-a9-conversion-v1`；原调用名：`apollo-skill-a9-conversion`；本库调用名：`apollo-skill-a9-conversion`。
+原包目录：`apollo-skill-a9-conversion-v1`；原调用名：`apollo-skill-a9-conversion`；当前主入口：[amazon-ai-listing-auditor](../../../SKILL.md)。
 
 输入：Listing JSON：标题、五点、后台词、A+模块及真实属性。
 

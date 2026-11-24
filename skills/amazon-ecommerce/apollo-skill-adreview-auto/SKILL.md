@@ -1,6 +1,6 @@
 ---
 name: apollo-skill-adreview-auto
-description: 搜索词与活动报表快速复盘。输入：同窗口Search Term和Campaign CSV，可选匹配与小时字段；输出：战况、词机会、活动/匹配/时段和预算候选Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。
+description: 搜索词与活动报表快速复盘，可参考 Prime Day 日汇总。输入：同窗口Search Term和Campaign CSV，可选匹配与小时字段；输出：战况、词机会、活动/匹配/时段和预算候选Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。
 metadata:
   upstream_fields:
     title: 广告复盘自动生成
@@ -10,6 +10,8 @@ metadata:
 ---
 
 # 搜索词与活动报表快速复盘
+
+指定大促日期和对照窗口，用 Notebook 按日汇总 CTR、CPC、CVR 和 ACoS。促前与促中比较、图表及结论需另行完成。 [复盘 Prime Day 前后表现](references/prime-day/usage.md)
 
 同窗口Search Term和Campaign CSV，可选匹配与小时字段 → 战况、词机会、活动/匹配/时段和预算候选Markdown。本库保留阿波罗独立来源入口，未安装到本机全局技能目录。
 

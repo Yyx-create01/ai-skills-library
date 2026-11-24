@@ -2,7 +2,7 @@
 
 本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-已收录入口 **737 项**；仓库共保留 **1,321 个文件包**（含保留技能的不同版本）。已删除包不在此表中。
+已收录入口 **732 项**；文件包目录收录 **1,316 项**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
@@ -25,18 +25,14 @@
 | [amazon-product-sample-validation](<skills/amazon-ecommerce/amazon-product-sample-validation/SKILL.md>) | 首选 | 把已确认的产品需求或VOC产品定义转成可询价规格、供应商报价对比、样品对照测试与小批量验收。适用于新品打样、改款、组套兼容性与供应商选择；不负责重新采集和分析评论。 |
 | [amazon-report-diagnosis](<skills/amazon-ecommerce/amazon-report-diagnosis/SKILL.md>) | 首选 | 搜索词九规则异常与待办筛查。输入：搜索词CSV/XLSX及可用的ASIN/广告位维度、实际经营参数；输出：排序待办、全部命中、观察池与缺失规则清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-ai-bid-algorithm](<skills/amazon-ecommerce/apollo-ai-bid-algorithm/SKILL.md>) | 首选 | 多窗口CVR与调价候选测算。输入：投放×日CSV，日期/点击/订单/订单客单价price/当前bid及目标ACoS；输出：CVR收缩估计、建议价CSV、参数摘要JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
-| [apollo-campaign-count](<skills/amazon-ecommerce/apollo-campaign-count/SKILL.md>) | 首选 | 广告首轮活动数量情景测算。输入：标品类型或类目词数、词储备、ASIN数、日预算；输出：关键词/ASIN/自动活动数量区间与结构参数JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-prompts-report](<skills/amazon-ecommerce/apollo-prompts-report/SKILL.md>) | 首选 | Alexa购物Prompts报表分析。输入：SP Prompts CSV/XLSX，含Prompt details及花费点击销售；输出：体检、集中度、意图、四象限、文本特征JSON/CSV/MD，可选图。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
-| [apollo-skill-a9-conversion](<skills/amazon-ecommerce/apollo-skill-a9-conversion/SKILL.md>) | 首选 | A9六意图与Listing承接检查。输入：Listing JSON：标题、五点、后台词、A+模块及真实属性；输出：意图覆盖矩阵、后台词分类、路径草案和动作清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-aba-attr-accel](<skills/amazon-ecommerce/apollo-skill-aba-attr-accel/SKILL.md>) | 首选 | ABA属性词广度与旺季节奏。输入：连续ABA周报、品类词、属性词根规则JSON；输出：种子ASIN、关联词、属性周矩阵、一阶差分与节奏报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-aba-peak-pick](<skills/amazon-ecommerce/apollo-skill-aba-peak-pick/SKILL.md>) | 首选 | ABA季节品方向与机会筛选。输入：连续ABA周报、节日规则包与方向词；输出：产品实体聚类、周节奏、半衰期、尾周与机会报告MD/XLSX/JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-aba-wordlist](<skills/amazon-ecommerce/apollo-skill-aba-wordlist/SKILL.md>) | 首选 | ABA反查ASIN建立相关词库。输入：ABA Top Search Terms CSV、多周竞品ASIN、目标Listing JSON；输出：最近/最佳排名、命中ASIN、相关性与分类Excel。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
-| [apollo-skill-adreview-auto](<skills/amazon-ecommerce/apollo-skill-adreview-auto/SKILL.md>) | 首选 | 搜索词与活动报表快速复盘。输入：同窗口Search Term和Campaign CSV，可选匹配与小时字段；输出：战况、词机会、活动/匹配/时段和预算候选Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-adreview-auto](<skills/amazon-ecommerce/apollo-skill-adreview-auto/SKILL.md>) | 首选 | 搜索词与活动报表快速复盘，可参考 Prime Day 日汇总。输入：同窗口Search Term和Campaign CSV，可选匹配与小时字段；输出：战况、词机会、活动/匹配/时段和预算候选Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-bid-3step](<skills/amazon-ecommerce/apollo-skill-bid-3step/SKILL.md>) | 首选 | ACoS降费分层与调整顺序。输入：同层级投放CSV、目标ACoS、稳定订单及贡献约束；输出：无单/非核心高ACoS/核心/健康分层及调整影响情景。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-competitor-lib](<skills/amazon-ecommerce/apollo-skill-competitor-lib/SKILL.md>) | 首选 | ASIN与搜索结果竞品库采集。输入：自家ASIN、核心词、公开搜索/BSR/详情页、JEV key（在线打分）；输出：保留来源与位次频次的去重竞品库、语义评分分类、Excel。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-listing-jev-audit-v1](<skills/amazon-ecommerce/apollo-skill-listing-jev-audit-v1/SKILL.md>) | 首选 | Listing规则与JEV语义审核。输入：手工Listing JSON或可访问公开ASIN；在线语义层需JEV；输出：12项规则读数、语义置信度、修改优先级与审核JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
-| [apollo-skill-listing-title](<skills/amazon-ecommerce/apollo-skill-listing-title/SKILL.md>) | 首选 | 规则生成标题候选与词位分配。输入：真实产品属性JSON、核心词、场景与有依据的卖点；输出：3个标题方向、字符/禁词检查、Highlights与词位分配。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
-| [apollo-skill-pd-review](<skills/amazon-ecommerce/apollo-skill-pd-review/SKILL.md>) | 首选 | Prime Day前后复盘参考与Notebook。输入：大促日期、前14天/促中同口径搜索词与活动数据；输出：人工复盘方案；Notebook仅日聚合CTR/CPC/CVR/ACoS片段。本项保留部分Notebook与人工方法，不是完整自动分析管线。 |
 | [apollo-skill-reddit-aplus-v1](<skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/SKILL.md>) | 首选 | 结合阿波罗上下篇，将已有Reddit讨论与产品事实转成问题面、卖点人群、视觉令牌、A+模块方案、出图提示词及验收清单。适用于从消费者证据规划A+或检查图片任务重复；成品图生成与文字合成需另接工具，包内不含绘图引擎。 |
 | [apollo-skill-reddit-demand](<skills/amazon-ecommerce/apollo-skill-reddit-demand/SKILL.md>) | 首选 | Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-related-traffic](<skills/amazon-ecommerce/apollo-skill-related-traffic/SKILL.md>) | 首选 | Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7类推荐位、广告与品牌设置；输出：推荐位状态、三层配置检查、场景人群语义线索和建议。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
@@ -45,7 +41,6 @@
 | [lingxing-keyword-coverage](<skills/amazon-ecommerce/lingxing-keyword-coverage/SKILL.md>) | 首选 | 用领星 MCP 核对亚马逊 SP 拓词词池、已有精准覆盖及启用词的实际表现，检查分页与 SKU 归属，输出逐词去向和补投队列。适用于拓词后的查漏、重复投放审计和已启用关键词复核；新建广告或实际改价沿用对应执行技能。 |
 | [lingxing-search-term-roots](<skills/amazon-ecommerce/lingxing-search-term-roots/SKILL.md>) | 首选 | 用领星 MCP 的完整搜索词报表，为指定子体清洗完整搜索词及双词、三词词根，核分页、SKU归属、CVR完整分母和低样本，输出可复核词池。适用于60/90天出单词挖掘和海铺前选词；广告创建交给执行技能，单独否词不走本入口。 |
 | [lingxing-sp-test-launch](<skills/amazon-ecommerce/lingxing-sp-test-launch/SKILL.md>) | 首选 | 通过领星 MCP 为审核后的词池分组创建或复核 SP 测试广告，区分词数与活动数、每日与累计预算，生成分批参数、保存逐项回执及成功ID，完成配置回查。适用于低价海铺、小预算关键词试投和中断续建；单独选词或否词使用对应技能。 |
-| [search-term-intent-split](<skills/amazon-ecommerce/search-term-intent-split/SKILL.md>) | 首选 | 搜索词买逛待定意图分层。输入：搜索词CSV/XLSX、品类买/逛词根、品牌与经营参数；输出：意图标签、命中词根、投放/否定候选/观察清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [sp-impression-share-report](<skills/amazon-ecommerce/sp-impression-share-report/SKILL.md>) | 首选 | SP搜索词曝光份额体检。输入：同站点同窗口SP搜索词曝光份额CSV，含IS/ISR与表现列；输出：词级汇总、份额分档、SP广告曝光池估计与竞争位置读数。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [academic-verify](<skills/general/academic-verify/SKILL.md>) | 首选 | Verify a research claim or academic citation by tracing it through publication → methodology → raw data → independent replication. Routes through perplexity-res |
 | [accessibility-and-inclusive-visualization](<skills/general/accessibility-and-inclusive-visualization/SKILL.md>) | 首选 | Make data visualizations accessible and inclusive. Use when the user needs chart or diagram accessibility guidance, text alternatives for complex visuals, color |
@@ -72,7 +67,7 @@
 | [airtable-cli](<skills/development-automation/airtable-cli/SKILL.md>) | 首选 | Lists bases, reads and writes records, manages tables and fields, filters and searches data in Airtable via the `airtable-mcp` CLI. Use when the task involves A |
 | [airtable-filters](<skills/general/airtable-filters/SKILL.md>) | 首选 | Use this skill when the user wants to find, filter, or narrow down Airtable records by field values, even when they don't explicitly say "filter." |
 | [airtable-overview](<skills/general/airtable-overview/SKILL.md>) | 首选 | Explains what Airtable is and how data is structured — bases, tables, fields, records, views, automations, and interfaces. Use when you need context about the A |
-| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | 首选 | 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。 |
+| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | 首选 | 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖及 A9 词面线索，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。 |
 | [amazon-bundle-automation](<skills/amazon-ecommerce/amazon-bundle-automation/SKILL.md>) | 首选 | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-automation](<variants/amazon-bundle-automation/5926c5e1d726/SKILL.md>) | 其他保留版本 | Read two-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-automation](<variants/amazon-bundle-automation/f146438287c3/SKILL.md>) | 其他保留版本 | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
@@ -616,7 +611,7 @@
 | [hanna-amazon-ads](<skills/amazon-ecommerce/hanna-amazon-ads/SKILL.md>) | 首选 | Hanna亚马逊广告运营总入口。用于未明确子任务的跨环节诊断、课程概览与术语，以及广告目标、流量结构、报表口径、否词检查、竞价预算实验、预算测算、自然单实验、广告相关Listing改进和广告类型选择。若需求已明确为建词库、新品测试、RES→PER迁移、ACoS诊断、老品增量或库存 |
 | [hanna-growth-plan](<skills/amazon-ecommerce/hanna-growth-plan/SKILL.md>) | 首选 | 用于亚马逊老品已有稳定贡献后要拓量、扩中长尾/ASIN、寻找低成本替代流量，或把SP胜出候选扩到SBV/SD时，制定保护核心与限制探索的预算及复测计划。触发：老品增量、单量瓶颈、scale、alternative traffic。纯ACoS降费、新品首轮架构、单个bid/广告位试 |
 | [hanna-keyword-research](<skills/amazon-ecommerce/hanna-keyword-research/SKILL.md>) | 首选 | 用于亚马逊广告核心词正查、同赛道ASIN反查、词表去重分层、全量词根表现计算和受控测试队列。仅迁移已验证赢家、只求预算公式或诊断现有ACoS问题时不单独触发；不把人工组合冒充真实搜索词。 |
-| [hanna-new-product-launch](<skills/amazon-ecommerce/hanna-new-product-launch/SKILL.md>) | 首选 | 用于亚马逊广告新品或订单尚不稳定商品的首轮架构、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。 |
+| [hanna-new-product-launch](<skills/amazon-ecommerce/hanna-new-product-launch/SKILL.md>) | 首选 | 用于亚马逊广告新品或订单尚不稳定商品的首轮架构、活动数量测算、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。 |
 | [hanna-res-per-migration](<skills/amazon-ecommerce/hanna-res-per-migration/SKILL.md>) | 首选 | 用于亚马逊广告把已有真实表现的搜索词/ASIN从RES探索转入PER精细管理、核心保护、源否定审核及迁移回滚。没有词级成熟证据的首次测试、纯竞价预算实验或自然增量因果测试时不单独触发。 |
 | [hanna-scenario-triage](<skills/amazon-ecommerce/hanna-scenario-triage/SKILL.md>) | 首选 | 用于亚马逊广告遇断货/补货、大促/过季、CVR暴跌或ACoS暴涨、竞品促销、新品有投却不动等事件时，先核可售、归因和漏斗，再给分支处置、停损与恢复计划。触发：stockout recovery、conversion shock、promotion、launch troublesh |
 | [hatch-pet](<skills/general/hatch-pet/SKILL.md>) | 首选 | Create, repair, validate, visually QA, and package Codex-compatible animated pets and pet spritesheets from character art, generated images, company or prospect |
@@ -733,7 +728,7 @@
 | [learn](<variants/learn/f9786d4f68b2/SKILL.md>) | 其他保留版本 | Manage project learnings. Review, search, prune, and export what gstack has learned across sessions. Use when asked to "what have we learned", "show learnings", |
 | [liking](<skills/marketing-copywriting/liking/SKILL.md>) | 首选 | 当用户发现自己对提出请求的人产生了超乎寻常的好感、或意识到好感正在影响自己的判断时激活此 skill。 典型场景：被销售员的热情和相似性打动、因为朋友推荐而购买不需要的东西、被恭维后难以拒绝请求、因外表魅力而信任陌生人。 不适用于：基于理性的产品和方案比较、正常社交中自然产生的好感、已建立长期信任关系的人际互动。  |
 | [linear](<skills/apps-integrations/linear/SKILL.md>) | 首选 | Manage issues, projects & team workflows in Linear. Use when the user wants to read, create or updates tickets in Linear. |
-| [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | 首选 | 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有UR |
+| [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | 首选 | 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、规则生成标题候选、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有UR |
 | [listing-optimizer](<variants/listing-optimizer/9a7c19c89d1a/SKILL.md>) | 其他保留版本 | TRIGGER IMMEDIATELY when the user: - Says anything about optimizing, improving, rewriting, or fixing an Amazon/亚马逊 listing, product page, title, bullets/bullet  |
 | [long-vs-short-copy](<skills/marketing-copywriting/long-vs-short-copy/SKILL.md>) | 首选 | 当用户纠结文案该写长还是写短时调用。适用于：规划广告/邮件/着陆页篇幅、 别人说"没人看长文案"时需要决策依据、产品复杂不知道该写多少。 核心信号：用户在问"文案写多长合适""会不会太长了"。 不适用于：已有明确篇幅要求、纯社交媒体短文案。  |
 | [lowball](<skills/marketing-copywriting/lowball/SKILL.md>) | 首选 | 当优惠条件在交易即将完成时被悄悄撤回，或用户发现最初做决定的理由已不存在却仍想继续时激活。用于识别"承诺自生长"机制并做出理性重评估。 不适用于: 正常的价格调整、交易条款的透明变更、无承诺情境下的条件变化。  |

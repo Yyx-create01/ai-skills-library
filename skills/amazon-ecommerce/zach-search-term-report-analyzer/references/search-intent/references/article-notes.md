@@ -4,7 +4,7 @@
 
 介绍来源：包内README：搜索词意图拆分。合集未列独立文章URL，已读包内README和实现。
 
-原包目录：`search-term-intent-split`；原调用名：`search-term-intent-split`；本库调用名：`search-term-intent-split`。
+原包目录：`search-term-intent-split`；原调用名：`search-term-intent-split`；当前主入口：[zach-search-term-report-analyzer](../../../SKILL.md)。
 
 输入：搜索词CSV/XLSX、品类买/逛词根、品牌与经营参数。
 

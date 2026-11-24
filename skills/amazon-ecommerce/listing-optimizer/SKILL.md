@@ -1,6 +1,6 @@
 ---
 name: listing-optimizer
-description: 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有URL就自动重写整页。
+description: 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、规则生成标题候选、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有URL就自动重写整页。
 ---
 
 ## 合并模式与规则优先级
@@ -9,6 +9,8 @@ description: 优化已有亚马逊Listing或指定模块，诊断并改写标题
 
 
 # Listing 优化工具
+
+提供产品事实、站点和关键词，生成三组标题及词位建议。按目标站点和类目复核字符限制，保留能由产品资料支持的表达。 [生成标题候选](references/title-candidates/usage.md)
 
 ## 概述
 

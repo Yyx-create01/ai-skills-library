@@ -4,7 +4,7 @@
 
 介绍来源：[[送PD复盘Skills]Prime Day战况数据复盘:下一轮广告该怎么投？](https://mp.weixin.qq.com/s/M697q8D7GzhOkL4WBsPW4w)。阅读状态：已读对应文章正文。
 
-原包目录：`apollo-skill-pd-review-v1`；原调用名：`apollo-skill-pd-review`；本库调用名：`apollo-skill-pd-review`。
+原包目录：`apollo-skill-pd-review-v1`；原调用名：`apollo-skill-pd-review`；当前主入口：[apollo-skill-adreview-auto](../../../SKILL.md)。
 
 输入：大促日期、前14天/促中同口径搜索词与活动数据。
 

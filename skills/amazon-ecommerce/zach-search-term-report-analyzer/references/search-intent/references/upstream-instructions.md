@@ -1,4 +1,4 @@
-> 原作者入口存档。仅供核对来源和操作细节；本库调用以当前 SKILL.md 与 article-notes.md 的修订边界为准。
+> 原作者入口存档。仅供核对来源和操作细节；本库调用以[模块用法](../usage.md) 与 article-notes.md 的修订边界为准。
 
 ---
 name: search-term-intent-split

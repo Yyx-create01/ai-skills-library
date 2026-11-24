@@ -1,4 +1,4 @@
-# 62项Skill：功能、资料与调用示例
+# 57项Skill：功能、资料与调用示例
 
 [返回分类](README.md) · [阿波罗来源对照](APOLLO-GUIDE.md) · [结构化目录](catalog.zh-CN.json)
 
@@ -33,14 +33,14 @@
 | BA热词 / SQP / SP搜索词 / Prompts / IS / 路径 | 分别是市场Top3份额、品牌搜索漏斗、实际付费词、AI购物提问、广告曝光份额、触点路径六种数据；不能替换输入或混算分母。 |
 | 两套SQP | `sqp-brand-analysis` 保留既有周报；Apollo版本输出核心/机会/失守/进出列，代码机会比值为品牌购买份额÷曝光份额，和其文章的大盘Purchase Rate÷曝光份额不同。 |
 | Reddit需求 / Reddit→A+ | 前者采集和统计讨论；后者读取已有语料加产品事实，生成卖点、视觉令牌及图片方案。后者不含绘图引擎；真实图需另用绘图工具和验收。 |
-| 标题生成 / Listing审核 / 意图覆盖 / 关联位 | Apollo四项依次负责规则拼候选、12规则与JEV语义、词面六意图、人工推荐位与配置检查；完整已有页面重写仍选 `listing-optimizer`，跨问答证据审计选 `amazon-ai-listing-auditor`。 |
-| 广告综合复盘 / 九规则诊断 / 账户结构 / PD | 分别看多维全局、待办优先级、实际花费三层、节日前后比较；PD包只有部分Notebook，其他分析需人工补完。 |
+| 标题生成 / Listing审核 / 意图覆盖 / 关联位 | 标题候选用 [listing-optimizer](listing-optimizer/SKILL.md)。规则与 JEV 审核用 [apollo-skill-listing-jev-audit-v1](apollo-skill-listing-jev-audit-v1/SKILL.md)。词面意图和页面证据用 [amazon-ai-listing-auditor](amazon-ai-listing-auditor/SKILL.md)。推荐位检查用 [apollo-skill-related-traffic](apollo-skill-related-traffic/SKILL.md)。 |
+| 广告综合复盘 / 九规则诊断 / 账户结构 / PD | 综合复盘及 Prime Day 按日汇总参考用 [apollo-skill-adreview-auto](apollo-skill-adreview-auto/SKILL.md)。按待办优先级筛查用 [amazon-report-diagnosis](amazon-report-diagnosis/SKILL.md)。检查花费结构用 [amazon-ad-account-structure](amazon-ad-account-structure/SKILL.md)。 |
 | 三步降费 / AI候选价 / 领星执行 | `apollo-skill-bid-3step` 排先调谁，`apollo-ai-bid-algorithm` 算多窗口CVR与候选值，`lingxing-bid-review` 按当前授权预检执行回查。前两项不是可直接导入的改价指令。 |
-| 意图分层 / 逐词否定 | `search-term-intent-split` 是买/逛/待定词面线索；`zach-search-term-report-analyzer` 承接统一CPA预算、逐词证据与词组误伤审核。前者的否定清单必须复审。 |
-| 活动数量 / 新品架构 / SP创建 | `apollo-campaign-count` 仅算数量情景；`hanna-new-product-launch` 规划架构和测试；`lingxing-sp-test-launch` 承接已授权分组创建及回查。 |
+| 意图分层 / 逐词否定 | 在 [zach-search-term-report-analyzer](zach-search-term-report-analyzer/SKILL.md) 内选买逛分层。标签只提供线索，否定仍需逐词证据与命中范围复核。 |
+| 活动数量 / 新品架构 / SP创建 | 用 [hanna-new-product-launch](hanna-new-product-launch/SKILL.md) 估算活动数量并规划首轮测试。需要实际创建和回查时进入 [lingxing-sp-test-launch](lingxing-sp-test-launch/SKILL.md)。 |
 | 竞品建库 / 竞品对比 / 市场进入 | Apollo建库提供ASIN/搜索/BSR原料，`competitive-analysis` 读已有表做对比，`zach-product-research` 做完整市场进入评估。 |
 
-新增包保留独立来源，没有自动合并或删除原技能。广告原脚本未接统一策略引擎，动作字段只能作待复核草稿；用户确认的累计CPA规则优先。
+22 个阿波罗来源包中，17 项保留独立入口，4 项作为主 Skill 内的工具，1 项作为复盘参考。广告原脚本未接统一策略引擎，动作字段只能作待复核草稿；用户确认的累计CPA规则优先。
 
 
 <a id="selection"></a>
@@ -303,7 +303,7 @@ SQP核心词、份额与周漏斗。输入：已整理week/search_query及大盘
 
 <a id="listing"></a>
 
-## Listing制作、审计与本地化（8项）
+## Listing制作、审计与本地化（6项）
 
 <a id="amazon-listing-generator"></a>
 
@@ -317,6 +317,7 @@ SQP核心词、份额与周漏斗。输入：已整理week/search_query及大盘
 - 边界：可复用代码、规则与模板已恢复并完成离线合成测试。仍需本次资料和模型环境；在线采集、飞书及完整业务产出未验证。历史字符政策需按站点类目核实。
 - [技能入口](amazon-listing-generator/SKILL.md)
 
+<a id="apollo-skill-listing-title"></a>
 <a id="listing-optimizer"></a>
 
 ### 已有Listing诊断与重写 · `listing-optimizer`
@@ -327,8 +328,10 @@ SQP核心词、份额与周漏斗。输入：已整理week/search_query及大盘
 - 输出：英文优化文案、中文逐模块诊断和HTML汇总。
 - 调用例：诊断这个父体和三个子体的标题、五点与搜索词，再按确认方向输出重写版。
 - 边界：适合已有页面的逐模块改进；诊断与重写有阶段安排，不等于自动发布。
+- [生成标题候选](listing-optimizer/references/title-candidates/usage.md)。提供产品事实、站点和关键词，生成三组标题及词位建议。按目标站点和类目复核字符限制，保留能由产品资料支持的表达。
 - [技能入口](listing-optimizer/SKILL.md)
 
+<a id="apollo-skill-a9-conversion"></a>
 <a id="amazon-ai-listing-auditor"></a>
 
 ### Listing问答证据与搜索意图审计 · `amazon-ai-listing-auditor`
@@ -339,6 +342,7 @@ SQP核心词、份额与周漏斗。输入：已整理week/search_query及大盘
 - 输出：证据台账、搜索路径、FAQ缺口、页面模块修改及优先级；按需改文案。
 - 调用例：审查这条Listing，结合AI购物问答和六类搜索意图，指出缺失证据。
 - 边界：内容审计不代表实际Alexa采集、推荐或官方获标验证；缺资料标未知。
+- [检查页面承接了哪些搜索意图](amazon-ai-listing-auditor/references/a9-intent-check/usage.md)。用标题、五点、后台词和 A+ 模块做词面检查。脚本覆盖五种意图及无关风险，把缺口带回页面证据台账，再核实实际表述。
 - [技能入口](amazon-ai-listing-auditor/SKILL.md)
 
 <a id="doubao-listing-localization"></a>
@@ -352,19 +356,6 @@ SQP核心词、份额与周漏斗。输入：已整理week/search_query及大盘
 - 调用例：把这份中文商品资料转成日本站表达，并检查属性、变体和页面可售问题。
 - 边界：适合跨站点或跨平台迁移；平台规则应查官方资料，不能套用统一的美国站文案规范。
 - [技能入口](doubao-listing-localization/SKILL.md)
-
-<a id="apollo-skill-a9-conversion"></a>
-
-### A9六意图与Listing承接检查 · `apollo-skill-a9-conversion`
-
-A9六意图与Listing承接检查。输入：Listing JSON：标题、五点、后台词、A+模块及真实属性；输出：意图覆盖矩阵、后台词分类、路径草案和动作清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。
-
-- 输入：Listing JSON：标题、五点、后台词、A+模块及真实属性
-- 输出：意图覆盖矩阵、后台词分类、路径草案和动作清单
-- 调用例：用 $apollo-skill-a9-conversion 处理本次对应资料，先核来源和口径，再输出意图覆盖矩阵、后台词分类、路径草案和动作清单。
-- 边界：脚本用词面和模块标签启发式检查5种意图×3个位置，另列无关风险；不测真实CVR、不还原官方排名算法。；60/15/15/10是作者后台词配比建议，非专利权重；前80字符也是作者检查口径。竞品研究词不能直接写进自家后台词。；文章讨论查询改写路径；SQP聚合漏斗不能还原单个顾客会话。与amazon-ai-listing-auditor相比，本项更偏确定性词面检查。
-- [技能入口](apollo-skill-a9-conversion/SKILL.md)
-- [文章、实现差异与资源说明](apollo-skill-a9-conversion/references/article-notes.md)；验证：离线作者自检/合成样例试跑；未做真实业务验收。
 
 <a id="apollo-skill-listing-jev-audit-v1"></a>
 
@@ -392,22 +383,9 @@ Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7�
 - [技能入口](apollo-skill-related-traffic/SKILL.md)
 - [文章、实现差异与资源说明](apollo-skill-related-traffic/references/article-notes.md)；验证：离线作者自检/合成样例试跑；未做真实业务验收。
 
-<a id="apollo-skill-listing-title"></a>
-
-### 规则生成标题候选与词位分配 · `apollo-skill-listing-title`
-
-规则生成标题候选与词位分配。输入：真实产品属性JSON、核心词、场景与有依据的卖点；输出：3个标题方向、字符/禁词检查、Highlights与词位分配。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。
-
-- 输入：真实产品属性JSON、核心词、场景与有依据的卖点
-- 输出：3个标题方向、字符/禁词检查、Highlights与词位分配
-- 调用例：用 $apollo-skill-listing-title 处理本次对应资料，先核来源和口径，再输出3个标题方向、字符/禁词检查、Highlights与词位分配。
-- 边界：代码是拼接与词面启发式，不调用生成模型；建议需人工审读。标题核心本身过长时仍可能超限。；MAX_TITLE=75为作者硬编码默认，本轮未验证为现行全站规则；按目标站点类目核实后再使用，不能把扫描命中直接叫违规。；与listing-optimizer区别：本项提供可复现规则候选和字符复查，前者承接已有页面诊断重写；与Listing审核项区别：本项负责生成。
-- [技能入口](apollo-skill-listing-title/SKILL.md)
-- [文章、实现差异与资源说明](apollo-skill-listing-title/references/article-notes.md)；验证：离线作者自检/合成样例试跑；未做真实业务验收。
-
 <a id="ads"></a>
 
-## 广告投放与优化（23项）
+## 广告投放与优化（20项）
 
 <a id="hanna-amazon-ads"></a>
 
@@ -433,6 +411,7 @@ Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7�
 - 边界：适合广告选词与探索；不能把人工组合词当成真实搜索记录，长期产品线资产表选keyword-asset-library。
 - [技能入口](hanna-keyword-research/SKILL.md)
 
+<a id="apollo-campaign-count"></a>
 <a id="hanna-new-product-launch"></a>
 
 ### 新品广告架构与测试节奏 · `hanna-new-product-launch`
@@ -443,8 +422,10 @@ Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7�
 - 输出：首轮广告结构、预算情景、测试安排与进度检查点。
 - 调用例：这个新品还没稳定出单，帮我设计首轮广告测试和预算情景。
 - 边界：适合从零测试；成熟赢家迁移选res-per-migration，突发异常选scenario-triage。
+- [估算新品首轮开几个广告活动](hanna-new-product-launch/references/campaign-count/usage.md)。用类目类型、候选词数、ASIN 数和日预算算活动数量情景，再用单活动能获得的点击量和测试预算决定拆组。
 - [技能入口](hanna-new-product-launch/SKILL.md)
 
+<a id="search-term-intent-split"></a>
 <a id="zach-search-term-report-analyzer"></a>
 
 ### 广告搜索词分析、否词与测试止损 · `zach-search-term-report-analyzer`
@@ -455,6 +436,7 @@ Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7�
 - 输出：六类报告、否词/否ASIN候选、独立暂停清单、预算与证据明细。
 - 调用例：分析这份搜索词报告，客单价30美元、目标ACoS20%，默认6美元预警、12美元暂停；先确认归因。
 - 边界：逐词有证据才否定；词根不继承效果结论；测试暂停不等于否词；聚合建议须定位投放ID。离线90项通过，真实投放未验证。
+- [区分搜索词中的购买和浏览意图](zach-search-term-report-analyzer/references/search-intent/usage.md)。用搜索词报表和品类词根标出买、逛、待定及命中依据。仅取意图线索，投放、暂停及否定按主流程的累计 CPA、逐词证据和命中范围复核。
 - [技能入口](zach-search-term-report-analyzer/SKILL.md)
 
 <a id="hanna-acos-diagnosis"></a>
@@ -566,6 +548,7 @@ Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7�
 - [技能入口](apollo-ai-bid-algorithm/SKILL.md)
 - [文章、实现差异与资源说明](apollo-ai-bid-algorithm/references/article-notes.md)；验证：离线作者自检/合成样例试跑；未做真实业务验收。
 
+<a id="apollo-skill-pd-review"></a>
 <a id="apollo-skill-adreview-auto"></a>
 
 ### 搜索词与活动报表快速复盘 · `apollo-skill-adreview-auto`
@@ -576,34 +559,9 @@ Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7�
 - 输出：战况、词机会、活动/匹配/时段和预算候选Markdown
 - 调用例：用 $apollo-skill-adreview-auto 处理本次对应资料，先核来源和口径，再输出战况、词机会、活动/匹配/时段和预算候选Markdown。
 - 边界：多维汇总后重算比率；搜索词明细需先核跨行聚合粒度。缺小时不推时段、跨报表同笔总计不重复相加。；原代码花费5、2单/20%和无销售暂停等为粗筛候选，并未执行用户统一CPA政策；运行结果须二次审核，不能直接执行。；与报表诊断区别：本项给全局多维复盘，诊断项按规则压成待办；与PD项区别：本项无需节日前后双窗口。
+- [复盘 Prime Day 前后表现](apollo-skill-adreview-auto/references/prime-day/usage.md)。指定大促日期和对照窗口，用 Notebook 按日汇总 CTR、CPC、CVR 和 ACoS。促前与促中比较、图表及结论需另行完成。
 - [技能入口](apollo-skill-adreview-auto/SKILL.md)
 - [文章、实现差异与资源说明](apollo-skill-adreview-auto/references/article-notes.md)；验证：离线作者自检/合成样例试跑；未做真实业务验收。
-
-<a id="apollo-skill-pd-review"></a>
-
-### Prime Day前后复盘参考与Notebook · `apollo-skill-pd-review`
-
-Prime Day前后复盘参考与Notebook。输入：大促日期、前14天/促中同口径搜索词与活动数据；输出：人工复盘方案；Notebook仅日聚合CTR/CPC/CVR/ACoS片段。本项保留部分Notebook与人工方法，不是完整自动分析管线。
-
-- 输入：大促日期、前14天/促中同口径搜索词与活动数据
-- 输出：人工复盘方案；Notebook仅日聚合CTR/CPC/CVR/ACoS片段
-- 调用例：用 $apollo-skill-pd-review 处理本次对应资料，先核来源和口径，再输出人工复盘方案；Notebook仅日聚合CTR/CPC/CVR/ACoS片段。
-- 边界：包内Notebook仅读ST并日聚合，campaign路径未被使用；没有完整新词/消失词、小时、匹配迁移及出图自动管线。不得称已验证全流程。；保留空输出Notebook并补import os；原历史PNG与报告不作为可复用输入上传。日期为示例，须换本次活动，不当真实Prime Day日历。；按文章人工比较新增/消失成交词、长尾、匹配与时段；固定19点、2单20%是案例经验。缺源数据不能从历史成品倒推当前结论。
-- [技能入口](apollo-skill-pd-review/SKILL.md)
-- [文章、实现差异与资源说明](apollo-skill-pd-review/references/article-notes.md)；验证：部分Notebook日聚合合成数据验证；完整大促管线缺失。
-
-<a id="apollo-campaign-count"></a>
-
-### 广告首轮活动数量情景测算 · `apollo-campaign-count`
-
-广告首轮活动数量情景测算。输入：标品类型或类目词数、词储备、ASIN数、日预算；输出：关键词/ASIN/自动活动数量区间与结构参数JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。
-
-- 输入：标品类型或类目词数、词储备、ASIN数、日预算
-- 输出：关键词/ASIN/自动活动数量区间与结构参数JSON
-- 调用例：用 $apollo-campaign-count 处理本次对应资料，先核来源和口径，再输出关键词/ASIN/自动活动数量区间与结构参数JSON。
-- 边界：脚本按组容量取ceil，标品额外给头部2词独立活动；结果不等于一个词一个活动，也不保证每个活动吃够点击。；50美元及150/500词是作者经验，预算币种不可直接迁移；半标品当前走标品分支，须人工确认。；本地合集未给可核对的独立介绍文章链接，已读README和代码；不补猜链接。与新品架构技能区别：本项仅数量情景测算。
-- [技能入口](apollo-campaign-count/SKILL.md)
-- [文章、实现差异与资源说明](apollo-campaign-count/references/article-notes.md)；验证：离线作者自检/合成样例试跑；未做真实业务验收。
 
 <a id="amazon-ad-account-structure"></a>
 
@@ -643,19 +601,6 @@ Alexa购物Prompts报表分析。输入：SP Prompts CSV/XLSX，含Prompt detail
 - 边界：先按Prompt聚合重算CTR/ACoS，再比较意图和特征；促销/ASIN/市场变化仍会混淆，文本相关不证明改字能提高匹配或销售。；本项分析实际Prompts报告，非旧Rufus聊天/自动提问流程；是否存在、归因窗口和字段以用户当前导出为准。文章出现有点击/有曝光两种口径，不自造报告覆盖范围。；组内20条是经验筛查非成熟证明；不要求默认写公众号或模仿作者口吻，文章/飞书发布仅在用户要求时另做。
 - [技能入口](apollo-prompts-report/SKILL.md)
 - [文章、实现差异与资源说明](apollo-prompts-report/references/article-notes.md)；验证：离线作者自检/合成样例试跑；未做真实业务验收。
-
-<a id="search-term-intent-split"></a>
-
-### 搜索词买逛待定意图分层 · `search-term-intent-split`
-
-搜索词买逛待定意图分层。输入：搜索词CSV/XLSX、品类买/逛词根、品牌与经营参数；输出：意图标签、命中词根、投放/否定候选/观察清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。
-
-- 输入：搜索词CSV/XLSX、品类买/逛词根、品牌与经营参数
-- 输出：意图标签、命中词根、投放/否定候选/观察清单
-- 调用例：用 $search-term-intent-split 处理本次对应资料，先核来源和口径，再输出意图标签、命中词根、投放/否定候选/观察清单。
-- 边界：买/逛由词形线索而非CVR决定；冲突买优先、未命中待定只是可调规则，需按语言/品类复核。；原脚本建议先词组否定、买词超限仍观察、默认客单价止损均与已确认政策不一致；输出全部视为草稿，不直接执行或自动续测。；应先用统一规则做累计CPA预算状态，再按逐词不匹配证据及完整命中范围审核否定；只因逛、待定或零单不能永久否词。合集未给独立文章链接。
-- [技能入口](search-term-intent-split/SKILL.md)
-- [文章、实现差异与资源说明](search-term-intent-split/references/article-notes.md)；验证：离线作者自检/合成样例试跑；未做真实业务验收。
 
 <a id="sp-impression-share-report"></a>
 

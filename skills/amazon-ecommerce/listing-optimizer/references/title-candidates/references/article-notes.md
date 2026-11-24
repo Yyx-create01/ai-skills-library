@@ -4,7 +4,7 @@
 
 介绍来源：[[送Skills]75字符标题新规后，AI一键生成Listing优化](https://mp.weixin.qq.com/s/hS6vIKHrBIsn1UgRdnCzMQ)。阅读状态：已读对应文章正文。
 
-原包目录：`apollo-skill-listing-title-v1`；原调用名：`apollo-skill-listing-title`；本库调用名：`apollo-skill-listing-title`。
+原包目录：`apollo-skill-listing-title-v1`；原调用名：`apollo-skill-listing-title`；当前主入口：[listing-optimizer](../../../SKILL.md)。
 
 输入：真实产品属性JSON、核心词、场景与有依据的卖点。
 

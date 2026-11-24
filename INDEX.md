@@ -2,9 +2,9 @@
 
 本次新增[阿波罗22项与文章核对](reports/apollo-import-20261124.md)，并补齐此前已上传的4项领星入口。既有记录：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-[亚马逊技能中文分类导航：按8类业务和1类工具查找62项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
+[亚马逊技能中文分类导航：按8类业务和1类工具查找57项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
 
-**当前保留 737 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
+**当前保留 732 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
 
 [中文领域与工具说明](reports/domain-guide-zh.md) · [完整用途CSV](reports/domain-catalog.csv) · [本轮删除记录](reports/specialized-purge.md)
 
@@ -16,31 +16,26 @@
 | [lingxing-keyword-coverage](skills/amazon-ecommerce/lingxing-keyword-coverage/SKILL.md) | amazon-ecommerce | 领星关键词覆盖查漏：逐词已覆盖/漏投/表现复核与补投队列。 |
 | [lingxing-sp-test-launch](skills/amazon-ecommerce/lingxing-sp-test-launch/SKILL.md) | amazon-ecommerce | 领星SP测试分组创建与回查：批次参数、逐项回执、成功ID及配置回查。 |
 | [lingxing-bid-review](skills/amazon-ecommerce/lingxing-bid-review/SKILL.md) | amazon-ecommerce | 领星竞价调整、恢复与复盘：逐项调整方案、预检、执行回查和前后期复盘。 |
-| [apollo-skill-a9-conversion](skills/amazon-ecommerce/apollo-skill-a9-conversion/SKILL.md) | amazon-ecommerce | A9六意图与Listing承接检查：意图覆盖矩阵、后台词分类、路径草案和动作清单。 |
 | [apollo-skill-aba-wordlist](skills/amazon-ecommerce/apollo-skill-aba-wordlist/SKILL.md) | amazon-ecommerce | ABA反查ASIN建立相关词库：最近/最佳排名、命中ASIN、相关性与分类Excel。 |
 | [apollo-skill-aba-attr-accel](skills/amazon-ecommerce/apollo-skill-aba-attr-accel/SKILL.md) | amazon-ecommerce | ABA属性词广度与旺季节奏：种子ASIN、关联词、属性周矩阵、一阶差分与节奏报告。 |
 | [apollo-skill-aba-peak-pick](skills/amazon-ecommerce/apollo-skill-aba-peak-pick/SKILL.md) | amazon-ecommerce | ABA季节品方向与机会筛选：产品实体聚类、周节奏、半衰期、尾周与机会报告MD/XLSX/JSON。 |
 | [apollo-ai-bid-algorithm](skills/amazon-ecommerce/apollo-ai-bid-algorithm/SKILL.md) | amazon-ecommerce | 多窗口CVR与调价候选测算：CVR收缩估计、建议价CSV、参数摘要JSON。 |
 | [apollo-skill-listing-jev-audit-v1](skills/amazon-ecommerce/apollo-skill-listing-jev-audit-v1/SKILL.md) | amazon-ecommerce | Listing规则与JEV语义审核：12项规则读数、语义置信度、修改优先级与审核JSON。 |
 | [apollo-skill-related-traffic](skills/amazon-ecommerce/apollo-skill-related-traffic/SKILL.md) | amazon-ecommerce | Listing关联推荐位与内容缺口：推荐位状态、三层配置检查、场景人群语义线索和建议。 |
-| [apollo-skill-listing-title](skills/amazon-ecommerce/apollo-skill-listing-title/SKILL.md) | amazon-ecommerce | 规则生成标题候选与词位分配：3个标题方向、字符/禁词检查、Highlights与词位分配。 |
 | [apollo-skill-reddit-aplus-v1](skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/SKILL.md) | amazon-ecommerce | 结合阿波罗上下篇，将已有Reddit讨论与产品事实转成问题面、卖点人群、视觉令牌、A+模块方案、出图提示词及验收清单。适用于从消费者证据规划A+或检查图片任务重复；成品图生成与文字合成需另接工具，包内不含绘图引擎。 |
 | [apollo-skill-reddit-demand](skills/amazon-ecommerce/apollo-skill-reddit-demand/SKILL.md) | amazon-ecommerce | Reddit品类讨论采集与统计：社区/评论长尾/词频统计、5张图和数据报告。 |
 | [apollo-skill-sqp-analysis](skills/amazon-ecommerce/apollo-skill-sqp-analysis/SKILL.md) | amazon-ecommerce | SQP核心词、份额与周漏斗：核心/机会/失守/进出列清单、Top5和漏斗Markdown。 |
 | [apollo-skill-adreview-auto](skills/amazon-ecommerce/apollo-skill-adreview-auto/SKILL.md) | amazon-ecommerce | 搜索词与活动报表快速复盘：战况、词机会、活动/匹配/时段和预算候选Markdown。 |
-| [apollo-skill-pd-review](skills/amazon-ecommerce/apollo-skill-pd-review/SKILL.md) | amazon-ecommerce | Prime Day前后复盘参考与Notebook：人工复盘方案；Notebook仅日聚合CTR/CPC/CVR/ACoS片段。 |
-| [apollo-campaign-count](skills/amazon-ecommerce/apollo-campaign-count/SKILL.md) | amazon-ecommerce | 广告首轮活动数量情景测算：关键词/ASIN/自动活动数量区间与结构参数JSON。 |
 | [amazon-ad-account-structure](skills/amazon-ecommerce/amazon-ad-account-structure/SKILL.md) | amazon-ecommerce | 账户探索承接防守结构透视：三层活动/账户透视、主导层、命名偏离表。 |
 | [amazon-report-diagnosis](skills/amazon-ecommerce/amazon-report-diagnosis/SKILL.md) | amazon-ecommerce | 搜索词九规则异常与待办筛查：排序待办、全部命中、观察池与缺失规则清单。 |
 | [apollo-prompts-report](skills/amazon-ecommerce/apollo-prompts-report/SKILL.md) | amazon-ecommerce | Alexa购物Prompts报表分析：体检、集中度、意图、四象限、文本特征JSON/CSV/MD，可选图。 |
-| [search-term-intent-split](skills/amazon-ecommerce/search-term-intent-split/SKILL.md) | amazon-ecommerce | 搜索词买逛待定意图分层：意图标签、命中词根、投放/否定候选/观察清单。 |
 | [sp-impression-share-report](skills/amazon-ecommerce/sp-impression-share-report/SKILL.md) | amazon-ecommerce | SP搜索词曝光份额体检：词级汇总、份额分档、SP广告曝光池估计与竞争位置读数。 |
 | [apollo-skill-competitor-lib](skills/amazon-ecommerce/apollo-skill-competitor-lib/SKILL.md) | amazon-ecommerce | ASIN与搜索结果竞品库采集：保留来源与位次频次的去重竞品库、语义评分分类、Excel。 |
 | [apollo-skill-bid-3step](skills/amazon-ecommerce/apollo-skill-bid-3step/SKILL.md) | amazon-ecommerce | ACoS降费分层与调整顺序：无单/非核心高ACoS/核心/健康分层及调整影响情景。 |
 | [amazon-conversion-path-budget](skills/amazon-ecommerce/amazon-conversion-path-budget/SKILL.md) | amazon-ecommerce | 转化路径结构与预算假设：集中度、首触点、首→次转移、触点层、产品参与和候选假设。 |
 | [amazon-product-economics](skills/amazon-ecommerce/amazon-product-economics/SKILL.md) | amazon-ecommerce | 同口径核算广告前后贡献利润、广告承受力、MOQ和首批现金暴露。 |
 | [amazon-product-sample-validation](skills/amazon-ecommerce/amazon-product-sample-validation/SKILL.md) | amazon-ecommerce | 接收任一现有VOC的有效产品定义，形成规格、同口径询价、样品测试和小批量评审。 |
-| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | amazon-ecommerce | 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。 |
+| [amazon-ai-listing-auditor](<skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md>) | amazon-ecommerce | 审计亚马逊Listing的AI购物问答证据与六类搜索意图覆盖及 A9 词面线索，支持Alexa for Shopping内容准备、购买路径、页面信息缺口和新品准备检查。输出统一证据台账与优化优先级；不预测AI推荐或获标概率，页面可售巡检用amazon-listing-monitor。 |
 | [amazon-bundle-automation](<skills/amazon-ecommerce/amazon-bundle-automation/SKILL.md>) | amazon-ecommerce | Read 2-5-ASIN bundle rows from the configured Feishu Base, collect each product's Amazon title, structured highlights, bullets, and main image, compose a compli |
 | [amazon-bundle-image-composer](<skills/amazon-ecommerce/amazon-bundle-image-composer/SKILL.md>) | amazon-ecommerce | Batch-compose Amazon Bundle main images from grouped white-background product photos. Trigger for requests such as 生成bundle图片、Bundle主图、组合产品图、端子加工具合成，o |
 | [amazon-clearance-jp-us](<skills/amazon-ecommerce/amazon-clearance-jp-us/SKILL.md>) | amazon-ecommerce | 为亚马逊日本/美国站制定逐SKU清货方案，比较提前弃置、原速销售、增投以及具备资格的Outlet/Coupon/FBA清货等渠道的未来净回收与总亏损。核算采购头程、广告、仓储、超龄及移除费用，输出预算上限、截止余货与决策条件。适用于清库存和渠道比较，不替代正常补货或全店业绩计划。 |
@@ -58,11 +53,11 @@
 | [hanna-amazon-ads](<skills/amazon-ecommerce/hanna-amazon-ads/SKILL.md>) | amazon-ecommerce | Hanna亚马逊广告运营总入口。用于未明确子任务的跨环节诊断、课程概览与术语，以及广告目标、流量结构、报表口径、否词检查、竞价预算实验、预算测算、自然单实验、广告相关Listing改进和广告类型选择。若需求已明确为建词库、新品测试、RES→PER迁移、ACoS诊断、老品增量或库存 |
 | [hanna-growth-plan](<skills/amazon-ecommerce/hanna-growth-plan/SKILL.md>) | amazon-ecommerce | 用于亚马逊老品已有稳定贡献后要拓量、扩中长尾/ASIN、寻找低成本替代流量，或把SP胜出候选扩到SBV/SD时，制定保护核心与限制探索的预算及复测计划。触发：老品增量、单量瓶颈、scale、alternative traffic。纯ACoS降费、新品首轮架构、单个bid/广告位试 |
 | [hanna-keyword-research](<skills/amazon-ecommerce/hanna-keyword-research/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告核心词正查、同赛道ASIN反查、词表去重分层、全量词根表现计算和受控测试队列。仅迁移已验证赢家、只求预算公式或诊断现有ACoS问题时不单独触发；不把人工组合冒充真实搜索词。 |
-| [hanna-new-product-launch](<skills/amazon-ecommerce/hanna-new-product-launch/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告新品或订单尚不稳定商品的首轮架构、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。 |
+| [hanna-new-product-launch](<skills/amazon-ecommerce/hanna-new-product-launch/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告新品或订单尚不稳定商品的首轮架构、活动数量测算、预算情景、相关入口筛选及点击/订单进度自查。只建词库、只迁移成熟赢家、稳定老品扩量或突发库存物流异常时不单独触发。 |
 | [hanna-res-per-migration](<skills/amazon-ecommerce/hanna-res-per-migration/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告把已有真实表现的搜索词/ASIN从RES探索转入PER精细管理、核心保护、源否定审核及迁移回滚。没有词级成熟证据的首次测试、纯竞价预算实验或自然增量因果测试时不单独触发。 |
 | [hanna-scenario-triage](<skills/amazon-ecommerce/hanna-scenario-triage/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告遇断货/补货、大促/过季、CVR暴跌或ACoS暴涨、竞品促销、新品有投却不动等事件时，先核可售、归因和漏斗，再给分支处置、停损与恢复计划。触发：stockout recovery、conversion shock、promotion、launch troublesh |
 | [keyword-asset-library](<skills/amazon-ecommerce/keyword-asset-library/SKILL.md>) | amazon-ecommerce | 为亚马逊产品线构建关键词资产库，融合产品、Listing、广告、搜索词与卖家精灵数据，做分类分级和机会分析。也用于多ASIN词群领地、覆盖重叠、互补流量与主承接分工，可单独交付矩阵；完整词库模式输出13-Sheet工作簿。 |
-| [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | amazon-ecommerce | 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有UR |
+| [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | amazon-ecommerce | 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、规则生成标题候选、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有UR |
 | [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | amazon-ecommerce | 将亚马逊评论、Listing、问答与竞品视觉资料整理为可追溯VOC诊断，并按任务生成交互HTML、图片策略、A+计划与Listing文案；支持老链接优化、新品开发或分开交付两者。适用于评论到运营物料的完整方案；只要逐条Excel时用voc-comment-analysis，只做买前疑虑洞察时用voc-insight。 |
 | [sqp-brand-analysis](<skills/amazon-ecommerce/sqp-brand-analysis/SKILL.md>) | amazon-ecommerce | Generates a full Amazon SQP (Search Query Performance) brand analysis from weekly CSV exports. Produces CSV files, a PNG trend chart, and a complete M |
 | [voc-comment-analysis](<skills/amazon-ecommerce/voc-comment-analysis/SKILL.md>) | amazon-ecommerce | 分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。 |
