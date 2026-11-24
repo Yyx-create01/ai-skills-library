@@ -40,7 +40,7 @@
 | BA热词 / SQP / SP搜索词 / Prompts / IS / 路径 | 分别是市场Top3份额、品牌搜索漏斗、实际付费词、AI购物提问、广告曝光份额、触点路径六种数据；不能替换输入或混算分母。 |
 | 两套SQP | `sqp-brand-analysis` 保留既有周报；Apollo版本输出核心/机会/失守/进出列，代码机会比值为品牌购买份额÷曝光份额，和其文章的大盘Purchase Rate÷曝光份额不同。 |
 | Reddit需求 / Reddit→A+ | 前者采集和统计讨论；后者读取已有语料加产品事实，生成卖点、视觉令牌及图片方案。后者不含绘图引擎；真实图需另用绘图工具和验收。 |
-| 标题生成 / Listing审核 / 意图覆盖 / 关联位 | 标题候选用 [listing-optimizer](listing-optimizer/SKILL.md)。规则与 JEV 审核用 [apollo-skill-listing-jev-audit-v1](apollo-skill-listing-jev-audit-v1/SKILL.md)。词面意图和页面证据用 [amazon-ai-listing-auditor](amazon-ai-listing-auditor/SKILL.md)。推荐位检查用 [apollo-skill-related-traffic](apollo-skill-related-traffic/SKILL.md)。 |
+| 标题生成 / Listing审核 / 意图覆盖 / 关联位 | 日常改标题进入 Codex 项目「listing优化」。需要按阿波罗规则比较候选时，可选用[标题候选脚本](listing-optimizer/references/title-candidates/usage.md)。规则与 JEV 审核用 [apollo-skill-listing-jev-audit-v1](apollo-skill-listing-jev-audit-v1/SKILL.md)。词面意图和页面证据用 [amazon-ai-listing-auditor](amazon-ai-listing-auditor/SKILL.md)。推荐位检查用 [apollo-skill-related-traffic](apollo-skill-related-traffic/SKILL.md)。 |
 | 广告综合复盘 / 九规则诊断 / 账户结构 / PD | 综合复盘及 Prime Day 按日汇总参考用 [apollo-skill-adreview-auto](apollo-skill-adreview-auto/SKILL.md)。按待办优先级筛查用 [amazon-report-diagnosis](amazon-report-diagnosis/SKILL.md)。检查花费结构用 [amazon-ad-account-structure](amazon-ad-account-structure/SKILL.md)。 |
 | 三步降费 / AI候选价 / 领星执行 | `apollo-skill-bid-3step` 排先调谁，`apollo-ai-bid-algorithm` 算多窗口CVR与候选值，`lingxing-bid-review` 按当前授权预检执行回查。前两项不是可直接导入的改价指令。 |
 | 意图分层 / 逐词否定 | 在 [zach-search-term-report-analyzer](zach-search-term-report-analyzer/SKILL.md) 内选买逛分层。标签只提供线索，否定仍需逐词证据与命中范围复核。 |
