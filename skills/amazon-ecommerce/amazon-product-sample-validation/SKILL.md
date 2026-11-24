@@ -9,7 +9,7 @@ description: 把已确认的产品需求或VOC产品定义转成可询价规格�
 
 ## 输入与分工
 
-- 用户只有原始评论：根据来源和目标复用 `amazon-voc-analysis`、`voc-comment-analysis`、`voc-insight` 或 `review-analyzer-v3`；需要进一步决定定位、SKU或组套时可选 `voc-product-strategist`；已有有效产品定义时直接使用，不设必经步骤。
+- 用户只有原始评论：根据来源和目标复用 `review-analyzer-v3` 的飞书、逐条 Excel 或语义复核模式；需要进一步决定定位、SKU或组套时可选 `voc-product-strategist`；已有有效产品定义时直接使用，不设必经步骤。
 - 已有定位、任务链和候选SKU：直接读取产物与原文锚点，只补影响规格和测试的证据缺口。
 - 成本和广告承受力使用 `amazon-product-economics`；专利初筛/准入复用现有市场调研与合规技能，不以样品通过代替合规结论。
 

@@ -5,7 +5,7 @@
 
 先前导入记录（本轮维护合并见文末）：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-面向个人亚马逊业务与相关工作的私有技能库。当前已收录入口 **679 项**，保留电商、办公、设计、数据分析及通用开发。
+面向个人亚马逊业务与相关工作的私有技能库。当前已收录入口 **676 项**，保留电商、办公、设计、数据分析及通用开发。
 
 ## 从这里开始
 
@@ -15,7 +15,7 @@
 - [公众号知识库：11项方法参考](knowledge/README.md)
 - [Hanna课程知识精华](knowledge/hanna/README.md) · [GBrain知识检索与核验记录](knowledge/gbrain/README.md)
 
-- [亚马逊技能任务导航：57项功能与调用示例](skills/amazon-ecommerce/README.md)
+- [亚马逊技能任务导航：54项功能与调用示例](skills/amazon-ecommerce/README.md)
 - [已收录Skill目录](INDEX.md)
 - [中文领域和工具用途](reports/domain-guide-zh.md)
 - [用途清单CSV（此前快照）](reports/domain-catalog.csv)

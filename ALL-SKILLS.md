@@ -2,7 +2,7 @@
 
 本次完成：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-已收录入口 **679 项**；文件包目录收录 **1,316 项**（含保留技能的不同版本）。已删除包不在此表中。
+已收录入口 **676 项**；文件包目录收录 **1,260 项**（含保留技能的不同版本）。已删除包不在此表中。
 
 日常安装从 [INDEX.md](INDEX.md) 开始；同名不同用途的保留实现通过路径区分。
 
@@ -78,7 +78,6 @@
 | [amazon-listing-generator](<variants/amazon-listing-generator/e7df14e1f30d/SKILL.md>) | 其他保留版本 | TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about  |
 | [amazon-listing-generator](<variants/amazon-listing-generator/f8d8822b7d5e/SKILL.md>) | 其他保留版本 | TRIGGER when the user wants to generate a complete Amazon listing package from a keyword, keyword + attributes, or ASIN. Also trigger when the user talks about  |
 | [amazon-listing-monitor](<skills/amazon-ecommerce/amazon-listing-monitor/SKILL.md>) | 首选 | 检查亚马逊前台页面当前健康状态或持续比较页面变化，覆盖价格、Buy Box、卖家、配送、搜索可见性及本地SQLite快照。适用于上架验收、页面异常排查和持续监控；内容问答与搜索意图审计用amazon-ai-listing-auditor。 |
-| [amazon-voc-analysis](<skills/amazon-ecommerce/amazon-voc-analysis/SKILL.md>) | 首选 | Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, brand/ASIN weakness — |
 | [analyze-data-quality](<skills/general/analyze-data-quality/SKILL.md>) | 首选 | Assess whether structured data, query results, dashboards, or analytical evidence are trustworthy enough to use. Use when the task is to check data quality, rec |
 | [analyze-prompt](<skills/general/analyze-prompt/SKILL.md>) | 首选 | Runs Chat Customizations Evaluations analysis for the active customization file and summarizes the findings from the Problems panel. |
 | [archive-crawler](<skills/general/archive-crawler/SKILL.md>) | 首选 | Universal archivist for personal file archives (Dropbox/B2/Gmail-takeout/local-mount/hard-drive-dump). Filters for high-value content (the user's own writing, i |
@@ -981,7 +980,7 @@
 | [review](<variants/review/b16466610599/SKILL.md>) | 其他保留版本 | Pre-landing PR review. Analyzes diff against the base branch for SQL safety, LLM trust boundary violations, conditional side effects, and other structural issue |
 | [review-agent](<skills/development-automation/review-agent/SKILL.md>) | 首选 | Perform a read-only, defect-first review of a specified code change and return every actionable finding. Use when another agent delegates review of uncommitted  |
 | [review-analyzer-skill](<skills/development-automation/review-analyzer-skill/SKILL.md>) | 首选 | Agent 原生的电商评论深度分析工具。 支持22维度智能标签、14章深度洞察报告、简约可视化看板。 Phase 3 双模式：CLI 自动生成 / AI 深度分析（按模型能力自动适配）。 用户只需将评论数据文件放入 data/ 文件夹即可开始分析。 当用户需要以下功能时触发： - 分析电商产品评论（Amazon等平台） |
-| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | 首选 | 将亚马逊评论、Listing、问答与竞品视觉资料整理为可追溯VOC诊断，并按任务生成交互HTML、图片策略、A+计划与Listing文案；支持老链接优化、新品开发或分开交付两者。适用于评论到运营物料的完整方案；只要逐条Excel时用voc-comment-analysis，只做买前疑虑洞察时用voc-insight。 |
+| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | 首选 | 分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。 |
 | [review-analyzer-v3](<variants/review-analyzer-v3/2ad547109037/SKILL.md>) | 其他保留版本 | Amazon VOC deep analysis skill. Produces a 19-chapter (〇~十八) interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competito |
 | [review-analyzer-v3](<variants/review-analyzer-v3/360b009ee397/SKILL.md>) | 其他保留版本 | Amazon VOC deep analysis skill. Produces a 19-chapter (〇~十八) interactive HTML report covering: user personas, pain point root cause analysis (逐条差评阅读), competito |
 | [revision-quality](<skills/general/revision-quality/SKILL.md>) | 首选 | Doubao Book Writer 的质检与修订方法论。负责句、段、章、篇四个层级的质量检查、跨章节一致性、全书级一致性、去 AI 味和终稿清洁。用户说"质量检查、去 AI 味、质检、定稿检查"时参考此方法论。 |
@@ -1233,11 +1232,9 @@
 | [visualize](<skills/general/visualize/SKILL.md>) | 首选 | Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes',  |
 | [visualize](<variants/visualize/f32d006a0b8e/SKILL.md>) | 其他保留版本 | Create visualizations and interactive tools directly in conversation. Proactively use to show how something works; explore 'what happens when', 'what changes',  |
 | [visualize-data](<skills/general/visualize-data/SKILL.md>) | 首选 | Design, build, revise, or QA quantitative charts and figures. Use when an analytical answer needs visual judgment, whether for an inline answer, report, dashboa |
-| [voc-comment-analysis](<skills/amazon-ecommerce/voc-comment-analysis/SKILL.md>) | 首选 | 分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。 |
 | [voc-comment-analysis](<variants/voc-comment-analysis/1ebe5760c1fe/SKILL.md>) | 其他保留版本 | 分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。 |
 | [voc-comment-analysis](<variants/voc-comment-analysis/bdb2bb0d81cd/SKILL.md>) | 其他保留版本 | 分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。 |
 | [voc-comment-analysis](<variants/voc-comment-analysis/cc0e4d2bb45d/SKILL.md>) | 其他保留版本 | 分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。 |
-| [voc-insight](<skills/amazon-ecommerce/voc-insight/SKILL.md>) | 首选 | Use when the user provides reviews, Q&A, image reviews, listing evidence, upstream alignment cards, or PM hypothesis cards and asks to run VOC insight, validate |
 | [voc-product-strategist](<skills/amazon-ecommerce/voc-product-strategist/SKILL.md>) | 首选 | Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes, product-positioning opportunities, SKU definitions, component needs, b |
 | [voice-note-ingest](<skills/general/voice-note-ingest/SKILL.md>) | 首选 | Ingest a voice note with exact-phrasing preservation (never paraphrased). Routes content to originals/, concepts/, people/, companies/, ideas/, personal/, or vo |
 | [voice-persona-mars](<skills/general/voice-persona-mars/SKILL.md>) | 首选 | Route to Mars (introspective thought partner / demo showman voice persona). Used when the operator wants depth, meaning, or impressive social demos rather than  |

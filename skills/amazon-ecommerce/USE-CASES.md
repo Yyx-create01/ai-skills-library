@@ -1,4 +1,4 @@
-# 57项Skill：功能、资料与调用示例
+# 54项Skill：功能、资料与调用示例
 
 [返回分类](README.md) · [阿波罗来源对照](APOLLO-GUIDE.md) · [结构化目录](catalog.zh-CN.json)
 
@@ -10,7 +10,7 @@
 |---|---|---|
 | 选品方向 / 市场进入 / 已有竞品表 | [doubao-product-selection](<doubao-product-selection/SKILL.md>) / [zach-product-research](<zach-product-research/SKILL.md>) / [competitive-analysis](<competitive-analysis/SKILL.md>) | 分别对应方向初筛、Sorftime深度调研、已有Excel对比；按已有资料选择，不强制串行。 |
 | 功能要不要做 / 产品该怎么定义 | [zach-feature-demand-validator](<zach-feature-demand-validator/SKILL.md>) / [voc-product-strategist](<voc-product-strategist/SKILL.md>) | 前者验证一个功能需求；后者用评论证据形成定位、SKU和组套候选。 |
-| 飞书痛点 / 逐条Excel / 疑虑洞察 / 内容全案 | [amazon-voc-analysis](<amazon-voc-analysis/SKILL.md>) / [voc-comment-analysis](<voc-comment-analysis/SKILL.md>) / [voc-insight](<voc-insight/SKILL.md>) / [review-analyzer-v3](<review-analyzer-v3/SKILL.md>) | 按数据位置与交付深度选择，四项不要求每次全跑。 |
+| 评论明细、飞书、买前疑虑、历史 VOC 复用 | [review-analyzer-v3](review-analyzer-v3/SKILL.md) | 按输入和用途选择方法，共用评论原文与发现编号。 |
 | 产品线词库 / 广告测试词库 | [keyword-asset-library](<keyword-asset-library/SKILL.md>) / [hanna-keyword-research](<hanna-keyword-research/SKILL.md>) | 前者维护跨ASIN长期资产和分工；后者为本次广告探索安排词与词根测试。 |
 | BA / SQP / 广告搜索词报表 | [zach-search-term-analyzer](<zach-search-term-analyzer/SKILL.md>) / [sqp-brand-analysis](<sqp-brand-analysis/SKILL.md>) / [zach-search-term-report-analyzer](<zach-search-term-report-analyzer/SKILL.md>) | 分别看市场热门词份额、品牌搜索漏斗、实际付费投放；不能互换报表。 |
 | 从零做页面 / 优化旧页面 / 只做内容审计 / 本地化 | [amazon-listing-generator](<amazon-listing-generator/SKILL.md>) / [listing-optimizer](<listing-optimizer/SKILL.md>) / [amazon-ai-listing-auditor](<amazon-ai-listing-auditor/SKILL.md>) / [doubao-listing-localization](<doubao-listing-localization/SKILL.md>) | 分别负责内容规划、改写、证据与意图检查、跨语言/市场适配。日常标题修改在 Codex 项目「listing优化」中完成。 |
@@ -159,55 +159,21 @@ ASIN与搜索结果竞品库采集。输入：自家ASIN、核心词、公开搜
 
 <a id="voc"></a>
 
-## 评论分析与买家洞察（5项）
+## 评论分析与买家洞察（2项）
 
 <a id="amazon-voc-analysis"></a>
-
-### 飞书竞品评论与痛点溯源 · `amazon-voc-analysis`
-
-从飞书评论库识别缺陷、购买驱动、场景和竞品弱点，支持单痛点继续深挖。
-
-- 输入：飞书/Lark多维表格评论库、ASIN与品牌归属；需要对应访问能力。
-- 输出：可追溯VOC结论、痛点与ASIN拆解；深挖时含双语评论CSV。
-- 调用例：分析飞书里的竞品评论，并把最严重痛点细化到部件与具体失效机制。
-- 边界：适合飞书评论库和可追溯查询；不是新品SKU决策的最终审批。
-- [技能入口](amazon-voc-analysis/SKILL.md)
-
 <a id="voc-comment-analysis"></a>
-
-### 评论逐条打标与Excel统计 · `voc-comment-analysis`
-
-逐条翻译和标注场景、载体、系统、任务与痛点，证据复核后分层统计，并对比Listing功能主张。
-
-- 输入：评论表、ASIN及自家/竞品区分；Listing功能对比需Listing数据，缺失时明确标记。
-- 输出：VOC Excel，含场景层级统计、场景任务一览、用户场景任务需求及Listing功能对比。
-- 调用例：把这些评论逐条标注，分开统计汽车/摩托车载体与音响/照明系统，生成Excel。
-- 边界：适合要逐条明细和统计表；不自动把痛点变成产品卖点，不把不同维度拼成无证据场景。
-- [技能入口](voc-comment-analysis/SKILL.md)
-
 <a id="voc-insight"></a>
-
-### 任务失败与买前疑虑洞察（Beta） · `voc-insight`
-
-围绕买家要做的任务、买前无法判断之处、使用失败及后果形成产品经理判断。
-
-- 输入：评论、问答、图片评论、Listing证据；也可提供待验证任务链或产品假设。
-- 输出：分级HTML洞察报告与证据台账，覆盖痛点严重度、证据缺口、运营表达和有证据支持的产品定义。
-- 调用例：判断买家真正担心的是接头压不好还是防水看不见，用评论证据验证并说明缺口。
-- 边界：当前为Beta方法技能；证据不足会降级，不代替SKU配比、包装、供应商或定价执行方案。
-- [技能入口](voc-insight/SKILL.md)
-
 <a id="review-analyzer-v3"></a>
 
-### VOC到Listing、图片与A+完整方案 · `review-analyzer-v3`
+### 评论分析与 VOC 证据复用 · `review-analyzer-v3`
 
-联动评论、Listing、问答和竞品视觉资料，完成诊断、竞品对比及运营产出。
+分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。
 
-- 输入：评论库与目标产品范围；完整方案还需竞品Listing、图片、A+、问答等资料及相应接口。
-- 输出：按资料与任务生成VOC交互HTML、证据台账、动作建议、图片/A+策略及Listing方案；不强制固定章节数。
-- 调用例：把评论和竞品页面一起分析，交付VOC报告、图片表达方案与A+内容计划。
-- 边界：可复用代码、规则与模板已恢复并完成离线合成测试。仍需本次资料和模型环境；在线采集、飞书及完整业务产出未验证。历史字符政策需按站点类目核实。
-- [技能入口](review-analyzer-v3/SKILL.md)
+- 输入：原始评论、飞书表或已有评论证据；页面表达另核对目标 SKU 规格。
+- 输出：按需交付逐条 Excel、证据明细、可复用发现及 Listing 或拓品交接。
+- 调用例：沿用上次 VOC，只给 listing优化 项目提供有原文支持的标题依据。
+- [技能入口](review-analyzer-v3/SKILL.md) · [证据与用途交接](review-analyzer-v3/references/reuse/README.md)
 
 <a id="apollo-skill-reddit-demand"></a>
 

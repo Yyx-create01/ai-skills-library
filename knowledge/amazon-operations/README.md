@@ -7,7 +7,7 @@
 - [按运营场景查找](SCENARIOS.md)；[指标口径与冲突处理](BOUNDARIES.md)；[来源与覆盖范围](SOURCES.md)。
 - [检索脚本](search.py)：`python search.py 低曝光`；`python search.py "ACoS 预算" --kind method-card`。
 
-已登记 **64张核心方法卡**（Hanna 15、Zach 25、Apollo 24）、**57个正式Amazon Skill入口**，另附85份知识文档、22份文章/实现核对说明及1项仓库新增待登记入口。入口间可能互相关联，不能相加称为独立方法数量。
+已登记 **64张核心方法卡**（Hanna 15、Zach 25、Apollo 24）、**54个正式Amazon Skill入口**，另附85份知识文档、22份文章/实现核对说明及1项仓库新增待登记入口。入口间可能互相关联，不能相加称为独立方法数量。
 
 用户明确停用的四组旧书籍方法（共53个）已从统一检索和日常调用中移除。[名称与用途清单](../../reports/book-method-retirement-20261124.md)仅用于查看删除范围，不重新纳入知识。
 

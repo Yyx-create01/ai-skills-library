@@ -6,9 +6,9 @@
 
 | 当前任务/资料 | 可用入口与交付 |
 |---|---|
-| 飞书评论库、品牌/ASIN痛点取证与深挖 | amazon-voc-analysis：voc_findings.json、查询计数、原文ID与证据边界 |
-| 评论逐条打标、翻译、可核对Excel统计 | voc-comment-analysis：场景—任务—需求明细及统计分母 |
-| 判断任务为什么失败、买前无法判断什么 | voc-insight：PM判断链、失败后果、证据台账和有据产品定义；Beta状态原样保留 |
+| 飞书评论库、品牌/ASIN痛点取证与深挖 | review-analyzer-v3（飞书取数与核账）：voc_findings.json、查询计数、原文ID与证据边界 |
+| 评论逐条打标、翻译、可核对Excel统计 | review-analyzer-v3（逐条 Excel 与场景任务统计）：场景—任务—需求明细及统计分母 |
+| 判断任务为什么失败、买前无法判断什么 | review-analyzer-v3（买前疑虑与使用失败复核）：PM判断链、失败后果、证据台账和有据产品定义；Beta状态原样保留 |
 | 综合VOC并落到Listing、图片、A+方案 | review-analyzer-v3：VOC证据与运营表达；其中的产品改进假设可单独交接，不把内容方案当性能证明 |
 | 需要进一步决定定位、SKU、组件/数量与组套 | voc-product-strategist：候选定义和五道验证门；已有有效产品定义时可直接跳过 |
 | 要不要加某一功能 | zach-feature-demand-validator：评论、搜索、社区交叉证据 |

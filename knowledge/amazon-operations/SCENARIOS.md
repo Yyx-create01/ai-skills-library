@@ -14,7 +14,7 @@
 - [竞品调研与对比报告](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/competitive-analysis/SKILL.md) — amazon-skill / Amazon Skill库
 - [新功能需求验证：评论、搜索与社区](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/zach-feature-demand-validator/SKILL.md) — amazon-skill / Zach作者原版Skill
 - [从评论到产品定位与组套开发](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/voc-product-strategist/SKILL.md) — amazon-skill / Amazon Skill库
-- [评论逐条打标与Excel统计](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/voc-comment-analysis/SKILL.md) — amazon-skill / Amazon Skill库
+- [评论分析与 VOC 证据复用](https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md) — amazon-skill / Amazon Skill库
 - [BA热门搜索词与ASIN份额分析](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/zach-search-term-analyzer/SKILL.md) — amazon-skill / Zach作者原版Skill
 - [从关键词到完整上架内容包](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/amazon-listing-generator/SKILL.md) — amazon-skill / Amazon Skill库
 - [跨境短视频与达人内容运营](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/doubao-cross-border-growth-content/SKILL.md) — amazon-skill / Amazon Skill库
@@ -33,10 +33,7 @@
 - [竞品调研与对比报告](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/competitive-analysis/SKILL.md) — amazon-skill / Amazon Skill库
 - [新功能需求验证：评论、搜索与社区](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/zach-feature-demand-validator/SKILL.md) — amazon-skill / Zach作者原版Skill
 - [从评论到产品定位与组套开发](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/voc-product-strategist/SKILL.md) — amazon-skill / Amazon Skill库
-- [飞书竞品评论与痛点溯源](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/amazon-voc-analysis/SKILL.md) — amazon-skill / Amazon Skill库
-- [评论逐条打标与Excel统计](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/voc-comment-analysis/SKILL.md) — amazon-skill / Amazon Skill库
-- [任务失败与买前疑虑洞察（Beta）](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/voc-insight/SKILL.md) — amazon-skill / Amazon Skill库
-- [VOC到Listing、图片与A+完整方案](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md) — amazon-skill / Amazon Skill库
+- [评论分析与 VOC 证据复用](https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md) — amazon-skill / Amazon Skill库
 - [从关键词到完整上架内容包](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/amazon-listing-generator/SKILL.md) — amazon-skill / Amazon Skill库
 - [Listing问答证据与搜索意图审计](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/amazon-ai-listing-auditor/SKILL.md) — amazon-skill / Amazon Skill库
 - [白底产品图拼成Bundle主图](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/amazon-bundle-image-composer/SKILL.md) — amazon-skill / Amazon Skill库
@@ -199,9 +196,7 @@
 - [把属性场景搜索词转成 Listing 内容反馈](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/knowledge/zach-wechat/zach-search-term-evidence-review/references/capabilities/listing-language-gap.md) — method-card / Zach公众号
 - [三条CVR预警线的分工解读](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/knowledge/zach-wechat/zach-cvr-warning-audit/references/capabilities/cvr-warning-interpretation.md) — method-card / Zach公众号
 - [带证据约束的FABE五点草稿](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/knowledge/zach-wechat/zach-terminology-framework-brief/references/capabilities/fabe-listing-draft.md) — method-card / Zach公众号
-- [评论逐条打标与Excel统计](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/voc-comment-analysis/SKILL.md) — amazon-skill / Amazon Skill库
-- [任务失败与买前疑虑洞察（Beta）](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/voc-insight/SKILL.md) — amazon-skill / Amazon Skill库
-- [VOC到Listing、图片与A+完整方案](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md) — amazon-skill / Amazon Skill库
+- [评论分析与 VOC 证据复用](https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md) — amazon-skill / Amazon Skill库
 - [产品线关键词资产库](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/keyword-asset-library/SKILL.md) — amazon-skill / Amazon Skill库
 - [BA热门搜索词与ASIN份额分析](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/zach-search-term-analyzer/SKILL.md) — amazon-skill / Zach作者原版Skill
 - [从关键词到完整上架内容包](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/amazon-listing-generator/SKILL.md) — amazon-skill / Amazon Skill库
@@ -264,8 +259,7 @@
 
 - [联盟渠道增量成本与到账时点核算](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/knowledge/zach-wechat/zach-affiliate-cost-attribution/references/capabilities/affiliate-cost-ledger.md) — method-card / Zach公众号
 - [联盟归因规则与增量证据审计](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/knowledge/zach-wechat/zach-affiliate-cost-attribution/references/capabilities/attribution-evidence-audit.md) — method-card / Zach公众号
-- [任务失败与买前疑虑洞察（Beta）](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/voc-insight/SKILL.md) — amazon-skill / Amazon Skill库
-- [VOC到Listing、图片与A+完整方案](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md) — amazon-skill / Amazon Skill库
+- [评论分析与 VOC 证据复用](https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md) — amazon-skill / Amazon Skill库
 - [白底产品图拼成Bundle主图](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/amazon-bundle-image-composer/SKILL.md) — amazon-skill / Amazon Skill库
 - [飞书驱动的Bundle图文流程](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/amazon-bundle-automation/SKILL.md) — amazon-skill / Amazon Skill库
 - [跨境短视频与达人内容运营](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/doubao-cross-border-growth-content/SKILL.md) — amazon-skill / Amazon Skill库

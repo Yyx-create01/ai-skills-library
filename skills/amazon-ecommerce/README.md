@@ -1,6 +1,6 @@
 # 亚马逊运营Skill：按任务找入口
 
-当前 **57 项：8类运营业务＋1类流程工具**。每项列出中文功能、所需资料、交付与边界。原有五项已并入主入口，可按下表查找。
+当前 **54 项：8类运营业务＋1类流程工具**。每项列出中文功能、所需资料、交付与边界。原有五项已并入主入口，可按下表查找。
 
 [逐项功能卡](USE-CASES.md) · [阿波罗22项与文章对照](APOLLO-GUIDE.md) · [机器目录](catalog.zh-CN.json) · [导入与验证报告](../../reports/apollo-import-20261124.md)
 
@@ -17,7 +17,7 @@
 | 分类 | 数量 | 用途 |
 |---|---:|---|
 | [选品与产品开发](#selection) | 9 | 决定做什么产品、怎么切入，以及哪些功能值得开发。 |
-| [评论分析与买家洞察](#voc) | 5 | 翻译和统计评论、追踪痛点，或把证据转成内容方案。 |
+| [评论分析与买家洞察](#voc) | 2 | 翻译和统计评论、追踪痛点，或把证据转成内容方案。 |
 | [关键词资产与搜索数据](#search) | 6 | 维护关键词资产，分别分析BA热门搜索词和SQP品牌搜索漏斗。 |
 | [Listing制作、审计与本地化](#listing) | 6 | 从零规划内容、优化现有页面、检查问答和搜索意图，或跨市场改写。 |
 | [广告投放与优化](#ads) | 20 | 按广告运营环节选入口，区分报表处理、成本诊断、测试与扩量。 |
@@ -73,23 +73,15 @@
 
 <a id="voc"></a>
 
-## 评论分析与买家洞察（5项）
+## 评论分析与买家洞察（2项）
 
 翻译和统计评论、追踪痛点，或把证据转成内容方案。
-
-### 评论取证与统计
-
-| 中文用途 / Skill | 需要什么 | 交付什么 |
-|---|---|---|
-| [飞书竞品评论与痛点溯源](USE-CASES.md#amazon-voc-analysis) · [amazon-voc-analysis](amazon-voc-analysis/SKILL.md) | 飞书/Lark多维表格评论库、ASIN与品牌归属；需要对应访问能力。 | 可追溯VOC结论、痛点与ASIN拆解；深挖时含双语评论CSV。 |
-| [评论逐条打标与Excel统计](USE-CASES.md#voc-comment-analysis) · [voc-comment-analysis](voc-comment-analysis/SKILL.md) | 评论表、ASIN及自家/竞品区分；Listing功能对比需Listing数据，缺失时明确标记。 | VOC Excel，含场景层级统计、场景任务一览、用户场景任务需求及Listing功能对比。 |
 
 ### 深度洞察与运营方案
 
 | 中文用途 / Skill | 需要什么 | 交付什么 |
 |---|---|---|
-| [任务失败与买前疑虑洞察（Beta）](USE-CASES.md#voc-insight) · [voc-insight](voc-insight/SKILL.md) | 评论、问答、图片评论、Listing证据；也可提供待验证任务链或产品假设。 | 分级HTML洞察报告与证据台账，覆盖痛点严重度、证据缺口、运营表达和有证据支持的产品定义。 |
-| [VOC到Listing、图片与A+完整方案](USE-CASES.md#review-analyzer-v3) · [review-analyzer-v3](review-analyzer-v3/SKILL.md) | 评论库与目标产品范围；完整方案还需竞品Listing、图片、A+、问答等资料及相应接口。 | 按资料与任务生成VOC交互HTML、证据台账、动作建议、图片/A+策略及Listing方案；不强制固定章节数。 |
+| [评论分析与 VOC 证据复用](USE-CASES.md#review-analyzer-v3) · [review-analyzer-v3](review-analyzer-v3/SKILL.md) | 原始评论、飞书表或已有评论证据；页面表达另核对目标 SKU 规格。 | 按需交付逐条 Excel、证据明细、可复用发现及 Listing 或拓品交接。 |
 
 ### 阿波罗方法与工具
 

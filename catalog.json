@@ -1,17 +1,17 @@
 {
   "summary": {
     "scan_date": "2026-11-11",
-    "current_bundles": 1263,
-    "bundles": 1263,
-    "current_formal_entries": 679,
-    "distinct_skill_names": 681,
-    "preferred": 691,
+    "current_bundles": 1260,
+    "bundles": 1260,
+    "current_formal_entries": 676,
+    "distinct_skill_names": 679,
+    "preferred": 688,
     "variants": 572,
     "packaged_bytes": 256881459,
     "archive_packages_deleted": 385,
     "scope_removed_entries": 342,
     "categories": {
-      "amazon-ecommerce": 57,
+      "amazon-ecommerce": 54,
       "apps-integrations": 91,
       "development-automation": 124,
       "documents-data": 38,
@@ -904,30 +904,6 @@
       "status": "maintained-consolidation",
       "runtime_verified": false,
       "provenance_file": "skills/amazon-ecommerce/amazon-listing-monitor/UPSTREAM.json"
-    },
-    {
-      "name": "amazon-voc-analysis",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/amazon-voc-analysis",
-      "preferred": true,
-      "description": "Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, brand/ASIN weakness — feeding downstream bundle/listing/image. Trigger on \"做VOC分析\" / \"竞品评论分析\" / \"VOC报告\". Separately, triggers the **pain-point deep-dive** (Phase 7) — mechanism-level per-ASIN breakdown + bilingual review CSV for one pain — on \"把P1/P2/P3细化\" / \"这个痛点到底是哪里的问题\".",
-      "bundle_sha256": "a23332f62fb555f377c1e43eecaada05baaf0a5303763c974e2474fd8bda5b28",
-      "entry_sha256": "89f5560903cbee7690b9883e6c47f98dcec29cbd0d4b53fdc9905ac5bf700130",
-      "file_count": 21,
-      "bytes": 1727482,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\.claude\\skills\\amazon-voc-analysis\\SKILL.md",
-          "class": "claude-installed",
-          "origin": ""
-        },
-        {
-          "path": "D:\\DesktopStorage\\项目文件\\分享\\VOC\\amazon-voc-analysis\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
     },
     {
       "name": "analyze-data-quality",
@@ -20436,11 +20412,11 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/review-analyzer-v3",
       "preferred": true,
-      "description": "将亚马逊评论、Listing、问答与竞品视觉资料整理为可追溯VOC诊断，并按任务生成交互HTML、图片策略、A+计划与Listing文案；支持老链接优化、新品开发或分开交付两者。适用于评论到运营物料的完整方案；只要逐条Excel时用voc-comment-analysis，只做买前疑虑洞察时用voc-insight。",
-      "bundle_sha256": "dfa1d4b03fe8ccb92fffa459909784912b4aaa016e81f6a1c20ddb9219f1032d",
-      "entry_sha256": "193dea33b0f00ce69dcfd3964d6fcd10b5ef0ca7577e6af24d8f147a15d16dc2",
-      "file_count": 108,
-      "bytes": 1022043,
+      "description": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。",
+      "bundle_sha256": "af1756924dcb68b24c05484d3474976835e5d057a2125ed82739cecc249c4e98",
+      "entry_sha256": "40bc338902369d18c0a0035d90a3eeebb6233f52b4cf9869f65afd932cfbbb8a",
+      "file_count": 134,
+      "bytes": 1245053,
       "sources": [
         {
           "path": "D:\\DesktopStorage\\项目文件\\.claude\\skills\\review-analyzer-v3\\SKILL.md",
@@ -25918,25 +25894,6 @@
     {
       "name": "voc-comment-analysis",
       "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/voc-comment-analysis",
-      "preferred": true,
-      "description": "分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。",
-      "bundle_sha256": "992d370455a831bb9364122a9af266ccca278d0584ed64ea8c987db8925eb01b",
-      "entry_sha256": "6a0ad58ce41907d830e2d8b862a06dbfcbfc0d1406f6b7c97bc9dc107ba60776",
-      "file_count": 4,
-      "bytes": 17195,
-      "sources": [
-        {
-          "path": "C:\\Users\\Administrator\\Desktop\\评论打标分析\\.agents\\skills\\voc-comment-analysis\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
-      "name": "voc-comment-analysis",
-      "category": "amazon-ecommerce",
       "path": "variants/voc-comment-analysis/1ebe5760c1fe",
       "preferred": false,
       "description": "分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。",
@@ -25992,34 +25949,15 @@
       "frontmatter_warning": null
     },
     {
-      "name": "voc-insight",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/voc-insight",
-      "preferred": true,
-      "description": "Use when the user provides reviews, Q&A, image reviews, listing evidence, upstream alignment cards, or PM hypothesis cards and asks to run VOC insight, validate task failure, pain severity, buyer uncertainty, persona/task-chain evidence, VOC intuition, operations visual expression, evidence-derived product definition, or report-readiness. Use this beta skill to avoid summary-only VOC reports, require semantic review coding, audit tag pollution, keep evidence boundaries explicit, downgrade incomplete evidence, and produce shareable HTML without leaking local paths.",
-      "bundle_sha256": "24b6f78b05d0e656019185b0cb9a7db60ae5cfafee65a27b1f37cd9af61bf0d0",
-      "entry_sha256": "3f076e21be8fa9c0d090aed58f963ebc685ae27878524084f71f4e54376f4147",
-      "file_count": 9,
-      "bytes": 97244,
-      "sources": [
-        {
-          "path": "D:\\DesktopStorage\\项目文件\\分享\\voc-insight-skill-v0.1.5-beta-temp\\voc-insight\\SKILL.md",
-          "class": "project-or-source",
-          "origin": ""
-        }
-      ],
-      "frontmatter_warning": null
-    },
-    {
       "name": "voc-product-strategist",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/voc-product-strategist",
       "preferred": true,
       "description": "Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes, product-positioning opportunities, SKU definitions, component needs, bundle architectures, and prototype validation plans. Trigger when the user asks to use reviews for 新品开发、产品定位、 重新定位、重新组套、套装设计、规格配比、SKU规划、产品定义、用户任务分析，或想判断评论能否支持 某个产品/组套机会. Do not use as the primary skill for Listing copy, image, or A+ optimization.\n",
-      "bundle_sha256": "691a0bb3129c97ac715403704e2800eb586ffe55cbf6237527226e528c2d166f",
-      "entry_sha256": "43cfd219e921bd7aacbccc552b845d3b554bfebbb24018ae0f97b5efa593d12f",
-      "file_count": 5,
-      "bytes": 7849,
+      "bundle_sha256": "8999c67d55f179869f1eac6e0987836069d2b06e95a533f5928cb9273a7112c1",
+      "entry_sha256": "0eda05e7af1c32b817503a66161c87d00e7f879c2e4453e30a4381ada0d53b36",
+      "file_count": 6,
+      "bytes": 12491,
       "sources": [
         {
           "path": "C:\\Users\\Administrator\\Documents\\Codex\\2026-09-15\\gbrain-x20\\work\\skill-snapshot-20260915-120328\\amazon-project-skills\\voc-product-strategist\\SKILL.md",

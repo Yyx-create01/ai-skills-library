@@ -4,7 +4,7 @@
     "scope": "保留电商、办公、设计、数据与通用开发；移出六类非工作用途275项，并清理专用开发工具67项。",
     "baseline_scanned_entrypoints": 2808,
     "baseline_preferred_names": 1079,
-    "curated_entries": 679,
+    "curated_entries": 676,
     "test_fixture_entries_excluded": 29,
     "duplicate_placeholder_entries_excluded": 1,
     "reference_examples_separated": 2,
@@ -12,7 +12,7 @@
     "historical_bundles_retained": 573,
     "dependency_review_entries": 78,
     "categories": {
-      "amazon-ecommerce": 57,
+      "amazon-ecommerce": 54,
       "apps-integrations": 91,
       "development-automation": 124,
       "documents-data": 38,
@@ -141,22 +141,6 @@
         "report": "reports/amazon-skill-consolidation-round2-2026-11-13.md",
         "scope": "搜索词90项、快照9项离线测试；三入口元数据与资源校验，未做真实业务验证。"
       }
-    },
-    {
-      "name": "amazon-voc-analysis",
-      "description": "Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, brand/ASIN weakness — feeding downstream bundle/listing/image. Trigger on \"做VOC分析\" / \"竞品评论分析\" / \"VOC报告\". Separately, triggers the **pain-point deep-dive** (Phase 7) — mechanism-level per-ASIN breakdown + bilingual review CSV for one pain — on \"把P1/P2/P3细化\" / \"这个痛点到底是哪里的问题\".",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/amazon-voc-analysis",
-      "original_archive_path": "skills/amazon-ecommerce/amazon-voc-analysis",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "claude-installed",
-        "project-or-source"
-      ]
     },
     {
       "name": "artifact-template-amazon-performance-plan",
@@ -295,7 +279,7 @@
     },
     {
       "name": "review-analyzer-v3",
-      "description": "将亚马逊评论、Listing、问答与竞品视觉资料整理为可追溯VOC诊断，并按任务生成交互HTML、图片策略、A+计划与Listing文案；支持老链接优化、新品开发或分开交付两者。适用于评论到运营物料的完整方案；只要逐条Excel时用voc-comment-analysis，只做买前疑虑洞察时用voc-insight。",
+      "description": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/review-analyzer-v3",
       "original_archive_path": "skills/amazon-ecommerce/review-analyzer-v3",
@@ -319,36 +303,6 @@
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/sqp-brand-analysis",
       "original_archive_path": "skills/amazon-ecommerce/sqp-brand-analysis",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "voc-comment-analysis",
-      "description": "分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/voc-comment-analysis",
-      "original_archive_path": "skills/amazon-ecommerce/voc-comment-analysis",
-      "selection": "original-preferred",
-      "static_frontmatter_valid": true,
-      "runtime_verified": false,
-      "dependency_review": false,
-      "unresolved_explicit_links": [],
-      "source_classes": [
-        "project-or-source"
-      ]
-    },
-    {
-      "name": "voc-insight",
-      "description": "Use when the user provides reviews, Q&A, image reviews, listing evidence, upstream alignment cards, or PM hypothesis cards and asks to run VOC insight, validate task failure, pain severity, buyer uncertainty, persona/task-chain evidence, VOC intuition, operations visual expression, evidence-derived product definition, or report-readiness. Use this beta skill to avoid summary-only VOC reports, require semantic review coding, audit tag pollution, keep evidence boundaries explicit, downgrade incomplete evidence, and produce shareable HTML without leaking local paths.",
-      "category": "amazon-ecommerce",
-      "path": "skills/amazon-ecommerce/voc-insight",
-      "original_archive_path": "skills/amazon-ecommerce/voc-insight",
       "selection": "original-preferred",
       "static_frontmatter_valid": true,
       "runtime_verified": false,

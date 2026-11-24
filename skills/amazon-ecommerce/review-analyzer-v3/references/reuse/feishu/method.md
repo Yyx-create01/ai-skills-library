@@ -1,7 +1,4 @@
----
-name: amazon-voc-analysis
-description: Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, brand/ASIN weakness — feeding downstream bundle/listing/image. Trigger on "做VOC分析" / "竞品评论分析" / "VOC报告". Separately, triggers the **pain-point deep-dive** (Phase 7) — mechanism-level per-ASIN breakdown + bilingual review CSV for one pain — on "把P1/P2/P3细化" / "这个痛点到底是哪里的问题".
----
+> 从 review-analyzer-v3 按任务调用。沿用主入口的证据、授权和交付范围。
 
 # Amazon VOC Analysis
 
@@ -115,7 +112,7 @@ After **Phase 7**, the skills read the richer layer: `pain_themes[].subthemes[]`
 
 | File | Purpose |
 |---|---|
-| `SKILL.md` | This file — contract, anti-hallucination architecture, phase map, core rules |
+| `method.md` | This file — contract, anti-hallucination architecture, phase map, core rules |
 | `references/voc-method.md` | Per-phase query recipes, lark-cli gotchas, tag-backfill rules, derived-analysis how-to, QA checklist |
 | `references/voc_findings_schema.md` | `voc_findings.json` schema — the downstream contract |
 | `references/html-report-template.md` | Fixed HTML design system + 白话 copy — render every report with it |
@@ -125,4 +122,4 @@ After **Phase 7**, the skills read the richer layer: `pain_themes[].subthemes[]`
 | `scripts/voc_query.py` | The one tool you run: lark-cli wrapper (fields/group/group2/kwcount/recency/sample + tagging) |
 | `scripts/export_voc_rows.py` | Generic full-table export to local JSON |
 | `scripts/phase7_report_reference.py` | Runnable Phase 7 reference implementation (classify → cross-tables → md/html → SSOT) — copy its engine, replace the config |
-| `examples/grommet-lever-press/` | Complete worked example (main report + P1/P2/P3 deep-dive) — copy the output shape |
+| [历史参考案例](../../../../amazon-voc-analysis/examples/grommet-lever-press/) | Complete worked example (main report + P1/P2/P3 deep-dive) — copy the output shape |

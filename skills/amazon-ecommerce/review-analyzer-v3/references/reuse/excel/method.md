@@ -1,7 +1,4 @@
----
-name: voc-comment-analysis
-description: 分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。
----
+> 从 review-analyzer-v3 按任务调用。沿用主入口的证据、授权和交付范围。
 
 # VOC评论打标与总结
 

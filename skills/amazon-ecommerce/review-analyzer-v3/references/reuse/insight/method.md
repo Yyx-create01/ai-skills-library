@@ -1,7 +1,4 @@
----
-name: voc-insight
-description: Use when the user provides reviews, Q&A, image reviews, listing evidence, upstream alignment cards, or PM hypothesis cards and asks to run VOC insight, validate task failure, pain severity, buyer uncertainty, persona/task-chain evidence, VOC intuition, operations visual expression, evidence-derived product definition, or report-readiness. Use this beta skill to avoid summary-only VOC reports, require semantic review coding, audit tag pollution, keep evidence boundaries explicit, downgrade incomplete evidence, and produce shareable HTML without leaking local paths.
----
+> 从 review-analyzer-v3 按任务调用。沿用主入口的证据、授权和交付范围。
 
 # VOC Insight
 

@@ -2,9 +2,9 @@
 
 本次新增[阿波罗22项与文章核对](reports/apollo-import-20261124.md)，并补齐此前已上传的4项领星入口。既有记录：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
-[亚马逊技能中文分类导航：按8类业务和1类工具查找57项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
+[亚马逊技能中文分类导航：按8类业务和1类工具查找54项技能](skills/amazon-ecommerce/README.md) · [逐项输入、输出与调用示例](skills/amazon-ecommerce/USE-CASES.md)
 
-**当前保留 679 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
+**当前保留 676 项。** 清理后的707项基础上，新增7项Hanna亚马逊广告技能，再按用户要求删除5项Rufus专用技能、本次新增8项Zach作者原版；此前275项的原始归档与不同版本以及测试/示例包已从当前分支删除。
 
 [中文领域与工具说明](reports/domain-guide-zh.md) · [完整用途CSV](reports/domain-catalog.csv) · [本轮删除记录](reports/specialized-purge.md)
 
@@ -41,7 +41,6 @@
 | [amazon-clearance-jp-us](<skills/amazon-ecommerce/amazon-clearance-jp-us/SKILL.md>) | amazon-ecommerce | 为亚马逊日本/美国站制定逐SKU清货方案，比较提前弃置、原速销售、增投以及具备资格的Outlet/Coupon/FBA清货等渠道的未来净回收与总亏损。核算采购头程、广告、仓储、超龄及移除费用，输出预算上限、截止余货与决策条件。适用于清库存和渠道比较，不替代正常补货或全店业绩计划。 |
 | [amazon-listing-generator](<skills/amazon-ecommerce/amazon-listing-generator/SKILL.md>) | amazon-ecommerce | 为亚马逊从关键词、商品属性或ASIN组织完整Listing方案：市场与竞品分析、产品锚点、买家决策路径、关键词分层、评论证据增强、生成契约、文案及图片/A+脚本。适用于从零规划上架全案；只改标题或已有页面时选listing-optimizer。模型负责研究与内容生成，随包工具负责评论清洗、契约构建、增量处理和结构校验。 |
 | [amazon-listing-monitor](<skills/amazon-ecommerce/amazon-listing-monitor/SKILL.md>) | amazon-ecommerce | 检查亚马逊前台页面当前健康状态或持续比较页面变化，覆盖价格、Buy Box、卖家、配送、搜索可见性及本地SQLite快照。适用于上架验收、页面异常排查和持续监控；内容问答与搜索意图审计用amazon-ai-listing-auditor。 |
-| [amazon-voc-analysis](<skills/amazon-ecommerce/amazon-voc-analysis/SKILL.md>) | amazon-ecommerce | Use when the user wants Amazon competitor review (VOC) analysis from a Feishu/Lark Base review table — defects, drivers, scenes, personas, brand/ASIN  |
 | [artifact-template-amazon-performance-plan](<skills/amazon-ecommerce/artifact-template-amazon-performance-plan/SKILL.md>) | amazon-ecommerce | 为亚马逊老品制定可执行的月度业绩与广告增量计划，按父体/子体目标反推点击、预算、订单毛利润、分阶段日均和B端/C端SP/SB活动增投。适用于复用这份业绩计划、销量/市占/排名达成路径及更新同类计划表。 |
 | [competitive-analysis](<skills/amazon-ecommerce/competitive-analysis/SKILL.md>) | amazon-ecommerce | Amazon 竞品调研报告生成。当用户提供竞品数据 Excel (.xlsx)、要求生成竞品调研报告、或说"竞品分析"/"竞品调研"/"竞品报告"时触发。一键全流程：数据解析 → 关键词拉取 → 评论摘要 → HTML + Excel 双格式报告。 |
 | [doubao-cross-border-growth-content](<skills/amazon-ecommerce/doubao-cross-border-growth-content/SKILL.md>) | amazon-ecommerce | Evidence-grounded cross-border ecommerce content operations for short-video and livestream scripts, UGC or creator briefs, multilingual captions, loca |
@@ -58,10 +57,8 @@
 | [hanna-scenario-triage](<skills/amazon-ecommerce/hanna-scenario-triage/SKILL.md>) | amazon-ecommerce | 用于亚马逊广告遇断货/补货、大促/过季、CVR暴跌或ACoS暴涨、竞品促销、新品有投却不动等事件时，先核可售、归因和漏斗，再给分支处置、停损与恢复计划。触发：stockout recovery、conversion shock、promotion、launch troublesh |
 | [keyword-asset-library](<skills/amazon-ecommerce/keyword-asset-library/SKILL.md>) | amazon-ecommerce | 为亚马逊产品线构建关键词资产库，融合产品、Listing、广告、搜索词与卖家精灵数据，做分类分级和机会分析。也用于多ASIN词群领地、覆盖重叠、互补流量与主承接分工，可单独交付矩阵；完整词库模式输出13-Sheet工作簿。 |
 | [listing-optimizer](<skills/amazon-ecommerce/listing-optimizer/SKILL.md>) | amazon-ecommerce | 优化已有亚马逊Listing或指定模块，诊断并改写标题、Item Highlights、五点、描述与后台词；支持买家问题到证据映射、规则生成标题候选、只改标题及SellerSprite选词的CTR/SEO双版本。适用于页面优化与文案重写；从零市场研究全案交amazon-listing-generator。按用户要求选择模块，不因只有UR |
-| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | amazon-ecommerce | 将亚马逊评论、Listing、问答与竞品视觉资料整理为可追溯VOC诊断，并按任务生成交互HTML、图片策略、A+计划与Listing文案；支持老链接优化、新品开发或分开交付两者。适用于评论到运营物料的完整方案；只要逐条Excel时用voc-comment-analysis，只做买前疑虑洞察时用voc-insight。 |
+| [review-analyzer-v3](<skills/amazon-ecommerce/review-analyzer-v3/SKILL.md>) | amazon-ecommerce | 分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。 |
 | [sqp-brand-analysis](<skills/amazon-ecommerce/sqp-brand-analysis/SKILL.md>) | amazon-ecommerce | Generates a full Amazon SQP (Search Query Performance) brand analysis from weekly CSV exports. Produces CSV files, a PNG trend chart, and a complete M |
-| [voc-comment-analysis](<skills/amazon-ecommerce/voc-comment-analysis/SKILL.md>) | amazon-ecommerce | 分析电商评论并生成VOC全流程Excel报告时使用，涵盖Google中文翻译、逐条场景/JTBD/痛点打标、证据复核、场景内任务占比、用户需求，以及自家与竞品Listing功能对比Sheet。 |
-| [voc-insight](<skills/amazon-ecommerce/voc-insight/SKILL.md>) | amazon-ecommerce | Use when the user provides reviews, Q&A, image reviews, listing evidence, upstream alignment cards, or PM hypothesis cards and asks to run VOC insight |
 | [voc-product-strategist](<skills/amazon-ecommerce/voc-product-strategist/SKILL.md>) | amazon-ecommerce | Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes, product-positioning opportunities, SKU definitions, componen |
 | [doubao-app-builder](<skills/apps-integrations/doubao-app-builder/SKILL.md>) | apps-integrations | 统一处理应用级和工程级产品的设计、开发、编辑及产物问答（单页html和h5的开发和设计不要使用这个skill）。当用户明确点名「妙搭」时请使用本技能。适用于全栈应用，包括多页面或多文件工程、前端框架、后端服务、API、数据库、登录权限、业务逻辑、构建运行和发布部署。也支持基于 PRD、文档、截图或素 |
 | [doubao-book-writer](<skills/apps-integrations/doubao-book-writer/SKILL.md>) | apps-integrations | 豆包办公里的非虚构长文档工作台。用于手册、白皮书、报告、培训材料、人物口述、家谱、资料型书稿等长文档的新建、续写、组装、改写、扩写、精修、去AI味、质检和交付。不用于小说、网文、剧本、诗歌、世界观设定、角色剧情创作、短问答、翻译或代码任务。 |
