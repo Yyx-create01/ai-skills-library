@@ -1,0 +1,75 @@
+{
+  "article": {
+    "title": "Q&A 221丨广告没动，ACoS 怎么突然从 35% 涨到 60%？",
+    "author": "Apollo_Melody",
+    "url": "https://mp.weixin.qq.com/s/7AH4sc3zOwCH-FfZTDf7gA",
+    "published_at": null
+  },
+  "kind": "knowledge",
+  "cards": [
+    {
+      "slug": "acos-shock-decomposition",
+      "title": "ACoS突升的指标与事件分解",
+      "location": "Q1三类线索和处理；Q3四维对照及动作段",
+      "quotes": [
+        "词、广告位、CPC、转化率四个维度，找出哪一个维度变了，再动那一个。"
+      ],
+      "keywords": [
+        "ACoS突升",
+        "CPC上涨",
+        "广告没动",
+        "动态竞价",
+        "事件短窗",
+        "归因",
+        "ACoS shock",
+        "decomposition"
+      ],
+      "one_liner": "核原始量与事件短窗，区分策略、环境、转化和结构假设；代数分解不冒充因果。",
+      "required_inputs": [
+        "商品站点币种、异常起点与归因成熟状态",
+        "短事件与成熟前后窗口的原始曝光点击花费订单销售",
+        "查询匹配来源和位置粒度、原bid策略溢价预算日志",
+        "经营/竞争事件、利润损失上限和可恢复快照"
+      ],
+      "also_read": [
+        "references/capabilities/lean-structure-evidence.md"
+      ],
+      "card": "references/capabilities/acos-shock-decomposition.md"
+    },
+    {
+      "slug": "lean-structure-evidence",
+      "title": "新品精简架构的证据与资源审查",
+      "location": "Q2开头、优化①–③与瘦身结语",
+      "quotes": [
+        "你说类目只有 2 个流量大词，那「投 10 个精准大词」这个动作在你这里是不成立的"
+      ],
+      "keywords": [
+        "精简架构",
+        "两个大词",
+        "不凑词",
+        "SD",
+        "词组",
+        "迁移承接",
+        "新品高ACoS",
+        "lean structure",
+        "evidence"
+      ],
+      "one_liner": "按真实需求、角色、成熟表现与经济边界精简，不凑核心词或按类型全停；迁移先验承接再切源。",
+      "required_inputs": [
+        "商品站点币种与经营目标",
+        "真实词/ASIN来源相关性及完整成熟查询表现",
+        "活动匹配状态资格、实际支出和覆盖",
+        "利润库存资金、探索/损失限额与源目标快照"
+      ],
+      "also_read": [
+        "references/capabilities/acos-shock-decomposition.md"
+      ],
+      "card": "references/capabilities/lean-structure-evidence.md"
+    }
+  ],
+  "subsequent_evaluation": {
+    "date": "2026-11-24",
+    "path": "../validation/README.md",
+    "scope": "independent synthetic tasks; not a baseline improvement or business efficacy test"
+  }
+}

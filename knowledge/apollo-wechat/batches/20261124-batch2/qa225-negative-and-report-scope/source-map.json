@@ -1,0 +1,107 @@
+{
+  "article": {
+    "title": "Q&A 225丨只点击不出单的词，要不要否定掉？",
+    "author": "Apollo_Melody",
+    "url": "https://mp.weixin.qq.com/s/8IR2nVQK7LAqNE3nWP459A",
+    "published_at": null
+  },
+  "kind": "knowledge",
+  "cards": [
+    {
+      "slug": "negative-scope-and-new-product",
+      "title": "新品否词影响与拦截范围核查",
+      "location": "Q1否词后点击订单分支及三项建议；Q2词根相关性",
+      "quotes": [
+        "否掉之后，看「点击」掉得多还是「订单」掉得多。",
+        "要放回来，改成「词组否定」而不是「精准否定」"
+      ],
+      "keywords": [
+        "否词误伤",
+        "精准否定",
+        "词组否定",
+        "新品",
+        "大词",
+        "词根",
+        "negative scope"
+      ],
+      "one_liner": "先核真实查询、否定类型层级及有效覆盖；用最小范围处理误伤，改宽否定不当释放流量，评价少也不能豁免经济边界。",
+      "also_read": [
+        "zero-order-evidence-and-stop",
+        "account-share-vs-asin-performance"
+      ],
+      "card": "references/capabilities/negative-scope-and-new-product.md",
+      "required_inputs": [
+        "商品/站点、真实搜索词和产品用途事实",
+        "当前与历史否定的类型、层级、对象、状态及变更时间",
+        "成熟可比前后全量点击、订单、花费、销售及归因",
+        "其他覆盖、价格配送评价变更、成本上限和可恢复快照"
+      ]
+    },
+    {
+      "slug": "zero-order-evidence-and-stop",
+      "title": "零单样本、相关性与经济停止",
+      "location": "Q2概率算例、点击区间表及非标三项判断",
+      "quotes": [
+        "「只点击不出单」这句话，在 3 天、1–30 个点击的样本上，还不足以支撑否词决策。",
+        "优先否「相关性」，不要否「表现」。"
+      ],
+      "keywords": [
+        "零单",
+        "样本量",
+        "30点击",
+        "零单概率",
+        "相关性",
+        "经济止损",
+        "累计预算",
+        "zero orders"
+      ],
+      "one_liner": "把归因样本、相关性和经济停止分别判断；固定独立p才算零单概率，低样本不判死，也不覆盖已到费用上限。",
+      "also_read": [
+        "negative-scope-and-new-product",
+        "account-share-vs-asin-performance"
+      ],
+      "card": "references/capabilities/zero-order-evidence-and-stop.md",
+      "required_inputs": [
+        "词级全量点击订单花费及归因、采集时间",
+        "真实用途相关性和其他有效查询覆盖",
+        "若作概率演算须明确p来源、固定与独立假设",
+        "累计预算/损失门、允许成本、配置快照与复查条件"
+      ]
+    },
+    {
+      "slug": "account-share-vs-asin-performance",
+      "title": "账户份额与ASIN表现的粒度审查",
+      "location": "Q3独立结构、ASIN报表、主力/长尾与低量检查",
+      "quotes": [
+        "它不能直接给「搜索词份额」，但足够回答「哪条链接在跑量、哪条在赔钱」。",
+        "结构拆不开的时候，先看 ASIN 维度的花费和订单，别硬要份额。"
+      ],
+      "keywords": [
+        "搜索词份额",
+        "账户份额",
+        "ASIN报表",
+        "报告粒度",
+        "市场分母",
+        "多ASIN",
+        "share scope"
+      ],
+      "one_liner": "先核报告分母与粒度，区分市场份额、账户内部占比和商品表现；拆结构不能制造ASIN份额或保证零误差。",
+      "also_read": [
+        "negative-scope-and-new-product",
+        "zero-order-evidence-and-stop"
+      ],
+      "card": "references/capabilities/account-share-vs-asin-performance.md",
+      "required_inputs": [
+        "报告名称版本、列名、站点期间时区、粒度和完整分子分母定义",
+        "ASIN/SKU与活动组映射、状态及推广/购买商品定义",
+        "商品原始曝光点击花费订单销售及归因",
+        "若判利润需真实费用；结构调整需管理目标、旧配置和迁移条件"
+      ]
+    }
+  ],
+  "subsequent_evaluation": {
+    "date": "2026-11-24",
+    "path": "../validation/README.md",
+    "scope": "independent synthetic tasks; not a baseline improvement or business efficacy test"
+  }
+}

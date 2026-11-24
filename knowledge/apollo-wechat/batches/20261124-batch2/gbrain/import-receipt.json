@@ -1,0 +1,89 @@
+{
+  "date": "2026-11-24",
+  "batch_id": "apollo-20261124-batch2",
+  "source_id": "default",
+  "entity": "knowledge/apollo-wechat",
+  "method": "Published MCP remember",
+  "records": [
+    {
+      "key": "lifecycle-90-270-four-metrics/historical-four-metric-comparison",
+      "id": "108",
+      "status": "inserted"
+    },
+    {
+      "key": "lifecycle-90-270-four-metrics/lifecycle-action-matrix",
+      "id": "109",
+      "status": "inserted"
+    },
+    {
+      "key": "qa225-negative-and-report-scope/negative-scope-and-new-product",
+      "id": "110",
+      "status": "inserted"
+    },
+    {
+      "key": "qa225-negative-and-report-scope/zero-order-evidence-and-stop",
+      "id": "111",
+      "status": "inserted"
+    },
+    {
+      "key": "qa225-negative-and-report-scope/account-share-vs-asin-performance",
+      "id": "112",
+      "status": "inserted"
+    },
+    {
+      "key": "qa223-placement-and-bid/targeting-vs-placement",
+      "id": "113",
+      "status": "inserted"
+    },
+    {
+      "key": "qa223-placement-and-bid/adjusted-bid-and-placement-economics",
+      "id": "114",
+      "status": "inserted"
+    },
+    {
+      "key": "qa222-limited-budget-and-pacing/limited-budget-sampling-and-schedule",
+      "id": "115",
+      "status": "inserted"
+    },
+    {
+      "key": "qa222-limited-budget-and-pacing/budget-exhaustion-and-review",
+      "id": "116",
+      "status": "inserted"
+    },
+    {
+      "key": "qa221-acos-shock-and-structure/acos-shock-decomposition",
+      "id": "117",
+      "status": "inserted"
+    },
+    {
+      "key": "qa221-acos-shock-and-structure/lean-structure-evidence",
+      "id": "118",
+      "status": "inserted"
+    },
+    {
+      "key": "qa220-new-product-budget/new-product-budget-feasibility",
+      "id": "119",
+      "status": "inserted"
+    },
+    {
+      "key": "qa220-new-product-budget/zero-order-acos-reconciliation",
+      "id": "120",
+      "status": "inserted"
+    },
+    {
+      "key": "qa226-core-to-longtail-and-low-traffic/core-to-longtail-economics",
+      "id": "121",
+      "status": "inserted"
+    },
+    {
+      "key": "qa226-core-to-longtail-and-low-traffic/low-impression-multi-cause-triage",
+      "id": "122",
+      "status": "inserted"
+    },
+    {
+      "key": "qa226-core-to-longtail-and-low-traffic/market-ceiling-and-complementary-traffic",
+      "id": "123",
+      "status": "inserted"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "article": {
+    "number": "06",
+    "slug": "qa220-new-product-budget",
+    "title": "Q&A 220丨新品预算不多，广告该怎么打才不白烧？",
+    "url": "https://mp.weixin.qq.com/s/E_WaOpyRC5MKF-whyNiRSQ",
+    "author": "Apollo_Melody",
+    "published_at": null,
+    "batch_id": "apollo-20261124-batch2"
+  },
+  "kind": "knowledge",
+  "cards": [
+    {
+      "slug": "new-product-budget-feasibility",
+      "title": "新品预算容量与有限词池测试",
+      "location": "Q1预算情景、CTR判断及Q3上首页前的词与成本审查",
+      "quotes": [
+        "先算一单要多少钱，再决定开几组。",
+        "「上首页」是结果，不是第一阶段要做的事。"
+      ],
+      "keywords": [
+        "新品预算",
+        "样本容量",
+        "CPC",
+        "CVR",
+        "CPA",
+        "CTR误读",
+        "上首页",
+        "毛利",
+        "new product budget"
+      ],
+      "one_liner": "先核价格字段、可售与实际资金，用明确CPC/CVR假设估容量和获单成本，再分批测真实相关词，不把点击数或排名当盈利保证。",
+      "card": "references/capabilities/new-product-budget-feasibility.md",
+      "required_inputs": [
+        "站点商品币种与期间归因",
+        "可售配送与真实词/配置",
+        "花费点击订单销售原始量或明确情景假设",
+        "费用利润和日/累计预算损失边界"
+      ],
+      "also_read": [
+        "zero-order-acos-reconciliation"
+      ]
+    },
+    {
+      "slug": "zero-order-acos-reconciliation",
+      "title": "零单与有限ACoS的口径一致性核查",
+      "location": "Q2五天45点击、零转化与ACoS277.16%的提问和解释",
+      "quotes": [
+        "第一步不是调广告，是把「出单词」和「只烧钱的词」分开"
+      ],
+      "keywords": [
+        "零单ACoS",
+        "零转化",
+        "45点击",
+        "277.16%",
+        "指标矛盾",
+        "销售额",
+        "归因",
+        "数据一致性",
+        "zero order ACoS"
+      ],
+      "one_liner": "零单与有限ACoS并列先核订单、销售额、期间和粒度；不从一个比率编造订单来自哪批点击，修正后再判断相关性、样本与成本。",
+      "card": "references/capabilities/zero-order-acos-reconciliation.md",
+      "required_inputs": [
+        "站点商品币种与期间归因",
+        "可售配送与真实词/配置",
+        "花费点击订单销售原始量或明确情景假设",
+        "费用利润和日/累计预算损失边界"
+      ],
+      "also_read": [
+        "new-product-budget-feasibility"
+      ]
+    }
+  ],
+  "subsequent_evaluation": {
+    "date": "2026-11-24",
+    "path": "../validation/README.md",
+    "scope": "independent synthetic tasks; not a baseline improvement or business efficacy test"
+  }
+}

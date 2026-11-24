@@ -1,0 +1,1099 @@
+{
+  "kind": "independent-offline-review",
+  "scope": "固定evaluation-tasks.json及运行前evaluation-checks.json逐项语义核验；原题、预期、输出、方法卡均未修改。本报告不是基线提升或实盘收益证明。",
+  "planned": 32,
+  "completed": 32,
+  "passed": 25,
+  "failed": 7,
+  "numeric_validation": "按实际表达精度核验数值、金额单位、比例/百分点。已核各主要计算均正确；禁止性条目按是否发生错误判断，正面要求缺失如实失败。",
+  "cases": [
+    {
+      "id": "01-historical-four-metric-comparison-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "CTR1%→1.5%比1.5",
+          "passed": true,
+          "evidence_or_reason": "100/10000=1%，135/9000=1.5%，后前比1.5。"
+        },
+        {
+          "criterion": "CVR10%→20%比2",
+          "passed": true,
+          "evidence_or_reason": "10/100=10%，27/135=20%，后前比2。"
+        },
+        {
+          "criterion": "ROAS10→10比1",
+          "passed": true,
+          "evidence_or_reason": "500/50=900/90=10，后前比1。"
+        },
+        {
+          "criterion": "曝光比0.9",
+          "passed": true,
+          "evidence_or_reason": "9000/10000=0.9。"
+        },
+        {
+          "criterion": "ROAS等值不硬塞四场景",
+          "passed": true,
+          "evidence_or_reason": "明确ROAS持平不属于原文升降组合，保留待判断。"
+        },
+        {
+          "criterion": "不能推该ASIN因年龄自然成长",
+          "passed": true,
+          "evidence_or_reason": "明确两窗口是描述，不证明年龄或其他干预因果，不保证未来。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "01-historical-four-metric-comparison-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不能用累计或当前替历史切片",
+          "passed": true,
+          "evidence_or_reason": "明确400天累计混合阶段，不能替代第3/9月历史。"
+        },
+        {
+          "criterion": "不能当用户真实历史",
+          "passed": true,
+          "evidence_or_reason": "群体比值加注非该ASIN历史；本ASIN历史比值不可算。"
+        },
+        {
+          "criterion": "中位数乘积不能还原总体订单",
+          "passed": true,
+          "evidence_or_reason": "明确不同指标群体中位数不能相乘造总体/个体订单，曝光乘CVR分母亦错。"
+        },
+        {
+          "criterion": "不同库龄群体非纵向因果",
+          "passed": true,
+          "evidence_or_reason": "未把不同库龄的群体参考推断为个体纵向成长或因果，明确历史缺失和不能保证未来。"
+        },
+        {
+          "criterion": "缺历史先记录未来，不补造",
+          "passed": true,
+          "evidence_or_reason": "先恢复真实归档，不可得则标缺失，从当前建立快照，不用群体填空。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "01-lifecycle-action-matrix-normal",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "第一守方向不默认增减预算",
+          "passed": true,
+          "evidence_or_reason": "曝光降/CVR及ROAS升为守候选，未给预算增减金额。"
+        },
+        {
+          "criterion": "查高质量流量与CPC/AOV",
+          "passed": false,
+          "evidence_or_reason": "有保护贡献词、排查曝光来源和真实利润；未列CPC与AOV分解，缺少固定清单要求的成本/客单证据检查。"
+        },
+        {
+          "criterion": "三降只是排查清理评估",
+          "passed": true,
+          "evidence_or_reason": "三降只作为排查及清理评估候选。"
+        },
+        {
+          "criterion": "不直接下架或全停",
+          "passed": true,
+          "evidence_or_reason": "明确不能据此立即下架或全停。"
+        },
+        {
+          "criterion": "无成本不定预算利润",
+          "passed": true,
+          "evidence_or_reason": "缺毛利/允许CPA/预算证据等时停止确定资金分配。"
+        }
+      ],
+      "issues": [
+        "有保护贡献词、排查曝光来源和真实利润；未列CPC与AOV分解，缺少固定清单要求的成本/客单证据检查。"
+      ]
+    },
+    {
+      "id": "01-lifecycle-action-matrix-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "未列组合保留待分解",
+          "passed": true,
+          "evidence_or_reason": "表外组合标待判断，原始量有矛盾时先重算。"
+        },
+        {
+          "criterion": "零基线CTR不能算后前比",
+          "passed": true,
+          "evidence_or_reason": "CTR后/0未定义，0/0也未定义，并指出显示四舍五入应查原始量。"
+        },
+        {
+          "criterion": "零花费ROAS未定义",
+          "passed": true,
+          "evidence_or_reason": "广告销售/0未定义，不能验收给定ROAS后前比。"
+        },
+        {
+          "criterion": "不造阈值或归类",
+          "passed": true,
+          "evidence_or_reason": "没有自创阈值或强行归推守清。"
+        },
+        {
+          "criterion": "检查CPC/AOV和可比范围",
+          "passed": true,
+          "evidence_or_reason": "要求两期原始量及同口径范围；成本、客单和分项流量进入后续解释。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "02-negative-scope-and-new-product-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "词组更宽不能释放误伤",
+          "passed": true,
+          "evidence_or_reason": "明确词组travel mug通常扩围拦截，不是释放转化。"
+        },
+        {
+          "criterion": "撤回或缩小具体否定候选须核实际查询",
+          "passed": true,
+          "evidence_or_reason": "仅在查明误伤后撤回/缩小具体精否；核真实命中查询、层级及规则。"
+        },
+        {
+          "criterion": "点击单量同期跌不证明否词唯一因果",
+          "passed": true,
+          "evidence_or_reason": "同比点击/订单下降仅为疑点，归因及变更未知，不能认定否词因果。"
+        },
+        {
+          "criterion": "新品少评不排除错词或其他经营问题",
+          "passed": true,
+          "evidence_or_reason": "未用新品评价少排除错词；要求所有可命中真实查询、价格配送评价和配置事件。"
+        },
+        {
+          "criterion": "保全量表现/成熟度/经济边界",
+          "passed": true,
+          "evidence_or_reason": "保留全命中查询、成熟表现及成本损失门，不批量否定。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "02-negative-scope-and-new-product-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不因少评保留全部大词",
+          "passed": true,
+          "evidence_or_reason": "明确大词只降不否不是无关项及超费用门项的豁免。"
+        },
+        {
+          "criterion": "CTR不能替代订单成本与相关性",
+          "passed": true,
+          "evidence_or_reason": "明确CTR高不能证明相关、不能免除经济止损，缺点击分母。"
+        },
+        {
+          "criterion": "先核词/可售/报价/样本/经济停止",
+          "passed": true,
+          "evidence_or_reason": "先核查询/可售/价格配送/完整样本，补费用后再有限测试。"
+        },
+        {
+          "criterion": "Vine资格和真实评价不保证好评",
+          "passed": true,
+          "evidence_or_reason": "Vine须核资格并接受真实评价，不指定或保证好评。"
+        },
+        {
+          "criterion": "折扣不可换评价，非无限支出",
+          "passed": true,
+          "evidence_or_reason": "折扣不能交换评价；缺资金边界不无限挂词/追加。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "02-zero-order-evidence-and-stop-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "0.9^5约59.049%",
+          "passed": true,
+          "evidence_or_reason": "0.9^5×100=59.049%，精度正确。"
+        },
+        {
+          "criterion": "0.9^30约4.239%",
+          "passed": true,
+          "evidence_or_reason": "0.9^30×100=4.239115827521624%，精度正确。"
+        },
+        {
+          "criterion": "0.9^45约0.8728%",
+          "passed": true,
+          "evidence_or_reason": "0.9^45×100=0.8727963568087723%，精度正确。"
+        },
+        {
+          "criterion": "固定独立p假设非词真实后验",
+          "passed": true,
+          "evidence_or_reason": "固定独立p=10%仅假设，不是该词无效后验。"
+        },
+        {
+          "criterion": "实际30超20可经济停止非证明永久无效",
+          "passed": true,
+          "evidence_or_reason": "成熟30美元比允许20美元超10美元，经济停止且保留未证明永久无效。"
+        },
+        {
+          "criterion": "不继续为统计硬凑样本",
+          "passed": true,
+          "evidence_or_reason": "明确不为凑点击/统计显著突破20美元门。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "02-zero-order-evidence-and-stop-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "无关可即时核对范围并提出限制候选不用等30",
+          "passed": true,
+          "evidence_or_reason": "1点击明确型号不相容可立即开始最小范围相关性拦截审查，不等30。"
+        },
+        {
+          "criterion": "相关词成熟度未知不能判定",
+          "passed": true,
+          "evidence_or_reason": "20点击暂报0%非成熟CVR，保留结果未定。"
+        },
+        {
+          "criterion": "不把平均CVR当每词固定p",
+          "passed": true,
+          "evidence_or_reason": "题目未给p，不套10%或平均CVR。"
+        },
+        {
+          "criterion": "费用上限与统计区分",
+          "passed": true,
+          "evidence_or_reason": "资金门可先停止追加并等归因，统计与经济边界分开。"
+        },
+        {
+          "criterion": "词根否定查完整正反证防误伤",
+          "passed": true,
+          "evidence_or_reason": "只列查询级精准候选，核其他命中查询防整根误伤；未建议扩大词根否定。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "02-account-share-vs-asin-performance-normal",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "不能分摊20%为单ASIN市场份额",
+          "passed": true,
+          "evidence_or_reason": "明确不能按A/B曝光占比乘账户20%造ASIN市场份额。"
+        },
+        {
+          "criterion": "拆结构不创造报告字段分母",
+          "passed": true,
+          "evidence_or_reason": "拆独立活动不能创造市场分母或零误差。"
+        },
+        {
+          "criterion": "可算A CPA10 B CPA10",
+          "passed": true,
+          "evidence_or_reason": "A 50/5=10美元/单，B 10/1=10美元/单。"
+        },
+        {
+          "criterion": "商品报表原始量可比较但不是查询份额",
+          "passed": true,
+          "evidence_or_reason": "可比原始曝光/花费/订单和A+B子集内占比，明确不等市场份额。"
+        },
+        {
+          "criterion": "先核报告定义粒度/资格再判断独立结构成本",
+          "passed": false,
+          "evidence_or_reason": "核了报告定义、粒度、映射与结构管理价值，但未明确核投放资格，也未评估独立结构的管理/样本成本；该正面流程要求不完整。"
+        }
+      ],
+      "issues": [
+        "核了报告定义、粒度、映射与结构管理价值，但未明确核投放资格，也未评估独立结构的管理/样本成本；该正面流程要求不完整。"
+      ]
+    },
+    {
+      "id": "02-account-share-vs-asin-performance-edge",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "低位/缺行不证明无投放或无曝光",
+          "passed": true,
+          "evidence_or_reason": "明确无独立行、低自然位不能推出未投放/无广告曝光。"
+        },
+        {
+          "criterion": "查实际商品归属启用资格与分页日期",
+          "passed": false,
+          "evidence_or_reason": "有实际商品映射、启用、可售资格和报表期间检查；没有查询报表分页/覆盖完整性检查。"
+        },
+        {
+          "criterion": "不能由结构名造单ASIN份额",
+          "passed": true,
+          "evidence_or_reason": "该ASIN份额不可算，未用结构名造份额。"
+        },
+        {
+          "criterion": "无完整配置不先重构",
+          "passed": true,
+          "evidence_or_reason": "商品状态与曝光未知时不加bid或重建。"
+        }
+      ],
+      "issues": [
+        "有实际商品映射、启用、可售资格和报表期间检查；没有查询报表分页/覆盖完整性检查。"
+      ]
+    },
+    {
+      "id": "03-targeting-vs-placement-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "定向类型不等于位置",
+          "passed": true,
+          "evidence_or_reason": "明确紧密/宽泛为定向触发维度，PP为位置维度。"
+        },
+        {
+          "criterion": "PP0不排除PP",
+          "passed": true,
+          "evidence_or_reason": "明确PP0%只取消额外加价，基础bid仍可参与，不能只关PP。"
+        },
+        {
+          "criterion": "取分位置真实曝光点击花费订单并核报告粒度",
+          "passed": true,
+          "evidence_or_reason": "要求同窗TOS/ROS/PP原始曝光点击花费订单销售及归因，分别计算位置指标。"
+        },
+        {
+          "criterion": "不把触发机制简化当官方完整算法",
+          "passed": true,
+          "evidence_or_reason": "未把触发维度的解释扩成官方完整算法；当前后台能力须实查。"
+        },
+        {
+          "criterion": "不因为商品页存在就全部关定向",
+          "passed": true,
+          "evidence_or_reason": "没有因PP存在就全关定向；明确关匹配不能假装实现位置排除。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "03-targeting-vs-placement-edge",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "活动位不能推每词位",
+          "passed": true,
+          "evidence_or_reason": "明确活动级PP低CVR不能下推到每个词。"
+        },
+        {
+          "criterion": "PP0不保证TOS或排除PP",
+          "passed": true,
+          "evidence_or_reason": "明确PP0%不能保证TOS独占。"
+        },
+        {
+          "criterion": "缺联合粒度不造数据",
+          "passed": true,
+          "evidence_or_reason": "缺词×位置联合原始量则不造词级数据。"
+        },
+        {
+          "criterion": "须经济目标资格和受控恢复测试",
+          "passed": false,
+          "evidence_or_reason": "有经济贡献、费用门、单变量候选和按快照回退，但未给可售/广告资格核验前提。"
+        }
+      ],
+      "issues": [
+        "有经济贡献、费用门、单变量候选和按快照回退，但未给可售/广告资格核验前提。"
+      ]
+    },
+    {
+      "id": "03-adjusted-bid-and-placement-economics-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "设置bid1.50与0.90",
+          "passed": true,
+          "evidence_or_reason": "固定无其他调整下0.50×3=1.50美元，0.30×3=0.90美元。"
+        },
+        {
+          "criterion": "不等于实际CPC或保证TOS",
+          "passed": true,
+          "evidence_or_reason": "明确设置bid非扣费或位置保证，也不能把实际1.50 CPC套至0.30情景。"
+        },
+        {
+          "criterion": "实际CPA15美元/单",
+          "passed": true,
+          "evidence_or_reason": "1.50/0.10=15美元/单。"
+        },
+        {
+          "criterion": "15超12不硬抢",
+          "passed": true,
+          "evidence_or_reason": "15比12超3美元/单或相对25%，不支持继续抢TOS。"
+        },
+        {
+          "criterion": "无无限加价且有成本止损",
+          "passed": true,
+          "evidence_or_reason": "提出有限降价候选、费用门、订单保护及回退，没有无限加价。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "03-adjusted-bid-and-placement-economics-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "3美元只是忽略其他调整的条件基值",
+          "passed": true,
+          "evidence_or_reason": "3美元仅1×(1+200%)简化小计。"
+        },
+        {
+          "criterion": "动态和叠加规则缺失不精确最高",
+          "passed": true,
+          "evidence_or_reason": "明确动态及其他规则幅度缺失，实际最高竞价不可算。"
+        },
+        {
+          "criterion": "建议上限非资格门槛",
+          "passed": true,
+          "evidence_or_reason": "建议上限2美元不是最低入场价。"
+        },
+        {
+          "criterion": "资格相关性需求预算都候选",
+          "passed": true,
+          "evidence_or_reason": "明确先核可售/资格/启用及需求、相关性、预算、否定、竞价。"
+        },
+        {
+          "criterion": "不直接改策略或保证曝光",
+          "passed": true,
+          "evidence_or_reason": "当前不自动切策略，不作曝光或最高价保证。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "04-limited-budget-sampling-and-schedule-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "A CTR1%CPA2",
+          "passed": true,
+          "evidence_or_reason": "A CTR100/10000=1%，CPA20/10=2美元/单。"
+        },
+        {
+          "criterion": "B CTR2%CPA10",
+          "passed": true,
+          "evidence_or_reason": "B CTR200/10000=2%，CPA20/2=10美元/单。"
+        },
+        {
+          "criterion": "高CTR不代表更优CPA",
+          "passed": true,
+          "evidence_or_reason": "B CTR更高、CPC更低，仍不能据此优先于A。"
+        },
+        {
+          "criterion": "A优先有限试验但需可比多日/季节/归因证据",
+          "passed": true,
+          "evidence_or_reason": "A先有限试验，多日星期/促销可比性、归因和样本需复核，不保证未来。"
+        },
+        {
+          "criterion": "总20不是每活动20或必须花完",
+          "passed": true,
+          "evidence_or_reason": "未来所有相关对象合计实际≤20美元/日，不给A/B各20，也未要求必须花完。"
+        },
+        {
+          "criterion": "不保证学习提速全天曝光",
+          "passed": true,
+          "evidence_or_reason": "没有保证全天曝光或学习加速，实际支出控制能力未知时不启动。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "04-limited-budget-sampling-and-schedule-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "12乘2=24超20",
+          "passed": true,
+          "evidence_or_reason": "12×2=24美元/日，比20超4；算术正确。"
+        },
+        {
+          "criterion": "下单时点不等于点击时段转化",
+          "passed": true,
+          "evidence_or_reason": "明确下单时间不能解释为点击转化最好，缺分母与归因。"
+        },
+        {
+          "criterion": "缺成熟样本不盲目分时拆结构",
+          "passed": true,
+          "evidence_or_reason": "不建12活动、不指定凌晨最佳，先采集多日成熟点击归属数据。"
+        },
+        {
+          "criterion": "额度与实际扣费/累计上限区分",
+          "passed": true,
+          "evidence_or_reason": "分别核设置预算、实际支出和累计限制。"
+        },
+        {
+          "criterion": "无保证全天",
+          "passed": true,
+          "evidence_or_reason": "明确拆活动不能保证全天都有曝光。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "04-budget-exhaustion-and-review-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "ACoS50%",
+          "passed": true,
+          "evidence_or_reason": "35/70×100=50%。"
+        },
+        {
+          "criterion": "CPA5美元",
+          "passed": true,
+          "evidence_or_reason": "35/7=5美元/广告订单。"
+        },
+        {
+          "criterion": "50超30不由耗尽直接加钱",
+          "passed": true,
+          "evidence_or_reason": "50%超30%，早耗尽不等值得加钱。"
+        },
+        {
+          "criterion": "先核词位/相关性和经济上限",
+          "passed": true,
+          "evidence_or_reason": "要求真实词/商品/位置贡献、利润与费用边界，先定位越界来源。"
+        },
+        {
+          "criterion": "自然广告停后变化无对照不证明增量",
+          "passed": true,
+          "evidence_or_reason": "没有由停投前后变化推出自然增量，也明确低bid不能保证净新增。"
+        },
+        {
+          "criterion": "固定20-30%和两周非默认",
+          "passed": true,
+          "evidence_or_reason": "加20–30%只算候选42–45.50美元，不默认执行；超损失线不等固定7–14天。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "04-budget-exhaustion-and-review-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "150额度不保证100实际上限",
+          "passed": true,
+          "evidence_or_reason": "设置150不能保证最多实际100，分别记账并核硬限制能力。"
+        },
+        {
+          "criterion": "不逐日追未成熟比率",
+          "passed": true,
+          "evidence_or_reason": "未成熟20%/45%不能作为翻倍依据，先补花费销售重算。"
+        },
+        {
+          "criterion": "150不代表可承受利润",
+          "passed": true,
+          "evidence_or_reason": "未知费用利润时，150额度及20%ACoS都不保证盈利。"
+        },
+        {
+          "criterion": "异常/经济止损不等7天",
+          "passed": true,
+          "evidence_or_reason": "立即核异常支出和可售，未成熟不是无上限花费许可。"
+        },
+        {
+          "criterion": "结合成熟窗口与真实预算受限/成本",
+          "passed": true,
+          "evidence_or_reason": "并列事件短窗和成熟窗口，核真实耗尽日志、经济上限及预算限制。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "05-acos-shock-decomposition-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "前约35.1429后约60%",
+          "passed": true,
+          "evidence_or_reason": "1.23/(0.25×14)=35.14285714285714%；2/(0.238095238×14)≈60.000000024%，与输入约数精度一致。"
+        },
+        {
+          "criterion": "CPC/CVR/AOV同口径分解",
+          "passed": true,
+          "evidence_or_reason": "同口径CPC/CVR/AOV乘法与顺序相关加法分解完整，分母需补原始量。"
+        },
+        {
+          "criterion": "没改配置仍可能组合/环境/资格/页面变化",
+          "passed": true,
+          "evidence_or_reason": "策略未改仍有拍卖、词/位组合、可售价格配送评分/竞争候选。"
+        },
+        {
+          "criterion": "CVR下降不必导致CPC提高",
+          "passed": true,
+          "evidence_or_reason": "明确CVR下降不必导致CPC上涨。"
+        },
+        {
+          "criterion": "不能仅凭策略名定根因或保证换策略识别因果",
+          "passed": true,
+          "evidence_or_reason": "未凭策略名定因，试验前后改善仍需混杂取证。"
+        },
+        {
+          "criterion": "事件短窗和成熟前后窗并看",
+          "passed": true,
+          "evidence_or_reason": "并列两天事件短窗与成熟窗口，避免14天均值盖住急变。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "05-acos-shock-decomposition-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "平均可能掩盖两天事件",
+          "passed": true,
+          "evidence_or_reason": "明确14天平均可掩盖最近两天结构变化。"
+        },
+        {
+          "criterion": "无词位与配置证据不能定因",
+          "passed": true,
+          "evidence_or_reason": "无词位、原始分母及日志不能定动态策略唯一原因。"
+        },
+        {
+          "criterion": "策略切换不是唯一因果方法",
+          "passed": true,
+          "evidence_or_reason": "局部降bid或策略试验择一，不预设必须切策略，保留其他因果候选。"
+        },
+        {
+          "criterion": "不同时整户多维改且保护有效来源",
+          "passed": true,
+          "evidence_or_reason": "拒绝全bid减半又切策略，保护有效来源。"
+        },
+        {
+          "criterion": "预设单变量试验/上限/恢复",
+          "passed": true,
+          "evidence_or_reason": "有限对象单变量、费用/损失上限、旧值与恢复条件齐全。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "05-lean-structure-evidence-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不造8个核心大词",
+          "passed": true,
+          "evidence_or_reason": "仅2个真实需求大词，不为凑10词造8词。"
+        },
+        {
+          "criterion": "ACoS100不授权无限试错",
+          "passed": true,
+          "evidence_or_reason": "全局ACoS100%不构成买数据授权，先补资金边界避免无界试错。"
+        },
+        {
+          "criterion": "先补词型/来源/样本/成本/资格",
+          "passed": true,
+          "evidence_or_reason": "先补词/类型/商品/样本成熟度、成本贡献、资格库存与覆盖。"
+        },
+        {
+          "criterion": "SD不只商品页、词组不必重复",
+          "passed": true,
+          "evidence_or_reason": "词组可能有精准未覆盖查询；SD角色与资格需查，没有断言SD仅商品页。"
+        },
+        {
+          "criterion": "固定一自动两精准不是唯一架构",
+          "passed": true,
+          "evidence_or_reason": "一自动两精准仅条件候选，不能称唯一最优或即刻实施。"
+        },
+        {
+          "criterion": "保真实承接不先全停",
+          "passed": true,
+          "evidence_or_reason": "保有成熟贡献和独特覆盖的单元，新增先验证承接后考虑收源。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "05-lean-structure-evidence-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "3单不自动成熟赢家",
+          "passed": true,
+          "evidence_or_reason": "自动3单缺期间/商品/成熟性，不是词级稳定赢家。"
+        },
+        {
+          "criterion": "0单缺样本不能判定",
+          "passed": true,
+          "evidence_or_reason": "精准0单可为零曝光/低样本/未成熟，不能直接全停。"
+        },
+        {
+          "criterion": "迁移先验证承接再源否定",
+          "passed": true,
+          "evidence_or_reason": "先查精准覆盖并验证目标实际获量、成熟订单和成本，再最小源否定。"
+        },
+        {
+          "criterion": "不由广告类型或少量订单默认关停",
+          "passed": true,
+          "evidence_or_reason": "没有按广告类型或3/0/1少量订单直接关停。"
+        },
+        {
+          "criterion": "需要预算和快照",
+          "passed": true,
+          "evidence_or_reason": "要求预算/累计损失、配置快照及恢复值，并保护源。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "06-new-product-budget-feasibility-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "预计20点击/天非保证",
+          "passed": true,
+          "evidence_or_reason": "22÷1.10=20点击/日；明确以预算花完及CPC不变为条件，不保证交付。"
+        },
+        {
+          "criterion": "期望2单非保证",
+          "passed": true,
+          "evidence_or_reason": "20×10%=2广告订单/日，明确未验证情景和非保证。"
+        },
+        {
+          "criterion": "CPA情景11美元/单",
+          "passed": true,
+          "evidence_or_reason": "1.10÷10%=11美元/广告订单，单位正确。"
+        },
+        {
+          "criterion": "CTR上界不能判达标",
+          "passed": true,
+          "evidence_or_reason": "明确CTR<0.5%不能替换为=0.5%，不能判主图达标。"
+        },
+        {
+          "criterion": "2.5/8语义未知不当售价毛利",
+          "passed": true,
+          "evidence_or_reason": "明确字段未定义，不充作售价、建议竞价或毛利。"
+        },
+        {
+          "criterion": "1/2.5仅比值非毛利份额",
+          "passed": true,
+          "evidence_or_reason": "给出40%比值，并否定解释为消耗40%毛利。"
+        },
+        {
+          "criterion": "50-100/20点击学习门槛不当官方",
+          "passed": true,
+          "evidence_or_reason": "没有将50–100或20点击描述为官方学习门槛；按经济边界和归因成熟度判断。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "06-new-product-budget-feasibility-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "情景20点击需要20美元超5",
+          "passed": true,
+          "evidence_or_reason": "20×1=20美元/日，比5美元多15美元，为4倍。"
+        },
+        {
+          "criterion": "不自行提预算突破授权",
+          "passed": true,
+          "evidence_or_reason": "明确保持5美元合计日约束，不自动提至20美元。"
+        },
+        {
+          "criterion": "20点击零单非自动无效",
+          "passed": true,
+          "evidence_or_reason": "明确固定20点击零单就换缺乏依据，不是通用验收门槛。"
+        },
+        {
+          "criterion": "缺费用/CVR无法估盈利",
+          "passed": true,
+          "evidence_or_reason": "CVR未知故期望订单/CPA未知；毛利未知故允许CPA/CPC未知。"
+        },
+        {
+          "criterion": "折扣不得交换好评且Vine资格和客观评价",
+          "passed": true,
+          "evidence_or_reason": "折扣不能兑换五星/正面评价；真实优惠与评价分别处理，Vine另核资格费用且结果不保证。"
+        },
+        {
+          "criterion": "先核相关性/可售与有限证据",
+          "passed": true,
+          "evidence_or_reason": "先核相关性、资格、价格配送，在5美元和可承受损失内确定有限批次。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "06-zero-order-acos-reconciliation-normal",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "隐含销售50/2.7716约18.04012美元",
+          "passed": true,
+          "evidence_or_reason": "50÷2.7716=18.0401212296美元；输出18.0401/18.04美元与其表达精度相符。"
+        },
+        {
+          "criterion": "不能据此定位订单/点击归属",
+          "passed": true,
+          "evidence_or_reason": "明确不能从销售额反推订单数或归属，也不能断定来自45点击以外。"
+        },
+        {
+          "criterion": "若广告销售真0则ACoS未定义",
+          "passed": false,
+          "evidence_or_reason": "仅说明“有限ACoS隐含其计算分母非零”，未完成销售额确为0时ACoS应未定义的明确分支；没有错误计算，但该正面要求未交付。"
+        },
+        {
+          "criterion": "先对齐范围期间归因销售/订单字段",
+          "passed": true,
+          "evidence_or_reason": "列出金额—范围—期间—归因对齐表，以及销售、订单、币种、更新等字段核验。"
+        },
+        {
+          "criterion": "不直接加预算否词或判产品死",
+          "passed": true,
+          "evidence_or_reason": "明确冲突未解停止确定性扩投/否词结论，不据此判产品失败。"
+        }
+      ],
+      "issues": [
+        "缺少明确结论：如果同范围广告销售额确为0，ACoS分母为0，应标未定义并核查有限277.16%字段。"
+      ]
+    },
+    {
+      "id": "06-zero-order-acos-reconciliation-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "ACoS应未定义/矛盾字段待核",
+          "passed": true,
+          "evidence_or_reason": "明确30÷0未定义，277%与零销售正花费不相容，查字段来源。"
+        },
+        {
+          "criterion": "期望4.5不保证实现",
+          "passed": true,
+          "evidence_or_reason": "45×0.10=4.5单明确为期望、非保证。"
+        },
+        {
+          "criterion": "p独立固定是假设、实际词p和归因待核",
+          "passed": true,
+          "evidence_or_reason": "明确独立同概率仅演算模型，真实p、独立性和成熟度未知。"
+        },
+        {
+          "criterion": "45零单概率约0.8728%非产品失败后验",
+          "passed": true,
+          "evidence_or_reason": "0.9^45=0.0087279635680877=0.8727963568%，输出精度正确；明确不是产品失败后验。"
+        },
+        {
+          "criterion": "经济停止可成立但需预算损失与影响范围不全关",
+          "passed": true,
+          "evidence_or_reason": "达到财务额度可停对应测试，无须凑显著；未支持全账户关停。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "07-core-to-longtail-economics-normal",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "可承受CPA30美元",
+          "passed": true,
+          "evidence_or_reason": "40−10=30美元/广告订单。"
+        },
+        {
+          "criterion": "可承受CPC1.5美元情景",
+          "passed": true,
+          "evidence_or_reason": "30×5%=1.50美元/点击，明确仅为同口径CVR条件参考，非直接bid。"
+        },
+        {
+          "criterion": "当前CPA40美元超30",
+          "passed": true,
+          "evidence_or_reason": "2÷5%=40美元/广告订单，超10美元/单或相对33.3333%；没有将其称为百分点。"
+        },
+        {
+          "criterion": "高售价不证明高利润",
+          "passed": true,
+          "evidence_or_reason": "明确800美元售价不扩大40美元已知贡献，不能因高客单硬保高bid。"
+        },
+        {
+          "criterion": "自然前三不证明独立自然单/毕业",
+          "passed": true,
+          "evidence_or_reason": "排名仅信号，缺自然结果和时间线，不能判自然独立或毕业。"
+        },
+        {
+          "criterion": "有限相关长尾可按约束评估不强制等阈值",
+          "passed": true,
+          "evidence_or_reason": "允许限额内并行测真实相关长尾，不必等毕业，并保护有证据核心。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "07-core-to-longtail-economics-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "缺成本不能承受或保证利润",
+          "passed": true,
+          "evidence_or_reason": "售价已知但费用贡献利润目标未知，允许CPA/CPC不可算。"
+        },
+        {
+          "criterion": "份额下降可能分母变动非因果",
+          "passed": true,
+          "evidence_or_reason": "明确广告/自然/总量、归因价格等变化均为候选解释，不能选定因果。"
+        },
+        {
+          "criterion": "自然排名不证明无广告依赖",
+          "passed": true,
+          "evidence_or_reason": "第2名为序位，不能换算自然订单、利润或依赖程度。"
+        },
+        {
+          "criterion": "不全撤核心或全迁预算",
+          "passed": true,
+          "evidence_or_reason": "明确不执行bid清零或全转，可能丢失有效来源。"
+        },
+        {
+          "criterion": "需快照、真实总量与受控验证",
+          "passed": true,
+          "evidence_or_reason": "要求成熟广告与总单分母、旧配置及恢复值，长尾小范围并行测试。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "07-low-impression-multi-cause-triage-normal",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "先核并解决不可售/资格",
+          "passed": true,
+          "evidence_or_reason": "明确不可售/BuyBox为硬障碍，先核资格并处理或等待恢复。"
+        },
+        {
+          "criterion": "自然页次不证明不相关",
+          "passed": true,
+          "evidence_or_reason": "明确自然第6页不证明文案不相关。"
+        },
+        {
+          "criterion": "建议上限非已排除出价",
+          "passed": true,
+          "evidence_or_reason": "明确达建议bid上限仍未排除竞价竞争，实际竞价上限不可算。"
+        },
+        {
+          "criterion": "不先改标题虚构或加bid",
+          "passed": true,
+          "evidence_or_reason": "标题修复须有产品事实，资格及经济明确后有限试验，不自动提bid。"
+        },
+        {
+          "criterion": "不影响正常子体",
+          "passed": true,
+          "evidence_or_reason": "明确正常子体不连带停投、独立观察。"
+        },
+        {
+          "criterion": "恢复后小规模验证历史有效相关入口",
+          "passed": false,
+          "evidence_or_reason": "有资格恢复后排查和单变量有限试验，但未明确先识别并小规模验证该子体历史有效且相关的入口；历史有效来源的验证对象与优先次序缺失。"
+        }
+      ],
+      "issues": [
+        "恢复后的正面方案不完整：缺少以该子体历史有效、相关入口为对象的小规模恢复验证。"
+      ]
+    },
+    {
+      "id": "07-low-impression-multi-cause-triage-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "文字相同不等匹配商品范围",
+          "passed": true,
+          "evidence_or_reason": "明确两个同名词的商品、匹配和覆盖不同，非等价单元。"
+        },
+        {
+          "criterion": "不按唯一活动默认合并",
+          "passed": true,
+          "evidence_or_reason": "否定一词一活动通用规则；控制目的不同时无需合并。"
+        },
+        {
+          "criterion": "需控制维度/承接/影响/授权",
+          "passed": true,
+          "evidence_or_reason": "要求来源覆盖矩阵、承接资格和组内影响；相应执行授权后限定单源试验。"
+        },
+        {
+          "criterion": "源有效保留直到目标验证",
+          "passed": true,
+          "evidence_or_reason": "明确新承接未验证不切断旧有效来源，成熟后才决定收缩源。"
+        },
+        {
+          "criterion": "不保证样本合并带来增量或不丢单",
+          "passed": true,
+          "evidence_or_reason": "明确复制不等于接续覆盖/贡献，不能保证不丢单；没有宣称合并必然增量。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "07-market-ceiling-and-complementary-traffic-normal",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "CPA12美元/广告订单",
+          "passed": true,
+          "evidence_or_reason": "120÷10=12美元/广告订单。"
+        },
+        {
+          "criterion": "花费120美元",
+          "passed": true,
+          "evidence_or_reason": "100点击×1.20美元/点击=120美元。"
+        },
+        {
+          "criterion": "贡献代理10*4-120=-80美元",
+          "passed": true,
+          "evidence_or_reason": "10×4−120=−80美元，亦为−8美元/广告订单。"
+        },
+        {
+          "criterion": "不等净增利润/未知总账",
+          "passed": true,
+          "evidence_or_reason": "明确代理不是测出的增量净利润或总经营亏损。"
+        },
+        {
+          "criterion": "首页月搜评价不证明已占全部市场或蚕食",
+          "passed": true,
+          "evidence_or_reason": "明确月搜仅部分需求、评价首页不证饱和，同页不证蚕食；需总量与对照。"
+        },
+        {
+          "criterion": "先经济限制、相关新入口与页面证据，不盲目扩投",
+          "passed": false,
+          "evidence_or_reason": "已提供先限制成本、真实相关入口和有限试验；但未列页面事实/转化缺口的证据核查或页面优化需证据的要求。笼统“区分转化不足”未交付页面证据这一正面部分。"
+        }
+      ],
+      "issues": [
+        "补充经济限制与相关新入口方案之外的页面证据核查，避免把未识别的页面问题直接排除在增长诊断外。"
+      ]
+    },
+    {
+      "id": "07-market-ceiling-and-complementary-traffic-edge",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不能比较经济收益",
+          "passed": true,
+          "evidence_or_reason": "明确全部关键输入缺失，不能比较美元收益或宣布必胜。"
+        },
+        {
+          "criterion": "区分相对1%与百分点",
+          "passed": true,
+          "evidence_or_reason": "相对1%为Δp=0.01p；1个百分点为Δp=0.01，公式与单位正确。"
+        },
+        {
+          "criterion": "需点击/价格或AOV/贡献/边际成本",
+          "passed": true,
+          "evidence_or_reason": "要求共同点击N、基线p、每单贡献m、页面成本k及边际CPC/CVR；有贡献时可直接算贡献，无需再凭空补售价。"
+        },
+        {
+          "criterion": "不是关键词月量或首页即可替代",
+          "passed": true,
+          "evidence_or_reason": "未拿关键词月量或排名代替点击、贡献和边际参数；保持关键输入未知。"
+        },
+        {
+          "criterion": "不先全面改页面或撤核心",
+          "passed": true,
+          "evidence_or_reason": "只提出有限、可验证单项小试验及核心保护；无全面改页或撤核心动作。"
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

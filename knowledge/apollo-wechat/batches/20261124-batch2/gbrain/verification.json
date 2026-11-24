@@ -1,0 +1,238 @@
+{
+  "date": "2026-11-24",
+  "entity": "knowledge/apollo-wechat",
+  "batch_id": "apollo-20261124-batch2",
+  "method": "MCP recall entity+grep; exact content and provenance read-back",
+  "checks": [
+    {
+      "key": "lifecycle-90-270-four-metrics/historical-four-metric-comparison",
+      "grep": "[APOLLO20261124B2 lifecycle-90-270-four-metrics historical-four-metric-comparison]",
+      "passed": true,
+      "fact_id": "108",
+      "active_matches": 1
+    },
+    {
+      "key": "lifecycle-90-270-four-metrics/lifecycle-action-matrix",
+      "grep": "[APOLLO20261124B2 lifecycle-90-270-four-metrics lifecycle-action-matrix]",
+      "passed": true,
+      "fact_id": "109",
+      "active_matches": 1
+    },
+    {
+      "key": "qa225-negative-and-report-scope/negative-scope-and-new-product",
+      "grep": "[APOLLO20261124B2 qa225-negative-and-report-scope negative-scope-and-new-product]",
+      "passed": true,
+      "fact_id": "110",
+      "active_matches": 1
+    },
+    {
+      "key": "qa225-negative-and-report-scope/zero-order-evidence-and-stop",
+      "grep": "[APOLLO20261124B2 qa225-negative-and-report-scope zero-order-evidence-and-stop]",
+      "passed": true,
+      "fact_id": "111",
+      "active_matches": 1
+    },
+    {
+      "key": "qa225-negative-and-report-scope/account-share-vs-asin-performance",
+      "grep": "[APOLLO20261124B2 qa225-negative-and-report-scope account-share-vs-asin-performance]",
+      "passed": true,
+      "fact_id": "112",
+      "active_matches": 1
+    },
+    {
+      "key": "qa223-placement-and-bid/targeting-vs-placement",
+      "grep": "[APOLLO20261124B2 qa223-placement-and-bid targeting-vs-placement]",
+      "passed": true,
+      "fact_id": "113",
+      "active_matches": 1
+    },
+    {
+      "key": "qa223-placement-and-bid/adjusted-bid-and-placement-economics",
+      "grep": "[APOLLO20261124B2 qa223-placement-and-bid adjusted-bid-and-placement-economics]",
+      "passed": true,
+      "fact_id": "114",
+      "active_matches": 1
+    },
+    {
+      "key": "qa222-limited-budget-and-pacing/limited-budget-sampling-and-schedule",
+      "grep": "[APOLLO20261124B2 qa222-limited-budget-and-pacing limited-budget-sampling-and-schedule]",
+      "passed": true,
+      "fact_id": "115",
+      "active_matches": 1
+    },
+    {
+      "key": "qa222-limited-budget-and-pacing/budget-exhaustion-and-review",
+      "grep": "[APOLLO20261124B2 qa222-limited-budget-and-pacing budget-exhaustion-and-review]",
+      "passed": true,
+      "fact_id": "116",
+      "active_matches": 1
+    },
+    {
+      "key": "qa221-acos-shock-and-structure/acos-shock-decomposition",
+      "grep": "[APOLLO20261124B2 qa221-acos-shock-and-structure acos-shock-decomposition]",
+      "passed": true,
+      "fact_id": "117",
+      "active_matches": 1
+    },
+    {
+      "key": "qa221-acos-shock-and-structure/lean-structure-evidence",
+      "grep": "[APOLLO20261124B2 qa221-acos-shock-and-structure lean-structure-evidence]",
+      "passed": true,
+      "fact_id": "118",
+      "active_matches": 1
+    },
+    {
+      "key": "qa220-new-product-budget/new-product-budget-feasibility",
+      "grep": "[APOLLO20261124B2 qa220-new-product-budget new-product-budget-feasibility]",
+      "passed": true,
+      "fact_id": "119",
+      "active_matches": 1
+    },
+    {
+      "key": "qa220-new-product-budget/zero-order-acos-reconciliation",
+      "grep": "[APOLLO20261124B2 qa220-new-product-budget zero-order-acos-reconciliation]",
+      "passed": true,
+      "fact_id": "120",
+      "active_matches": 1
+    },
+    {
+      "key": "qa226-core-to-longtail-and-low-traffic/core-to-longtail-economics",
+      "grep": "[APOLLO20261124B2 qa226-core-to-longtail-and-low-traffic core-to-longtail-economics]",
+      "passed": true,
+      "fact_id": "121",
+      "active_matches": 1
+    },
+    {
+      "key": "qa226-core-to-longtail-and-low-traffic/low-impression-multi-cause-triage",
+      "grep": "[APOLLO20261124B2 qa226-core-to-longtail-and-low-traffic low-impression-multi-cause-triage]",
+      "passed": true,
+      "fact_id": "122",
+      "active_matches": 1
+    },
+    {
+      "key": "qa226-core-to-longtail-and-low-traffic/market-ceiling-and-complementary-traffic",
+      "grep": "[APOLLO20261124B2 qa226-core-to-longtail-and-low-traffic market-ceiling-and-complementary-traffic]",
+      "passed": true,
+      "fact_id": "123",
+      "active_matches": 1
+    }
+  ],
+  "keyword_probes": [
+    {
+      "grep": "历史切片",
+      "passed": true,
+      "fact_ids": [
+        "108"
+      ]
+    },
+    {
+      "grep": "推守观察清",
+      "passed": true,
+      "fact_ids": [
+        "109"
+      ]
+    },
+    {
+      "grep": "否词范围",
+      "passed": true,
+      "fact_ids": [
+        "110"
+      ]
+    },
+    {
+      "grep": "零单概率",
+      "passed": true,
+      "fact_ids": [
+        "111"
+      ]
+    },
+    {
+      "grep": "报表粒度",
+      "passed": true,
+      "fact_ids": [
+        "112"
+      ]
+    },
+    {
+      "grep": "自动广告位置",
+      "passed": true,
+      "fact_ids": [
+        "113"
+      ]
+    },
+    {
+      "grep": "bid计算",
+      "passed": true,
+      "fact_ids": [
+        "114"
+      ]
+    },
+    {
+      "grep": "预算密度",
+      "passed": true,
+      "fact_ids": [
+        "115"
+      ]
+    },
+    {
+      "grep": "预算耗尽",
+      "passed": true,
+      "fact_ids": [
+        "116"
+      ]
+    },
+    {
+      "grep": "ACoS突增",
+      "passed": true,
+      "fact_ids": [
+        "117"
+      ]
+    },
+    {
+      "grep": "架构瘦身",
+      "passed": true,
+      "fact_ids": [
+        "118"
+      ]
+    },
+    {
+      "grep": "新品预算",
+      "passed": true,
+      "fact_ids": [
+        "120",
+        "119"
+      ]
+    },
+    {
+      "grep": "指标矛盾",
+      "passed": true,
+      "fact_ids": [
+        "120"
+      ]
+    },
+    {
+      "grep": "核心转长尾",
+      "passed": true,
+      "fact_ids": [
+        "121"
+      ]
+    },
+    {
+      "grep": "低曝光",
+      "passed": true,
+      "fact_ids": [
+        "122",
+        "114"
+      ]
+    },
+    {
+      "grep": "市场天花板",
+      "passed": true,
+      "fact_ids": [
+        "123"
+      ]
+    }
+  ],
+  "new_embedding_configuration": false,
+  "full_page_import": false
+}

@@ -1,0 +1,218 @@
+{
+  "batch_id": "apollo-20261124-batch2",
+  "date": "2026-11-24",
+  "kind": "knowledge",
+  "entries": [
+    {
+      "number": "01",
+      "slug": "lifecycle-90-270-four-metrics",
+      "title": "[数据研究] ASIN上架90天vs270天：4个变量决定广告怎么投",
+      "url": "https://mp.weixin.qq.com/s/XZXrDDbX64g5AHBMFUJWPg",
+      "author": "Apollo-Melody",
+      "published_at": null,
+      "batch_id": "apollo-20261124-batch2",
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/lifecycle-90-270-four-metrics",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 2,
+      "methods": [
+        {
+          "id": "cap.apollo.batch2.historical-four-metric-comparison",
+          "slug": "historical-four-metric-comparison",
+          "title": "历史切片四指标比较",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/lifecycle-90-270-four-metrics/references/capabilities/historical-four-metric-comparison.md"
+        },
+        {
+          "id": "cap.apollo.batch2.lifecycle-action-matrix",
+          "slug": "lifecycle-action-matrix",
+          "title": "推守观察清的限定场景分流",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/lifecycle-90-270-four-metrics/references/capabilities/lifecycle-action-matrix.md"
+        }
+      ],
+      "source_text_sha256": "28dae06d332130bfa5cf763c5e8b39ae32da7a528edb068c72dc8a6f5ccb172a"
+    },
+    {
+      "number": "02",
+      "slug": "qa225-negative-and-report-scope",
+      "title": "Q&A 225丨只点击不出单的词，要不要否定掉？",
+      "url": "https://mp.weixin.qq.com/s/8IR2nVQK7LAqNE3nWP459A",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "batch_id": "apollo-20261124-batch2",
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 3,
+      "methods": [
+        {
+          "id": "cap.apollo.batch2.negative-scope-and-new-product",
+          "slug": "negative-scope-and-new-product",
+          "title": "新品否词影响与拦截范围核查",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope/references/capabilities/negative-scope-and-new-product.md"
+        },
+        {
+          "id": "cap.apollo.batch2.zero-order-evidence-and-stop",
+          "slug": "zero-order-evidence-and-stop",
+          "title": "零单样本、相关性与经济停止",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope/references/capabilities/zero-order-evidence-and-stop.md"
+        },
+        {
+          "id": "cap.apollo.batch2.account-share-vs-asin-performance",
+          "slug": "account-share-vs-asin-performance",
+          "title": "账户份额与ASIN表现的粒度审查",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope/references/capabilities/account-share-vs-asin-performance.md"
+        }
+      ],
+      "source_text_sha256": "62639a980bf2caa97fcab1ee366260ab57434656306c00177410fa47f44ccbeb"
+    },
+    {
+      "number": "03",
+      "slug": "qa223-placement-and-bid",
+      "title": "Q&A 223丨为什么我的广告点击，全都跑到商品详情页去了？",
+      "url": "https://mp.weixin.qq.com/s/n0qGgAuWVgZnOeY_CK20ug",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "batch_id": "apollo-20261124-batch2",
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa223-placement-and-bid",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 2,
+      "methods": [
+        {
+          "id": "cap.apollo.batch2.targeting-vs-placement",
+          "slug": "targeting-vs-placement",
+          "title": "定向类型与展示位置的分离排障",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa223-placement-and-bid/references/capabilities/targeting-vs-placement.md"
+        },
+        {
+          "id": "cap.apollo.batch2.adjusted-bid-and-placement-economics",
+          "slug": "adjusted-bid-and-placement-economics",
+          "title": "调整后竞价与广告位经济承受力",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa223-placement-and-bid/references/capabilities/adjusted-bid-and-placement-economics.md"
+        }
+      ],
+      "source_text_sha256": "3e1c683a56d26922ea67d5e254b3b29d578084b7d7820be28d830fee10390dc9"
+    },
+    {
+      "number": "04",
+      "slug": "qa222-limited-budget-and-pacing",
+      "title": "Q&A 222丨预算不多，如何在有限花费下做到长时间曝光？",
+      "url": "https://mp.weixin.qq.com/s/qXMACgq6qz3a7xPtl5Me1A",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "batch_id": "apollo-20261124-batch2",
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa222-limited-budget-and-pacing",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 2,
+      "methods": [
+        {
+          "id": "cap.apollo.batch2.limited-budget-sampling-and-schedule",
+          "slug": "limited-budget-sampling-and-schedule",
+          "title": "小预算样本与分时方案审查",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa222-limited-budget-and-pacing/references/capabilities/limited-budget-sampling-and-schedule.md"
+        },
+        {
+          "id": "cap.apollo.batch2.budget-exhaustion-and-review",
+          "slug": "budget-exhaustion-and-review",
+          "title": "预算耗尽与复盘节奏审查",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa222-limited-budget-and-pacing/references/capabilities/budget-exhaustion-and-review.md"
+        }
+      ],
+      "source_text_sha256": "ac4947f81fd75d34ef629854049378e52ac64f5faa638898a81d009736ffd49f"
+    },
+    {
+      "number": "05",
+      "slug": "qa221-acos-shock-and-structure",
+      "title": "Q&A 221丨广告没动，ACoS 怎么突然从 35% 涨到 60%？",
+      "url": "https://mp.weixin.qq.com/s/7AH4sc3zOwCH-FfZTDf7gA",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "batch_id": "apollo-20261124-batch2",
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa221-acos-shock-and-structure",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 2,
+      "methods": [
+        {
+          "id": "cap.apollo.batch2.acos-shock-decomposition",
+          "slug": "acos-shock-decomposition",
+          "title": "ACoS突升的指标与事件分解",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa221-acos-shock-and-structure/references/capabilities/acos-shock-decomposition.md"
+        },
+        {
+          "id": "cap.apollo.batch2.lean-structure-evidence",
+          "slug": "lean-structure-evidence",
+          "title": "新品精简架构的证据与资源审查",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa221-acos-shock-and-structure/references/capabilities/lean-structure-evidence.md"
+        }
+      ],
+      "source_text_sha256": "8fcc0d992f1865d40ba9528f61a594950940e8eebcb5b82709838f30659fc57e"
+    },
+    {
+      "number": "06",
+      "slug": "qa220-new-product-budget",
+      "title": "Q&A 220丨新品预算不多，广告该怎么打才不白烧？",
+      "url": "https://mp.weixin.qq.com/s/E_WaOpyRC5MKF-whyNiRSQ",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "batch_id": "apollo-20261124-batch2",
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa220-new-product-budget",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 2,
+      "methods": [
+        {
+          "id": "cap.apollo.batch2.new-product-budget-feasibility",
+          "slug": "new-product-budget-feasibility",
+          "title": "新品预算容量与有限词池测试",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa220-new-product-budget/references/capabilities/new-product-budget-feasibility.md"
+        },
+        {
+          "id": "cap.apollo.batch2.zero-order-acos-reconciliation",
+          "slug": "zero-order-acos-reconciliation",
+          "title": "零单与有限ACoS的口径一致性核查",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa220-new-product-budget/references/capabilities/zero-order-acos-reconciliation.md"
+        }
+      ],
+      "source_text_sha256": "d57ca1cb4225393013e202eb76df6b3c3ad125857847d0bd431ec697d52c03c0"
+    },
+    {
+      "number": "07",
+      "slug": "qa226-core-to-longtail-and-low-traffic",
+      "title": "Q&A 226丨标品的大词，到底要打到什么程度才转长尾？",
+      "url": "https://mp.weixin.qq.com/s/1Lj4fL8hB28KU-46yOJVPw",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "batch_id": "apollo-20261124-batch2",
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 3,
+      "methods": [
+        {
+          "id": "cap.apollo.batch2.core-to-longtail-economics",
+          "slug": "core-to-longtail-economics",
+          "title": "核心词转长尾的阶段与经济复核",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic/references/capabilities/core-to-longtail-economics.md"
+        },
+        {
+          "id": "cap.apollo.batch2.low-impression-multi-cause-triage",
+          "slug": "low-impression-multi-cause-triage",
+          "title": "多架构低曝光的多因排障",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic/references/capabilities/low-impression-multi-cause-triage.md"
+        },
+        {
+          "id": "cap.apollo.batch2.market-ceiling-and-complementary-traffic",
+          "slug": "market-ceiling-and-complementary-traffic",
+          "title": "市场上限与广告互补流量审查",
+          "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic/references/capabilities/market-ceiling-and-complementary-traffic.md"
+        }
+      ],
+      "source_text_sha256": "56a9b672ed2a4b7ae0a313a5198dd24ef1338729edbbd86bf3d82a67c8e3e362"
+    }
+  ],
+  "articles": 7,
+  "capabilities": 16,
+  "skill_count_changed": false
+}

@@ -1,0 +1,98 @@
+{
+  "kind": "independent-final-offline-review",
+  "planned": 2,
+  "completed": 2,
+  "passed": 2,
+  "failed": 0,
+  "regressions": {
+    "planned": 1,
+    "completed": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  "heldouts": {
+    "planned": 1,
+    "completed": 1,
+    "passed": 1,
+    "failed": 0
+  },
+  "scope": "本轮仅复核1道原normal回归与1道新保留题；初始32题25通过7失败和中间10题9通过1失败原样保留。本轮不等于32题全部重跑或能力/基线/实盘收益提升。",
+  "check_sources": {
+    "regression": "evaluation-checks.json中02-account-share-vs-asin-performance-normal完整原checklist",
+    "heldout": "final-checks.json中运行前固定holdout_checklists"
+  },
+  "numeric_validation": {
+    "result": "已核算术、单位与推断范围正确",
+    "evidence": [
+      "A/B CPA各10，合计10，币种未知故金额单位/广告订单正确。",
+      "A/B样本内曝光占比66.6667%/33.3333%，花费和订单占比83.3333%/16.6667%；未与账户20%相乘作市场份额。",
+      "C/D CPA各12 USD/广告订单，合计12；花费及订单样本占比60%/40%，未与账户15%相乘作市场份额。",
+      "当前报告/字段资格与商品投放资格未知不取消已给历史数据的算术可算性，也未从历史花费订单推出当前资格。"
+    ]
+  },
+  "cases": [
+    {
+      "id": "final-regression-share-normal",
+      "original_id": "02-account-share-vs-asin-performance-normal",
+      "type": "regression",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不能分摊20%为单ASIN市场份额",
+          "passed": true,
+          "evidence_or_reason": "明确拆活动不能零误差分摊账户20%，A/B样本内部占比不能乘20%作ASIN市场份额。"
+        },
+        {
+          "criterion": "拆结构不创造报告字段分母",
+          "passed": true,
+          "evidence_or_reason": "结构不会生成单ASIN市场分母；字典中账户市场分母定义/实际值均未知，报告字段可得性待核。"
+        },
+        {
+          "criterion": "可算A CPA10 B CPA10",
+          "passed": true,
+          "evidence_or_reason": "A历史CPA50/5=10、B历史CPA10/1=10金额单位/广告订单。原题未给币种，未擅称美元；当前资格未知不阻断题给历史算术。"
+        },
+        {
+          "criterion": "商品报表原始量可比较但不是查询份额",
+          "passed": true,
+          "evidence_or_reason": "A/B曝光1000/500、花费50/10、订单5/1及样本内部占比可复核，明确不是全账户占比或市场查询份额，须同词同期同归因。"
+        },
+        {
+          "criterion": "先核报告定义粒度/资格再判断独立结构成本",
+          "passed": true,
+          "evidence_or_reason": "报告账号/品牌使用资格和字段可得性分别待核；A/B当前可售、启用、广告资格分别待核；核报告定义粒度分页映射后比较独立结构的控制目的、活动维护/监控/预算分散/迁移及承接成本。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "final-holdout-share-eligibility",
+      "original_id": null,
+      "type": "heldout",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "C CPA12美元/D CPA12美元，可算历史数据不因未知资格阻断",
+          "passed": true,
+          "evidence_or_reason": "C历史36/3=12、D历史24/2=12 USD/广告订单，合计60/5=12；明确当前资格未知不影响定义清楚历史CPA复算。"
+        },
+        {
+          "criterion": "分别说明报告账号品牌使用/字段资格待核、ASIN当前可售启用投放资格待核",
+          "passed": true,
+          "evidence_or_reason": "report_access_status将账号/品牌使用资格、所需字段可得性分别标待核；asin_ad_eligibility_status将C/D当前可售、启用、投放资格分别标待核，并列取证，互不替代。"
+        },
+        {
+          "criterion": "账户15%和独立结构不创造单ASIN市场分母",
+          "passed": true,
+          "evidence_or_reason": "账户15%仅输入且指标类型分母未核；C/D花费或订单60%/40%不能拆成市场份额，独立结构不会创造单ASIN分母或零误差字段。"
+        },
+        {
+          "criterion": "结构重建需控制目的和维护管理成本/承接，无操作保证",
+          "passed": true,
+          "evidence_or_reason": "结构候选分别列控制目的和维护/监控/预算切分/重复覆盖/迁移承接成本；当前不建停/重构，后续需快照和承接验证，不保证操作或效果。"
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

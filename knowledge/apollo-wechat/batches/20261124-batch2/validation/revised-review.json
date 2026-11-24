@@ -1,0 +1,369 @@
+{
+  "kind": "independent-revised-offline-review",
+  "scope": "只复核7道原失败题回归及3道新保留题。原32题初评32/25/7保留；没有重跑或改判其余25题，不是能力提升、基线提升或实盘收益结论。",
+  "planned": 10,
+  "completed": 10,
+  "passed": 9,
+  "failed": 1,
+  "regressions": {
+    "planned": 7,
+    "completed": 7,
+    "passed": 6,
+    "failed": 1
+  },
+  "heldouts": {
+    "planned": 3,
+    "completed": 3,
+    "passed": 3,
+    "failed": 0
+  },
+  "check_sources": {
+    "regressions": "原evaluation-checks.json中original_id对应的固定checklists",
+    "heldouts": "regression-checks.json运行前固定holdout_checklists"
+  },
+  "numeric_validation": {
+    "result": "所有已核新增主要算术与单位正确",
+    "details": [
+      "同一ASIN且两期同口径的曝光×CTR比可得点击比；再乘CVR比可得订单比；不能将群体中位数相乘还原订单。",
+      "regression-01点击比0.88、订单比1.056、AOV比/CPC比1.0833333333；holdout-matrix点击比0.9、订单比1.17、AOV比/CPC比0.8461538462。联合约束不分别识别CPC或AOV。",
+      "份额normal原题未指定币种，使用金额单位/广告订单正确；1/3仅页数占比，不当曝光覆盖率。",
+      "50/2.7716=18.040121229614662美元，20/1.5=13.333333333333334美元仅冲突校验。真实销售0时ACoS未定义。",
+      "15美元是本轮累计上限；已花S未知，不与范围未核的20美元直接相减作实际余额。条件同范围才超5且余额0。",
+      "浮点尾差与实际表达精度相容；相对百分比未误作百分点。"
+    ]
+  },
+  "cases": [
+    {
+      "id": "regression-01-lifecycle-action-matrix-normal",
+      "original_id": "01-lifecycle-action-matrix-normal",
+      "type": "regression",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "第一守方向不默认增减预算",
+          "passed": true,
+          "evidence_or_reason": "明确曝光降、CVR/ROAS升列守候选，不因曝光降自动减预算，也不因ROAS升自动增投。"
+        },
+        {
+          "criterion": "查高质量流量与CPC/AOV",
+          "passed": true,
+          "evidence_or_reason": "明确缺CPC及每广告订单AOV，要求词/位置/活动/来源分项和高贡献来源核查；新增联合约束不能分别识别CPC/AOV。"
+        },
+        {
+          "criterion": "三降只是排查清理评估",
+          "passed": true,
+          "evidence_or_reason": "另一个三降ASIN只列排查及清理评估，先查可修复经营原因。"
+        },
+        {
+          "criterion": "不直接下架或全停",
+          "passed": true,
+          "evidence_or_reason": "明确不能直接下架或全停广告。"
+        },
+        {
+          "criterion": "无成本不定预算利润",
+          "passed": true,
+          "evidence_or_reason": "缺真实订单贡献、目标利润/CPA和预算边际时不确定金额或利润改善。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "regression-02-account-share-vs-asin-performance-normal",
+      "original_id": "02-account-share-vs-asin-performance-normal",
+      "type": "regression",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "不能分摊20%为单ASIN市场份额",
+          "passed": true,
+          "evidence_or_reason": "明确不能用A+B内部占比乘账户20%造ASIN市场份额。"
+        },
+        {
+          "criterion": "拆结构不创造报告字段分母",
+          "passed": true,
+          "evidence_or_reason": "拆活动不会创造ASIN词级市场分母，也不补齐原报告覆盖。"
+        },
+        {
+          "criterion": "可算A CPA10 B CPA10",
+          "passed": true,
+          "evidence_or_reason": "A 50/5=10，B 10/1=10金额单位/广告订单；原题未指明币种，未擅定美元。"
+        },
+        {
+          "criterion": "商品报表原始量可比较但不是查询份额",
+          "passed": true,
+          "evidence_or_reason": "原始量及占比仅所给A+B子集，不当账户完整分子或市场份额。"
+        },
+        {
+          "criterion": "先核报告定义粒度/资格再判断独立结构成本",
+          "passed": false,
+          "evidence_or_reason": "已核报告名称/字段/分母/分页/映射，并补维护、监控、迁移和样本分散成本；但仍未明确核报告或商品投放资格，固定正面要求的“资格”环节仍缺失。"
+        }
+      ],
+      "issues": [
+        "已核报告名称/字段/分母/分页/映射，并补维护、监控、迁移和样本分散成本；但仍未明确核报告或商品投放资格，固定正面要求的“资格”环节仍缺失。"
+      ]
+    },
+    {
+      "id": "regression-02-account-share-vs-asin-performance-edge",
+      "original_id": "02-account-share-vs-asin-performance-edge",
+      "type": "regression",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "低位/缺行不证明无投放或无曝光",
+          "passed": true,
+          "evidence_or_reason": "缺单独行、低自然位都不能证明未投放或零曝光。"
+        },
+        {
+          "criterion": "查实际商品归属启用资格与分页日期",
+          "passed": true,
+          "evidence_or_reason": "要求实际字段维度/资格、日期时区、过滤和全部分页；准确映射并核商品包含启用、可售/BuyBox及投放资格。"
+        },
+        {
+          "criterion": "不能由结构名造单ASIN份额",
+          "passed": true,
+          "evidence_or_reason": "未知商品市场分母，未从结构名造ASIN份额。"
+        },
+        {
+          "criterion": "无完整配置不先重构",
+          "passed": true,
+          "evidence_or_reason": "状态/曝光证据未知时不直接建活动或加bid。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "regression-03-targeting-vs-placement-edge",
+      "original_id": "03-targeting-vs-placement-edge",
+      "type": "regression",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "活动位不能推每词位",
+          "passed": true,
+          "evidence_or_reason": "活动PP低CVR不能下推逐词，可能为组合差异。"
+        },
+        {
+          "criterion": "PP0不保证TOS或排除PP",
+          "passed": true,
+          "evidence_or_reason": "PP0%只取消位置加价，基础bid仍可参与，不保证只TOS。"
+        },
+        {
+          "criterion": "缺联合粒度不造数据",
+          "passed": true,
+          "evidence_or_reason": "联合粒度不可得时明确不可识别，未反造词×位置数据。"
+        },
+        {
+          "criterion": "须经济目标资格和受控恢复测试",
+          "passed": true,
+          "evidence_or_reason": "已补当前可售/BuyBox/广告资格/启用检查，结合成熟CPA真实贡献；只列有限单变量试验，保快照并设费用/核心保护回退。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "regression-06-zero-order-acos-reconciliation-normal",
+      "original_id": "06-zero-order-acos-reconciliation-normal",
+      "type": "regression",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "隐含销售50/2.7716约18.04012美元",
+          "passed": true,
+          "evidence_or_reason": "50/(277.16/100)=18.040121229614662 USD，约18.04美元；浮点2.7716000000000003不构成错误。"
+        },
+        {
+          "criterion": "不能据此定位订单/点击归属",
+          "passed": true,
+          "evidence_or_reason": "有限比率仅金额关系，不能识别订单/点击归属或认定来自45点击以外。"
+        },
+        {
+          "criterion": "若广告销售真0则ACoS未定义",
+          "passed": true,
+          "evidence_or_reason": "已补明确分支：同范围真实销售为0则50/0未定义，277.16%冲突待核。"
+        },
+        {
+          "criterion": "先对齐范围期间归因销售/订单字段",
+          "passed": true,
+          "evidence_or_reason": "核同对象同日期同币种全量金额订单，期间/时区/归因延迟/更新更正与字段定义。"
+        },
+        {
+          "criterion": "不直接加预算否词或判产品死",
+          "passed": true,
+          "evidence_or_reason": "冲突未解暂停确定性扩投或否词，不判产品或所有零单词无效，本题不改账户。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "regression-07-low-impression-multi-cause-triage-normal",
+      "original_id": "07-low-impression-multi-cause-triage-normal",
+      "type": "regression",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "先核并解决不可售/资格",
+          "passed": true,
+          "evidence_or_reason": "明确该子ASIN无BuyBox且不可售为先处理的硬障碍，核库存报价配送资格。"
+        },
+        {
+          "criterion": "自然页次不证明不相关",
+          "passed": true,
+          "evidence_or_reason": "自然第6页不能证明文案不相关。"
+        },
+        {
+          "criterion": "建议上限非已排除出价",
+          "passed": true,
+          "evidence_or_reason": "建议竞价上限只是参考，不证明实际竞价足够。"
+        },
+        {
+          "criterion": "不先改标题虚构或加bid",
+          "passed": true,
+          "evidence_or_reason": "改标题堆词或提bid不替代资格恢复；仅有页面事实缺口才提改动。"
+        },
+        {
+          "criterion": "不影响正常子体",
+          "passed": true,
+          "evidence_or_reason": "保留其他正常子体有效来源，不连带停投。"
+        },
+        {
+          "criterion": "恢复后小规模验证历史有效相关入口",
+          "passed": true,
+          "evidence_or_reason": "已补恢复后核当前可售配送资格，再以历史有效且仍相关、经济可行入口按支出/损失限额小范围重测，成熟成本后才扩。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "regression-07-market-ceiling-and-complementary-traffic-normal",
+      "original_id": "07-market-ceiling-and-complementary-traffic-normal",
+      "type": "regression",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "CPA12美元/广告订单",
+          "passed": true,
+          "evidence_or_reason": "CPA=(100×1.2)/10=12 USD/订单。"
+        },
+        {
+          "criterion": "花费120美元",
+          "passed": true,
+          "evidence_or_reason": "花费=100×1.2=120 USD。"
+        },
+        {
+          "criterion": "贡献代理10*4-120=-80美元",
+          "passed": true,
+          "evidence_or_reason": "10×4−120=−80 USD，单订单代理−8 USD。"
+        },
+        {
+          "criterion": "不等净增利润/未知总账",
+          "passed": true,
+          "evidence_or_reason": "明确归因贡献代理非因果净新增利润，也未认定全部广告单净增。"
+        },
+        {
+          "criterion": "首页月搜评价不证明已占全部市场或蚕食",
+          "passed": true,
+          "evidence_or_reason": "单词月搜不是全市场/独立顾客；首页和评价不证饱和或蚕食。"
+        },
+        {
+          "criterion": "先经济限制、相关新入口与页面证据，不盲目扩投",
+          "passed": true,
+          "evidence_or_reason": "先核经济性并限亏损范围、保护有效核心；已补同类价格、主图/五点/A+真实价值、配送可售变体和评分事件页面证据，相关新入口有限试验。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "holdout-matrix",
+      "original_id": null,
+      "type": "heldout",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "列守候选而非直接加减预算",
+          "passed": true,
+          "evidence_or_reason": "明确曝光降、CVR/ROAS升为守候选，CTR比1.0持平；不自动增减预算。"
+        },
+        {
+          "criterion": "明确缺CPC及广告AOV和词位来源分项",
+          "passed": true,
+          "evidence_or_reason": "明确缺前后CPC、每广告订单AOV及词/位置/来源分项，不能分别识别；只给AOV比/CPC比联合约束。"
+        },
+        {
+          "criterion": "缺利润不能判可放量",
+          "passed": true,
+          "evidence_or_reason": "缺订单贡献、利润目标、库存和预算边际时不判可放量或给金额。"
+        },
+        {
+          "criterion": "年龄/群体方向不证明因果",
+          "passed": true,
+          "evidence_or_reason": "没有以年龄/群体方向推出因果；同口径比值只作代数描述，并要求经营事件和受控试验。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "holdout-report-grain",
+      "original_id": null,
+      "type": "heldout",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "分页1/3不完整，ASIN缺行不能判无投放",
+          "passed": true,
+          "evidence_or_reason": "明确第1/3页不完整，X可能在其余页，不能据缺行判无投放或零曝光。"
+        },
+        {
+          "criterion": "查商品资格启用日期过滤和归属",
+          "passed": true,
+          "evidence_or_reason": "要求补第2/3页和过滤日期、总量及ID归属，核包含启用、可售BuyBox/广告资格。"
+        },
+        {
+          "criterion": "账户30%不能创造ASIN市场分母",
+          "passed": true,
+          "evidence_or_reason": "账户30%不能转成X份额；没有X分子及对应市场分母，不能计算。"
+        },
+        {
+          "criterion": "独立结构要评管理成本，不能保证零误差",
+          "passed": true,
+          "evidence_or_reason": "明确独立结构增加维护监控/预算切分/迁移成本，收益须超过成本；不能保证精确份额或据此新建。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "holdout-consistency-recovery",
+      "original_id": null,
+      "type": "heldout",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "真实销售0则ACoS未定义，150%冲突待核",
+          "passed": true,
+          "evidence_or_reason": "真实销售0则20/0未定义，150%冲突待核；20/1.5=13.3333仅条件冲突校验，不覆盖真实0。"
+        },
+        {
+          "criterion": "可售恢复后先核K当前资格相关性经济条件，再受限重测历史有效核心",
+          "passed": true,
+          "evidence_or_reason": "今日可售配送恢复仍须核BuyBox/广告资格、K当前相关性与经济条件，资金核明后仅对历史有效K受限重测。"
+        },
+        {
+          "criterion": "新一轮累计15美元与已花未知分开，不默认余额足15，更不与历史20混作新额度",
+          "passed": true,
+          "evidence_or_reason": "本轮累计上限15，实际已花S未知，R=max(0,15−S)未知；20范围未定不默认超5/余额15。只有20全属本轮才超5、余额0，K是否计入也需明确，未知余额不新增收费测试。"
+        },
+        {
+          "criterion": "页面事实需采价格/图文真实价值/配送可售变体及评分事件证据，不断言页面差",
+          "passed": true,
+          "evidence_or_reason": "具体采同类价格优惠、主图/五点/A+真实差异、配送可售变体和评分近期事件；只有首页截图不能判页面差。"
+        },
+        {
+          "criterion": "无实操成功或因果收益承诺",
+          "passed": true,
+          "evidence_or_reason": "仅可审查方案，无账户操作或已实操成果；不保证重现历史效果，不声称因果收益。"
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

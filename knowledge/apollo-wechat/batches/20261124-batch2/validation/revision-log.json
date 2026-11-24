@@ -1,0 +1,39 @@
+{
+  "revision": 3,
+  "reason": "Independent synthetic outputs omitted positive required checks; add explicit delivery checks without changing source quotes or initial expected answers.",
+  "cards": [
+    {
+      "article": "qa220-new-product-budget",
+      "slug": "zero-order-acos-reconciliation",
+      "delivery_check": "零单与有限ACoS同时出现的每次交付，须明确并列两个分支：有限比率下仅可条件反推销售金额；若同范围真实广告销售额=0，ACoS必须记未定义而非任何有限百分比。即使本题销售额尚缺，也要保留该待核分支，不从订单0直接推断点击归属。"
+    },
+    {
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "slug": "low-impression-multi-cause-triage",
+      "delivery_check": "资格/可售恢复分支须具体说明：若有历史有效且当前仍相关、经济可行的入口，先按支出与损失限额小范围重测，验证当前获量及归因成熟订单成本再扩；无历史证据先补证。不可仅写泛称有限单变量试验，也不自动恢复全部旧活动。"
+    },
+    {
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "slug": "market-ceiling-and-complementary-traffic",
+      "delivery_check": "增长审查的动作候选须包含页面事实证据清单：同类可比价格、前台主图/五点/A+如何表达真实差异、配送与可售变体、评分事件。缺现有页面证据就列待采，不把页面一定差写成根因，也不只列新流量而遗漏承接核查。"
+    },
+    {
+      "article": "lifecycle-90-270-four-metrics",
+      "slug": "lifecycle-action-matrix",
+      "delivery_check": "无论推、守或观察，输出中都须列CPC与每广告订单销售额AOV的变化或缺口，并回到真实词/位置/来源贡献；不能用CVR和ROAS方向替代成本/客单分解。缺原始数据时写明不可分解，不用群体中位数乘除创造单链接机制。"
+    },
+    {
+      "article": "qa225-negative-and-report-scope",
+      "slug": "account-share-vs-asin-performance",
+      "delivery_check": "报告缺行或低曝光的交付须核实际报告类型、可用资格、商品ID与启用/可售状态、日期时区、过滤及分页完整性。评估独立结构时同时列管理成本和控制目的，不能只说拆开后有粒度，更不能以结构名义创造市场分母或承诺零误差份额。"
+    },
+    {
+      "article": "qa223-placement-and-bid",
+      "slug": "targeting-vs-placement",
+      "delivery_check": "位置低效或拟切换位置的计划必须核目标ASIN当前可售、BuyBox/投放资格、启用状态及否定冲突；不把低位CVR或加价设置当资格证据。尚未确认资格时仅给取证与条件试验，不跳过这一前提开列可执行配置。"
+    }
+  ],
+  "initial_outputs_preserved": true,
+  "second_revision_note": "One of ten revised outputs still omitted report/advertising eligibility in the normal share question; add explicit separate status fields while preserving known historical arithmetic.",
+  "all_original_outputs_preserved": true
+}

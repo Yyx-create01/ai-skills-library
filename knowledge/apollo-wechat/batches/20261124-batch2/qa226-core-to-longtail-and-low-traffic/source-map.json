@@ -1,0 +1,116 @@
+{
+  "article": {
+    "title": "Q&A 226丨标品的大词，到底要打到什么程度才转长尾？",
+    "author": "Apollo_Melody",
+    "url": "https://mp.weixin.qq.com/s/1Lj4fL8hB28KU-46yOJVPw",
+    "published_at": null
+  },
+  "kind": "knowledge",
+  "cards": [
+    {
+      "slug": "core-to-longtail-economics",
+      "title": "核心词转长尾的阶段与经济复核",
+      "card": "references/capabilities/core-to-longtail-economics.md",
+      "location": "Q1毕业三信号、600–900客单及控预算讨论",
+      "quotes": [
+        "判断「打到大词的活干完了」看三个信号：",
+        "高客单的 CPA 空间大。"
+      ],
+      "keywords": [
+        "大词转长尾",
+        "核心词毕业",
+        "高客单",
+        "自然前三",
+        "CPA",
+        "毛利",
+        "预算分配",
+        "core to longtail",
+        "high-ticket"
+      ],
+      "one_liner": "把阶段信号与可承受成本分开复核，核心保护与长尾探索均受真实经济约束。",
+      "required_inputs": [
+        "站点币种商品和真实词/匹配",
+        "成熟点击订单花费销售及总结果",
+        "售价、其他成本与目标利润",
+        "自然位及实际可得自然订单定义",
+        "库存、配置快照、预算损失及恢复条件"
+      ],
+      "also_read": [
+        "references/capabilities/low-impression-multi-cause-triage.md",
+        "references/capabilities/market-ceiling-and-complementary-traffic.md"
+      ]
+    },
+    {
+      "slug": "low-impression-multi-cause-triage",
+      "title": "多架构低曝光的多因排障",
+      "card": "references/capabilities/low-impression-multi-cause-triage.md",
+      "location": "Q2五项检查及匿名提问",
+      "quotes": [
+        "曝光都很低，bid 给到了建议竞价的最高点。",
+        "一个词在一个阶段只放一个活动里打"
+      ],
+      "keywords": [
+        "低曝光",
+        "建议竞价上限",
+        "自然第五页",
+        "相关性",
+        "重复词",
+        "多活动",
+        "投放资格",
+        "low impressions",
+        "relevance"
+      ],
+      "one_liner": "先核可售资格和真实数据，再以需求、预算、相关性、竞价等多因排障，不能凭页数或建议价排除原因。",
+      "required_inputs": [
+        "可售配送投放资格与启停",
+        "商品、词/ASIN、匹配、否定及真实ID",
+        "预算分时、bid策略、位置与实际表现",
+        "产品事实与需求证据",
+        "经济上限、快照、样本和恢复条件"
+      ],
+      "also_read": [
+        "references/capabilities/core-to-longtail-economics.md",
+        "references/capabilities/market-ceiling-and-complementary-traffic.md"
+      ]
+    },
+    {
+      "slug": "market-ceiling-and-complementary-traffic",
+      "title": "市场上限与广告互补流量审查",
+      "card": "references/capabilities/market-ceiling-and-complementary-traffic.md",
+      "location": "Q3三个增量方向、1%比较及变体自查",
+      "quotes": [
+        "让广告去「打自然位补不到的地方」。",
+        "1% 的转化提升，比广告多花 100 美金有用得多。"
+      ],
+      "keywords": [
+        "市场天花板",
+        "自然首页",
+        "广告蚕食",
+        "互补流量",
+        "转化率提升",
+        "1个百分点",
+        "900评价",
+        "长尾",
+        "market ceiling",
+        "incrementality"
+      ],
+      "one_liner": "单词月搜和自然首页不识别饱和或蚕食，先核全量证据，再比较真实转化改进与有限互补探索。",
+      "required_inputs": [
+        "市场搜索定义与相关入口覆盖",
+        "自然位、词/位置表现和商品总结果",
+        "真实页面价格配送与变体库存",
+        "CVR提升定义、点击基数与贡献成本",
+        "试验对照、总限额、核心保护与恢复快照"
+      ],
+      "also_read": [
+        "references/capabilities/core-to-longtail-economics.md",
+        "references/capabilities/low-impression-multi-cause-triage.md"
+      ]
+    }
+  ],
+  "subsequent_evaluation": {
+    "date": "2026-11-24",
+    "path": "../validation/README.md",
+    "scope": "independent synthetic tasks; not a baseline improvement or business efficacy test"
+  }
+}

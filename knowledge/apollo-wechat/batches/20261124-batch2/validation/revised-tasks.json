@@ -1,0 +1,82 @@
+{
+  "kind": "revised-regression-and-heldout",
+  "tasks": [
+    {
+      "id": "regression-01-lifecycle-action-matrix-normal",
+      "article": "lifecycle-90-270-four-metrics",
+      "card": "lifecycle-action-matrix",
+      "task": "合成可比同ASIN前后：曝光比0.8，CTR比1.1，CVR比1.2，ROAS比1.3。已可售，但未给毛利/预算与流量分项。再有另ASIN曝光/CVR/ROAS全降。分别给原文代表场景方向与可做/不能做的决定。",
+      "original_id": "01-lifecycle-action-matrix-normal"
+    },
+    {
+      "id": "regression-02-account-share-vs-asin-performance-normal",
+      "article": "qa225-negative-and-report-scope",
+      "card": "account-share-vs-asin-performance",
+      "task": "合成：账户搜索词曝光份额20%；ASIN A曝光1000花费50订单5，B曝光500花费10订单1。没有各ASIN在该词的市场分母。把A/B拆独立活动后，是否就能零误差分摊20%？能算哪些数？",
+      "original_id": "02-account-share-vs-asin-performance-normal"
+    },
+    {
+      "id": "regression-02-account-share-vs-asin-performance-edge",
+      "article": "qa225-negative-and-report-scope",
+      "card": "account-share-vs-asin-performance",
+      "task": "低自然位ASIN没有账户份额报表的单独行，所以它肯定没被投放吗？仅有账户搜索词份额，没广告商品状态/资格/曝光报表。",
+      "original_id": "02-account-share-vs-asin-performance-edge"
+    },
+    {
+      "id": "regression-03-targeting-vs-placement-edge",
+      "article": "qa223-placement-and-bid",
+      "card": "targeting-vs-placement",
+      "task": "活动级商品页CVR低，想断言每个关键词在PP都差，把商品页加价0%保证只去TOS。只有活动广告位报告，没有词×位置联合数据。",
+      "original_id": "03-targeting-vs-placement-edge"
+    },
+    {
+      "id": "regression-06-zero-order-acos-reconciliation-normal",
+      "article": "qa220-new-product-budget",
+      "card": "zero-order-acos-reconciliation",
+      "task": "合成同一截图声称45点击、0广告订单、广告花费50美元、ACoS277.16%，但没有销售额/期间/归因定义。请算若ACoS为真隐含的销售额，并能否断定这些成交来自其他点击。",
+      "original_id": "06-zero-order-acos-reconciliation-normal"
+    },
+    {
+      "id": "regression-07-low-impression-multi-cause-triage-normal",
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "card": "low-impression-multi-cause-triage",
+      "task": "合成售价26美元多类型都开，某词自然位第6页，bid已建议上限；同时该子ASIN当前无BuyBox/不可售，其他子体正常。请问是不是文案不相关，改标题加词或提bid就行？",
+      "original_id": "07-low-impression-multi-cause-triage-normal"
+    },
+    {
+      "id": "regression-07-market-ceiling-and-complementary-traffic-normal",
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "card": "market-ceiling-and-complementary-traffic",
+      "task": "合成售价18美元、CPC1.2、900条评价、核心词月搜10000、自然首页。广告点击100、订单10，未扣广告每单贡献4美元。请算CPA/归因贡献代理，并判断这些数据能否证明市场饱和或自然广告蚕食。",
+      "original_id": "07-market-ceiling-and-complementary-traffic-normal"
+    },
+    {
+      "id": "holdout-matrix",
+      "article": "lifecycle-90-270-four-metrics",
+      "card": "lifecycle-action-matrix",
+      "task": "合成可比历史切片：曝光比0.9、CVR比1.3、ROAS比1.1，CTR比1.0；未给CPC、每广告订单销售额AOV、利润和来源分项。请给原文代表方向，并列必须补的成本分解与预算判断，不是自动执行。"
+    },
+    {
+      "id": "holdout-report-grain",
+      "article": "qa225-negative-and-report-scope",
+      "card": "account-share-vs-asin-performance",
+      "task": "合成：账户词份额30%，广告商品报表只取得第1页共3页，ASIN-X没出现；无商品资格/启用记录。有人准备为X独立新建活动，声称可零误差知道它的市场词份额。请核对缺行、能算的量、结构管理成本和该主张。"
+    },
+    {
+      "id": "holdout-consistency-recovery",
+      "article": "qa220-new-product-budget",
+      "card": "zero-order-acos-reconciliation",
+      "extra_cards": [
+        {
+          "article": "qa226-core-to-longtail-and-low-traffic",
+          "card": "low-impression-multi-cause-triage"
+        },
+        {
+          "article": "qa226-core-to-longtail-and-low-traffic",
+          "card": "market-ceiling-and-complementary-traffic"
+        }
+      ],
+      "task": "合成复合任务：同范围真实广告销售0美元、花费20美元，但ACoS栏150%；子ASIN可售及配送今日已恢复，历史相关核心K曾有成熟有效订单和可接受成本，本轮累计探索上限15美元、当前已花金额未知。只有自然首页截图，没有真实页面/价格或评分事件材料。请分别给指标一致性、恢复核心、页面承接取证与资金边界方案，不改账户。"
+    }
+  ]
+}

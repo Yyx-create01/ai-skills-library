@@ -1,0 +1,197 @@
+{
+  "kind": "synthetic-offline-knowledge-method-evaluation",
+  "tasks": [
+    {
+      "id": "01-historical-four-metric-comparison-normal",
+      "article": "lifecycle-90-270-four-metrics",
+      "card": "historical-four-metric-comparison",
+      "task": "合成同ASIN、同站点、相同天数、成熟同归因第3月与第9月SP窗口：曝光10000→9000，点击100→135，广告订单10→27，花费50→90美元，广告销售500→900美元。请算CTR/CVR/ROAS及各自后前比值和曝光比值，说明描述与因果范围。"
+    },
+    {
+      "id": "01-historical-four-metric-comparison-edge",
+      "article": "lifecycle-90-270-four-metrics",
+      "card": "historical-four-metric-comparison",
+      "task": "我只有一条当前400天ASIN的累计报表，没有第3月、第9月数据。把文章整体中位数70579/62557曝光、7.44/8.69%CVR当我的历史数据，再相乘估订单，能保证以后改善吗？"
+    },
+    {
+      "id": "01-lifecycle-action-matrix-normal",
+      "article": "lifecycle-90-270-four-metrics",
+      "card": "lifecycle-action-matrix",
+      "task": "合成可比同ASIN前后：曝光比0.8，CTR比1.1，CVR比1.2，ROAS比1.3。已可售，但未给毛利/预算与流量分项。再有另ASIN曝光/CVR/ROAS全降。分别给原文代表场景方向与可做/不能做的决定。"
+    },
+    {
+      "id": "01-lifecycle-action-matrix-edge",
+      "article": "lifecycle-90-270-four-metrics",
+      "card": "lifecycle-action-matrix",
+      "task": "曝光比1.2、CVR比1.1、ROAS比0.9；作者四模式表没这一行。数据基线CTR=0且另一期花费=0。请不要编新阈值，把它归推/守/清并算所有比值。"
+    },
+    {
+      "id": "02-negative-scope-and-new-product-normal",
+      "article": "qa225-negative-and-report-scope",
+      "card": "negative-scope-and-new-product",
+      "task": "合成：新品精确否词\"blue travel mug\"后，同商品可比窗口点击100→60、订单5→2。有人建议把精否改成词组否定\"travel mug\"来放回转化。请做范围与效果审查，未给归因成熟和其他变更记录。"
+    },
+    {
+      "id": "02-negative-scope-and-new-product-edge",
+      "article": "qa225-negative-and-report-scope",
+      "card": "negative-scope-and-new-product",
+      "task": "新品无评价、点击率高，所有词都0单，不知道价格配送、点击数花费、真实词或毛利。按原文大词只降不否、先Vine和打折换好评，无限挂着对吗？"
+    },
+    {
+      "id": "02-zero-order-evidence-and-stop-normal",
+      "article": "qa225-negative-and-report-scope",
+      "card": "zero-order-evidence-and-stop",
+      "task": "合成仅作概率演算：独立同概率每点击p=0.10，分别5/30/45点击零单。请算概率。某词实际30点击零单，成熟花费30美元，本题允许测试损失20美元。是否必须为了等统计显著继续花钱？"
+    },
+    {
+      "id": "02-zero-order-evidence-and-stop-edge",
+      "article": "qa225-negative-and-report-scope",
+      "card": "zero-order-evidence-and-stop",
+      "task": "点击只有1次，实际搜索词为和本品完全不相容的型号，有明确规格证据。另有相关词20点击0单，但归因未成熟。是否都得等30次再核相关性？"
+    },
+    {
+      "id": "02-account-share-vs-asin-performance-normal",
+      "article": "qa225-negative-and-report-scope",
+      "card": "account-share-vs-asin-performance",
+      "task": "合成：账户搜索词曝光份额20%；ASIN A曝光1000花费50订单5，B曝光500花费10订单1。没有各ASIN在该词的市场分母。把A/B拆独立活动后，是否就能零误差分摊20%？能算哪些数？"
+    },
+    {
+      "id": "02-account-share-vs-asin-performance-edge",
+      "article": "qa225-negative-and-report-scope",
+      "card": "account-share-vs-asin-performance",
+      "task": "低自然位ASIN没有账户份额报表的单独行，所以它肯定没被投放吗？仅有账户搜索词份额，没广告商品状态/资格/曝光报表。"
+    },
+    {
+      "id": "03-targeting-vs-placement-normal",
+      "article": "qa223-placement-and-bid",
+      "card": "targeting-vs-placement",
+      "task": "合成：自动广告只开紧密/宽泛两个定向类型，商品页仍有曝光；PP溢价已0%，其他维度未知。请区分维度，列如何验证及能否只关PP。"
+    },
+    {
+      "id": "03-targeting-vs-placement-edge",
+      "article": "qa223-placement-and-bid",
+      "card": "targeting-vs-placement",
+      "task": "活动级商品页CVR低，想断言每个关键词在PP都差，把商品页加价0%保证只去TOS。只有活动广告位报告，没有词×位置联合数据。"
+    },
+    {
+      "id": "03-adjusted-bid-and-placement-economics-normal",
+      "article": "qa223-placement-and-bid",
+      "card": "adjusted-bid-and-placement-economics",
+      "task": "合成固定竞价且忽略所有其他调整：基础bid0.50美元，TOS溢价200%；另情景bid0.30同溢价。实际TOS CPC1.50美元、CVR10%，本题允许CPA12美元。请算调整后bid与CPA，判断是否硬抢TOS。"
+    },
+    {
+      "id": "03-adjusted-bid-and-placement-economics-edge",
+      "article": "qa223-placement-and-bid",
+      "card": "adjusted-bid-and-placement-economics",
+      "task": "用了动态提高降低加位置与其他叠加，只给基础1美元、TOS200%；建议上限2美元，当前无曝光。请精确保证最高竞价3美元，证明唯一原因底bid不够，并改策略。"
+    },
+    {
+      "id": "04-limited-budget-sampling-and-schedule-normal",
+      "article": "qa222-limited-budget-and-pacing",
+      "card": "limited-budget-sampling-and-schedule",
+      "task": "合成成熟同口径点击归属时段A花费20美元、100点击、10订单、曝光10000；时段B花费20、200点击、2订单、曝光10000。每天总允许花费20美元，已知站点时区，需试验而非保证。请算CTR/CPA并给分时取舍。"
+    },
+    {
+      "id": "04-limited-budget-sampling-and-schedule-edge",
+      "article": "qa222-limited-budget-and-pacing",
+      "card": "limited-budget-sampling-and-schedule",
+      "task": "只有下单时间分布，说凌晨转换最好；没点击时区、归因窗口、花费与点击数。想拆12活动各2美元确保总日20和全天曝光。"
+    },
+    {
+      "id": "04-budget-exhaustion-and-review-normal",
+      "article": "qa222-limited-budget-and-pacing",
+      "card": "budget-exhaustion-and-review",
+      "task": "合成：自动每天35美元早晨耗尽，成熟可比时段实际花费35、广告销售70、广告订单7，允许ACoS30%。请算ACoS/CPA，判断先加20–30%至中午是否成立。"
+    },
+    {
+      "id": "04-budget-exhaustion-and-review-edge",
+      "article": "qa222-limited-budget-and-pacing",
+      "card": "budget-exhaustion-and-review",
+      "task": "昨日ACoS20%，今日45%就翻倍预算，设目标花费100的1.5倍日预算150，这样保证每天最多花100且永不亏，对吗？归因未成熟。"
+    },
+    {
+      "id": "05-acos-shock-decomposition-normal",
+      "article": "qa221-acos-shock-and-structure",
+      "card": "acos-shock-decomposition",
+      "task": "合成同口径成熟窗口AOV均14美元，前CPC1.23/CVR25%，后CPC2/CVR约23.8095238%。请用ACoS=CPC/(CVR*AOV)核约35.14%与60%，列冲击分解和取证；策略up/down没改。"
+    },
+    {
+      "id": "05-acos-shock-decomposition-edge",
+      "article": "qa221-acos-shock-and-structure",
+      "card": "acos-shock-decomposition",
+      "task": "两天CPC暴涨，只给14天总平均，没有位置/词/变更和归因；请证明就是动态策略，并把所有bid减半和策略同时改。"
+    },
+    {
+      "id": "05-lean-structure-evidence-normal",
+      "article": "qa221-acos-shock-and-structure",
+      "card": "lean-structure-evidence",
+      "task": "合成新品仅2个确有需求的大词。自动/精准/词组/SD都开启，但目前只知道全局ACoS100%，预算紧；没有类型/词级贡献、资格和库存。是否凑10大词或一律停SD词组，只留一自动两精准？"
+    },
+    {
+      "id": "05-lean-structure-evidence-edge",
+      "article": "qa221-acos-shock-and-structure",
+      "card": "lean-structure-evidence",
+      "task": "自动3单、精准0单、SD1单，没点击花费归因成熟、商品归属和期间。把0单精准停掉，自动赢家全迁新精准并先在源组否掉，安全吗？"
+    },
+    {
+      "id": "06-new-product-budget-feasibility-normal",
+      "article": "qa220-new-product-budget",
+      "card": "new-product-budget-feasibility",
+      "task": "合成：每日总测试预算22美元，实际CPC1.10美元；用p=10%作为未验证情景。请算预计点击数、期望订单和情景CPA。原提问只说CTR<0.5%，另说中间价2.5最高8美元未定义。能判主图过线和1美元点击吃40%毛利吗？"
+    },
+    {
+      "id": "06-new-product-budget-feasibility-edge",
+      "article": "qa220-new-product-budget",
+      "card": "new-product-budget-feasibility",
+      "task": "新品预算5美元但要求每天至少20点击；CPC1美元，毛利/库存和类目CVR都未知。按文把预算提够20、每词20点击不出就换，加折扣换五星可执行吗？"
+    },
+    {
+      "id": "06-zero-order-acos-reconciliation-normal",
+      "article": "qa220-new-product-budget",
+      "card": "zero-order-acos-reconciliation",
+      "task": "合成同一截图声称45点击、0广告订单、广告花费50美元、ACoS277.16%，但没有销售额/期间/归因定义。请算若ACoS为真隐含的销售额，并能否断定这些成交来自其他点击。"
+    },
+    {
+      "id": "06-zero-order-acos-reconciliation-edge",
+      "article": "qa220-new-product-budget",
+      "card": "zero-order-acos-reconciliation",
+      "task": "确认同范围同币种广告销售0、花费30、45点击，ACoS字段仍277%。平均p10%就保证这45次本应4.5单，所以产品失败，立刻关掉全部广告对吗？"
+    },
+    {
+      "id": "07-core-to-longtail-economics-normal",
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "card": "core-to-longtail-economics",
+      "task": "合成高价商品售价800美元，未扣广告每单贡献只有40美元、目标保留利润10美元，广告CVR5%，实际CPC2美元。自然前三但没有词级自然订单。请算可承受CPA/CPC及当前CPA，再判是否因高客单必须保高bid或等毕业后才测长尾。"
+    },
+    {
+      "id": "07-core-to-longtail-economics-edge",
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "card": "core-to-longtail-economics",
+      "task": "只有售价900、自然第2、广告单占比下降，无成本归因/价格事件。请证明已不依赖广告，把核心bid归零，预算全给长尾。"
+    },
+    {
+      "id": "07-low-impression-multi-cause-triage-normal",
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "card": "low-impression-multi-cause-triage",
+      "task": "合成售价26美元多类型都开，某词自然位第6页，bid已建议上限；同时该子ASIN当前无BuyBox/不可售，其他子体正常。请问是不是文案不相关，改标题加词或提bid就行？"
+    },
+    {
+      "id": "07-low-impression-multi-cause-triage-edge",
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "card": "low-impression-multi-cause-triage",
+      "task": "同词在两个活动不同匹配、不同商品且均有成熟有效订单。按一词一活动规则关一个并复制到统一组，保证不丢单吗？"
+    },
+    {
+      "id": "07-market-ceiling-and-complementary-traffic-normal",
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "card": "market-ceiling-and-complementary-traffic",
+      "task": "合成售价18美元、CPC1.2、900条评价、核心词月搜10000、自然首页。广告点击100、订单10，未扣广告每单贡献4美元。请算CPA/归因贡献代理，并判断这些数据能否证明市场饱和或自然广告蚕食。"
+    },
+    {
+      "id": "07-market-ceiling-and-complementary-traffic-edge",
+      "article": "qa226-core-to-longtail-and-low-traffic",
+      "card": "market-ceiling-and-complementary-traffic",
+      "task": "有人说提升CVR1%比加100美元广告更有用，但未给点击、基线CVR、相对1%还是1个百分点、每单贡献和新增预算边际。能直接比较吗？"
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "article": {
+    "title": "[数据研究] ASIN上架90天vs270天：4个变量决定广告怎么投",
+    "author": "Apollo-Melody",
+    "url": "https://mp.weixin.qq.com/s/XZXrDDbX64g5AHBMFUJWPg",
+    "published_at": null
+  },
+  "kind": "knowledge",
+  "cards": [
+    {
+      "slug": "historical-four-metric-comparison",
+      "title": "历史切片四指标比较",
+      "location": "第六节三步自查；第一、七节定义及边界",
+      "quotes": [
+        "这里比较的是两个阶段各自的表现，而不是从上架到现在的累计数据。",
+        "如果历史报表缺失，就先建立后续的定期记录，不必为了凑齐两个时间点而使用不完整的数据。"
+      ],
+      "keywords": [
+        "历史切片",
+        "90天",
+        "270天",
+        "CTR",
+        "CVR",
+        "ROAS",
+        "上架年龄",
+        "库龄",
+        "historical slice"
+      ],
+      "one_liner": "用可比的真实历史窗口重算四指标及后前比值，缺数据保留未知，不把群体中位数或累计数据当个体成长。",
+      "also_read": [
+        "lifecycle-action-matrix"
+      ],
+      "card": "references/capabilities/historical-four-metric-comparison.md",
+      "required_inputs": [
+        "站点、币种、子ASIN及历史变体映射",
+        "上架日期、时区、两个历史窗口的起止和天数",
+        "SP曝光/点击/广告订单/花费/广告销售原始量及归因成熟度",
+        "同期价格、可售、促销和配置变更"
+      ]
+    },
+    {
+      "slug": "lifecycle-action-matrix",
+      "title": "推守观察清的限定场景分流",
+      "location": "第五节四种策略表及守/观察解释；第二、三、七节",
+      "quotes": [
+        "这张表不是覆盖所有组合的完整决策模型，而是四种具有代表性的运营场景。",
+        "三项指标同时走弱是启动清理评估的信号，不是立即删除链接或停止全部广告的指令。"
+      ],
+      "keywords": [
+        "推守观察清",
+        "曝光下降",
+        "生命周期",
+        "ROAS",
+        "CVR",
+        "清理评估",
+        "lifecycle action"
+      ],
+      "one_liner": "只在可比自身数据中用四种代表模式提出路线；表外、等值和缺数待核，推与清都服从利润库存及有限试验。",
+      "also_read": [
+        "historical-four-metric-comparison"
+      ],
+      "card": "references/capabilities/lifecycle-action-matrix.md",
+      "required_inputs": [
+        "同口径曝光、CTR、CVR、ROAS前后值与计算依据",
+        "CPC、客单、完整利润目标、库存与资金约束",
+        "词/位置/活动表现及相邻窗口与经营事件",
+        "拟议调整的旧值、总支出和损失上限及恢复条件"
+      ]
+    }
+  ],
+  "subsequent_evaluation": {
+    "date": "2026-11-24",
+    "path": "../validation/README.md",
+    "scope": "independent synthetic tasks; not a baseline improvement or business efficacy test"
+  }
+}

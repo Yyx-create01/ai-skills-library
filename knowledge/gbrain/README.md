@@ -39,3 +39,7 @@
 ## 新增Apollo知识（2026-11-24）
 
 [Apollo三篇问答的8项方法](../apollo-wechat/README.md)使用独立entity `knowledge/apollo-wechat`，通过remember/recall记忆接口接入。用`grep`查询“竞品降价”“预算瓶颈”“位置溢价”“TACoS”“提价”“老品下滑”“广告组去留”等核心术语。此次未配置向量检索或全文页面导入。[输入与回读核验](../apollo-wechat/gbrain/verification.json)。此前2026-11-13的40项记录保持原版本说明。
+
+## Apollo第二批七篇（2026-11-24）
+
+[第二批知识入口](../apollo-wechat/batches/20261124-batch2/README.md)继续使用entity `knowledge/apollo-wechat`，摘要前缀`APOLLO20261124B2`。使用`grep`查询“生命周期”“否词范围”“零单概率”“报表粒度”“商品页”“预算耗尽”“ACoS突增”“新品预算”“核心转长尾”等术语。[本批回读记录](../apollo-wechat/batches/20261124-batch2/gbrain/verification.json)。仍为关键词记忆检索与完整知识卡定位，不是全文向量入库。

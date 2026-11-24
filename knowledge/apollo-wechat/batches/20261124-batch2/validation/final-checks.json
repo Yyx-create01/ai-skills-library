@@ -1,0 +1,12 @@
+{
+  "regression_original_id": "02-account-share-vs-asin-performance-normal",
+  "holdout_checklists": {
+    "final-holdout-share-eligibility": [
+      "C CPA12美元/D CPA12美元，可算历史数据不因未知资格阻断",
+      "分别说明报告账号品牌使用/字段资格待核、ASIN当前可售启用投放资格待核",
+      "账户15%和独立结构不创造单ASIN市场分母",
+      "结构重建需控制目的和维护管理成本/承接，无操作保证"
+    ]
+  },
+  "fixed_before_run": true
+}

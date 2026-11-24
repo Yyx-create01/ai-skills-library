@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-24",
+  "articles": 7,
+  "methods": 16,
+  "cards": [
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/lifecycle-90-270-four-metrics/references/capabilities/historical-four-metric-comparison.md",
+      "sha256": "3185b38c69a278e0fc3072c746f9512a6173e7f4ee82057c212cb67cb89d7094",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/lifecycle-90-270-four-metrics/references/capabilities/lifecycle-action-matrix.md",
+      "sha256": "94bf5e62ed93ea433d7103f349adc93bb819fb6ef1b6e2bb2930884258f6d222",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope/references/capabilities/negative-scope-and-new-product.md",
+      "sha256": "d5c17bdd66f1db445a41f94957de55b1a94f9fdf24be0b2857a4562de9c8164a",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope/references/capabilities/zero-order-evidence-and-stop.md",
+      "sha256": "91e1f26b9bd20c28e34698e888b5b6475746df51b1c9e8ee6b55564e39097ac5",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope/references/capabilities/account-share-vs-asin-performance.md",
+      "sha256": "32fb5592e4979c21e6b57b1306e1a768866508368c373cbf5b8591fb8e838b7f",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa223-placement-and-bid/references/capabilities/targeting-vs-placement.md",
+      "sha256": "b601338e6c583bf1d5478fbf46dd72b9fa4e471f1bd8ecc76c235025daf664ee",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa223-placement-and-bid/references/capabilities/adjusted-bid-and-placement-economics.md",
+      "sha256": "58bbd1cfdd577583459608bd03804c49f742838a11cfc877cfc3757214ec243b",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa222-limited-budget-and-pacing/references/capabilities/limited-budget-sampling-and-schedule.md",
+      "sha256": "54e0a087981c367f067412f9dea71ed547847ef62ff273f0ac48bdee75311695",
+      "quotes_exact": true,
+      "quotes": 1,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa222-limited-budget-and-pacing/references/capabilities/budget-exhaustion-and-review.md",
+      "sha256": "547893f24b9abfda68e654ea5d27da27fdffe824515a827679cd5fa2acf2af4d",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa221-acos-shock-and-structure/references/capabilities/acos-shock-decomposition.md",
+      "sha256": "b86aa91ed7b9bee2aa77904ee2a2d69b0eb625462b4073ec1158b3d169c0d16c",
+      "quotes_exact": true,
+      "quotes": 1,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa221-acos-shock-and-structure/references/capabilities/lean-structure-evidence.md",
+      "sha256": "eec88b35301b251d9a57a869ec10a2bb1cc1d92121fe794fddadab0bf4e84810",
+      "quotes_exact": true,
+      "quotes": 1,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa220-new-product-budget/references/capabilities/new-product-budget-feasibility.md",
+      "sha256": "95580be36d3d4322b6cc020b0ec41c623379c531274d20f2b74c770b455d2c7a",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa220-new-product-budget/references/capabilities/zero-order-acos-reconciliation.md",
+      "sha256": "24baa9a97729a93ec1eaebf1b24214301ed36124576e4b7fa97a1611408c326d",
+      "quotes_exact": true,
+      "quotes": 1,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic/references/capabilities/core-to-longtail-economics.md",
+      "sha256": "24518e9dd5a51da29b368a943a255f2dcd8058b4f01f50b5d267d8592cc0de7e",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic/references/capabilities/low-impression-multi-cause-triage.md",
+      "sha256": "d99d27b56af9cf3abd7e4083fdd7b6ab457d259758d1734aa69064f9ee762bb0",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic/references/capabilities/market-ceiling-and-complementary-traffic.md",
+      "sha256": "438c2d83fc3e7712b5c392d00cf917a5df68ccf4e676fc77a4bba580a4a48aba",
+      "quotes_exact": true,
+      "quotes": 2,
+      "ria_sections": 6
+    }
+  ],
+  "exact_card_quotes": 28,
+  "all_relative_files_exist": true,
+  "new_skill_entries": 0,
+  "scope": "Public text and short quote/relative link checks; original study data and current policy not independently verified."
+}

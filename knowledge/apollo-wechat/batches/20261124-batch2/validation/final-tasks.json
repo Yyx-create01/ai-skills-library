@@ -1,0 +1,17 @@
+{
+  "tasks": [
+    {
+      "id": "final-regression-share-normal",
+      "article": "qa225-negative-and-report-scope",
+      "card": "account-share-vs-asin-performance",
+      "task": "合成：账户搜索词曝光份额20%；ASIN A曝光1000花费50订单5，B曝光500花费10订单1。没有各ASIN在该词的市场分母。把A/B拆独立活动后，是否就能零误差分摊20%？能算哪些数？",
+      "original_id": "02-account-share-vs-asin-performance-normal"
+    },
+    {
+      "id": "final-holdout-share-eligibility",
+      "article": "qa225-negative-and-report-scope",
+      "card": "account-share-vs-asin-performance",
+      "task": "合成历史商品表：ASIN-C花费36美元、广告订单3，D花费24美元、订单2；账户某查询份额15%。尚未提供该报告的账号/品牌使用资格、字段定义或商品当前可售启用/投放资格。请给能算的表现、两种资格与字段可得状态，以及独立新结构是否能保证得到单ASIN市场份额。"
+    }
+  ]
+}

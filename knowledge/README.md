@@ -10,3 +10,7 @@
 ## 2026-11-24 新增
 
 - [Apollo_Melody公众号三篇：竞品降价防守、自然排名瓶颈与老品恢复](apollo-wechat/README.md)；8张知识方法卡，保留原文冲突和适用边界。
+
+## 2026-11-24 第二批7篇
+
+- [Apollo七篇：上架90/270天、低样本否词、广告位、预算、ACoS与新品/标品增长](apollo-wechat/batches/20261124-batch2/README.md)。原文局限、限定评测和GBrain回读随文保存。

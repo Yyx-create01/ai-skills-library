@@ -59,3 +59,7 @@
 ## 公众号知识更新（2026-11-24）
 
 [Apollo_Melody 三篇运营问答：竞品防守、广告与自然排名、老品恢复](knowledge/apollo-wechat/README.md)。方法、局限与GBrain检索记录见入口；知识资料不增加Skill数量。
+
+## 公众号知识更新（2026-11-24 第二批）
+
+[Apollo七篇：生命周期、否词、广告位、预算及新品诊断](knowledge/apollo-wechat/batches/20261124-batch2/README.md)。按本次输入顺序蒸馏，知识资料不增加Skill数量。

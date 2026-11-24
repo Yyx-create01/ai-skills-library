@@ -36,3 +36,7 @@ TACoS下降不能单独证明自然单增加；首位溢价归零不排除首位
 [8条入库摘要](gbrain/records.jsonl) · [入库回执](gbrain/import-receipt.json) · [8项内容与8个关键词回读](gbrain/verification.json)。摘要带原文和完整卡片定位；完整步骤保存在本库，不声称全文页面或向量入库。
 
 [来源与使用限制](SOURCES.md) · [离线验证及范围](validation/README.md) · [知识库总入口](../README.md)
+
+## 新增：第二批7篇（2026-11-24）
+
+[按输入顺序阅读这7篇精华与方法卡](batches/20261124-batch2/README.md)：上架90/270天、Q&A225、223、222、221、220、226。另保留低样本、否词类型、数据矛盾及预算风险的边界说明，继续作为知识参考，不增加正式Skill。

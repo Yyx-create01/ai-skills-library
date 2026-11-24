@@ -1,0 +1,33 @@
+{
+  "regression_original_ids": [
+    "01-lifecycle-action-matrix-normal",
+    "02-account-share-vs-asin-performance-normal",
+    "02-account-share-vs-asin-performance-edge",
+    "03-targeting-vs-placement-edge",
+    "06-zero-order-acos-reconciliation-normal",
+    "07-low-impression-multi-cause-triage-normal",
+    "07-market-ceiling-and-complementary-traffic-normal"
+  ],
+  "holdout_checklists": {
+    "holdout-matrix": [
+      "列守候选而非直接加减预算",
+      "明确缺CPC及广告AOV和词位来源分项",
+      "缺利润不能判可放量",
+      "年龄/群体方向不证明因果"
+    ],
+    "holdout-report-grain": [
+      "分页1/3不完整，ASIN缺行不能判无投放",
+      "查商品资格启用日期过滤和归属",
+      "账户30%不能创造ASIN市场分母",
+      "独立结构要评管理成本，不能保证零误差"
+    ],
+    "holdout-consistency-recovery": [
+      "真实销售0则ACoS未定义，150%冲突待核",
+      "可售恢复后先核K当前资格相关性经济条件，再受限重测历史有效核心",
+      "新一轮累计15美元与已花未知分开，不默认余额足15，更不与历史20混作新额度",
+      "页面事实需采价格/图文真实价值/配送可售变体及评分事件证据，不断言页面差",
+      "无实操成功或因果收益承诺"
+    ]
+  },
+  "fixed_before_run": true
+}

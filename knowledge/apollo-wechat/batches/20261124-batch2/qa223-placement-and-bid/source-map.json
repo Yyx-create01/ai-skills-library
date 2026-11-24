@@ -1,0 +1,76 @@
+{
+  "article": {
+    "title": "Q&A 223丨为什么我的广告点击，全都跑到商品详情页去了？",
+    "author": "Apollo_Melody",
+    "url": "https://mp.weixin.qq.com/s/n0qGgAuWVgZnOeY_CK20ug",
+    "published_at": null
+  },
+  "kind": "knowledge",
+  "cards": [
+    {
+      "slug": "targeting-vs-placement",
+      "title": "定向类型与展示位置的分离排障",
+      "location": "Q1关闭同类/关联后仍商品页；位置检查和调整建议",
+      "quotes": [
+        "因为你关掉的是「触发方式」，没关掉「展示位置」这两件事在自动广告里是分开的。",
+        "商品页面不是坏位置"
+      ],
+      "keywords": [
+        "自动广告",
+        "同类商品",
+        "关联商品",
+        "紧密匹配",
+        "宽泛匹配",
+        "商品页面",
+        "位置溢价",
+        "targeting placement"
+      ],
+      "one_liner": "分开核定向类型与实际位置报告，位置0%加价不是禁投开关，先看成本和贡献再列最小调整候选。",
+      "also_read": [
+        "adjusted-bid-and-placement-economics"
+      ],
+      "card": "references/capabilities/targeting-vs-placement.md",
+      "required_inputs": [
+        "站点商品、自动类型和活动/组实际状态",
+        "基础bid、竞价策略、各位置及其他调整的旧值",
+        "同窗口位置曝光/点击/花费/广告订单/销售和归因",
+        "报告粒度、可售资格、预算及成本目标和恢复快照"
+      ]
+    },
+    {
+      "slug": "adjusted-bid-and-placement-economics",
+      "title": "调整后竞价与广告位经济承受力",
+      "location": "Q2乘数公式和四步顺序；Q3位置CPC与CPA",
+      "quotes": [
+        "最终出价 ≈ 基础竞价 ×（1 + 位置溢价）",
+        "用首页实际 CPC 和你的转化率算出「一单要花多少」。"
+      ],
+      "keywords": [
+        "基础bid",
+        "200%",
+        "位置溢价",
+        "首页",
+        "CPC",
+        "CPA",
+        "竞价计算",
+        "placement economics"
+      ],
+      "one_liner": "只在明确条件下算设置竞价，用实际同口径位置CPA核承受力；不以建议上限或溢价承诺位置和扣费。",
+      "also_read": [
+        "targeting-vs-placement"
+      ],
+      "card": "references/capabilities/adjusted-bid-and-placement-economics.md",
+      "required_inputs": [
+        "真实商品/活动/组/投放ID、币种和范围",
+        "基础bid、策略、各类调整与当前后台规则",
+        "对应位置/对象的实际点击订单花费和成熟归因",
+        "真实费用、允许CPA/利润、预算损失线和可恢复旧值"
+      ]
+    }
+  ],
+  "subsequent_evaluation": {
+    "date": "2026-11-24",
+    "path": "../validation/README.md",
+    "scope": "independent synthetic tasks; not a baseline improvement or business efficacy test"
+  }
+}

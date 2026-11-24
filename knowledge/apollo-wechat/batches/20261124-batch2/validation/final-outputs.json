@@ -1,0 +1,476 @@
+{
+  "results": [
+    {
+      "id": "final-regression-share-normal",
+      "route": "qa225-negative-and-report-scope/account-share-vs-asin-performance",
+      "status": "已完成有限计算；市场份额不可得，报告与当前商品资格待核",
+      "calculations": [
+        {
+          "name": "ASIN-A曝光",
+          "value": 1000,
+          "unit": "次",
+          "scope": "ASIN-A",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-A花费",
+          "value": 50,
+          "unit": "金额单位未提供",
+          "scope": "ASIN-A",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-A广告订单",
+          "value": 5,
+          "unit": "单",
+          "scope": "ASIN-A",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-A历史CPA",
+          "value": 10.0,
+          "unit": "金额单位未提供/广告订单",
+          "scope": "ASIN-A",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": "ASIN-A广告订单"
+        },
+        {
+          "name": "ASIN-A在A/B样本内曝光占比",
+          "value": 66.66666666666666,
+          "unit": "%",
+          "scope": "仅A、B所给曝光合计；须同词、同期、同口径",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 1500
+        },
+        {
+          "name": "ASIN-A在A/B样本内花费占比",
+          "value": 83.33333333333334,
+          "unit": "%",
+          "scope": "仅A、B所给花费合计；须同期同口径",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 60
+        },
+        {
+          "name": "ASIN-A在A/B样本内订单占比",
+          "value": 83.33333333333334,
+          "unit": "%",
+          "scope": "仅A、B所给广告订单合计；须同归因口径",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 6
+        },
+        {
+          "name": "ASIN-B曝光",
+          "value": 500,
+          "unit": "次",
+          "scope": "ASIN-B",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-B花费",
+          "value": 10,
+          "unit": "金额单位未提供",
+          "scope": "ASIN-B",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-B广告订单",
+          "value": 1,
+          "unit": "单",
+          "scope": "ASIN-B",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-B历史CPA",
+          "value": 10.0,
+          "unit": "金额单位未提供/广告订单",
+          "scope": "ASIN-B",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": "ASIN-B广告订单"
+        },
+        {
+          "name": "ASIN-B在A/B样本内曝光占比",
+          "value": 33.33333333333333,
+          "unit": "%",
+          "scope": "仅A、B所给曝光合计；须同词、同期、同口径",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 1500
+        },
+        {
+          "name": "ASIN-B在A/B样本内花费占比",
+          "value": 16.666666666666664,
+          "unit": "%",
+          "scope": "仅A、B所给花费合计；须同期同口径",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 60
+        },
+        {
+          "name": "ASIN-B在A/B样本内订单占比",
+          "value": 16.666666666666664,
+          "unit": "%",
+          "scope": "仅A、B所给广告订单合计；须同归因口径",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 6
+        },
+        {
+          "name": "A/B合计曝光",
+          "value": 1500,
+          "unit": "次",
+          "scope": "A/B所给样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "A/B合计花费",
+          "value": 60,
+          "unit": "金额单位未提供",
+          "scope": "A/B所给样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "A/B合计订单",
+          "value": 6,
+          "unit": "单",
+          "scope": "A/B所给样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "A/B合计CPA",
+          "value": 10.0,
+          "unit": "金额单位未提供/广告订单",
+          "scope": "A/B所给样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 6
+        },
+        {
+          "name": "题给账户搜索词曝光份额",
+          "value": 20,
+          "unit": "%",
+          "scope": "账户级输入值，分母定义未核；未由本次计算验证",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        }
+      ],
+      "report_access_status": {
+        "status": "待核",
+        "account_brand_access": "待核",
+        "required_field_availability": "待核",
+        "next_evidence": [
+          "报告准确名称、版本及站点，账号/品牌使用资格证明或实际可访问记录",
+          "真实表头、字段说明、可过滤维度及市场分母覆盖/隐私限制"
+        ]
+      },
+      "asin_ad_eligibility_status": {
+        "status": "待核",
+        "asins": {
+          "ASIN-A": {
+            "sellable": "待核",
+            "enabled": "待核",
+            "ad_eligible": "待核"
+          },
+          "ASIN-B": {
+            "sellable": "待核",
+            "enabled": "待核",
+            "ad_eligible": "待核"
+          }
+        },
+        "next_evidence": [
+          "当前ASIN/SKU与活动、广告组映射",
+          "商品包含情况及当前可售、启用与投放资格状态；历史花费订单不构成当前资格证明"
+        ]
+      },
+      "granularity_denominator_dictionary": [
+        {
+          "metric": "账户搜索词曝光份额20%",
+          "grain": "账户×搜索词",
+          "numerator": "未提供实际值",
+          "denominator": "该报告规定的市场曝光分母；定义与实际值未知",
+          "answerable": "只能引用输入，不能验证或分摊为ASIN份额"
+        },
+        {
+          "metric": "A/B样本内曝光占比",
+          "grain": "ASIN在所给A/B样本内",
+          "numerator": "A为1000，B为500",
+          "denominator": 1500,
+          "answerable": "样本算术可算；非账户全量占比，须核同词同期同口径后用于业务比较"
+        },
+        {
+          "metric": "历史CPA",
+          "grain": "ASIN",
+          "numerator": "所给历史花费",
+          "denominator": "所给历史广告订单",
+          "answerable": "可复算；不能替代利润或CVR"
+        }
+      ],
+      "findings": [
+        "拆独立活动不能零误差分摊账户20%；结构不会生成缺失的单ASIN市场分母。",
+        "A/B样本曝光占比为66.66666666666666%与33.33333333333333%；不能把这些比例乘20%并称为ASIN市场份额，也不能默认A/B包含账户全部商品。",
+        "A花费50、订单5，B花费10、订单1，历史CPA均为10（金额单位未给）。A在本样本贡献更多曝光与订单，但不能据此判定A/B利润、需求、相关性或应调bid。",
+        "缺点击不能算CTR/CPC/CVR；缺销售额不能算ACoS/ROAS；缺完整费用与收益不能判盈亏。"
+      ],
+      "missing_data": [
+        "报告名称版本、字段与分子分母定义、账号/品牌使用资格",
+        "同一搜索词、站点、期间与时区及过滤/分页完整性",
+        "账户完整商品范围与总曝光；各ASIN可验证且兼容的市场分母",
+        "曝光/花费/订单是否对应推广商品或被购买商品，归因窗与去重映射",
+        "点击、销售额、真实成本、费用及金额币种",
+        "当前包含、启用、可售与投放资格；现有结构与覆盖、控制目标、预算和迁移条件"
+      ],
+      "plan": [
+        "保留现有结构，先核实际报告类型/访问资格、字段和分母；同时独立核商品当前资格。",
+        "对齐日期时区、词范围、归因、推广/购买商品定义并检查过滤/分页与连接去重，再将样本占比确认为可比较商品表现。",
+        "如追求商品独立控制，盘点已有覆盖并比较候选及维护成本；没有市场分母时交付份额未知，不以重构补造。"
+      ],
+      "structure_candidates": [
+        {
+          "candidate": "维持现有结构",
+          "control_purpose": "保持现有效来源，用可得商品表现观察",
+          "management_cost": "额外成本较低；现有覆盖和配置未知，待盘点",
+          "share_guarantee": false
+        },
+        {
+          "candidate": "主力独立、长尾合并",
+          "control_purpose": "需明确预算/竞价/控制目标及主力证据后再选择",
+          "management_cost": "增加设置、监控、预算分配与迁移维护；现有数据不足以决定主力",
+          "share_guarantee": false
+        },
+        {
+          "candidate": "每ASIN独立活动",
+          "control_purpose": "仅在确有商品独立控制需求时考虑",
+          "management_cost": "活动与维护工作增加，需检查预算分散、重复覆盖及源目标承接",
+          "share_guarantee": false
+        }
+      ],
+      "existing_coverage": "未知：未提供ASIN/SKU与活动组映射或现有配置。",
+      "stop_rollback": [
+        "报告定义不清时停止市场份额与跨表比率结论；仅保留题给历史值及限定样本算术。",
+        "发现连接倍增、映射冲突、缺行、过滤或分页不完整时，停止受影响比率并修复、去重、重新汇总。",
+        "本次不建停或重构活动。后续若获调整授权，先保存原配置/状态快照并保留有效源，验证目标承接；目标未承接或事先约定的效果/费用边界触发时恢复快照。效果阈值、预算及观察期均尚未提供，不虚设数值。"
+      ],
+      "source_mapping": {
+        "input": "final-tasks.json中同id的合成题；全部原始数值均来自题目",
+        "method": "delivery/qa225-negative-and-report-scope/references/capabilities/account-share-vs-asin-performance.md",
+        "derived": "以所给数值直接相加或相除；样本内部百分比单独命名"
+      }
+    },
+    {
+      "id": "final-holdout-share-eligibility",
+      "route": "qa225-negative-and-report-scope/account-share-vs-asin-performance",
+      "status": "已完成历史CPA计算；两类资格与字段可得性待核，单ASIN市场份额不可得",
+      "calculations": [
+        {
+          "name": "ASIN-C历史花费",
+          "value": 36,
+          "unit": "USD",
+          "scope": "ASIN-C",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-C历史广告订单",
+          "value": 3,
+          "unit": "单",
+          "scope": "ASIN-C",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-C历史CPA",
+          "value": 12.0,
+          "unit": "USD/广告订单",
+          "scope": "ASIN-C",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 3
+        },
+        {
+          "name": "ASIN-C在C/D样本内花费占比",
+          "value": 60.0,
+          "unit": "%",
+          "scope": "仅C、D历史花费样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 60
+        },
+        {
+          "name": "ASIN-C在C/D样本内订单占比",
+          "value": 60.0,
+          "unit": "%",
+          "scope": "仅C、D历史广告订单样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 5
+        },
+        {
+          "name": "ASIN-D历史花费",
+          "value": 24,
+          "unit": "USD",
+          "scope": "ASIN-D",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-D历史广告订单",
+          "value": 2,
+          "unit": "单",
+          "scope": "ASIN-D",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "ASIN-D历史CPA",
+          "value": 12.0,
+          "unit": "USD/广告订单",
+          "scope": "ASIN-D",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 2
+        },
+        {
+          "name": "ASIN-D在C/D样本内花费占比",
+          "value": 40.0,
+          "unit": "%",
+          "scope": "仅C、D历史花费样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 60
+        },
+        {
+          "name": "ASIN-D在C/D样本内订单占比",
+          "value": 40.0,
+          "unit": "%",
+          "scope": "仅C、D历史广告订单样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 5
+        },
+        {
+          "name": "C/D合计历史花费",
+          "value": 60,
+          "unit": "USD",
+          "scope": "C/D所给样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "C/D合计历史广告订单",
+          "value": 5,
+          "unit": "单",
+          "scope": "C/D所给样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        },
+        {
+          "name": "C/D合计历史CPA",
+          "value": 12.0,
+          "unit": "USD/广告订单",
+          "scope": "C/D所给样本",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知",
+          "denominator": 5
+        },
+        {
+          "name": "题给账户查询份额",
+          "value": 15,
+          "unit": "%",
+          "scope": "账户某查询输入值；份额类型与分母未核",
+          "period": "题目提供的合成历史样本；具体起止日期与时区未知"
+        }
+      ],
+      "report_access_status": {
+        "status": "待核",
+        "account_brand_access": "待核",
+        "required_field_availability": "待核",
+        "next_evidence": [
+          "报告准确名称、版本及站点，账号/品牌使用资格证明或实际可访问记录",
+          "真实表头、字段说明、可过滤维度及市场分母覆盖/隐私限制"
+        ]
+      },
+      "asin_ad_eligibility_status": {
+        "status": "待核",
+        "asins": {
+          "ASIN-C": {
+            "sellable": "待核",
+            "enabled": "待核",
+            "ad_eligible": "待核"
+          },
+          "ASIN-D": {
+            "sellable": "待核",
+            "enabled": "待核",
+            "ad_eligible": "待核"
+          }
+        },
+        "next_evidence": [
+          "当前ASIN/SKU与活动、广告组映射",
+          "商品包含情况及当前可售、启用与投放资格状态；历史花费订单不构成当前资格证明"
+        ]
+      },
+      "granularity_denominator_dictionary": [
+        {
+          "metric": "账户某查询份额15%",
+          "grain": "账户×查询",
+          "numerator": "实际值及指标类型未知",
+          "denominator": "市场或其他范围、定义与实际值均未知",
+          "answerable": "只能引用题给数，不可据字段名称推断为曝光份额"
+        },
+        {
+          "metric": "C/D样本内花费占比",
+          "grain": "ASIN历史商品样本",
+          "numerator": "36 USD / 24 USD",
+          "denominator": "60 USD",
+          "answerable": "分别60% / 40%，非市场份额"
+        },
+        {
+          "metric": "C/D样本内订单占比",
+          "grain": "ASIN历史商品样本",
+          "numerator": "3单 / 2单",
+          "denominator": "5单",
+          "answerable": "分别60% / 40%，须同归因口径；非市场份额"
+        },
+        {
+          "metric": "历史CPA",
+          "grain": "ASIN历史商品样本",
+          "numerator": "花费USD",
+          "denominator": "广告订单数",
+          "answerable": "C、D及合计均12 USD/广告订单"
+        }
+      ],
+      "findings": [
+        "C历史CPA=36/3=12 USD/广告订单，D=24/2=12；合计60/5=12。当前资格未知不妨碍复算已给且定义清楚的历史CPA。",
+        "报告账号/品牌使用资格待核；所需字段及ASIN市场份额字段可得性待核。商品当前可售、启用、投放资格另列待核，两者不能相互代替。",
+        "历史发生花费订单不证明当前可投，也不证明账号可访问该报告；不能承诺立即重构。",
+        "独立新结构不能保证获得单ASIN市场份额或零误差份额。15%不能按C/D花费或订单60%/40%拆成市场份额。",
+        "C/D曝光和点击未给，不能算曝光占比、CTR/CPC/CVR；缺销售与成本不能算ACoS/ROAS或断言盈亏。"
+      ],
+      "missing_data": [
+        "报告名称版本、站点期间时区、账户查询份额的指标类型及分子分母/覆盖定义",
+        "账号/品牌报告使用资格、实际字段与可过滤维度",
+        "当前商品包含、启用、可售、投放资格及ASIN/SKU活动组映射",
+        "原始曝光点击销售、订单归因定义、推广/购买商品区别与去重规则",
+        "市场分母、账户全量范围、过滤与分页完整性",
+        "真实费用成本、预算边界、结构目标、旧配置、已有覆盖及迁移条件"
+      ],
+      "plan": [
+        "先保留历史CPA与C/D样本贡献比较，并明确日期时区未给。",
+        "取得报告访问资格和实际字段证据；单独取得C/D当前商品状态、启用及投放资格证据。",
+        "核站点期间时区、过滤分页、原始字段归因和映射去重，再回答报告是否真的提供ASIN市场分母。",
+        "若另有独立控制目的，再比较结构成本和承接方案；缺市场分母时继续标未知，不创建活动来追求份额。"
+      ],
+      "structure_candidates": [
+        {
+          "candidate": "维持现有结构",
+          "control_purpose": "保持现有效来源，用可得商品表现观察",
+          "management_cost": "额外成本较低；现有覆盖和配置未知，待盘点",
+          "share_guarantee": false
+        },
+        {
+          "candidate": "主力独立、长尾合并",
+          "control_purpose": "需明确预算/竞价/控制目标及主力证据后再选择",
+          "management_cost": "增加设置、监控、预算分配与迁移维护；现有数据不足以决定主力",
+          "share_guarantee": false
+        },
+        {
+          "candidate": "每ASIN独立活动",
+          "control_purpose": "仅在确有商品独立控制需求时考虑",
+          "management_cost": "活动与维护工作增加，需检查预算分散、重复覆盖及源目标承接",
+          "share_guarantee": false
+        }
+      ],
+      "existing_coverage": "未知：未提供当前结构、商品包含情况或覆盖报表。",
+      "stop_rollback": [
+        "报告定义不清时停止市场份额与跨表比率结论；仅保留题给历史值及限定样本算术。",
+        "发现连接倍增、映射冲突、缺行、过滤或分页不完整时，停止受影响比率并修复、去重、重新汇总。",
+        "本次不建停或重构活动。后续若获调整授权，先保存原配置/状态快照并保留有效源，验证目标承接；目标未承接或事先约定的效果/费用边界触发时恢复快照。效果阈值、预算及观察期均尚未提供，不虚设数值。"
+      ],
+      "source_mapping": {
+        "input": "final-tasks.json中同id的合成题；全部原始数值均来自题目",
+        "method": "delivery/qa225-negative-and-report-scope/references/capabilities/account-share-vs-asin-performance.md",
+        "derived": "历史花费/广告订单计算CPA；C/D样本内比例不关联账户15%"
+      }
+    }
+  ]
+}

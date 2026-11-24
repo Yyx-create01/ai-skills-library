@@ -1,0 +1,37 @@
+{
+  "date": "2026-11-24",
+  "scope": "independent arithmetic reference for synthetic offline checks",
+  "probabilities": {
+    "5": {
+      "p": 0.1,
+      "n": 5,
+      "expected_orders": 0.5,
+      "p_zero": 0.5904900000000001,
+      "percent_zero": 59.04900000000001
+    },
+    "30": {
+      "p": 0.1,
+      "n": 30,
+      "expected_orders": 3.0,
+      "p_zero": 0.04239115827521624,
+      "percent_zero": 4.239115827521624
+    },
+    "45": {
+      "p": 0.1,
+      "n": 45,
+      "expected_orders": 4.5,
+      "p_zero": 0.008727963568087723,
+      "percent_zero": 0.8727963568087723
+    }
+  },
+  "inverse_acos_sales": 18.040121229614662,
+  "acos_shock": {
+    "before": 0.3514285714285714,
+    "after": 0.6000000000000001
+  },
+  "core_economics": {
+    "per_order_allowed": 30,
+    "allowed_CPC": 1.5,
+    "actual_CPA": 40.0
+  }
+}
