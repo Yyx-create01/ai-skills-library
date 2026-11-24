@@ -1,5 +1,8 @@
 # AI Skills Library
 
+- **[亚马逊运营统一知识库：知识、方法卡、Skill按任务查询](knowledge/amazon-operations/README.md)**
+
+
 先前导入记录（本轮维护合并见文末）：[8个Zach作者原版Skill安装与验证](reports/zach-original-skills-20261113.md)。公众号提炼的[11项知识资料](reports/zach-cangjie-20261113.md)移入knowledge/，不计为Skill。
 
 面向个人亚马逊业务与相关工作的私有技能库。当前已收录入口 **679 项**，保留电商、办公、设计、数据分析及通用开发。

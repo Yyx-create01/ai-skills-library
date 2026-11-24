@@ -1,5 +1,7 @@
 # 知识库
 
+**[统一入口：按运营任务查询所有已登记知识与方法](amazon-operations/README.md)**
+
 这里存放文章、课程或手册提炼的知识和方法，不作为可安装Skill入口。
 
 - [Zach公众号：11项知识与用途](../reports/zach-cangjie-20261113.md)

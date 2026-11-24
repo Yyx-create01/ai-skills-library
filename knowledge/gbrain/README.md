@@ -1,5 +1,8 @@
 # GBrain 知识检索
 
+**统一亚马逊运营检索实体：`knowledge/amazon-operations`；[知识目录与使用方法](../amazon-operations/README.md)。**
+
+
 2026-11-13：已使用当前GBrain MCP的公开记忆接口写入并回读40个方法摘要索引：Zach公众号11项资料中的25项方法、Hanna课程的15项方法。另保留40条已写入的细节规则，共80条本次知识记忆。它们属于知识，不增加Skill数量。
 
 ## 日常使用
