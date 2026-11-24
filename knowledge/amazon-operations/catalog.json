@@ -6,7 +6,7 @@
   "scope": "统一检索层；原始文件位置及来源约束保留",
   "counts": {
     "method-card": 64,
-    "amazon-skill": 55,
+    "amazon-skill": 56,
     "unregistered-skill": 1,
     "knowledge-resource": 85,
     "article-implementation-notes": 22
@@ -9592,6 +9592,56 @@
       ],
       "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过",
       "source_commit": "76c9aebe7f5da00d7571e04fda197be1b1c19d98"
+    },
+    {
+      "id": "skill:amazon-operations-review",
+      "title": "亚马逊经营与广告统一复盘",
+      "kind": "amazon-skill",
+      "source": "Amazon Skill库",
+      "path": "skills/amazon-ecommerce/amazon-operations-review/SKILL.md",
+      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/cb515f4b8265b43b631d196759166aeb06c3a38d/skills/amazon-ecommerce/amazon-operations-review/SKILL.md",
+      "content_sha256": "6073379d3e9ddb03fccfeb7a1795c173407f42987456a1eb87a17ad69842cb7d",
+      "source_blob_sha": "493b014b9940defb93efd0eb27841713a1cd3168",
+      "summary": "每轮先验收上次动作，再用周/月透视和领星定位经营与广告变化，按问题调用专项 Skill。",
+      "content": "---\nname: amazon-operations-review\ndescription: 组织亚马逊周度或月度经营与广告复盘。用户要求做整盘复盘、先验收上次动作、解释父子 ASIN 的销量利润变动或跟踪调整结果时使用。以已有 Excel 周/月透视表和领星 MCP 为数据入口，维护本地经营档案与动作台账，按需调用专项 Skill 并交付固定复盘报告。\n---\n\n# 亚马逊经营与广告复盘\n\n## 开始前\n\n识别店铺、站点、父 ASIN、子 ASIN、币种、本期和对照期。优先沿用用户已有透视表、业绩计划和台账。先读取本地《经营档案》和《动作台账》，记录文件路径与取数时间。缺目标时仍可描述变化，目标完成度写“未设定”。未知店铺或父体时，先核对映射，暂停跨账户合并。\n\n用 [台账字段与数据核对](references/data-and-actions.md) 建立或读取台账。没有本地台账时复制 [空白工作簿](assets/review-workbook.xlsx) 到本地业务目录。用 [固定报告](assets/review-report.md) 输出当期结论。底表、经营记录、回执和报告保存在用户的本地业务目录内。\n\n## 1. 先验收上次动作\n\n1. 按店铺、站点和父 ASIN 筛出未关闭动作。把已到复查日期、待回查和执行结果未知的动作排在前面。台账首次建立写“无已登记历史动作”，台账无法读取写“历史动作未知”。前者也不证明账户从未调整。\n2. 对已执行动作先核配置回查与回执，再按动作记录的对照窗口、主要指标、保护条件及归因成熟状态判断效果。保留样本不足和受其他变更干扰两类结论。回查失败或未记录的动作先核实际配置，避免重复执行。\n3. 先完成报告的动作验收段，再进入本期诊断。涉及该投放的重复变更，先处理未确认的上次动作。记录验收日期、证据、结论、是否继续观察及下一次复查日期。\n\n## 2. 看本期经营并核对数据\n\n1. 从原 Excel 的周/月复盘定位异常父体和子体。从产品表现与订单利润源表确认字段定义、范围与历史基线。用领星补最新数据或更细粒度，按需要在相同店铺、站点、日期、币种、父子范围抽样对账。\n2. 对齐期间、订单与件数、总销售额与广告归因销售额、下单与结算口径。使用广告花费 ÷ 总销售额算广花比（TACoS），使用广告花费 ÷ 广告归因销售额算 ACoS。先汇总分子分母再重算比率，缺字段或零分母标未知。不同来源有差额时并列标记，保留各自定义与取数时间。利润按字段和来源核实，不用仅凭名称的毛利字段替换。自然单保留来源定义，口径不清时不做自然增量结论。\n3. 按访客、业务转化、订单、售价和费用定位变化，结合库存、可售、配送、价格、促销及已有动作时间线。只为影响结果的问题下钻，写清已证实原因、可能原因、下一项核验证据及优先级。\n\n## 3. 选择专项 Skill\n\n| 问题 | 先调用 |\n|---|---|\n| 口径、目标或不同报表无法对齐 | hanna-amazon-ads 的报表审计与目标能力 |\n| 大盘广告概况或账户结构 | apollo-skill-adreview-auto、amazon-ad-account-structure |\n| 广告成本上升或无单花费 | hanna-acos-diagnosis。逐词止损、否词范围再用 zach-search-term-report-analyzer |\n| 可售、断货、促销或转化突变 | amazon-listing-monitor、hanna-scenario-triage |\n| 需求、搜索份额或核心词丢位 | sqp-brand-analysis、zach-search-term-analyzer。必要时接西柚或卖家精灵 |\n| 候选词需要核覆盖、补投或转精准 | lingxing-search-term-roots → lingxing-keyword-coverage。成熟赢家用 hanna-res-per-migration。新建测试用 lingxing-sp-test-launch |\n| 已有 SP 竞价复查或调整 | lingxing-bid-review，复用计划、回执、配置回查及前后对照 |\n| 页面承接或买家疑虑 | amazon-ai-listing-auditor、review-analyzer-v3 |\n| 下期月度计划 | artifact-template-amazon-performance-plan |\n\n按问题读取对应 Skill 说明。阿波罗脚本给出的默认阈值和动作草稿需要用已核业务规则复核。领星取数遵循 help → search → action，检查工具权限、业务成功状态、页数和对象归属。\n\n## 4. 留下下一轮能验收的动作\n\n每个可独立验收的对象和改动分配一个动作编号，同一计划或执行回执重复导入时更新原行。用活动、广告组和投放 ID 对应真实对象，名称用于人工阅读。记录该做什么、为什么、原值与拟值、执行回执和实际值、复查日期、成功和回滚条件。提案和已执行状态分别登记。没有当次覆盖的账号操作授权时保留候选，复盘可继续完成。\n\n当期报告应附复查日期与动作编号。报告完成后回读台账，核对状态与回执是否一致。对同一父体重复运行时，下一份报告的第一部分使用这份台账。\n",
+      "validation": "入口结构、台账到期提示和合成验收已校验。已完成真实首轮只读基线和部分对账，真实动作效果待验收。",
+      "runtime_verified": true,
+      "business_verified": false,
+      "installable": true,
+      "installed_status": "可安装，未核本机安装",
+      "relation_ids": [
+        "skill:hanna-amazon-ads",
+        "skill:apollo-skill-adreview-auto",
+        "skill:lingxing-bid-review",
+        "skill:lingxing-sp-test-launch"
+      ],
+      "source_entity": null,
+      "inputs": "站点、店铺、父子ASIN、周/月透视表、经营档案、动作台账和领星MCP。",
+      "outputs": "按顺序验收上次动作、经营及广告复盘报告、待执行和下次复查清单。",
+      "boundary": "口径差异并列；归因未成熟、未查到配置或候选不得算已验收；实际广告操作需要相应授权。",
+      "use_when": "周复盘、月复盘、经营与广告统一复盘、验收上次动作。",
+      "example": "用 $amazon-operations-review 复盘上周，先验收台账里到期动作，再按经营表现下钻。",
+      "origin_type": "user-confirmed-workflow",
+      "repository_registered": true,
+      "primary_scenario": "tooling",
+      "scenarios": [
+        "tooling",
+        "inventory",
+        "efficiency",
+        "search"
+      ],
+      "scenario_names": [
+        "工作流程与知识管理",
+        "库存、利润与经营计划",
+        "ACoS、否词与迁移",
+        "关键词与报表口径"
+      ],
+      "version_note": "入口结构、台账到期提示和合成验收已校验。已完成真实首轮只读基线和部分对账，真实动作效果待验收。",
+      "query_names": [
+        "统一复盘",
+        "动作台账",
+        "验收上次动作"
+      ]
     }
   ],
   "reader_guide": {

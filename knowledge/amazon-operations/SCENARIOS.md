@@ -269,6 +269,9 @@
 
 ## 工作流程与知识管理
 
+- [亚马逊经营与广告统一复盘](https://github.com/Yyx-create01/ai-skills-library/blob/cb515f4b8265b43b631d196759166aeb06c3a38d/skills/amazon-ecommerce/amazon-operations-review/SKILL.md) — 先验收上次动作，再看本期问题。
+
+
 - [把熟悉报告步骤迭代成Skill](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md) — method-card / Zach公众号
 - [按阶段设计 Skill 约束](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/knowledge/zach-wechat/zach-skill-constraint-spectrum/references/capabilities/constraint-design.md) — method-card / Zach公众号
 - [设计证据驱动的销量异常诊断](https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/knowledge/zach-wechat/zach-skill-constraint-spectrum/references/capabilities/diagnostic-framework.md) — method-card / Zach公众号

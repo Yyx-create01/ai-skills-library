@@ -8,13 +8,16 @@
 - [按运营场景查找](SCENARIOS.md)；[指标口径与冲突处理](BOUNDARIES.md)；[来源与覆盖范围](SOURCES.md)。
 - [检索脚本](search.py)：`python search.py 低曝光`；`python search.py "ACoS 预算" --kind method-card`。
 
-已登记 **64张核心方法卡**（Hanna 15、Zach 25、Apollo 24）、**55个正式Amazon Skill入口**，另附85份知识文档、22份文章/实现核对说明及1项仓库新增待登记入口。入口间可能互相关联，不能相加称为独立方法数量。
+已登记 **64张核心方法卡**（Hanna 15、Zach 25、Apollo 24）、**56个正式Amazon Skill入口**，另附85份知识文档、22份文章/实现核对说明及1项仓库新增待登记入口。入口间可能互相关联，不能相加称为独立方法数量。
 
 用户明确停用的四组旧书籍方法（共53个）已从统一检索和日常调用中移除。[名称与用途清单](../../reports/book-method-retirement-20261124.md)仅用于查看删除范围，不重新纳入知识。
 
 日常 VOC 默认使用亚马逊商品评论；YouTube、Reddit、贴吧等站外材料使用独立的[站外 VOC 入口](../../skills/amazon-ecommerce/offsite-voc-research/SKILL.md)。
 
 ## 持续同步
+
+- [亚马逊经营与广告统一复盘](https://github.com/Yyx-create01/ai-skills-library/blob/cb515f4b8265b43b631d196759166aeb06c3a38d/skills/amazon-ecommerce/amazon-operations-review/SKILL.md) — 先验收上次动作，再看本期问题。
+
 
 - [持续同步规则](SYNC-POLICY.md)：后续相关知识默认更新本地入口、GBrain与用户GitHub，无需逐次确认。
 
