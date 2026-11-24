@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-24",
+  "kind": "knowledge",
+  "entries": [
+    {
+      "number": "01",
+      "slug": "qa229-competitor-price-defense",
+      "title": "Q&A 229丨竞品一直降价冲榜，除了跟价还能怎么办？",
+      "url": "https://mp.weixin.qq.com/s/6bNwUh1TZwGpXd0Z92czuQ",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "path": "knowledge/apollo-wechat/qa229-competitor-price-defense",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 2,
+      "methods": [
+        {
+          "id": "cap.apollo.qa229.competitor-price-triage",
+          "slug": "competitor-price-triage",
+          "title": "竞品价格事件分流",
+          "path": "knowledge/apollo-wechat/qa229-competitor-price-defense/references/capabilities/competitor-price-triage.md"
+        },
+        {
+          "id": "cap.apollo.qa229.core-defense-and-alternative-traffic",
+          "slug": "core-defense-and-alternative-traffic",
+          "title": "核心防守与替代流量",
+          "path": "knowledge/apollo-wechat/qa229-competitor-price-defense/references/capabilities/core-defense-and-alternative-traffic.md"
+        }
+      ],
+      "source_text_sha256": "22efaf514a0557d58e036d737f6059caa6c938022a17321138da56ee468332f4"
+    },
+    {
+      "number": "02",
+      "slug": "qa228-ad-marginality-and-organic-lift",
+      "title": "Q&A 228丨广告都打满了，为什么自然排名还是上不去？",
+      "url": "https://mp.weixin.qq.com/s/9qyb_PoUKghm9kmdott82Q",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 3,
+      "methods": [
+        {
+          "id": "cap.apollo.qa228.marginal-budget-and-traffic",
+          "slug": "marginal-budget-and-traffic",
+          "title": "边际预算与新流量入口审查",
+          "path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift/references/capabilities/marginal-budget-and-traffic.md"
+        },
+        {
+          "id": "cap.apollo.qa228.bid-placement-experiment",
+          "slug": "bid-placement-experiment",
+          "title": "基础竞价与位置受控成本实验",
+          "path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift/references/capabilities/bid-placement-experiment.md"
+        },
+        {
+          "id": "cap.apollo.qa228.organic-lift-evidence",
+          "slug": "organic-lift-evidence",
+          "title": "自然增量指标与证据审计",
+          "path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift/references/capabilities/organic-lift-evidence.md"
+        }
+      ],
+      "source_text_sha256": "31a538e6d976b33014cad92ab12a2eed1c5f220c028955f611ab50d9b26b4ae7"
+    },
+    {
+      "number": "03",
+      "slug": "qa227-mature-product-recovery",
+      "title": "Q&A 227丨老品流量和排名一直掉，加广告组也没救吗？",
+      "url": "https://mp.weixin.qq.com/s/bW-Nj9ItRnfjzu9cHk606A",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "path": "knowledge/apollo-wechat/qa227-mature-product-recovery",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "capabilities": 3,
+      "methods": [
+        {
+          "id": "cap.apollo.qa227.price-transition-and-rollback",
+          "slug": "price-transition-and-rollback",
+          "title": "提价过渡与回退",
+          "path": "knowledge/apollo-wechat/qa227-mature-product-recovery/references/capabilities/price-transition-and-rollback.md"
+        },
+        {
+          "id": "cap.apollo.qa227.mature-product-decline-triage",
+          "slug": "mature-product-decline-triage",
+          "title": "老品下滑的漏斗与经营事件诊断",
+          "path": "knowledge/apollo-wechat/qa227-mature-product-recovery/references/capabilities/mature-product-decline-triage.md"
+        },
+        {
+          "id": "cap.apollo.qa227.ad-group-coverage-review",
+          "slug": "ad-group-coverage-review",
+          "title": "广告组覆盖与去留审查",
+          "path": "knowledge/apollo-wechat/qa227-mature-product-recovery/references/capabilities/ad-group-coverage-review.md"
+        }
+      ],
+      "source_text_sha256": "71abcf23fa57811a937ec905e6bc4b36a78152231eae9636784b2e61aca2a795"
+    }
+  ],
+  "articles": 3,
+  "capabilities": 8,
+  "excluded_prior_articles_restored": false,
+  "skill_count_changed": false
+}

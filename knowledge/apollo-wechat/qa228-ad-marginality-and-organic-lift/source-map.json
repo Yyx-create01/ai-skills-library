@@ -1,0 +1,125 @@
+{
+  "article": {
+    "title": "Q&A 228丨广告都打满了，为什么自然排名还是上不去？",
+    "author": "Apollo_Melody",
+    "url": "https://mp.weixin.qq.com/s/9qyb_PoUKghm9kmdott82Q",
+    "published_at": null,
+    "retrieved_at": "2026-11-24",
+    "text_scope": "公开网页正文，不含未取得图片评论附件"
+  },
+  "kind": "knowledge",
+  "cards": [
+    {
+      "id": "cap.apollo.qa228.marginal-budget-and-traffic",
+      "slug": "marginal-budget-and-traffic",
+      "title": "边际预算与新流量入口审查",
+      "location": "Q1提问及拆解①–④",
+      "keywords": [
+        "加预算",
+        "拓新词",
+        "流量入口",
+        "自然排名",
+        "广告重叠",
+        "边际预算",
+        "marginal budget",
+        "traffic expansion"
+      ],
+      "one_liner": "先核实际预算与结果、区分事实和推断，保核心并有限探索新入口，不凭高CVR或自然位判断流量买满。",
+      "required_inputs": [
+        "站点币种商品与词",
+        "目标及可比前后期间",
+        "预算与实际花费点击订单",
+        "配置和经营事件",
+        "核心保护与总支出/损失限额"
+      ],
+      "card": "references/capabilities/marginal-budget-and-traffic.md",
+      "source_id": "src-apollo-02",
+      "source_url": "https://mp.weixin.qq.com/s/9qyb_PoUKghm9kmdott82Q",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "quotes": [
+        "拓新词，而且是「拓流量入口」而不是「拓同义词」。",
+        "顺便检查一下「广告位重叠」。"
+      ],
+      "status": "verified-limited-source-knowledge",
+      "output_validation": "parent-flow-pending"
+    },
+    {
+      "id": "cap.apollo.qa228.bid-placement-experiment",
+      "slug": "bid-placement-experiment",
+      "title": "基础竞价与位置受控成本实验",
+      "location": "Q2提问、逻辑示意、步骤1–4及CPA结语",
+      "keywords": [
+        "bid",
+        "位置溢价",
+        "广告位",
+        "竞价",
+        "CPC",
+        "CPA",
+        "二分测试",
+        "首位溢价归零",
+        "placement"
+      ],
+      "one_liner": "快照后逐项测试基础竞价和位置条件，用成熟的获量、订单与CPA复核，归零首位溢价不等于排除首位。",
+      "required_inputs": [
+        "真实投放对象ID",
+        "原bid策略位置调整和预算",
+        "分位置曝光点击花费广告订单",
+        "归因成熟和可售资格",
+        "允许CPA及费用样本保护/回滚条件"
+      ],
+      "card": "references/capabilities/bid-placement-experiment.md",
+      "source_id": "src-apollo-02",
+      "source_url": "https://mp.weixin.qq.com/s/9qyb_PoUKghm9kmdott82Q",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "quotes": [
+        "先固定住「位置」，再调「基础竞价」。",
+        "你的转化率高，并不等于在商品页位置上也高。"
+      ],
+      "status": "verified-limited-source-knowledge",
+      "output_validation": "parent-flow-pending"
+    },
+    {
+      "id": "cap.apollo.qa228.organic-lift-evidence",
+      "slug": "organic-lift-evidence",
+      "title": "自然增量指标与证据审计",
+      "location": "第三问“广告订单能带动多少自然订单”开头、指标①–③及经验段",
+      "keywords": [
+        "自然单",
+        "自然增量",
+        "广告带动",
+        "TACoS",
+        "新客占比",
+        "停投测试",
+        "因果",
+        "organic lift",
+        "incrementality"
+      ],
+      "one_liner": "TACoS只描述花费相对总销售，新客和停投前后变化不独自证明自然增量；先核口径、对照和核心保护。",
+      "required_inputs": [
+        "目标与商品站点期间币种",
+        "总广告花费和总销售",
+        "自然位及实际可得自然订单来源",
+        "新客定义覆盖和事件时间线",
+        "实验对照/混杂、预算样本核心保护及恢复条件"
+      ],
+      "card": "references/capabilities/organic-lift-evidence.md",
+      "source_id": "src-apollo-02",
+      "source_url": "https://mp.weixin.qq.com/s/9qyb_PoUKghm9kmdott82Q",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "quotes": [
+        "任何声称能精确给出这个比例的说法，都是在用代理指标冒充因果。",
+        "TACoS（总广告花费 ÷ 总销售额）"
+      ],
+      "status": "verified-limited-source-knowledge",
+      "output_validation": "parent-flow-pending"
+    }
+  ],
+  "subsequent_output_review": {
+    "path": "../validation/final-output-review.json",
+    "completed": "2026-11-24",
+    "scope": "synthetic offline tasks; no baseline improvement or business result claims"
+  }
+}

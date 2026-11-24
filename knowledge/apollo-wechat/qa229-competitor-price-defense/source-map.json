@@ -1,0 +1,118 @@
+{
+  "article": {
+    "title": "Q&A 229丨竞品一直降价冲榜，除了跟价还能怎么办？",
+    "author": "Apollo_Melody",
+    "url": "https://mp.weixin.qq.com/s/6bNwUh1TZwGpXd0Z92czuQ",
+    "published_at": null,
+    "read_at": "2026-11-24"
+  },
+  "kind": "knowledge",
+  "capabilities": [
+    {
+      "capability_id": "cap.apollo.qa229.competitor-price-triage",
+      "slug": "competitor-price-triage",
+      "title": "竞品价格事件分流",
+      "card": "references/capabilities/competitor-price-triage.md",
+      "source_id": "src-apollo-01",
+      "location": "Q1判断分支及长期动作①–④",
+      "quotes": [
+        "先做一个判断，再动手：「竞品降价」会不会持续？",
+        "把预算从「被价格战打崩的大词」挪到「竞品没覆盖的词」。"
+      ],
+      "keywords": [
+        "竞品降价",
+        "价格战",
+        "短期促销",
+        "CVR下降",
+        "恢复预算",
+        "competitor price cut",
+        "promotion shock"
+      ],
+      "one_liner": "先用价格时间线把短促、持续改价和未知分开，再在可比数据与本次经济约束下列临时调整或替代路线，不推定竞争价格是唯一原因。",
+      "required_inputs": [
+        "站点、币种、商品/子ASIN、事件时区与期间",
+        "竞品价格/优惠起止及采集时间",
+        "自身前后曝光、点击、订单、花费、销售、归因成熟度",
+        "价格、库存、配送、评价及配置变更",
+        "拟议付费测试另需利润目标、配置快照、预算/损失限额和恢复条件"
+      ],
+      "source_url": "https://mp.weixin.qq.com/s/6bNwUh1TZwGpXd0Z92czuQ",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "read_at": "2026-11-24",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "validation": {
+        "V1": "limited-source-method-only",
+        "V2": "paper-walkthrough-only",
+        "V3": "expected-task-utility",
+        "independent_output_evaluation": "pending-parent"
+      },
+      "copyright": "Rights belong to original author; no open license observed.",
+      "also_read": [
+        "references/capabilities/core-defense-and-alternative-traffic.md"
+      ]
+    },
+    {
+      "capability_id": "cap.apollo.qa229.core-defense-and-alternative-traffic",
+      "slug": "core-defense-and-alternative-traffic",
+      "title": "核心防守与替代流量",
+      "card": "references/capabilities/core-defense-and-alternative-traffic.md",
+      "source_id": "src-apollo-01",
+      "location": "第二个防守问题（正文无Q2标号），三类词及动作①–⑤",
+      "quotes": [
+        "你不需要守住每一个词，只需要守住「值得守的词」。",
+        "一个词的「防守成本」如果高于它带来的利润，就放弃它。"
+      ],
+      "keywords": [
+        "核心词保护",
+        "防守成本",
+        "长尾词",
+        "场景词",
+        "ASIN定投",
+        "竞品品牌词",
+        "替代流量",
+        "core defense",
+        "alternative traffic"
+      ],
+      "one_liner": "把自然位、相对CVR和核心意图当保护候选线索，先核相关性与经济口径，再受限测试新入口；不保证每天有单，不整类否定品牌词。",
+      "required_inputs": [
+        "站点、币种、商品、目标和可比期间",
+        "真实词/ASIN分来源、匹配、位置表现与归因成熟度",
+        "相关性、自然位与观察方式",
+        "未扣/已扣广告的成本利润定义",
+        "覆盖否词快照、保护条件、预算和损失上限",
+        "候选需求、真实素材/页面事实、资格和恢复负责人"
+      ],
+      "source_url": "https://mp.weixin.qq.com/s/6bNwUh1TZwGpXd0Z92czuQ",
+      "author": "Apollo_Melody",
+      "published_at": null,
+      "read_at": "2026-11-24",
+      "kind": "article-derived-knowledge",
+      "installable": false,
+      "validation": {
+        "V1": "limited-source-method-only",
+        "V2": "paper-walkthrough-only",
+        "V3": "expected-task-utility",
+        "independent_output_evaluation": "pending-parent"
+      },
+      "copyright": "Rights belong to original author; no open license observed.",
+      "also_read": [
+        "references/capabilities/competitor-price-triage.md"
+      ]
+    }
+  ],
+  "reference_tasks": [
+    {
+      "location": "Q3",
+      "destination": "needs-review.md#q3监测清单参考不执行",
+      "status": "reference",
+      "reason": "匿名外部观察不能支持排名自维持或收缩广告的确定机制"
+    }
+  ],
+  "subsequent_output_review": {
+    "path": "../validation/final-output-review.json",
+    "completed": "2026-11-24",
+    "scope": "synthetic offline tasks; no baseline improvement or business result claims"
+  }
+}

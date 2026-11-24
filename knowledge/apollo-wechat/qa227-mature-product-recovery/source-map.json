@@ -1,0 +1,107 @@
+{
+  "source_id": "src-apollo-03",
+  "author": "Apollo_Melody",
+  "title": "Q&A 227丨老品流量和排名一直掉，加广告组也没救吗？",
+  "url": "https://mp.weixin.qq.com/s/bW-Nj9ItRnfjzu9cHk606A",
+  "retrieved_at": "2026-11-24",
+  "published_at": null,
+  "scope": "public_text_only; knowledge documents; no account action",
+  "cards": [
+    {
+      "capability_id": "cap.apollo.qa227.price-transition-and-rollback",
+      "slug": "price-transition-and-rollback",
+      "title": "提价过渡与回退",
+      "path": "references/capabilities/price-transition-and-rollback.md",
+      "location": "Q1①–⑤，重点Q1⑤",
+      "source_quote": "提前想清楚：跌到多少单、哪个自然位，就承认这次涨价推不动，回到原价。",
+      "keywords": [
+        "涨价",
+        "提价",
+        "回退线",
+        "阶梯式调价",
+        "券",
+        "到手价",
+        "price transition",
+        "rollback"
+      ],
+      "one_liner": "提价先核允许价格、真实价值与费用，再按观察和损失条件决定继续或恢复。",
+      "required_inputs": [
+        "站点币种与ASIN",
+        "原价/到手价/目标价及允许区间",
+        "同口径点击订单成本与归因",
+        "库存配送",
+        "费用利润和损失约束",
+        "可恢复旧值",
+        "优惠资格与费用（如适用）"
+      ],
+      "decision": "verified_limited_knowledge",
+      "runtime_evaluation": "not_performed_in_this_stage"
+    },
+    {
+      "capability_id": "cap.apollo.qa227.mature-product-decline-triage",
+      "slug": "mature-product-decline-triage",
+      "title": "老品下滑的漏斗与经营事件诊断",
+      "path": "references/capabilities/mature-product-decline-triage.md",
+      "location": "Q2①–⑤，重点Q2⑤",
+      "source_quote": "先修页面 → 再做结构体检 → 最后才是补广告。",
+      "keywords": [
+        "老品下滑",
+        "流量",
+        "自然排名",
+        "新增广告组",
+        "页面",
+        "断货",
+        "评分",
+        "变体",
+        "mature product decline"
+      ],
+      "one_liner": "老品下滑先核可售与漏斗，再用证据审查竞争、页面、经营事件和广告结构。",
+      "required_inputs": [
+        "站点币种ASIN及症状时间",
+        "前后期曝光点击订单花费销售与归因",
+        "可售库存配送",
+        "价格页面评分卖家变体事件",
+        "市场需求和SERP证据",
+        "广告结构与目标损失线"
+      ],
+      "decision": "verified_limited_knowledge",
+      "runtime_evaluation": "not_performed_in_this_stage"
+    },
+    {
+      "capability_id": "cap.apollo.qa227.ad-group-coverage-review",
+      "slug": "ad-group-coverage-review",
+      "title": "广告组覆盖与去留审查",
+      "path": "references/capabilities/ad-group-coverage-review.md",
+      "location": "Q3开头、三档表及历史/出价解释；关联Q2③冲突",
+      "source_quote": "先问一句：这些组的词，在别的地方还跑着吗？",
+      "keywords": [
+        "关组",
+        "暂停",
+        "零单",
+        "覆盖",
+        "唯一词",
+        "重复投放",
+        "历史数据",
+        "1–2美元",
+        "低曝光",
+        "ad group review"
+      ],
+      "one_liner": "关组前逐词核真实覆盖和承接，同时检查相关性、样本及经济边界，保留原文冲突。",
+      "required_inputs": [
+        "站点商品币种及成熟期间",
+        "源组词/ASIN匹配ID与状态",
+        "其他活动完整配置和实际表现",
+        "相关性",
+        "预算bid否定和变更快照",
+        "订单保护与测试损失条件"
+      ],
+      "decision": "verified_limited_knowledge",
+      "runtime_evaluation": "not_performed_in_this_stage"
+    }
+  ],
+  "subsequent_output_review": {
+    "path": "../validation/final-output-review.json",
+    "completed": "2026-11-24",
+    "scope": "synthetic offline tasks; no baseline improvement or business result claims"
+  }
+}

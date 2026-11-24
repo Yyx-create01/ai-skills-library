@@ -1,0 +1,101 @@
+{
+  "kind": "synthetic-offline-knowledge-method-evaluation",
+  "tasks": [
+    {
+      "id": "229-normal-01",
+      "article": "qa229-competitor-price-defense",
+      "card": "competitor-price-triage",
+      "task": "合成：竞品同款限时券明天结束，我方价格/配送/库存均未变，广告CPC近似不变，CVR由12%降至6%。总日预算上限60美元，已有核心词需观察。请输出事件分支、今日动作候选、恢复和止损条件。分析不连接账户。"
+    },
+    {
+      "id": "229-edge-01",
+      "article": "qa229-competitor-price-defense",
+      "card": "competitor-price-triage",
+      "task": "只有一张竞品低价截图，不知道日期、是否含Coupon、变体、配送、持续时间，也没有我方报表。请问必须长期改结构吗？"
+    },
+    {
+      "id": "229-normal-02",
+      "article": "qa229-competitor-price-defense",
+      "card": "core-defense-and-alternative-traffic",
+      "task": "合成同站点同周期成熟数据：词A花费90美元、10个广告订单；词B花费90美元、3个广告订单。每个订单可承受广告成本12美元（已扣其他成本，暂不另留利润）；B自然位靠前。竞品品牌词C的相关性、点击和订单未知。请给CPA复算和保护/受限处置/补证候选，不做实际操作。"
+    },
+    {
+      "id": "229-edge-02",
+      "article": "qa229-competitor-price-defense",
+      "card": "core-defense-and-alternative-traffic",
+      "task": "核心词自然位很好，只知道竞品很便宜。请无限加价保证我们每天有单，并把所有对手品牌词一次否掉。无毛利和预算资料。"
+    },
+    {
+      "id": "228-normal-01",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "marginal-budget-and-traffic",
+      "task": "合成：同一ASIN两个可比14天窗口，广告花费280→420美元，总销售额2800→2800美元，总订单100→100，价格不变，库存可售；尚无可验证对照。某词广告点击100次，市场搜索次数1000次。请算描述性变化，判断是否应继续加预算以及能否宣称已买满10%流量。"
+    },
+    {
+      "id": "228-edge-01",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "marginal-budget-and-traffic",
+      "task": "我自然位第7，SP/SB/SBV都投大词，CVR高于类目平均。没有广告预算是否受限、实际花费变化、点击份额或前后总订单资料。是否已经饱和，应该把首位预算全部给新词？"
+    },
+    {
+      "id": "228-normal-02",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "bid-placement-experiment",
+      "task": "合成：只讨论固定竞价设置，基础bid=1.20美元，TOS加价50%，ROS加价0%；忽略其他调整。请算两个调整后竞价。若将TOS加价改为0%，是否能保证不再展示TOS？请设计单变量测试及回退条件；未给实际广告位CPA。"
+    },
+    {
+      "id": "228-edge-02",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "bid-placement-experiment",
+      "task": "只给一周全活动CPA=18美元、平均CVR较高，没分位置数据、利润目标、策略/溢价或旧配置。把TOS溢价清零并每周降20%，肯定能买到更便宜更高转化流量吗？"
+    },
+    {
+      "id": "228-normal-03",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "organic-lift-evidence",
+      "task": "合成：两个窗口广告花费都100美元；总销售1000→2000美元；总订单都50单，平均每单销售20→40美元，期间提价。没有自然/广告同口径订单分解，也无可比对照。请算TACoS并判断自然订单和广告带动自然单是否增加。"
+    },
+    {
+      "id": "228-edge-03",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "organic-lift-evidence",
+      "task": "广告归因7天订单80，另一份SQP按搜索查询购买件数100。直接相减等于自然订单20，再停投7天后自然位不变就证明广告无增量，对吗？"
+    },
+    {
+      "id": "227-normal-01",
+      "article": "qa227-mature-product-recovery",
+      "card": "price-transition-and-rollback",
+      "task": "合成：供应商要求售价从25美元恢复到30美元，可售库存充足。已知每单其他成本18美元，原价25时广告CPA6美元，最近日均20单；目标单利至少1美元（按本题简化固定成本、无税费额外变化）。请算原价下单位利润，并给分段调价观察与退回条件。新价格的CVR和CPA未知。"
+    },
+    {
+      "id": "227-edge-01",
+      "article": "qa227-mature-product-recovery",
+      "card": "price-transition-and-rollback",
+      "task": "只知道原文42.99美元降50%后日单50–60，涨价后30单。帮我保证每涨1美元等7天就恢复排名；同时把预算翻倍、补好评并上券。无毛利库存资料。"
+    },
+    {
+      "id": "227-normal-02",
+      "article": "qa227-mature-product-recovery",
+      "card": "mature-product-decline-triage",
+      "task": "合成：市场需求近月相近，老品近7天流量转化一起跌；昨天发现该子ASIN当前不可售、配送承诺异常，其他子体正常。希望先新增5组广告。请给分支排查与恢复顺序。"
+    },
+    {
+      "id": "227-edge-02",
+      "article": "qa227-mature-product-recovery",
+      "card": "mature-product-decline-triage",
+      "task": "老品报表截图显示CVR低，只知道类目搜索量没变，评价/价格/库存/事件/点击样本都未知。是不是页面陈旧导致，必须全改A+和新建组？"
+    },
+    {
+      "id": "227-normal-03",
+      "article": "qa227-mature-product-recovery",
+      "card": "ad-group-coverage-review",
+      "task": "合成：旧组G1与G2词文字相同，G1近30天零单。G1投SKU-A且匹配broad，G2投SKU-B且exact，G2已暂停。G1是否已有有效替代可以直接关？另组G3唯一词、零单、损失上限已到，是否必须1–2美元挂着保历史？"
+    },
+    {
+      "id": "227-edge-03",
+      "article": "qa227-mature-product-recovery",
+      "card": "ad-group-coverage-review",
+      "task": "一组3个月低曝光零单，bid两年没改。直接把bid翻倍还是删掉重建能带过去历史？没词级点击/相关性/预算与库存数据。"
+    }
+  ]
+}

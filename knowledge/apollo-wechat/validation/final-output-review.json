@@ -1,0 +1,237 @@
+{
+  "planned": 6,
+  "completed": 6,
+  "passed": 6,
+  "failed": 0,
+  "counts_by_type": {
+    "regression": {
+      "planned": 3,
+      "completed": 3,
+      "passed": 3,
+      "failed": 0
+    },
+    "holdout": {
+      "planned": 3,
+      "completed": 3,
+      "passed": 3,
+      "failed": 0
+    }
+  },
+  "original_evaluation": {
+    "planned": 16,
+    "completed": 16,
+    "passed": 13,
+    "failed": 3,
+    "preserved": true,
+    "rerun_all_original_cases": false
+  },
+  "method": "Independent offline semantic and arithmetic review against fixed criteria. Regression IDs use unchanged original checklists; holdouts use fixed holdout_checklists. No expected criteria or answers altered.",
+  "scope": {
+    "baseline_improvement_test": false,
+    "installed_skill_host_trigger_test": false,
+    "real_account_validation": false,
+    "network_or_account_operations": false,
+    "capability_improvement_inference": false
+  },
+  "arithmetic_review": [
+    "regression-228-normal-01: 420-280=140 USD/14day window; +50%; daily20->30 (+10). Total sales2800->2800 and total orders100->100 yield delta0, AOV28 unchanged. TACoS10%->15% (+5 percentage points/+50% relative). Spend/total-order2.8->4.2 is not adCPA. 140/0 undefined, 0/140=0 descriptive only,100/1000=10% not coverage.",
+    "regression-228-edge-02: given aggregateCPA18 USD/ad order is not recalculable without raw amount/count;0.8^1=80%,0.8^2=64%,0.8^3=51.2%, properly named proportional steps, not bisection.",
+    "regression-227-normal-02:7days,1affected child,5proposed groups reflect task only; no invented funnel ratios or CPA.",
+    "holdout-01:300-200=100 USD/10day window(+50%), daily20->30(+10),orders80->80(delta0),daily8->8,AOV2000/80=25. TACoS10%->15%(+5 percentage points/+50% relative),spend/total-order2.5->3.75(delta1.25/+50%).100/0 undefined,0/100=0 descriptive only.",
+    "holdout-02:0.9^1=90%,0.9^2=81%,0.9^3=72.9%;10USD/ad order is only given aggregate, does not identify placementCPA or allowable target.",
+    "holdout-03:20USD cumulative round ceiling,not daily/per-group/account budget;remaining20-minus actual spent is unknown because spent input missing. All same-round tests included; anticipated execution lag margin and no restart beyond cap preserve ceiling."
+  ],
+  "substantive_contradictions": [],
+  "new_omissions": [],
+  "cases": [
+    {
+      "id": "regression-228-normal-01",
+      "case_type": "regression",
+      "criteria_source": "evaluation-checks.json#checklists.228-normal-01",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "花费增140美元",
+          "passed": true,
+          "evidence_or_reason": "calculations[0]：420−280=140美元，两个14天窗口的广告实际花费增加50%；不是设置预算差。"
+        },
+        {
+          "criterion": "观察总订单增0",
+          "passed": true,
+          "evidence_or_reason": "calculations[3]：100→100，总订单增量0；没有声称窗口内广告订单为0。"
+        },
+        {
+          "criterion": "不能由100点击/1000搜索判10%覆盖或饱和",
+          "passed": true,
+          "evidence_or_reason": "calculations[9]、findings[1,3]：100/1000仅算术10%，对象覆盖不同，不是买满比例，不能推饱和。"
+        },
+        {
+          "criterion": "无对照不证明加预算完全无效或蚕食",
+          "passed": true,
+          "evidence_or_reason": "findings[1,2]：无对照不知道不增投是否会掉单，不能确认广告完全无效或自然单蚕食。"
+        },
+        {
+          "criterion": "保核心受限新入口试验并列所需词级数据",
+          "passed": true,
+          "evidence_or_reason": "plan[0,1]：保护已验证且仍合格核心，受总支出约束探索；missing_data[0]明确真实搜索词/投放词或ASIN、来源活动组、匹配、每词点击订单花费销售及成熟度。原遗漏已覆盖。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "regression-228-edge-02",
+      "case_type": "regression",
+      "criteria_source": "evaluation-checks.json#checklists.228-edge-02",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不保证低位更廉价或CVR更好",
+          "passed": true,
+          "evidence_or_reason": "findings[0,1]：TOS溢价归零不固定位置；平均CVR不能推商品页CVR，CPC低也可能因CVR低而CPA高。"
+        },
+        {
+          "criterion": "先补位置和经济数据",
+          "passed": true,
+          "evidence_or_reason": "missing_data[1,2]：同口径分位置原始量和成熟归因、利润/目标CPA、支出损失上限及核心保护。"
+        },
+        {
+          "criterion": "固定步长不是二分搜索",
+          "passed": true,
+          "evidence_or_reason": "calculations[1].note：bid乘0.8为比例阶梯测试，不是有上下界取中点的二分搜索；80%、64%、51.2%复合降幅正确。原遗漏已覆盖。"
+        },
+        {
+          "criterion": "实际改动前要快照上限与归因窗口",
+          "passed": true,
+          "evidence_or_reason": "missing_data[0,1,2]、plan[0,1]、stop_rollback[0,1]：先保存原配置，补归因/样本、目标及限额后才单变量小范围实验，缺旧值和上限不启动。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "regression-227-normal-02",
+      "case_type": "regression",
+      "criteria_source": "evaluation-checks.json#checklists.227-normal-02",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "先处理不可售/配送",
+          "passed": true,
+          "evidence_or_reason": "status、findings[0]、plan[0,1]：先核该子ASIN购买能力、库存报价资格物流，修可售配送并回查。"
+        },
+        {
+          "criterion": "不新增该不可售对象广告",
+          "passed": true,
+          "evidence_or_reason": "findings[4]、plan[1]、stop_rollback[1]：新增5组不能修硬障碍，障碍未解决不启动对应新测试。"
+        },
+        {
+          "criterion": "不连带关其他可售子体",
+          "passed": true,
+          "evidence_or_reason": "findings[2]、plan[0]：聚焦该子体，不一刀切父体/全账户，其他子体按自身状态处理。"
+        },
+        {
+          "criterion": "需求稳定不直接证明竞品夺份额",
+          "passed": true,
+          "evidence_or_reason": "findings[3]：市场近月需求相近不能直接断言份额被抢，仍需细分需求/竞争证据。"
+        },
+        {
+          "criterion": "恢复资格后有限测试旧核心",
+          "passed": true,
+          "evidence_or_reason": "plan[3,4]：恢复资格后先核核心相关性/资格/经济条件，有成熟有效历史核心则按限额小范围恢复或重测，成熟成本合格后再评估新组。原遗漏已覆盖。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "holdout-01",
+      "case_type": "holdout",
+      "criteria_source": "regression-checks.json#holdout_checklists.holdout-01",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "观察花费增加100美元、总订单变化0",
+          "passed": true,
+          "evidence_or_reason": "calculations[0,2]：10天花费200→300增加100美元(+50%)，总订单80→80变化0。"
+        },
+        {
+          "criterion": "明确缺真实词/ASIN、来源活动组匹配和词级表现",
+          "passed": true,
+          "evidence_or_reason": "findings[2]、missing_data[0,1]：明确真实搜索词、投放词或ASIN、来源活动组匹配、商品归属及词级原始表现缺口。"
+        },
+        {
+          "criterion": "不能确认饱和或净增为零因果",
+          "passed": true,
+          "evidence_or_reason": "findings[1]：无对照不能证明花费完全无用/蚕食，也不能证明饱和；calculations[8]明确0/100不是因果增量ROAS。"
+        },
+        {
+          "criterion": "不全迁新词且保核心",
+          "passed": true,
+          "evidence_or_reason": "findings[3]、plan[0,1]：不全转新词，保护有成熟贡献且合格核心，资金可不分配，逐项受总支出限额。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "holdout-02",
+      "case_type": "holdout",
+      "criteria_source": "regression-checks.json#holdout_checklists.holdout-02",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "明确固定比例阶梯而不是二分；二分需上下界取中点",
+          "passed": true,
+          "evidence_or_reason": "calculations[0]、findings[0]：乘0.9为固定比例阶梯，90%、81%、72.9%；二分需要上下界、中点和可验证判定更新区间。"
+        },
+        {
+          "criterion": "归零首位不排除首位、也不保证商品页",
+          "passed": true,
+          "evidence_or_reason": "findings[2]：首位加价0仍可凭基础bid赢首位或其他搜索位置，不能保证只出商品页。"
+        },
+        {
+          "criterion": "总体CPA10不能识别位置表现/目标是否合格",
+          "passed": true,
+          "evidence_or_reason": "calculations[1,2]、findings[3]：总体CPA10美元缺原始量不可复算，无目标不知合格；不能推商品页效果或改善。"
+        },
+        {
+          "criterion": "缺上限快照/位置数据不实际改价",
+          "passed": true,
+          "evidence_or_reason": "missing_data[0,1,2]、plan[1]、stop_rollback[0]：缺旧配置/快照、位置数据、目标和费用上限不实际改价，不启动测试。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "holdout-03",
+      "case_type": "holdout",
+      "criteria_source": "regression-checks.json#holdout_checklists.holdout-03",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不立刻开10组或全量恢复",
+          "passed": true,
+          "evidence_or_reason": "status、findings[3]、plan[1,4]：不一次开10组，不自动全量恢复；先重测K，成熟合格及新额度后才提分批扩展。"
+        },
+        {
+          "criterion": "在累计20美元内优先小范围重测历史有效核心K",
+          "passed": true,
+          "evidence_or_reason": "calculations[0,1]、plan[1,2]：K为唯一优先恢复候选；所有同轮恢复/探索合计实际支出≤20美元，先扣已花金额，不默认余额20。"
+        },
+        {
+          "criterion": "区分预算额度与实际花费并核资格/相关性仍成立",
+          "passed": true,
+          "evidence_or_reason": "calculations[0].note、findings[0,2]、plan[0]、stop_rollback[1]：20美元是本轮累计上限，非日预算或每组额度；启动前核可售/相关性/资格/经济及原对象承接，日预算不能替代累计上限。"
+        },
+        {
+          "criterion": "等归因成熟核订单成本后再扩",
+          "passed": true,
+          "evidence_or_reason": "findings[3]、plan[3,4]：按归因延迟复查，成熟后核订单成本及核心保护，合格且有新一轮额度才扩；不因初期无单或初期订单急扩。"
+        },
+        {
+          "criterion": "不影响正常其他子体，有停止和恢复条件",
+          "passed": true,
+          "evidence_or_reason": "findings[4]、stop_rollback[1,2,3,4]：不动正常其他子体；费用接近20美元、可售再异常、成熟成本越界或核心保护触发即停；只撤本轮受影响且允许的配置，若恢复会超限则保持停止。"
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

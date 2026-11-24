@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-24",
+  "source_id": "default",
+  "entity": "knowledge/apollo-wechat",
+  "method": "Published MCP remember",
+  "records": [
+    {
+      "key": "qa229-competitor-price-defense/competitor-price-triage",
+      "id": "100",
+      "status": "inserted"
+    },
+    {
+      "key": "qa229-competitor-price-defense/core-defense-and-alternative-traffic",
+      "id": "101",
+      "status": "inserted"
+    },
+    {
+      "key": "qa228-ad-marginality-and-organic-lift/marginal-budget-and-traffic",
+      "id": "102",
+      "status": "inserted"
+    },
+    {
+      "key": "qa228-ad-marginality-and-organic-lift/bid-placement-experiment",
+      "id": "103",
+      "status": "inserted"
+    },
+    {
+      "key": "qa228-ad-marginality-and-organic-lift/organic-lift-evidence",
+      "id": "104",
+      "status": "inserted"
+    },
+    {
+      "key": "qa227-mature-product-recovery/price-transition-and-rollback",
+      "id": "105",
+      "status": "inserted"
+    },
+    {
+      "key": "qa227-mature-product-recovery/mature-product-decline-triage",
+      "id": "106",
+      "status": "inserted"
+    },
+    {
+      "key": "qa227-mature-product-recovery/ad-group-coverage-review",
+      "id": "107",
+      "status": "inserted"
+    }
+  ]
+}

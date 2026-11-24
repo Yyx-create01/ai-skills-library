@@ -54,3 +54,7 @@
 ## 产品开发能力完善（2026-11-18）
 
 新增[产品经济性与首批投资测算](skills/amazon-ecommerce/amazon-product-economics/SKILL.md)、[产品规格、供应商打样与验收](skills/amazon-ecommerce/amazon-product-sample-validation/SKILL.md)，当前亚马逊入口36项、全库711项。保留五套VOC分工，直接复用任一有效证据，不设voc-product-strategist为必经步骤；同时修正竞品报告固定结论与财务口径。[改动与验证范围](reports/product-development-upgrade-20261118.md)。
+
+## 公众号知识更新（2026-11-24）
+
+[Apollo_Melody 三篇运营问答：竞品防守、广告与自然排名、老品恢复](knowledge/apollo-wechat/README.md)。方法、局限与GBrain检索记录见入口；知识资料不增加Skill数量。

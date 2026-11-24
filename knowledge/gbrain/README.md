@@ -35,3 +35,7 @@
 ## 来源与许可
 
 各知识条目保留上游来源与使用限制，本仓库保持私有。Zach《卖家第二大脑：GBrain实战笔记》v2.0相关派生摘要、规则和资源依[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)提供，作者为Zach的进化笔记；本次改写为方法摘要、细则和检索记录并补充边界。[原声明](../zach-wechat/zach-business-context-memory-audit/resources/NOTICE.md)。软件MIT许可不能替代手册许可。Hanna来源与范围见[SOURCES.md](../hanna/SOURCES.md)。未同步原课程视频、整份转写、账号密钥或真实业务数据。
+
+## 新增Apollo知识（2026-11-24）
+
+[Apollo三篇问答的8项方法](../apollo-wechat/README.md)使用独立entity `knowledge/apollo-wechat`，通过remember/recall记忆接口接入。用`grep`查询“竞品降价”“预算瓶颈”“位置溢价”“TACoS”“提价”“老品下滑”“广告组去留”等核心术语。此次未配置向量检索或全文页面导入。[输入与回读核验](../apollo-wechat/gbrain/verification.json)。此前2026-11-13的40项记录保持原版本说明。

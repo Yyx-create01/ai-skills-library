@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-24",
+  "entity": "knowledge/apollo-wechat",
+  "method": "MCP recall entity+grep; exact content and provenance read-back",
+  "checks": [
+    {
+      "key": "qa229-competitor-price-defense/competitor-price-triage",
+      "grep": "[APOLLO20261124 qa229-competitor-price-defense competitor-price-triage]",
+      "passed": true,
+      "fact_id": "100",
+      "active_matches": 1
+    },
+    {
+      "key": "qa229-competitor-price-defense/core-defense-and-alternative-traffic",
+      "grep": "[APOLLO20261124 qa229-competitor-price-defense core-defense-and-alternative-traffic]",
+      "passed": true,
+      "fact_id": "101",
+      "active_matches": 1
+    },
+    {
+      "key": "qa228-ad-marginality-and-organic-lift/marginal-budget-and-traffic",
+      "grep": "[APOLLO20261124 qa228-ad-marginality-and-organic-lift marginal-budget-and-traffic]",
+      "passed": true,
+      "fact_id": "102",
+      "active_matches": 1
+    },
+    {
+      "key": "qa228-ad-marginality-and-organic-lift/bid-placement-experiment",
+      "grep": "[APOLLO20261124 qa228-ad-marginality-and-organic-lift bid-placement-experiment]",
+      "passed": true,
+      "fact_id": "103",
+      "active_matches": 1
+    },
+    {
+      "key": "qa228-ad-marginality-and-organic-lift/organic-lift-evidence",
+      "grep": "[APOLLO20261124 qa228-ad-marginality-and-organic-lift organic-lift-evidence]",
+      "passed": true,
+      "fact_id": "104",
+      "active_matches": 1
+    },
+    {
+      "key": "qa227-mature-product-recovery/price-transition-and-rollback",
+      "grep": "[APOLLO20261124 qa227-mature-product-recovery price-transition-and-rollback]",
+      "passed": true,
+      "fact_id": "105",
+      "active_matches": 1
+    },
+    {
+      "key": "qa227-mature-product-recovery/mature-product-decline-triage",
+      "grep": "[APOLLO20261124 qa227-mature-product-recovery mature-product-decline-triage]",
+      "passed": true,
+      "fact_id": "106",
+      "active_matches": 1
+    },
+    {
+      "key": "qa227-mature-product-recovery/ad-group-coverage-review",
+      "grep": "[APOLLO20261124 qa227-mature-product-recovery ad-group-coverage-review]",
+      "passed": true,
+      "fact_id": "107",
+      "active_matches": 1
+    }
+  ],
+  "keyword_probes": [
+    {
+      "grep": "竞品降价",
+      "passed": true,
+      "fact_ids": [
+        "100"
+      ]
+    },
+    {
+      "grep": "核心词保护",
+      "passed": true,
+      "fact_ids": [
+        "101"
+      ]
+    },
+    {
+      "grep": "预算瓶颈",
+      "passed": true,
+      "fact_ids": [
+        "102"
+      ]
+    },
+    {
+      "grep": "位置溢价",
+      "passed": true,
+      "fact_ids": [
+        "103"
+      ]
+    },
+    {
+      "grep": "TACoS",
+      "passed": true,
+      "fact_ids": [
+        "104"
+      ]
+    },
+    {
+      "grep": "提价",
+      "passed": true,
+      "fact_ids": [
+        "105"
+      ]
+    },
+    {
+      "grep": "老品下滑",
+      "passed": true,
+      "fact_ids": [
+        "106"
+      ]
+    },
+    {
+      "grep": "广告组去留",
+      "passed": true,
+      "fact_ids": [
+        "107"
+      ]
+    }
+  ],
+  "vector_search_configured": false,
+  "full_page_import": false
+}

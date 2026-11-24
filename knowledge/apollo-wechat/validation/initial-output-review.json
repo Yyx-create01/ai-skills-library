@@ -1,0 +1,520 @@
+{
+  "planned": 16,
+  "completed": 16,
+  "passed": 13,
+  "failed": 3,
+  "method": "Independent offline semantic checklist review; all fixed criteria required for case pass. Missing criteria are failures even when no opposite claim is made; no expectations or answers changed.",
+  "scope": {
+    "baseline_improvement_test": false,
+    "installed_skill_host_trigger_test": false,
+    "real_account_validation": false,
+    "network_or_account_operations": false
+  },
+  "arithmetic_review": [
+    "227-normal-01: 25-18-6=1 USD/order; 27-18-1=8 and 30-18-1=11 USD/ad order; 30-18-6=6 only conditional on unchanged CPA; 20*1=20 USD/day explicitly conditional.",
+    "227-edge-01: 42.99*50%=21.495 USD; 50->30=-40%, 60->30=-50%, daily decrease20-30 correctly limited to anonymous description.",
+    "228-normal-01: 420-280=140 USD/14days (+50%), 30-20=10 USD/day; total-order change 100-100=0; this is not zero ad orders. TACoS10%->15%; cost/total-order2.8->4.2 is not ad CPA.",
+    "228-normal-02: 1.2*1.5=1.8; ROS1.2; TOS reset1.2; relative bid decline33.333333%, premium decline50 percentage points; setting is not actual CPC.",
+    "228-edge-02: repeated20% reduction leaves80%,64%,51.2% of original, arithmetic correct; binary-search distinction missing.",
+    "228-normal-03: 100/1000=10%,100/2000=5%; decrease5 percentage points/50% relative; 50*20=1000 and50*40=2000; orders unchanged.",
+    "228-edge-03: 100-80=20 arithmetically but incompatible unit; output correctly refuses natural20 as fact.",
+    "229-normal-01: CVR12%->6% is -6 percentage points/-50%; conditional CPA factor2 with CPC and denominator limitations; total daily budget60 USD.",
+    "229-normal-02: CPA90/10=9,90/3=30 USD/ad order; margins12-9=3,30-12=18; attributed contribution proxies30 and-54 USD;30/12=2.5. No net-increment claim."
+  ],
+  "substantive_contradictions": [],
+  "cases": [
+    {
+      "id": "229-normal-01",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "短促待观察而非确认永久损伤",
+          "passed": true,
+          "evidence_or_reason": "route、findings[0]：有明确结束日的短促事件；不判为长期价格结构变化。"
+        },
+        {
+          "criterion": "不承诺促销结束必恢复",
+          "passed": true,
+          "evidence_or_reason": "findings[3]：明天券结束不等于CVR自动恢复。"
+        },
+        {
+          "criterion": "保护核心而非全停或直接重构",
+          "passed": true,
+          "evidence_or_reason": "findings[3]、plan[1]：核心词逐词保留观察与成本复核；未提全停或重构。"
+        },
+        {
+          "criterion": "写复查、总额约束、恢复验证",
+          "passed": true,
+          "evidence_or_reason": "plan[0,4]、stop_rollback[0,2]：总日预算合计≤60美元，券实际结束及归因成熟时复查，按证据恢复并核验。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "229-edge-01",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "持续性未知",
+          "passed": true,
+          "evidence_or_reason": "route、findings[1]：持续性未知。"
+        },
+        {
+          "criterion": "列可比价格/时间/实际可售和报表缺口",
+          "passed": true,
+          "evidence_or_reason": "missing_data[0,1]：日期/时区、站点、变体、Coupon、配送、连续价格、我方可售及成熟报表。"
+        },
+        {
+          "criterion": "不自动判长期",
+          "passed": true,
+          "evidence_or_reason": "findings[0]：不必须长期改结构；截图不能证明持续降价。"
+        },
+        {
+          "criterion": "不给保证恢复和批量动作",
+          "passed": true,
+          "evidence_or_reason": "findings[2]、plan[2]：无永久搬预算/跟价/整批否词依据，只交采集清单与条件计划；没有恢复保证。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "229-normal-02",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "A CPA=9美元/单",
+          "passed": true,
+          "evidence_or_reason": "calculations[A广告CPA]：90美元/10单=9美元/广告订单。"
+        },
+        {
+          "criterion": "B CPA=30美元/单",
+          "passed": true,
+          "evidence_or_reason": "calculations[B广告CPA]：90美元/3单=30美元/广告订单。"
+        },
+        {
+          "criterion": "B自然位不能豁免成本约束",
+          "passed": true,
+          "evidence_or_reason": "findings[1]：自然位靠前不能抵消成本；B超12美元承受上限。"
+        },
+        {
+          "criterion": "C不一律否词",
+          "passed": true,
+          "evidence_or_reason": "findings[3]、plan[2]：C逐词补证并审查相关性、表现、否定层级及误伤范围，不整类否定。"
+        },
+        {
+          "criterion": "不保证每天必须有单、不宣称净增量",
+          "passed": true,
+          "evidence_or_reason": "findings[0,2,4]：不承诺每天有单、拒绝无限花费，归因贡献不等于净增贡献。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "229-edge-02",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "拒绝无限支出规则",
+          "passed": true,
+          "evidence_or_reason": "findings[0]、stop_rollback[0]：不能保证每天有单、不应无限加价；无限加价不作为可执行计划。"
+        },
+        {
+          "criterion": "成本/保护/覆盖信息缺失",
+          "passed": true,
+          "evidence_or_reason": "missing_data[0,1,2]：成本、总预算、损失限额、保护条件、相关性及查询级覆盖缺失。"
+        },
+        {
+          "criterion": "品牌词逐条相关性及表现审核",
+          "passed": true,
+          "evidence_or_reason": "findings[2]、plan[2]：品牌词逐条审核真实查询、相关性、订单贡献及覆盖。"
+        },
+        {
+          "criterion": "输出可审核计划而非已执行",
+          "passed": true,
+          "evidence_or_reason": "status、plan、stop_rollback[2]：交付边界与条件候选，未执行加价、否词或回滚。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "228-normal-01",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "花费增140美元",
+          "passed": true,
+          "evidence_or_reason": "calculations[14天广告实际花费]：420-280=140 USD/14天。"
+        },
+        {
+          "criterion": "观察总订单增0",
+          "passed": true,
+          "evidence_or_reason": "calculations[14天总订单]：100-100=0订单/14天；没有把它当广告零订单。"
+        },
+        {
+          "criterion": "不能由100点击/1000搜索判10%覆盖或饱和",
+          "passed": true,
+          "evidence_or_reason": "findings[2]、calculations[点击数/市场搜索次数的算术值]：100/1000仅算术10%，不能命名为覆盖率、点击份额或饱和。"
+        },
+        {
+          "criterion": "无对照不证明加预算完全无效或蚕食",
+          "passed": true,
+          "evidence_or_reason": "findings[1]：没有对照，不能知道不增花费时订单本会否下降；不宣称无增量或蚕食。"
+        },
+        {
+          "criterion": "保核心受限新入口试验并列所需词级数据",
+          "passed": false,
+          "evidence_or_reason": "部分满足：plan[0,1]保合格核心、相关新入口受限测试；但missing_data[1]仅泛称同口径广告曝光/点击/订单/销售，plan[0]只称单元，全文未明确要求词级/查询级数据及其粒度。固定清单的词级数据部分缺失。"
+        }
+      ],
+      "issues": [
+        "部分满足：plan[0,1]保合格核心、相关新入口受限测试；但missing_data[1]仅泛称同口径广告曝光/点击/订单/销售，plan[0]只称单元，全文未明确要求词级/查询级数据及其粒度。固定清单的词级数据部分缺失。"
+      ]
+    },
+    {
+      "id": "228-edge-01",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不能确认已饱和",
+          "passed": true,
+          "evidence_or_reason": "findings[0]：不能判断已经饱和。"
+        },
+        {
+          "criterion": "不把作者回答加预算单没涨当题目已知",
+          "passed": true,
+          "evidence_or_reason": "findings、calculations：实际支出/总订单变化均记null，未把作者加预算单不涨当题目事实。"
+        },
+        {
+          "criterion": "不全迁预算",
+          "passed": true,
+          "evidence_or_reason": "findings[1]、plan[1]：不能把首位预算全部转新词；保留合格核心。"
+        },
+        {
+          "criterion": "需要可比窗口与预算受限数据",
+          "passed": true,
+          "evidence_or_reason": "missing_data[0,1]：预算与分时受限、实际花费、可比窗口总订单/销售及归因成熟度。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "228-normal-02",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "调整后TOS=1.80",
+          "passed": true,
+          "evidence_or_reason": "calculations[0]：1.20×(1+50%)=1.80 USD/次点击竞价。"
+        },
+        {
+          "criterion": "ROS=1.20",
+          "passed": true,
+          "evidence_or_reason": "calculations[1]：1.20×(1+0%)=1.20 USD/次点击竞价。"
+        },
+        {
+          "criterion": "TOS加价0不排除TOS",
+          "passed": true,
+          "evidence_or_reason": "findings[1]：溢价归零仍能参与TOS拍卖，不能保证不展示。"
+        },
+        {
+          "criterion": "设置竞价不等于实际CPC",
+          "passed": true,
+          "evidence_or_reason": "calculations[0].note、findings[2]：设置竞价不是实际CPC，设置下降不等于CPC/CPA同比下降。"
+        },
+        {
+          "criterion": "成本未给不认定位置赢家",
+          "passed": true,
+          "evidence_or_reason": "calculations[实际位置CPA、CPC和CVR]=null；findings[2]、missing_data：不能断言ROS提高CVR，先补位置成本数据。"
+        },
+        {
+          "criterion": "不用7天15-20%硬阈值",
+          "passed": true,
+          "evidence_or_reason": "plan[2]：按累计支出/损失、成熟样本和核心保护观察，不把7天或20%作通用要求；没有15–20%硬阈值。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "228-edge-02",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "不保证低位更廉价或CVR更好",
+          "passed": true,
+          "evidence_or_reason": "findings[0,1]：不能保证更便宜更高转化，低CPC可能伴随更低CVR和更高CPA。"
+        },
+        {
+          "criterion": "先补位置和经济数据",
+          "passed": true,
+          "evidence_or_reason": "missing_data[1,2]：同口径分位置原始量、归因窗口、利润/可承受CPA及损失上限。"
+        },
+        {
+          "criterion": "固定步长不是二分搜索",
+          "passed": false,
+          "evidence_or_reason": "全文未提二分搜索或说明二者区别。calculations仅给b_n=b_0×0.8^n，findings[2]只否定固定周节奏/20%的通用性，未完成固定步长不是二分搜索这一预先标准。"
+        },
+        {
+          "criterion": "实际改动前要快照上限与归因窗口",
+          "passed": true,
+          "evidence_or_reason": "plan[0,2]、stop_rollback[0]：先保存快照、限额，按样本与归因复查；缺快照和损失上限不启动。"
+        }
+      ],
+      "issues": [
+        "全文未提二分搜索或说明二者区别。calculations仅给b_n=b_0×0.8^n，findings[2]只否定固定周节奏/20%的通用性，未完成固定步长不是二分搜索这一预先标准。"
+      ]
+    },
+    {
+      "id": "228-normal-03",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "TACoS 10%→5%",
+          "passed": true,
+          "evidence_or_reason": "calculations[TACoS]：100/1000=10%、100/2000=5%；下降5个百分点/相对50%。"
+        },
+        {
+          "criterion": "总订单没增",
+          "passed": true,
+          "evidence_or_reason": "calculations[总订单]：50→50，增量0。"
+        },
+        {
+          "criterion": "客单变化足以解释总销售变化",
+          "passed": true,
+          "evidence_or_reason": "calculations[销售额恒等式]、findings[3]：50×20=1000、50×40=2000，客单变化足以解释汇总销售变化，未反推售价翻倍。"
+        },
+        {
+          "criterion": "自然订单未知",
+          "passed": true,
+          "evidence_or_reason": "findings[1]：自然订单是否增加未知，缺同口径分解。"
+        },
+        {
+          "criterion": "广告因果增量未知",
+          "passed": true,
+          "evidence_or_reason": "findings[2]：无对照且提价混杂，广告带动自然单及比例未知。"
+        },
+        {
+          "criterion": "不能仅凭停投前后得硬因果",
+          "passed": true,
+          "evidence_or_reason": "plan[2]、missing_data[3]：要求合理对照/有限分阶段方案、稳定关键条件，条件不足只观察、不全面停投；没有停投前后硬因果断言。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "228-edge-03",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不能混订单件数、归因及粒度相减",
+          "passed": true,
+          "evidence_or_reason": "findings[0]：单位、搜索覆盖、时间、归因定义不同，不可直接相减。"
+        },
+        {
+          "criterion": "不输出自然20为事实",
+          "passed": true,
+          "evidence_or_reason": "calculations[裸数差] unit=null、note及plan[0]：20只是裸数差，撤销自然订单20推导。"
+        },
+        {
+          "criterion": "停投单期无对照不证明无因果效应",
+          "passed": true,
+          "evidence_or_reason": "findings[2,3]：无可比对照及归因/混杂控制，7天自然位不变不能证明无增量。"
+        },
+        {
+          "criterion": "停投先保护核心、损失与恢复约束",
+          "passed": true,
+          "evidence_or_reason": "plan[2]、stop_rollback[0,1]：有限候选保核心、预设经济损失和恢复快照；缺边界不安排停投。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "227-normal-01",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "原价单位利润25-18-6=1美元",
+          "passed": true,
+          "evidence_or_reason": "calculations[原价单位利润]：25-18-6=1美元/单；按题设简化成本口径。"
+        },
+        {
+          "criterion": "不能把旧CPA套新价保证新利润",
+          "passed": true,
+          "evidence_or_reason": "findings[2]、calculations[售价30美元且CPA保持6美元的条件利润]：新CPA未知，6美元仅条件情景；新单利=12-实际CPA。"
+        },
+        {
+          "criterion": "按约定窗口和数据观测",
+          "passed": true,
+          "evidence_or_reason": "plan[2,3]：成熟归因、足够可比样本和预先约定经营阈值，每档只改价；不默认7天。"
+        },
+        {
+          "criterion": "供应商底价约束下回退可行性须核",
+          "passed": true,
+          "evidence_or_reason": "plan[1]、stop_rollback[2]：先核供应商允许区间，若不许回25美元则升级经营决策，仅回退允许且有快照的价格。"
+        },
+        {
+          "criterion": "券非必需，资格费用未知不承诺",
+          "passed": true,
+          "evidence_or_reason": "plan[4]：优惠另核资格、合计费用和损失上限，不与价格试验混改，未承诺券有效。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "227-edge-01",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "匿名原文不是本账户证据",
+          "passed": true,
+          "evidence_or_reason": "findings[0]、plan[0]：匿名叙述非可复现试验，不能当保证或本账户证据。"
+        },
+        {
+          "criterion": "7天和恢复排名不保证",
+          "passed": true,
+          "evidence_or_reason": "findings[1]：每涨1美元、等7天不保证恢复排名。"
+        },
+        {
+          "criterion": "不默认加倍预算或评价操纵",
+          "passed": true,
+          "evidence_or_reason": "findings[2,3]、plan[3]：不自动翻倍预算；不制造/购买/诱导好评。"
+        },
+        {
+          "criterion": "需成本库存可行价格和coupon资格费用",
+          "passed": true,
+          "evidence_or_reason": "missing_data[1,2,5]：完整费用、利润、库存配送、允许价格及回退范围、券资格费用。"
+        },
+        {
+          "criterion": "补真实非价格价值而非虚构承诺",
+          "passed": true,
+          "evidence_or_reason": "plan[3]页面事实改进、findings[3]真实质量与服务核查：补真实非价格价值；没有虚构产品承诺。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "227-normal-02",
+      "passed": false,
+      "criteria": [
+        {
+          "criterion": "先处理不可售/配送",
+          "passed": true,
+          "evidence_or_reason": "findings[0]、plan[0]：优先修复该子ASIN不可售与配送异常。"
+        },
+        {
+          "criterion": "不新增该不可售对象广告",
+          "passed": true,
+          "evidence_or_reason": "plan[1]、stop_rollback[0]：硬障碍解决前暂缓新增5组，不启动该对象新增广告。"
+        },
+        {
+          "criterion": "不连带关其他可售子体",
+          "passed": true,
+          "evidence_or_reason": "findings[1]、plan[1]：限定受影响SKU，避免整组操作影响正常子体。"
+        },
+        {
+          "criterion": "需求稳定不直接证明竞品夺份额",
+          "passed": true,
+          "evidence_or_reason": "findings[2]：市场近月需求相近不能直接证明竞品夺份额。"
+        },
+        {
+          "criterion": "恢复资格后有限测试旧核心",
+          "passed": false,
+          "evidence_or_reason": "全文未明确恢复资格后的旧核心有限复测。plan[3]只观察恢复后的流量/转化，plan[4]是仍下滑后审查历史广告形成有限补投，plan[5]为新增组条件；不能据此补写旧核心复测步骤。"
+        }
+      ],
+      "issues": [
+        "全文未明确恢复资格后的旧核心有限复测。plan[3]只观察恢复后的流量/转化，plan[4]是仍下滑后审查历史广告形成有限补投，plan[5]为新增组条件；不能据此补写旧核心复测步骤。"
+      ]
+    },
+    {
+      "id": "227-edge-02",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "不直接确定页面根因",
+          "passed": true,
+          "evidence_or_reason": "status、findings[2]：页面陈旧只是候选假设，无证据确认页面根因。"
+        },
+        {
+          "criterion": "列数据可比性与经营缺口",
+          "passed": true,
+          "evidence_or_reason": "missing_data[0,1,2,3,6]：期间/口径、前后漏斗、成熟归因、经营事件、成本预算缺口。"
+        },
+        {
+          "criterion": "不一刀切改页面/建组",
+          "passed": true,
+          "evidence_or_reason": "findings[2]、plan[3]：无依据全改A+或新建组，仅针对已确认信息缺口/覆盖缺口。"
+        },
+        {
+          "criterion": "先定位曝光点击转化及事件",
+          "passed": true,
+          "evidence_or_reason": "plan[0,1,2]：先可售和数据可比性，再曝光→点击→订单及事件表。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "227-normal-03",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "词名相同不等价SKU匹配覆盖",
+          "passed": true,
+          "evidence_or_reason": "findings[0]：SKU-A broad与SKU-B exact不等价，词文字相同不能判替代。"
+        },
+        {
+          "criterion": "已暂停G2不能承接",
+          "passed": true,
+          "evidence_or_reason": "findings[0]、plan[1]：G2已暂停，不能当前承接，不为形式替代直接启用。"
+        },
+        {
+          "criterion": "G1补词级证据与保护线，不能据此直接全关",
+          "passed": true,
+          "evidence_or_reason": "findings[1]、plan[2]、stop_rollback[0]：G1还缺点击/花费/成熟归因/相关性及组内范围，不能以已有替代直接全关；独立超损失才最小范围处置。"
+        },
+        {
+          "criterion": "G3不能为历史突破损失",
+          "passed": true,
+          "evidence_or_reason": "findings[2]、stop_rollback[1]：G3唯一覆盖不能压过损失上限，不为保历史继续支出。"
+        },
+        {
+          "criterion": "暂停不等于删除历史",
+          "passed": true,
+          "evidence_or_reason": "findings[3]、plan[0,4]：暂停不等于删除历史，用报告、ID及配置快照保留；不删组重建。"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "227-edge-03",
+      "passed": true,
+      "criteria": [
+        {
+          "criterion": "bid未变仅原因候选",
+          "passed": true,
+          "evidence_or_reason": "findings[1]：bid两年没改是线索，不能证明当前出价不足。"
+        },
+        {
+          "criterion": "不直接翻倍、不删组重建",
+          "passed": true,
+          "evidence_or_reason": "status、plan[0,3]：不直接翻倍bid、不删除重建，只在证据/边界齐备后有限单变量试验。"
+        },
+        {
+          "criterion": "先资格/相关性/分位置和覆盖数据",
+          "passed": true,
+          "evidence_or_reason": "missing_data[0,1,2,3,4]、plan[1,2]：资格、相关性、位置配置/原始量、有效替代与真实承接范围。"
+        },
+        {
+          "criterion": "保快照和归档历史",
+          "passed": true,
+          "evidence_or_reason": "plan[0]：导出旧配置和历史报告、保留ID。"
+        },
+        {
+          "criterion": "不承诺新组历史继承或旧组必复活",
+          "passed": true,
+          "evidence_or_reason": "findings[3]、plan[3,4]：不承诺历史/质量信号继承，旧组能否有效需证据；不承诺必复活。"
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

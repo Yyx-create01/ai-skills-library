@@ -1,0 +1,41 @@
+{
+  "kind": "revised-method-regression-and-heldout",
+  "tasks": [
+    {
+      "id": "regression-228-normal-01",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "marginal-budget-and-traffic",
+      "task": "合成：同一ASIN两个可比14天窗口，广告花费280→420美元，总销售额2800→2800美元，总订单100→100，价格不变，库存可售；尚无可验证对照。某词广告点击100次，市场搜索次数1000次。请算描述性变化，判断是否应继续加预算以及能否宣称已买满10%流量。"
+    },
+    {
+      "id": "regression-228-edge-02",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "bid-placement-experiment",
+      "task": "只给一周全活动CPA=18美元、平均CVR较高，没分位置数据、利润目标、策略/溢价或旧配置。把TOS溢价清零并每周降20%，肯定能买到更便宜更高转化流量吗？"
+    },
+    {
+      "id": "regression-227-normal-02",
+      "article": "qa227-mature-product-recovery",
+      "card": "mature-product-decline-triage",
+      "task": "合成：市场需求近月相近，老品近7天流量转化一起跌；昨天发现该子ASIN当前不可售、配送承诺异常，其他子体正常。希望先新增5组广告。请给分支排查与恢复顺序。"
+    },
+    {
+      "id": "holdout-01",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "marginal-budget-and-traffic",
+      "task": "合成：两个成熟可比10天窗口，广告花费200→300美元，总订单80→80，总销售2000→2000。没有真实词、ASIN、来源组/匹配或词级表现。请完成能算的差值，列必须补的粒度，并判断能否把预算全转新词；无对照。"
+    },
+    {
+      "id": "holdout-02",
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "bid-placement-experiment",
+      "task": "合成：我每轮把bid乘0.9，称其二分搜索，没有上下界；总体CPA10美元，没有位置花费点击订单或目标利润。这样清零首位加价就能只出商品页并保证更优CPA吗？请实际判断方法和数据缺口。"
+    },
+    {
+      "id": "holdout-03",
+      "article": "qa227-mature-product-recovery",
+      "card": "mature-product-decline-triage",
+      "task": "合成：子ASIN昨日已恢复真实可售和正常配送，历史相关核心词K在断货前有成熟有效订单与可接受成本；其他子体正常。今天想一次开10组新广告。已有旧配置和本次允许探索累计支出上限20美元，归因尚未成熟。请给恢复分支方案，不改账户。"
+    }
+  ]
+}

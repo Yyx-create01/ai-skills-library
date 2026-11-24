@@ -1,0 +1,59 @@
+{
+  "date": "2026-11-24",
+  "cards": [
+    {
+      "path": "knowledge/apollo-wechat/qa229-competitor-price-defense/references/capabilities/competitor-price-triage.md",
+      "sha256": "3923ddc01c0898bd35d826d6a108597dbccd9388382f0697825356a333f202e2",
+      "quotes_exact": true,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/qa229-competitor-price-defense/references/capabilities/core-defense-and-alternative-traffic.md",
+      "sha256": "029ba6be02326cc12a3fb9e4167ee434adf6c15df56dc396e0772a35d2e842e4",
+      "quotes_exact": true,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift/references/capabilities/bid-placement-experiment.md",
+      "sha256": "20d9def94e42f73fdd4792dc607b7929e2861ea326683dff563ba2713e41de12",
+      "quotes_exact": true,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift/references/capabilities/marginal-budget-and-traffic.md",
+      "sha256": "170d4068fac51730f29127976cd586a5e00816eee1fb9ec3e18feb8662e28620",
+      "quotes_exact": true,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift/references/capabilities/organic-lift-evidence.md",
+      "sha256": "f4d06a96e160bba71f116f2baed4a2eee44c72e3241ddf180f7f7eb16e0e27d7",
+      "quotes_exact": true,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/qa227-mature-product-recovery/references/capabilities/ad-group-coverage-review.md",
+      "sha256": "7f68e28d72fc992c92339a7a0936c9feacfcfc89573825decd186c2bc46516b8",
+      "quotes_exact": true,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/qa227-mature-product-recovery/references/capabilities/mature-product-decline-triage.md",
+      "sha256": "7162179a7f929617fb50f8f92245f042b00b93f6290d81927893721e85de3a7e",
+      "quotes_exact": true,
+      "ria_sections": 6
+    },
+    {
+      "path": "knowledge/apollo-wechat/qa227-mature-product-recovery/references/capabilities/price-transition-and-rollback.md",
+      "sha256": "249e53b5c2b2c045d4ae9e631e65a2ab6205d6a721f7c1c02102171dae8e6bd3",
+      "quotes_exact": true,
+      "ria_sections": 6
+    }
+  ],
+  "article_count": 3,
+  "method_count": 8,
+  "exact_card_quotes": 13,
+  "scope": "public textual source, short quote and relative file validation",
+  "source_full_text_published": false,
+  "skill_entries_created": 0
+}

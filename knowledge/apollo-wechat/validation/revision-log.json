@@ -1,0 +1,21 @@
+{
+  "revision": 2,
+  "reason": "Initial independent output omitted three required distinctions despite reference discussion; make delivery checks explicit without changing source claims or expected criteria.",
+  "modified_cards": [
+    {
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "marginal-budget-and-traffic"
+    },
+    {
+      "article": "qa228-ad-marginality-and-organic-lift",
+      "card": "bid-placement-experiment"
+    },
+    {
+      "article": "qa227-mature-product-recovery",
+      "card": "mature-product-decline-triage"
+    }
+  ],
+  "initial_outputs_preserved": true,
+  "regressions": 3,
+  "new_holdouts": 3
+}
