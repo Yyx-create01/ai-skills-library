@@ -234,7 +234,30 @@
       ],
       "scenario_names": [
         "ACoS、否词与迁移"
-      ]
+      ],
+      "reader": {
+        "title": "广告越来越贵，先查哪里出了问题？",
+        "when": "同样卖一单，最近要花更多广告费；不知道该降价、否词还是改页面。",
+        "prepare": [
+          "同一商品前后两段广告报表",
+          "每段的点击、花费、订单、广告销售额",
+          "你能接受的每单广告成本"
+        ],
+        "steps": [
+          "先用相同日期长度、商品范围和归因规则比较报表，避免拿不同东西比。",
+          "把问题拆开看：每次点击变贵了，还是点击后更少人买了，或者每单销售金额变了？",
+          "再看哪些词贡献了大部分订单、哪些只是花钱。先保护重要订单来源，再列需要排查或限制的对象。"
+        ],
+        "example": "前后都只有1个广告订单、销售额20美元。广告费从4变成6美元，广告费占销售额就从20%升到30%。这只说明成本占比上升，还要继续查点击价格和买家购买情况。",
+        "result": "一张按优先级排列的排查表：问题在哪、依据是什么、先处理谁。",
+        "remember": "不能看到“零单”就全部否定，也不能只看整店平均值决定所有词。",
+        "id": "method:hanna:hanna-acos-diagnosis",
+        "technical_title": "ACoS诊断与花费结构优化",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-acos-diagnosis.md",
+        "source_sha256": "e1c358f69a08fafd36e45e9eb6ead05e9c00a8b1947dac284d692848b6f170a8",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“广告越来越贵，先查哪里出了问题？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张按优先级排列的排查表：问题在哪、依据是什么、先处理谁”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-ad-type-targeting",
@@ -267,7 +290,30 @@
       "scenario_names": [
         "预算、竞价与广告位",
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "该用搜索广告、品牌广告，还是展示广告？",
+        "when": "想开广告，但不知道该选哪种类型，也不知道该投词还是投商品。",
+        "prepare": [
+          "这次要解决的问题",
+          "可使用的广告类型和素材",
+          "真实产品信息与候选关键词或商品"
+        ],
+        "steps": [
+          "先说目标：找正在搜索的人、解释产品差异，还是接触看过相关商品的人？",
+          "再看账号能用什么广告、有没有合适图片或视频。",
+          "选少量与产品和目标相符的对象，分别测试实际订单和花费。"
+        ],
+        "example": "套装的价值需要演示，可以把品牌视频列为测试候选；如果还没有可用视频，就先解决素材问题，不能直接假定视频一定更好卖。",
+        "result": "一份“目标—广告类型—投放对象—需要素材”的选择表。",
+        "remember": "换广告类型相当于换环境，原来表现好不代表换过去还一样。",
+        "id": "method:hanna:hanna-ad-type-targeting",
+        "technical_title": "广告类型与商品定向选择",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-ad-type-targeting.md",
+        "source_sha256": "6396b65da87f16f279ac23a6ca96182a8f2de77c3cdc164d12230a9352aca8d3",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“该用搜索广告、品牌广告，还是展示广告？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份“目标—广告类型—投放对象—需要素材”的选择表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-bid-budget-test",
@@ -298,7 +344,31 @@
       ],
       "scenario_names": [
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "预算和出价，到底该先调哪个？",
+        "when": "广告没量或预算早早花完，想调整，但怕乱改后不知道是哪项起作用。",
+        "prepare": [
+          "当前预算和出价设置",
+          "预算耗尽记录",
+          "广告位报表与订单成本",
+          "允许的测试花费"
+        ],
+        "steps": [
+          "先确认是不是真的因为预算花完而停量；只是有额度，不代表一定花得出去。",
+          "选择最有证据的一项调整，保存旧值，其他主要条件尽量保持。",
+          "到约定时间比较实际点击、订单和成本，再决定保留还是恢复。"
+        ],
+        "example": "日预算30美元，却长期只花10美元：先查为什么花不出去。直接把额度改成60美元，未必能解决低曝光。",
+        "result": "一张小范围测试表：改哪项、原值、新值、最多花多少、何时复查。",
+        "remember": "设置的出价不是实际点击扣费；曝光增加也不等于利润增加。",
+        "id": "method:hanna:hanna-bid-budget-test",
+        "technical_title": "竞价广告位与预算实验",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-bid-budget-test.md",
+        "source_sha256": "2dd2b524ae7f10bafb7911b14ba4595d4a5bc9ed689141177a1684ecec0931de",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“预算和出价，到底该先调哪个？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张小范围测试表：改哪项、原值、新值、最多花多少、何时复查”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-budget-scenario",
@@ -331,7 +401,31 @@
       "scenario_names": [
         "预算、竞价与广告位",
         "库存、利润与经营计划"
-      ]
+      ],
+      "reader": {
+        "title": "想多卖几单，大概要准备多少广告费？",
+        "when": "需要做新品或增长预算，想知道目标是否超出资金承受能力。",
+        "prepare": [
+          "目标是总订单还是广告订单",
+          "每日或整段时间的目标",
+          "有依据的点击成本和点击购买率假设",
+          "可用预算"
+        ],
+        "steps": [
+          "先把目标换成广告需要承担的订单数，不要把所有订单都算给广告。",
+          "用预计每单需要的点击数，再乘预计每次点击花费，估算资金需求。",
+          "分别换一组较好和较差的假设，看预算、利润和库存能否支持。"
+        ],
+        "example": "假设想每天得到5个广告订单，每100次点击预计有10单，每次点击0.8美元：约需50次点击、40美元花费。这是估算，不保证花40美元就有5单。",
+        "result": "一个预算范围，以及最影响结果的假设和资金缺口。",
+        "remember": "点击购买率未知时先写假设；不能拿类目平均值当自家已知结果。",
+        "id": "method:hanna:hanna-budget-scenario",
+        "technical_title": "预算与成本目标情景测算",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-budget-scenario.md",
+        "source_sha256": "75dce9f80fa16df3e8107baa4a5c3677708e3ae0abe59e53dcf512cf85287fef",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“想多卖几单，大概要准备多少广告费？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一个预算范围，以及最影响结果的假设和资金缺口”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-goal-setting",
@@ -364,7 +458,30 @@
       "scenario_names": [
         "库存、利润与经营计划",
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "先把“把广告做好”变成一个明确任务",
+        "when": "同时想降广告费、涨销量、涨排名，但不知道先做什么。",
+        "prepare": [
+          "目前销量、花费和利润",
+          "希望达到的结果与日期",
+          "库存、预算及人手限制"
+        ],
+        "steps": [
+          "先选一个主要目标，例如保利润或争取更多订单，并写清期限。",
+          "把当前表现和目标放在一起，检查库存、资金和产品竞争力。",
+          "把目标拆成需要维持、测试和复查的工作，给每项安排时间。"
+        ],
+        "example": "“下个月多卖一些”还不够明确。可以先写成“下个月以利润为主，在已定广告支出上限内测试新增订单”，再补目标数和复查日期。",
+        "result": "一张能用来安排工作的目标卡：现状、目标、限制、动作、检查时间。",
+        "remember": "如果销量和利润目标冲突，要明确先满足哪一个。",
+        "id": "method:hanna:hanna-goal-setting",
+        "technical_title": "亚马逊广告经营目标与管理节奏",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-goal-setting.md",
+        "source_sha256": "718888f5e920bba31c7817287e22921bc43d180e79a0a25697bf192a1068f51f",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“先把“把广告做好”变成一个明确任务”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张能用来安排工作的目标卡：现状、目标、限制、动作、检查时间”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-growth-plan",
@@ -395,7 +512,31 @@
       ],
       "scenario_names": [
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "老品销量卡住了，怎样有顺序地找增量？",
+        "when": "已有稳定出单的词，但想继续增长，担心新测试抢走核心预算。",
+        "prepare": [
+          "稳定出单来源及实际花费",
+          "产品总订单和利润",
+          "相关新词或商品候选",
+          "探索预算"
+        ],
+        "steps": [
+          "先列出稳定贡献订单的来源，给它们保留观察和资金空间。",
+          "再选有真实需求的新词、商品或其他广告类型，分批小范围测试。",
+          "同时看新测试和整个商品的结果，确认有没有带来值得保留的新增。"
+        ],
+        "example": "旧词每天稳定出单，新词测试也出了单；但商品总单量没增加。这时不能直接把新词订单全算作增长，要检查是否只是订单来源转移。",
+        "result": "核心保护名单、分批测试队列和整体增长复查表。",
+        "remember": "“新活动出了单”和“商品多出了单”是两件事。",
+        "id": "method:hanna:hanna-growth-plan",
+        "technical_title": "老品增量与替代流量测试",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-growth-plan.md",
+        "source_sha256": "86da0d9f1f39669b696fab5629a1409eaf75afdfe14165af1164efc64317e3c7",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“老品销量卡住了，怎样有顺序地找增量？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“核心保护名单、分批测试队列和整体增长复查表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-keyword-research",
@@ -428,7 +569,30 @@
       "scenario_names": [
         "关键词与报表口径",
         "新品与低曝光排障"
-      ]
+      ],
+      "reader": {
+        "title": "不知道该投哪些词，先做一份有来源的词表",
+        "when": "准备投广告或补词，但手上只有零散的大词、竞品词和自己拼的词。",
+        "prepare": [
+          "产品真实功能与用途",
+          "同类竞品",
+          "实际搜索词报告或关键词工具导出"
+        ],
+        "steps": [
+          "把各处找到的词合在一起，记录每个词从哪里来。",
+          "对照产品筛相关性，把真实买家搜索词和人工猜测词分开。",
+          "按需求和测试目的分组，在总预算内分批尝试。"
+        ],
+        "example": "报告中真实出现“insulated ring terminals”，自己又拼了一个长词。这两项可以都保留为候选，但不能说它们都有已证实的搜索需求。",
+        "result": "一份可追溯词表：词、来源、是否适合本品、已有表现、下一步。",
+        "remember": "统计购买率要把相关的零单点击也算进去，不能只看出单词。",
+        "id": "method:hanna:hanna-keyword-research",
+        "technical_title": "亚马逊广告词库与词根测试池",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-keyword-research.md",
+        "source_sha256": "cc274ecf352116b5380bdc3cbf97ea66ea889e896d5c9430829e4eb721edf095",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“不知道该投哪些词，先做一份有来源的词表”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份可追溯词表：词、来源、是否适合本品、已有表现、下一步”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-listing-improve",
@@ -457,7 +621,30 @@
       ],
       "scenario_names": [
         "Listing、文案与A+"
-      ]
+      ],
+      "reader": {
+        "title": "有人点击却不买，页面该先改什么？",
+        "when": "广告带来了相关点击，但买的人少；需要判断页面是否没讲清产品。",
+        "prepare": [
+          "当前标题、五点、图片和售价",
+          "真实产品规格与证明材料",
+          "买家搜索表达与常见疑问"
+        ],
+        "steps": [
+          "先核对买家关心的事情，页面是否已回答，同时查配送和价格等因素。",
+          "把真实特点写成具体使用好处，缺证据的功能先标待确认。",
+          "先形成可核对的修改稿，再记录修改前后同类流量的表现。"
+        ],
+        "example": "买家在搜适配线径，但页面没写线径范围：先向产品资料确认范围，再补清楚。不能为了接住搜索词，自己编一个适配范围。",
+        "result": "一份页面缺口清单和有事实依据的修改稿。",
+        "remember": "购买率低也可能来自价格、配送或流量变化，不能直接认定文案差。",
+        "id": "method:hanna:hanna-listing-improve",
+        "technical_title": "基于事实的广告转化 Listing 改进",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-listing-improve.md",
+        "source_sha256": "f7dbd575776f0be3afe24f2e292e84b5661ea42326feabaeee981ad323929327",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“有人点击却不买，页面该先改什么？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份页面缺口清单和有事实依据的修改稿”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-market-structure",
@@ -490,7 +677,30 @@
       "scenario_names": [
         "选品与产品开发",
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "类目很大，真正适合我的需求在哪里？",
+        "when": "大词竞争很强，想找与产品特点相符的细分需求。",
+        "prepare": [
+          "产品功能、规格和使用场景",
+          "相关词与词下竞品",
+          "有来源的需求及份额数据"
+        ],
+        "steps": [
+          "从产品能满足的需求出发，不只按大类名称找词。",
+          "看买家实际搜到了哪些款式、价格和用途，再看竞争是否集中。",
+          "把有需求且本品能满足的细分方向列为候选，标出证据缺口。"
+        ],
+        "example": "都叫“端子套装”，可能分别用于专项补货和混合维修。先确认买家任务及竞品形态，再判断自己的套装该接哪类需求。",
+        "result": "一个细分需求地图：谁需要、搜什么、本品是否适合、证据还缺什么。",
+        "remember": "搜索热度排名不是搜索次数；细分方向也不保证更容易盈利。",
+        "id": "method:hanna:hanna-market-structure",
+        "technical_title": "亚马逊广告流量结构与属性空间判断",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-market-structure.md",
+        "source_sha256": "237132dd1fbe6c0220956e7f8e84d2b413c7b3a2281ee9dd95abde976e23abdc",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“类目很大，真正适合我的需求在哪里？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一个细分需求地图：谁需要、搜什么、本品是否适合、证据还缺什么”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-negative-audit",
@@ -521,7 +731,31 @@
       ],
       "scenario_names": [
         "ACoS、否词与迁移"
-      ]
+      ],
+      "reader": {
+        "title": "否词前，怎样避免把好词一起挡掉？",
+        "when": "有词花钱不出单，准备否定，但担心影响正在出单的搜索词。",
+        "prepare": [
+          "完整搜索词报告",
+          "现有否定词及匹配方式",
+          "词与产品是否相关",
+          "能接受的测试损失"
+        ],
+        "steps": [
+          "先分清词是真的不适合产品，还是相关但暂时没单。",
+          "查拟否定内容会命中哪些完整搜索词，把其中已有订单也列出来。",
+          "选择能解决问题的最小范围；相关词触及费用上限时，也可先停止测试而不称其无关。"
+        ],
+        "example": "想否定“red”，但“red ring terminals”已有订单：若把red作词组否定，就可能连这条有效搜索也挡掉，应先检查完整命中范围。",
+        "result": "逐项否定候选表：原因、匹配方式、受影响搜索词、是否会伤到订单。",
+        "remember": "不能只从零单词里算某词根的效果。",
+        "id": "method:hanna:hanna-negative-audit",
+        "technical_title": "否词范围与误伤检查",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-negative-audit.md",
+        "source_sha256": "333fea1becd0dbedfd4f8bdb5d7ab5ffcfe8b303b7727c94cbc89839404dada5",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“否词前，怎样避免把好词一起挡掉？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“逐项否定候选表：原因、匹配方式、受影响搜索词、是否会伤到订单”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-new-product-launch",
@@ -554,7 +788,31 @@
       "scenario_names": [
         "新品与低曝光排障",
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "新品广告第一轮，先验证哪件事？",
+        "when": "刚上架，或上架很久但订单一直不稳定，需要重新做首轮测试。",
+        "prepare": [
+          "可售和配送情况",
+          "真实产品信息",
+          "少量相关词或商品",
+          "日预算与最多可承受的测试损失"
+        ],
+        "steps": [
+          "先确认商品可买、页面与产品一致，再决定测试目标。",
+          "在有限资金内选少量相关入口，记录每天花费和点击。",
+          "等所用报表的订单归因更新充分后，区分没获得流量和有点击却不买，再安排下一步。"
+        ],
+        "example": "第一批有的词几乎没展示，有的有点击但没单：前者先查资格和获量条件，后者还要查相关性、价格与页面，不能用同一动作处理。",
+        "result": "第一轮测试清单、资金限制和不同结果下的下一步。",
+        "remember": "不能为了等“算法学会”而突破事先约定的损失上限。",
+        "id": "method:hanna:hanna-new-product-launch",
+        "technical_title": "亚马逊广告新品测试架构与进度自查",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-new-product-launch.md",
+        "source_sha256": "db2e9e37b770f31c6f75589a06833ee2365408b3588d361e9c396a01fcb52e00",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“新品广告第一轮，先验证哪件事？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“第一轮测试清单、资金限制和不同结果下的下一步”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-organic-test",
@@ -587,7 +845,31 @@
       "scenario_names": [
         "增长、自然流量与生命周期",
         "关键词与报表口径"
-      ]
+      ],
+      "reader": {
+        "title": "想用广告带动自然表现，怎么观察？",
+        "when": "希望投某些词后自然排名或总销量改善，想判断钱花得值不值。",
+        "prepare": [
+          "相关词和真实需求证据",
+          "广告表现与商品总表现",
+          "可获取的自然排名记录",
+          "有限试验预算"
+        ],
+        "steps": [
+          "先记录投放前的广告订单、商品总订单和自然位，写明各自来源。",
+          "保留重要来源，在预算限制内测试选定关键词，并记录其他经营变化。",
+          "看总结果有没有一起改善；无法区分广告作用时，明确结论还不确定。"
+        ],
+        "example": "广告订单从10单变成15单，商品总订单仍是20单：不能据此说广告带来了5个新增自然订单，反而要检查订单来源是否在转移。",
+        "result": "一份自然表现观察记录：发生了什么、有哪些其他原因、还不能证明什么。",
+        "remember": "排名升了和广告造成排名上升，不能画等号。",
+        "id": "method:hanna:hanna-organic-test",
+        "technical_title": "自然单目标的关键词实验",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-organic-test.md",
+        "source_sha256": "7d1325a5c1d76a99dbfb80067e59242ce0e37f009da9d1bc52f36f805dc490ee",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“想用广告带动自然表现，怎么观察？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份自然表现观察记录：发生了什么、有哪些其他原因、还不能证明什么”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-report-audit",
@@ -618,7 +900,30 @@
       ],
       "scenario_names": [
         "关键词与报表口径"
-      ]
+      ],
+      "reader": {
+        "title": "两张报表对不上，先检查什么？",
+        "when": "不同导出结果矛盾，或准备汇总广告数据，不确定该用哪张表。",
+        "prepare": [
+          "原始报表及导出说明",
+          "站点、商品、日期、币种",
+          "订单归因规则"
+        ],
+        "steps": [
+          "先问要查搜索词、投放对象、广告位还是预算，选对应报表。",
+          "核对日期、商品层级、广告类型和订单计算规则是否一致。",
+          "能相加的原始量先加总，再重算比例；不直接平均各行百分比。"
+        ],
+        "example": "一行花费10、销售100，另一行花费90、销售300：总广告费占比是100÷400＝25%。如果把两行的10%和30%简单平均，会误算成20%。",
+        "result": "一份可比较字段表，以及核对后的总计和指标。",
+        "remember": "销售额为零时，花费÷销售额算不出有效比例；缺值也不能随手填零。",
+        "id": "method:hanna:hanna-report-audit",
+        "technical_title": "报表口径与加权指标",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-report-audit.md",
+        "source_sha256": "f5759ccdaeb41857f6298a117ae4cc4b8cf734dea8f850f456e5c5dc1c335f22",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“两张报表对不上，先检查什么？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份可比较字段表，以及核对后的总计和指标”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-res-per-migration",
@@ -651,7 +956,30 @@
       "scenario_names": [
         "ACoS、否词与迁移",
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "探索广告里出了好词，怎么单独管理？",
+        "when": "某个真实搜索词或商品目标已有表现，想单独投放，又怕迁移时丢订单。",
+        "prepare": [
+          "该词或商品的完整点击、订单和成本",
+          "原投放配置",
+          "新投放计划与测试上限"
+        ],
+        "steps": [
+          "先检查这条具体来源是否已有足够的表现依据，不只看整个活动平均值。",
+          "建立单独管理的投放，但暂时保护原来的有效来源。",
+          "确认新投放真能获得流量和订单后，再逐步调整原来源或预算。"
+        ],
+        "example": "旧活动每天有订单，新精准活动刚建好却零曝光：这时不能说迁移完成，也不应马上把旧来源否定掉。",
+        "result": "一张迁移进度表：旧来源、新投放、是否接住流量、何时能调整原来源。",
+        "remember": "RES指探索角色，PER指精细管理角色；不是看到“精准匹配”就已经验证盈利。",
+        "id": "method:hanna:hanna-res-per-migration",
+        "technical_title": "亚马逊广告RES到PER迁移与核心保护",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-res-per-migration.md",
+        "source_sha256": "640fbeca72b9625f051fd60e9c0b2d98af890904ddbf4c78d729ed1c07c595cd",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“探索广告里出了好词，怎么单独管理？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张迁移进度表：旧来源、新投放、是否接住流量、何时能调整原来源”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:hanna:hanna-scenario-triage",
@@ -686,7 +1014,31 @@
         "库存、利润与经营计划",
         "定价与促销",
         "新品与低曝光排障"
-      ]
+      ],
+      "reader": {
+        "title": "突然掉单、断货或大促，先排什么？",
+        "when": "销量或购买率突然变差，恰好遇到库存、配送、促销或竞争变化。",
+        "prepare": [
+          "异常发生时间",
+          "可售库存与配送",
+          "前后广告和经营报表",
+          "价格、促销及页面变更记录"
+        ],
+        "steps": [
+          "先确认商品现在能不能买、多久能送到，再确认数字是否更新完整。",
+          "把异常时间与库存、价格、促销、页面等事件对齐。",
+          "先处理有证据的障碍；恢复后只在资金限制内重测仍适用的历史有效来源。"
+        ],
+        "example": "补货已到港，但前台仍不可买：此时不能把“货到了”当成广告可恢复的依据，要等真正可售并核验配送。",
+        "result": "一份异常处置顺序和恢复后复查计划。",
+        "remember": "不要一看到掉单，就把原因都归到出价上。",
+        "id": "method:hanna:hanna-scenario-triage",
+        "technical_title": "库存促销与转化异常处置",
+        "source_path": "skills/amazon-ecommerce/hanna-amazon-ads/references/capabilities/hanna-scenario-triage.md",
+        "source_sha256": "b8303ac2c96aa7e270e73f3c23ecc854e78ff00bf7045072492c6ef6811af080",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“突然掉单、断货或大促，先排什么？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份异常处置顺序和恢复后复查计划”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:ba-share-ratio",
@@ -722,7 +1074,29 @@
       ],
       "scenario_names": [
         "关键词与报表口径"
-      ]
+      ],
+      "reader": {
+        "title": "某个词下，头部商品接单能力怎样？",
+        "when": "在看品牌分析的热门搜索词表，想比较点击份额和成交份额。",
+        "prepare": [
+          "同一词同一时期的点击份额与购买份额",
+          "要比较的是单商品还是点击前三个商品"
+        ],
+        "steps": [
+          "先固定比较对象，不把一个商品和前三个商品混算。",
+          "用购买份额除以点击份额，并保留原始两个数。",
+          "结合自家是否在表内判断能回答什么问题，缺数就先补数。"
+        ],
+        "example": "同一对象点击份额20%、购买份额30%，比值是1.5。意思是相对点击份额，它拿到的购买份额更高；不是说30%的点击都会购买。",
+        "result": "一张份额比较表及能否用于自家判断的说明。",
+        "remember": "这个比值不是实际转化率，也不是官方“好市场”标准。",
+        "id": "method:zach:ba-share-ratio",
+        "technical_title": "BA转化份额与点击份额比值",
+        "source_path": "knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/ba-share-ratio.md",
+        "source_sha256": "9338c661043fbaac5cf2a898bc02f88b1249d33210dd56cfdd3435ef41580f45",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“某个词下，头部商品接单能力怎样？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张份额比较表及能否用于自家判断的说明”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:report-sop-iteration",
@@ -757,7 +1131,30 @@
       ],
       "scenario_names": [
         "工作流程与知识管理"
-      ]
+      ],
+      "reader": {
+        "title": "怎么让AI以后按我的习惯做报表？",
+        "when": "一个报告经常做，步骤大体固定，但每次AI输出都不一样。",
+        "prepare": [
+          "你熟悉的一份输入样本",
+          "你认可的报告",
+          "具体判断规则和常见错误"
+        ],
+        "steps": [
+          "先把人工怎么做、怎么算、怎样判对错写清楚。",
+          "让AI用同一输入试做，逐项比较与目标的差别。",
+          "把真实差别补成具体规则，再用原样本和其他样本复查。"
+        ],
+        "example": "你希望按完整搜索词判断，AI却按一个词根批量贴标签。修订应明确“逐条核对完整语句”，再检查它有没有照做。",
+        "result": "一套可重复使用的报告步骤和有样本依据的修订记录。",
+        "remember": "跑出了文件不代表分析正确；不清楚的判断标准不能让AI自行编造。",
+        "id": "method:zach:report-sop-iteration",
+        "technical_title": "把熟悉报告步骤迭代成Skill",
+        "source_path": "knowledge/zach-wechat/zach-03-report-skill-iteration/references/capabilities/report-sop-iteration.md",
+        "source_sha256": "9af7f4962a8f1baa3a80716196b92ff6a5b8ac7a244c65ca52346f796e89d618",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“怎么让AI以后按我的习惯做报表？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一套可重复使用的报告步骤和有样本依据的修订记录”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:research-delivery-audit",
@@ -794,7 +1191,30 @@
       ],
       "scenario_names": [
         "选品与产品开发"
-      ]
+      ],
+      "reader": {
+        "title": "拿到选品报告，怎么检查它靠不靠谱？",
+        "when": "AI或别人交了报告、表格和看板，看起来完整，但你不确定数字有没有依据。",
+        "prepare": [
+          "报告及配套表格",
+          "原始产品数据与来源",
+          "报告使用的版本和计算规则"
+        ],
+        "steps": [
+          "先检查该交的文件和内容是否齐全。",
+          "挑关键数字，沿着报告找到表格行、原始产品和来源，再核它们是否对应。",
+          "分别记录缺文件、数字对不上、证据不足和推断过度的问题。"
+        ],
+        "example": "看板写“销量100”，底表只有100个产品：这是把“产品数量”当成“销量”。即使报告和图表都能打开，也不算验收通过。",
+        "result": "一张验收清单：哪项通过、哪里对不上、需要补什么证据。",
+        "remember": "漂亮的报告、齐全的文件和可信的结论，要分开检查。",
+        "id": "method:zach:research-delivery-audit",
+        "technical_title": "选品研究交付与证据链验收",
+        "source_path": "knowledge/zach-wechat/zach-04-product-research-evidence-audit/references/capabilities/research-delivery-audit.md",
+        "source_sha256": "29415993f568df0d0bc735f868f5b44b8fbe5dd608c535bf8c054c55a6f855a3",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“拿到选品报告，怎么检查它靠不靠谱？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张验收清单：哪项通过、哪里对不上、需要补什么证据”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:top100-attribute-audit",
@@ -831,7 +1251,30 @@
       ],
       "scenario_names": [
         "选品与产品开发"
-      ]
+      ],
+      "reader": {
+        "title": "表里有100行，就能算完整竞品分析吗？",
+        "when": "拿到Top100产品表，准备比较材质、规格或功能，但怕标注有错。",
+        "prepare": [
+          "带商品ID的原始列表",
+          "站点、类目与采集时间",
+          "属性原文和详情证据"
+        ],
+        "steps": [
+          "先去重并确认这些产品属于同一竞争范围。",
+          "对每个关键属性回查原文，把不明和冲突单列，不强行填值。",
+          "在说明缺测情况后做比较，保留原值与修正原因。"
+        ],
+        "example": "100行里有10个重复商品，而且部分标题只写“绝缘端子”，没写PVC还是尼龙：不能把它们全部当PVC来判断机会。",
+        "result": "一份属性可回查的竞品表，以及重复、未知和冲突清单。",
+        "remember": "关键词没写出来，不代表产品一定没有该功能。",
+        "id": "method:zach:top100-attribute-audit",
+        "technical_title": "Top100属性证据完整性核查",
+        "source_path": "knowledge/zach-wechat/zach-04-product-research-evidence-audit/references/capabilities/top100-attribute-audit.md",
+        "source_sha256": "48e0775d41499d26b5029f4fcf50874b70e1ad8e25044e652426563e925740cc",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“表里有100行，就能算完整竞品分析吗？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份属性可回查的竞品表，以及重复、未知和冲突清单”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:feature-evidence-provenance",
@@ -870,7 +1313,31 @@
       "scenario_names": [
         "选品与产品开发",
         "评论与买家洞察"
-      ]
+      ],
+      "reader": {
+        "title": "“用户需要这个功能”，证据能找回来吗？",
+        "when": "有人交了一份功能需求报告，里面引用了评论、词量和社区讨论。",
+        "prepare": [
+          "报告主张",
+          "配套证据表",
+          "评论或讨论原文",
+          "数据来源、单位与采集时间"
+        ],
+        "steps": [
+          "从每条重要结论往回查，看能否找到对应的原始内容。",
+          "核对来源、单位、时间和样本，检查是否只是空表或一个链接。",
+          "把查到的、查不到的和来源标错的分别记下来。"
+        ],
+        "example": "报告说“很多买家需要防水”，但评论原文找不到，或只留了搜索页面链接：这条主张应先标待补证据。",
+        "result": "一张“主张—原始证据—核查结果”的对照表。",
+        "remember": "文件都存在，不等于里面真的有有效证据。",
+        "id": "method:zach:feature-evidence-provenance",
+        "technical_title": "功能需求证据包回查检查",
+        "source_path": "knowledge/zach-wechat/zach-05-feature-demand-triangulation/references/capabilities/feature-evidence-provenance.md",
+        "source_sha256": "aafa7b6a459f379a65d4d6a87ed72a9864dd7346cadf2e1712292007af0be134",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用““用户需要这个功能”，证据能找回来吗？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张“主张—原始证据—核查结果”的对照表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:three-signal-feature-check",
@@ -909,7 +1376,31 @@
       "scenario_names": [
         "选品与产品开发",
         "评论与买家洞察"
-      ]
+      ],
+      "reader": {
+        "title": "这个新功能，是真的有人要吗？",
+        "when": "已经选好品类，想判断某项微创新值不值得做。",
+        "prepare": [
+          "明确的品类和单个功能",
+          "相关评论",
+          "可解释的搜索需求数据",
+          "买家讨论原文"
+        ],
+        "steps": [
+          "先写清要验证哪个功能，不把多个卖点混成一个问题。",
+          "分别查看评论里怎么提、有没有相关搜索、买前讨论在问什么。",
+          "并列三类证据和缺口，说明信号强弱与样本是否足够。"
+        ],
+        "example": "评论常提“收纳盒会散”，但搜索和社区资料尚未取得：可以说已有包装痛点线索，不能直接宣称三类证据都证明强需求。",
+        "result": "一个是否值得继续研究的判断，以及支持、反对和缺失证据。",
+        "remember": "数据取不到不能写成零需求，几条好评也不能代表整个市场。",
+        "id": "method:zach:three-signal-feature-check",
+        "technical_title": "功能需求三信号交叉核查",
+        "source_path": "knowledge/zach-wechat/zach-05-feature-demand-triangulation/references/capabilities/three-signal-feature-check.md",
+        "source_sha256": "adb2494d791561a208bbb3dc531d3ce86de05e23c2e0087315a763f183ea5ff9",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“这个新功能，是真的有人要吗？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一个是否值得继续研究的判断，以及支持、反对和缺失证据”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:constraint-design",
@@ -943,7 +1434,30 @@
       ],
       "scenario_names": [
         "工作流程与知识管理"
-      ]
+      ],
+      "reader": {
+        "title": "哪些步骤该让AI严格照做，哪些要灵活判断？",
+        "when": "想把工作交给AI，却发现它要么死套流程，要么自由发挥得太多。",
+        "prepare": [
+          "具体任务和工作阶段",
+          "确定的计算、字段与格式",
+          "需要判断的部分和可用证据"
+        ],
+        "steps": [
+          "把任务拆成阶段，找出已经有确定答案或规则的部分。",
+          "计算、必填项等写成检查步骤；分析选择则说明需要什么证据。",
+          "固定最终交付格式，便于不同批次比较。"
+        ],
+        "example": "成本加总必须按已确认公式计算；销量下滑的原因则要随证据排查。两部分不应都用“自由分析”，也不应都强套唯一答案。",
+        "result": "一份分阶段的AI工作说明：必须遵守什么、需要判断什么。",
+        "remember": "“灵活判断”仍需证据，不是允许AI补造事实。",
+        "id": "method:zach:constraint-design",
+        "technical_title": "按阶段设计 Skill 约束",
+        "source_path": "knowledge/zach-wechat/zach-skill-constraint-spectrum/references/capabilities/constraint-design.md",
+        "source_sha256": "3f62642e9c57303c9dcb9ff61306905f6c658a1cd64f30727bf20253127c69e5",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“哪些步骤该让AI严格照做，哪些要灵活判断？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份分阶段的AI工作说明：必须遵守什么、需要判断什么”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:diagnostic-framework",
@@ -980,7 +1494,30 @@
       "scenario_names": [
         "库存、利润与经营计划",
         "工作流程与知识管理"
-      ]
+      ],
+      "reader": {
+        "title": "销量下降，怎么避免凭感觉找原因？",
+        "when": "商品掉单，团队很快认定是竞品或广告的问题，但没有核实。",
+        "prepare": [
+          "销量变化幅度和时间",
+          "流量、点击、订单",
+          "价格、库存、评价等变更记录"
+        ],
+        "steps": [
+          "先描述究竟掉了多少、从何时开始、是突然还是慢慢下降。",
+          "列出可能原因，并写每种原因需要看到什么证据。",
+          "优先查已有线索，记录支持和反对证据，再安排下一检查。"
+        ],
+        "example": "竞品降价与自己掉单发生在同一周，可以先查，但也要看自家是否同时配送变慢；不能只凭时间接近就锁定竞品原因。",
+        "result": "一张按证据推进的排查路线，而不是一串猜测。",
+        "remember": "发现相关变化，还不等于已经证明因果。",
+        "id": "method:zach:diagnostic-framework",
+        "technical_title": "设计证据驱动的销量异常诊断",
+        "source_path": "knowledge/zach-wechat/zach-skill-constraint-spectrum/references/capabilities/diagnostic-framework.md",
+        "source_sha256": "f5cb76107b67f79f8b74e24072ea10aa440c8946639ae30e783291263d81a63e",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“销量下降，怎么避免凭感觉找原因？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张按证据推进的排查路线，而不是一串猜测”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:gotcha-loop",
@@ -1014,7 +1551,30 @@
       ],
       "scenario_names": [
         "工作流程与知识管理"
-      ]
+      ],
+      "reader": {
+        "title": "AI犯过的错误，怎样变成下次的检查项？",
+        "when": "AI反复犯同类错，你不想每次都重新提醒。",
+        "prepare": [
+          "一次真实错误的输入与输出",
+          "正确要求",
+          "用于复查的样本"
+        ],
+        "steps": [
+          "说明本来要什么、实际做成什么，找出具体差别。",
+          "把差别改写成一个能检查的动作或条件。",
+          "保留触发错误的样本，再跑一次，确认目标也仍被满足。"
+        ],
+        "example": "上次把缺失订单填成零：新增检查应是“缺失单列未知，不能自动补零”，然后用有缺值的样本核查。",
+        "result": "一条有样本依据、可复查的防错规则。",
+        "remember": "不要靠虚构数据或悄悄改变目标来让检查通过。",
+        "id": "method:zach:gotcha-loop",
+        "technical_title": "把真实失败沉淀为 Gotcha",
+        "source_path": "knowledge/zach-wechat/zach-skill-constraint-spectrum/references/capabilities/gotcha-loop.md",
+        "source_sha256": "15d5fabe30a1a87f16f1b4d9023c7a15d397d2f1bb86a2c8c6833af2a24e082b",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“AI犯过的错误，怎样变成下次的检查项？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一条有样本依据、可复查的防错规则”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:six-question-brief",
@@ -1049,7 +1609,30 @@
       ],
       "scenario_names": [
         "工作流程与知识管理"
-      ]
+      ],
+      "reader": {
+        "title": "想做一个运营Skill，先把需求说清楚",
+        "when": "希望AI自动完成某项重复工作，但还说不清具体要它做什么。",
+        "prepare": [
+          "一个实际任务",
+          "你现在的人工做法",
+          "你认可的输入和输出样本"
+        ],
+        "steps": [
+          "说清业务背景和目标，再描述人工从输入到结果怎么做。",
+          "补齐关键判断标准、例外和风险。",
+          "约定以后怎样发起任务，以及交给谁、输出什么格式。"
+        ],
+        "example": "“帮我优化广告”太宽。可以收窄成“用这份完整搜索词表给出逐词去向，附依据和受影响范围，先输出审核表”。",
+        "result": "一份可以继续编写Skill的需求说明。",
+        "remember": "这张卡负责把需求讲清，不代表Skill已经写好或验证通过。",
+        "id": "method:zach:six-question-brief",
+        "technical_title": "用六问把业务经验变成 Skill 需求",
+        "source_path": "knowledge/zach-wechat/zach-seller-skill-six-questions/references/capabilities/six-question-brief.md",
+        "source_sha256": "531774cba0eb3fee45ef4094f82d2ebd096241e6dd76cfe2e5a630f36e56ca89",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“想做一个运营Skill，先把需求说清楚”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份可以继续编写Skill的需求说明”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:listing-language-gap",
@@ -1087,7 +1670,30 @@
       "scenario_names": [
         "Listing、文案与A+",
         "关键词与报表口径"
-      ]
+      ],
+      "reader": {
+        "title": "买家在搜的内容，页面有没有回答？",
+        "when": "搜索词报告里出现了真实属性或场景需求，想用来改善页面。",
+        "prepare": [
+          "有实际点击的完整搜索词",
+          "当前标题与五点等页面内容",
+          "真实产品能力"
+        ],
+        "steps": [
+          "找出搜索词中的属性和使用场景，理解买家到底在问什么。",
+          "检查页面是否已用别的说法回答，不只查有没有一模一样的词。",
+          "对未回答的需求先核产品事实，再决定补内容还是标不适合。"
+        ],
+        "example": "买家搜“for 16 AWG”，页面只写“多规格”。先确认产品确实适配该线径，再补清楚；产品不支持就不能靠埋词迎合。",
+        "result": "一张需求与页面表达的缺口表。",
+        "remember": "页面没写和产品没有，是两种不同问题。",
+        "id": "method:zach:listing-language-gap",
+        "technical_title": "把属性场景搜索词转成 Listing 内容反馈",
+        "source_path": "knowledge/zach-wechat/zach-search-term-evidence-review/references/capabilities/listing-language-gap.md",
+        "source_sha256": "827050c60e50593be9e548770da6da4b8467146e61312de86aad78aa407bc579",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“买家在搜的内容，页面有没有回答？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张需求与页面表达的缺口表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:search-term-evidence",
@@ -1125,7 +1731,31 @@
       "scenario_names": [
         "关键词与报表口径",
         "ACoS、否词与迁移"
-      ]
+      ],
+      "reader": {
+        "title": "一条搜索词，该保留、继续测，还是处理？",
+        "when": "看搜索词报告时，单个指标给不出稳妥答案。",
+        "prepare": [
+          "同一商品的完整搜索词表现",
+          "分析窗口与归因状态",
+          "产品相关性和成本目标",
+          "所用规则版本"
+        ],
+        "steps": [
+          "先把词放回对应商品和时间范围，核对点击、订单、花费。",
+          "同时看它是否相关、贡献多少、成本是否能承受，不只看一个百分比。",
+          "证据矛盾或样本不够就保留待判断，明确需要什么数据再决定。"
+        ],
+        "example": "一个相关词只有少量点击而零单，不足以说它肯定无效；但若已触及事先约定的损失上限，可以先停止花费。",
+        "result": "逐词去向表：保留、有限测试、处理候选或待补证据。",
+        "remember": "不同版本的分类和阈值要写清，不能把旧文章与新脚本混成一套规则。",
+        "id": "method:zach:search-term-evidence",
+        "technical_title": "审查搜索词判断的证据与保守分流",
+        "source_path": "knowledge/zach-wechat/zach-search-term-evidence-review/references/capabilities/search-term-evidence.md",
+        "source_sha256": "e13c6e8fa53356ec7e43299fdbf0759b910c81a880b3eda2ab562f9817d54ded",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“一条搜索词，该保留、继续测，还是处理？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“逐词去向表：保留、有限测试、处理候选或待补证据”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:context-gap-audit",
@@ -1163,7 +1793,30 @@
       "scenario_names": [
         "工作流程与知识管理",
         "库存、利润与经营计划"
-      ]
+      ],
+      "reader": {
+        "title": "AI看过报表，为什么还是不懂你的生意？",
+        "when": "同样的数据，上次和这次给出相反建议，或忽略了团队的实际限制。",
+        "prepare": [
+          "这次决策问题",
+          "利润、库存和策略",
+          "上次动作的理由、日期和结果"
+        ],
+        "steps": [
+          "先列做决定真正需要哪些业务条件，不只提供当期广告数字。",
+          "回查以前为什么采取某个动作，后来发生了什么。",
+          "把已确认条件和未知项整理成背景说明，交给下一次分析使用。"
+        ],
+        "example": "报表显示低成本，AI建议加预算；但你其实三天后可能断货。库存约束应成为这次决策的明确输入。",
+        "result": "一份缺失背景清单和可回查的决策背景记录。",
+        "remember": "不能把猜测写成团队过去已确认的决定。",
+        "id": "method:zach:context-gap-audit",
+        "technical_title": "审计经营决策的业务上下文缺口",
+        "source_path": "knowledge/zach-wechat/zach-business-context-memory-audit/references/capabilities/context-gap-audit.md",
+        "source_sha256": "c8c4de32af39fb76296cab5cbb86ba6873329436868ded46dbd6b773ec03c47d",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“AI看过报表，为什么还是不懂你的生意？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份缺失背景清单和可回查的决策背景记录”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:formal-page-draft",
@@ -1198,7 +1851,30 @@
       ],
       "scenario_names": [
         "工作流程与知识管理"
-      ]
+      ],
+      "reader": {
+        "title": "怎样把零散资料整理成一张以后能接着用的记录？",
+        "when": "信息散在文章、聊天和报表里，下一次又要从头解释。",
+        "prepare": [
+          "明确的商品或决策主题",
+          "原始材料及日期",
+          "已确认结论和未解决问题"
+        ],
+        "steps": [
+          "先固定这张记录围绕谁、什么问题，避免把多个对象混在一起。",
+          "用来源支持当前结论，另列过去的变化和日期。",
+          "把待确认推断与下一步问题单独放好，关联相关对象。"
+        ],
+        "example": "记录一次调价时，同时保留改价原因、旧新价格、发生日期和已观察结果；没有复查结果的部分写“待复查”。",
+        "result": "一张带来源、时间和待办项的业务记录草稿。",
+        "remember": "保存了文档，不等于检索系统一定已经收录并能找对。",
+        "id": "method:zach:formal-page-draft",
+        "technical_title": "把来源证据编成可追溯业务页面草案",
+        "source_path": "knowledge/zach-wechat/zach-business-context-memory-audit/references/capabilities/formal-page-draft.md",
+        "source_sha256": "604ab4720092a542c71e2595d15e726c8216f932048d7f46949f4bf3348c7044",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“怎样把零散资料整理成一张以后能接着用的记录？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张带来源、时间和待办项的业务记录草稿”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:recall-eval-design",
@@ -1233,7 +1909,30 @@
       ],
       "scenario_names": [
         "工作流程与知识管理"
-      ]
+      ],
+      "reader": {
+        "title": "知识存进去了，下次真的能找出来吗？",
+        "when": "已经有知识库或记忆，但担心AI找错商品、旧结论或出处。",
+        "prepare": [
+          "固定的一组问题",
+          "每题应找到的资料、日期和出处",
+          "实际检索回答"
+        ],
+        "steps": [
+          "先写期望答案和正确来源，再去提问，避免看完回答才改标准。",
+          "逐题检查对象、时间、新旧结论和引用是否正确。",
+          "修正资料或索引后，用同一组问题复查。"
+        ],
+        "example": "问“这款上次为什么降预算”，正确答案必须对应那款商品和那次日期。返回另一款的好建议，也算找错。",
+        "result": "一份检索检查表：找对、找错、缺失和需要修正的地方。",
+        "remember": "一次找到不代表以后所有问题都能找到。",
+        "id": "method:zach:recall-eval-design",
+        "technical_title": "设计固定问题并审查记忆召回结果",
+        "source_path": "knowledge/zach-wechat/zach-business-context-memory-audit/references/capabilities/recall-eval-design.md",
+        "source_sha256": "12062c1b3dab4b965d55a40905942a154cefb6ff1136dbe6dd86b6515f1ee26c",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“知识存进去了，下次真的能找出来吗？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份检索检查表：找对、找错、缺失和需要修正的地方”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:cvr-candidate-score",
@@ -1271,7 +1970,30 @@
       "scenario_names": [
         "增长、自然流量与生命周期",
         "关键词与报表口径"
-      ]
+      ],
+      "reader": {
+        "title": "一条转化率预警线，报得准不准？",
+        "when": "已经有“低于某购买率就预警”的候选线，想检查是否值得保留。",
+        "prepare": [
+          "对齐日期的购买率与后续排名事件",
+          "预警触发记录",
+          "候选线和观察时间定义"
+        ],
+        "steps": [
+          "先确定什么叫风险事件，以及预警后看多长时间。",
+          "数清发了多少次警报、命中多少次、漏了多少次。",
+          "比较误报和漏报，再决定该线用于提醒还是更严格的复核。"
+        ],
+        "example": "某线触发10次，其中4次后来出现所定义风险；同期一共发生5次风险。它命中了4/10次警报，并找到了4/5次风险，两个角度要一起看。",
+        "result": "候选预警线的命中、误报与漏报统计。",
+        "remember": "历史里最好的线，不保证未来仍好，也不能证明低购买率导致排名下降。",
+        "id": "method:zach:cvr-candidate-score",
+        "technical_title": "复算CVR候选阈值的预警统计并核对选线",
+        "source_path": "knowledge/zach-wechat/zach-cvr-warning-audit/references/capabilities/cvr-candidate-score.md",
+        "source_sha256": "7537f0b8fe0be1133df5192bcfb42cf4756cf7fd8dbc3a4879d5e8ea958b0db4",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“一条转化率预警线，报得准不准？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“候选预警线的命中、误报与漏报统计”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:cvr-input-audit",
@@ -1309,7 +2031,30 @@
       "scenario_names": [
         "增长、自然流量与生命周期",
         "关键词与报表口径"
-      ]
+      ],
+      "reader": {
+        "title": "分析购买率和排名之前，先把两份数据对齐",
+        "when": "想看购买率下降会不会伴随排名变差，但业务报表和排名数据来自不同地方。",
+        "prepare": [
+          "每日访问、购买率、广告购买率和订单",
+          "同商品同站点的每日关键词自然排名",
+          "日期与商品映射"
+        ],
+        "steps": [
+          "先确认两份资料都指向同一个商品和市场。",
+          "按日期对齐，把缺日期、缺字段和不同统计定义列出来。",
+          "说明哪些天可用、哪些比较做不了，再决定是否继续分析。"
+        ],
+        "example": "业务报表是父体，排名却是其中一个子体：不能直接当同一商品计算，应先补清对应关系和能比较的范围。",
+        "result": "一张数据可用性表和待补字段清单。",
+        "remember": "这张卡只检查输入，还不会替你算出预警线。",
+        "id": "method:zach:cvr-input-audit",
+        "technical_title": "CVR与排名交叉分析的输入审计",
+        "source_path": "knowledge/zach-wechat/zach-cvr-warning-audit/references/capabilities/cvr-input-audit.md",
+        "source_sha256": "c1a9d63ee08d88396a50a2e94737a02f3c6d81678b5920b3e4eec55524181ec8",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“分析购买率和排名之前，先把两份数据对齐”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张数据可用性表和待补字段清单”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:cvr-warning-interpretation",
@@ -1346,7 +2091,30 @@
       "scenario_names": [
         "增长、自然流量与生命周期",
         "Listing、文案与A+"
-      ]
+      ],
+      "reader": {
+        "title": "收到购买率预警后，下一步看哪里？",
+        "when": "已经有经过回测的观察线和危险线，但不知道两种提示怎样用。",
+        "prepare": [
+          "你自己的预警线定义",
+          "整体与广告购买率",
+          "当期流量、页面、价格和配送变化"
+        ],
+        "steps": [
+          "观察线用于较早提醒，先确认数字并开始查原因。",
+          "危险线用于更严格复核，但仍要看真实业务变化。",
+          "比较整体与广告购买率是否一起变差，再列需要验证的方向。"
+        ],
+        "example": "整体购买率下降、广告购买率稳定，可以先查新增非广告流量是否改变；这只是排查方向，不能直接认定某个站外渠道有问题。",
+        "result": "一份分层排查顺序，而不是见线就自动停广告。",
+        "remember": "未回测的随意百分比，不能直接当你商品的危险线。",
+        "id": "method:zach:cvr-warning-interpretation",
+        "technical_title": "三条CVR预警线的分工解读",
+        "source_path": "knowledge/zach-wechat/zach-cvr-warning-audit/references/capabilities/cvr-warning-interpretation.md",
+        "source_sha256": "974384d2ae79796d030cec164a5427fba4d43e1df4806439326a7a8fb874c1dd",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“收到购买率预警后，下一步看哪里？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份分层排查顺序，而不是见线就自动停广告”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:confirmed-deal-cap",
@@ -1381,7 +2149,31 @@
       ],
       "scenario_names": [
         "定价与促销"
-      ]
+      ],
+      "reader": {
+        "title": "多条促销价格限制同时存在，最多能报多少？",
+        "when": "后台或活动规则给出多个价格上限，想算最终候选促销价。",
+        "prepare": [
+          "当前确认的各项基准价格",
+          "对应折扣要求",
+          "后台另给的上限",
+          "站点与活动日期"
+        ],
+        "steps": [
+          "每条要求分别计算一个允许上限，写清来源。",
+          "找出其中最小值，它决定必须同时满足时的最紧限制。",
+          "再检查利润和活动其他条件，交给后台核验。"
+        ],
+        "example": "假设已确认的三条上限分别是18、17和19美元，那么同时满足它们的候选上限是17美元；这不是当前所有活动的通用规则。",
+        "result": "候选最高价、限制它的那条规则和计算过程。",
+        "remember": "旧文章的折扣比例不能直接当本期官方要求。",
+        "id": "method:zach:confirmed-deal-cap",
+        "technical_title": "已确认价格约束的上限计算",
+        "source_path": "knowledge/zach-wechat/zach-reference-price-audit/references/capabilities/confirmed-deal-cap.md",
+        "source_sha256": "f7a5979879895c3b3a62e3cde2b9a675783d27d1ee218ee518930770485d7404",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“多条促销价格限制同时存在，最多能报多少？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“候选最高价、限制它的那条规则和计算过程”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:price-evidence-audit",
@@ -1416,7 +2208,31 @@
       ],
       "scenario_names": [
         "定价与促销"
-      ]
+      ],
+      "reader": {
+        "title": "促销价过不了，是哪个价格记录在限制？",
+        "when": "后台填了价格，但前台参考价、折扣展示或促销资格不如预期。",
+        "prepare": [
+          "同一商品的站点和日期",
+          "前后台价格截图",
+          "价格历史与近期促销记录",
+          "当前后台提示"
+        ],
+        "steps": [
+          "把当前售价、前台参考价、历史低价和促销记录分别列出来。",
+          "标清哪些已显示、哪些只是后台填写，找缺失或冲突。",
+          "按本期后台条件补查原因，再评估动作。"
+        ],
+        "example": "后台填了某个参考价，前台却没展示：先记录并核验证状态，不应直接假定提价后等几天就一定恢复。",
+        "result": "一份价格证据表及需要补查的限制。",
+        "remember": "填进后台、前台展示和通过资格核验，是三个不同状态。",
+        "id": "method:zach:price-evidence-audit",
+        "technical_title": "促销前价格证据审计",
+        "source_path": "knowledge/zach-wechat/zach-reference-price-audit/references/capabilities/price-evidence-audit.md",
+        "source_sha256": "7f1be6b4c43b0616c7cc1073edcf10004a20000a5ca0c31d34168f1d5f1c0f8f",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“促销价过不了，是哪个价格记录在限制？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份价格证据表及需要补查的限制”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:affiliate-cost-ledger",
@@ -1452,7 +2268,32 @@
       "scenario_names": [
         "图片与站外传播",
         "库存、利润与经营计划"
-      ]
+      ],
+      "reader": {
+        "title": "达人或联盟带单，实际多付了多少钱？",
+        "when": "比较联盟、达人或其他站外渠道，不能只看宣传佣金率。",
+        "prepare": [
+          "同口径销售额",
+          "平台常规佣金",
+          "渠道加佣和服务费",
+          "返还资格与到账时间",
+          "预计单量"
+        ],
+        "steps": [
+          "先区分本来就会付的费用和这个渠道额外带来的费用。",
+          "把固定费、按单费用和可能返还分别算，不提前当已到账。",
+          "同时列总成本、额外成本和眼下现金需要付多少。"
+        ],
+        "example": "平台原佣金本来就要付，渠道又加收一笔：比较新渠道时要看额外费用；可能后续收到的返还，应另列资格和到账时间。",
+        "result": "一张渠道成本与现金支出对比表。",
+        "remember": "历史费率只是来源例子，实际计算使用已确认的当前参数。",
+        "id": "method:zach:affiliate-cost-ledger",
+        "technical_title": "联盟渠道增量成本与到账时点核算",
+        "source_path": "knowledge/zach-wechat/zach-affiliate-cost-attribution/references/capabilities/affiliate-cost-ledger.md",
+        "source_sha256": "83f4435d60af378732533a12682d75248d06718076ea9d61a85560d8ec3c3de2",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“达人或联盟带单，实际多付了多少钱？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张渠道成本与现金支出对比表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:attribution-evidence-audit",
@@ -1488,7 +2329,31 @@
       "scenario_names": [
         "图片与站外传播",
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "联盟说这单是它带来的，应该怎么核？",
+        "when": "多个站外渠道都声称带单，或要弄清什么订单会计佣。",
+        "prepare": [
+          "当前渠道合同或规则",
+          "点击与计佣窗口",
+          "适用商品",
+          "后台归因结果及来源"
+        ],
+        "steps": [
+          "先确认使用的计划和工具，不把统计工具当返佣计划。",
+          "列清何种点击、多久之内、哪些商品会计佣，以及谁付费。",
+          "核对后台记录；订单被记给某渠道后，再另问它是否真的增加了总成交。"
+        ],
+        "example": "同一买家先看达人内容再点别的链接，不能仅凭达人说法分配佣金，要查该计划实际适用的归因规则。",
+        "result": "一张计佣条件与证据表，以及仍需验证的问题。",
+        "remember": "被记给渠道的订单，不一定全是没有该渠道就不会发生的新增。",
+        "id": "method:zach:attribution-evidence-audit",
+        "technical_title": "联盟归因规则与增量证据审计",
+        "source_path": "knowledge/zach-wechat/zach-affiliate-cost-attribution/references/capabilities/attribution-evidence-audit.md",
+        "source_sha256": "fa365580686b6f949eb26d8083578478580167934306877ea480001ec478dbc0",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“联盟说这单是它带来的，应该怎么核？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张计佣条件与证据表，以及仍需验证的问题”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:fabe-listing-draft",
@@ -1522,7 +2387,31 @@
       ],
       "scenario_names": [
         "Listing、文案与A+"
-      ]
+      ],
+      "reader": {
+        "title": "五点怎么写，才能把特点讲成有依据的好处？",
+        "when": "产品参数很多，但五点卖点写得空泛，或者AI开始夸大功能。",
+        "prepare": [
+          "已确认的功能和规格",
+          "目标用户与使用情境",
+          "支持承诺的材料",
+          "相关关键词"
+        ],
+        "steps": [
+          "每条先找一个真实特点，再说明它在使用中有什么便利。",
+          "把便利落到具体人的具体场景，并附能支持的证据。",
+          "写成自然的五点草稿，缺证据的主张保留待补。"
+        ],
+        "example": "已确认盒内有分格，可以写清便于区分哪些规格；如果没有测试，不能顺手写成“运输中绝不会混格”。",
+        "result": "一份五点草稿和每条卖点对应的证据。",
+        "remember": "FABE就是特点、优势、利益、证据；写出来不代表保证收录和排名。",
+        "id": "method:zach:fabe-listing-draft",
+        "technical_title": "带证据约束的FABE五点草稿",
+        "source_path": "knowledge/zach-wechat/zach-terminology-framework-brief/references/capabilities/fabe-listing-draft.md",
+        "source_sha256": "add8a1cd575834d64feb6503b5f2120ca2d8e15b0a139085c5611efa8fdd91fd",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“五点怎么写，才能把特点讲成有依据的好处？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份五点草稿和每条卖点对应的证据”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:jtbd-review-evidence",
@@ -1558,7 +2447,30 @@
       ],
       "scenario_names": [
         "评论与买家洞察"
-      ]
+      ],
+      "reader": {
+        "title": "读评论时，怎样找到买家真正想完成的事？",
+        "when": "想从评论寻找产品改进或文案方向，却总停留在“质量好、价格贵”。",
+        "prepare": [
+          "带商品与变体来源的评论原文",
+          "可追溯评论标识",
+          "待研究的产品问题"
+        ],
+        "steps": [
+          "先摘出买家提到的时间、地点、使用任务和困难。",
+          "分清买前想解决什么、使用后得到什么、仍没解决什么。",
+          "每条洞察附原文，没提到的身份和动机写未知。"
+        ],
+        "example": "“周末修车时少跑一趟商店”可以支持“维修时希望手边备齐”的线索；不能据此编成所有买家都是专业修车师傅。",
+        "result": "一张“使用任务—困难—原文—改进候选”的评论洞察表。",
+        "remember": "JTBD可以理解为“买家买它来完成什么事”；少量评论不代表整个市场。",
+        "id": "method:zach:jtbd-review-evidence",
+        "technical_title": "带原文证据的JTBD评论分析",
+        "source_path": "knowledge/zach-wechat/zach-terminology-framework-brief/references/capabilities/jtbd-review-evidence.md",
+        "source_sha256": "c440a7cd5311804af82365de2f1da030a341d0df73b8cd79bd5fdd36fa960133",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“读评论时，怎样找到买家真正想完成的事？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张“使用任务—困难—原文—改进候选”的评论洞察表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "method:zach:terminology-preflight",
@@ -1593,7 +2505,30 @@
       ],
       "scenario_names": [
         "工作流程与知识管理"
-      ]
+      ],
+      "reader": {
+        "title": "进一个陌生领域，先弄懂哪些词就够了？",
+        "when": "和AI讨论一个新任务，普通说法容易让它理解偏，专业词又看不懂。",
+        "prepare": [
+          "你要完成什么",
+          "已经掌握的资料",
+          "所属领域"
+        ],
+        "steps": [
+          "从任务需要出发挑少量有用术语，删掉只显得专业的词。",
+          "查可靠定义，再解释它会怎样改变当前问题的问法。",
+          "给每个词配一组白话与专业表达对照，按先后顺序学习。"
+        ],
+        "example": "你说“一个订单花多少广告费”，对应每单广告成本CPA；补上订单、花费和期间后，比只说“广告太贵”更容易得到可核算答案。",
+        "result": "少量必要术语、白话解释和可直接复用的问法。",
+        "remember": "这一步只是在准备任务，不等于已经完成广告或选品分析。",
+        "id": "method:zach:terminology-preflight",
+        "technical_title": "任务前的专业术语准备",
+        "source_path": "knowledge/zach-wechat/zach-terminology-framework-brief/references/capabilities/terminology-preflight.md",
+        "source_sha256": "f163d523c0cff512738ae1b31c3820fa3155c0ad0b68d61b33a1af4156846452",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“进一个陌生领域，先弄懂哪些词就够了？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“少量必要术语、白话解释和可直接复用的问法”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.qa229.competitor-price-triage",
@@ -1627,7 +2562,30 @@
       ],
       "scenario_names": [
         "定价与促销"
-      ]
+      ],
+      "reader": {
+        "title": "竞品降价了，我要不要跟着降？",
+        "when": "竞品降价或做优惠，你的订单也变少，不知道先观察还是马上跟。",
+        "prepare": [
+          "竞品价格变化和结束日期",
+          "自家前后点击、订单和成本",
+          "当前售价、利润、库存与配送"
+        ],
+        "steps": [
+          "先分清是限时优惠、持续降价，还是暂时不知道。",
+          "核对自家表现何时变化，同时查配送、页面和其他事件。",
+          "按证据提出可撤回的小范围方案，写复查时间和允许恢复的旧值。"
+        ],
+        "example": "竞品只做三天优惠，可以评估临时应对；但若自己的配送也突然变慢，不能把所有掉单都归因于对方降价。",
+        "result": "一份价格事件记录和有条件的应对方案。",
+        "remember": "长期未知先写未知，不自动按永久降价来处理。",
+        "id": "cap.apollo.qa229.competitor-price-triage",
+        "technical_title": "竞品价格事件分流",
+        "source_path": "knowledge/apollo-wechat/qa229-competitor-price-defense/references/capabilities/competitor-price-triage.md",
+        "source_sha256": "3923ddc01c0898bd35d826d6a108597dbccd9388382f0697825356a333f202e2",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“竞品降价了，我要不要跟着降？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份价格事件记录和有条件的应对方案”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.qa229.core-defense-and-alternative-traffic",
@@ -1661,7 +2619,31 @@
       ],
       "scenario_names": [
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "核心流量越来越贵，怎样保护订单又找替代？",
+        "when": "核心词仍在出单，但竞争加剧、成本上升，想降低对它的依赖。",
+        "prepare": [
+          "具体核心词或商品目标及成熟表现",
+          "每单利润和广告成本",
+          "相关新入口",
+          "测试资金"
+        ],
+        "steps": [
+          "用真实贡献列保护名单，不把所有广告都叫核心。",
+          "核对这些来源的成本是否能承受，再选适配的长尾、场景或商品测试。",
+          "新方向证明能接住有价值的订单后，再逐步评估原来源。"
+        ],
+        "example": "一个大词贡献了主要订单，长尾目前只有猜测：可以给长尾有限测试额度，但不能先把大词全部关掉等它接班。",
+        "result": "核心保护表、替代候选和分批复查计划。",
+        "remember": "替代流量更便宜或有新增，都需要实际验证。",
+        "id": "cap.apollo.qa229.core-defense-and-alternative-traffic",
+        "technical_title": "核心防守与替代流量",
+        "source_path": "knowledge/apollo-wechat/qa229-competitor-price-defense/references/capabilities/core-defense-and-alternative-traffic.md",
+        "source_sha256": "029ba6be02326cc12a3fb9e4167ee434adf6c15df56dc396e0772a35d2e842e4",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“核心流量越来越贵，怎样保护订单又找替代？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“核心保护表、替代候选和分批复查计划”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.qa228.marginal-budget-and-traffic",
@@ -1697,7 +2679,31 @@
       "scenario_names": [
         "预算、竞价与广告位",
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "预算加了，销量为什么没跟着涨？",
+        "when": "提高广告预算后，总销量没有明显改善，想查钱是否用在了新需求上。",
+        "prepare": [
+          "调整前后实际花费、点击和订单",
+          "原预算及耗尽情况",
+          "商品总销量",
+          "其他经营变化"
+        ],
+        "steps": [
+          "先确认改的是预算额度，还是实际花费也增加了。",
+          "比较新增花费带来了什么点击、订单和成本，核对总结果。",
+          "保留仍有价值的来源，再考虑有真实需求的新入口。"
+        ],
+        "example": "预算从30改成50美元，但每天实际仍花20美元：并没有多花预算。先查获量条件，不能据此说“加钱完全没用”。",
+        "result": "一张新增支出与结果对照表，以及下一步要查的瓶颈。",
+        "remember": "广告点击次数不能直接除以市场搜索次数来判断需求已经买满。",
+        "id": "cap.apollo.qa228.marginal-budget-and-traffic",
+        "technical_title": "边际预算与新流量入口审查",
+        "source_path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift/references/capabilities/marginal-budget-and-traffic.md",
+        "source_sha256": "170d4068fac51730f29127976cd586a5e00816eee1fb9ec3e18feb8662e28620",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“预算加了，销量为什么没跟着涨？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张新增支出与结果对照表，以及下一步要查的瓶颈”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.qa228.bid-placement-experiment",
@@ -1731,7 +2737,30 @@
       ],
       "scenario_names": [
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "想降低点击成本，怎么改出价才看得懂结果？",
+        "when": "准备调基础出价或位置加价，想知道是否真的改善订单成本。",
+        "prepare": [
+          "旧设置和位置报告",
+          "各位置点击、订单与花费",
+          "允许的测试支出和恢复条件"
+        ],
+        "steps": [
+          "先保存旧值与基线，选一个主要变量小范围测试。",
+          "看实际获得了哪些位置、多少点击和订单，而不只看设置值。",
+          "比较每单广告成本与重要订单是否受损，再决定保留或恢复。"
+        ],
+        "example": "点击价从1降到0.8美元，但每单需要的点击更多了，最终每单广告费反而增加。这不能称为降成本成功。",
+        "result": "一份设置前后与真实成本的实验记录。",
+        "remember": "位置加价归零也不能保证完全不出现在该位置。",
+        "id": "cap.apollo.qa228.bid-placement-experiment",
+        "technical_title": "基础竞价与位置受控成本实验",
+        "source_path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift/references/capabilities/bid-placement-experiment.md",
+        "source_sha256": "20d9def94e42f73fdd4792dc607b7929e2861ea326683dff563ba2713e41de12",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“想降低点击成本，怎么改出价才看得懂结果？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份设置前后与真实成本的实验记录”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.qa228.organic-lift-evidence",
@@ -1765,7 +2794,31 @@
       ],
       "scenario_names": [
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "广告多出单，等于自然销量被带起来了吗？",
+        "when": "想计算广告对自然表现的帮助，或考虑停投验证，但证据不清楚。",
+        "prepare": [
+          "广告花费与归因销售",
+          "商品总销售和订单",
+          "可得自然排名",
+          "价格、促销和库存变化"
+        ],
+        "steps": [
+          "先分开看广告结果、总经营结果和自然排名，不把它们当同一种数据。",
+          "记录同期变化，查是否有可比较的对照和其他影响因素。",
+          "无法确认广告贡献时保留未知，不为算一个比例而全部停投。"
+        ],
+        "example": "广告费不变，总销售额增加，所以广告费占总销售额下降。它不能单独说明多出的销售是自然单，也可能受售价变化影响。",
+        "result": "一份已观察事实与尚不能证明的关系清单。",
+        "remember": "词级自然订单可能没有直接数据，不能把不同报表硬相减来补造。",
+        "id": "cap.apollo.qa228.organic-lift-evidence",
+        "technical_title": "自然增量指标与证据审计",
+        "source_path": "knowledge/apollo-wechat/qa228-ad-marginality-and-organic-lift/references/capabilities/organic-lift-evidence.md",
+        "source_sha256": "f4d06a96e160bba71f116f2baed4a2eee44c72e3241ddf180f7f7eb16e0e27d7",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“广告多出单，等于自然销量被带起来了吗？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份已观察事实与尚不能证明的关系清单”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.qa227.price-transition-and-rollback",
@@ -1799,7 +2852,31 @@
       ],
       "scenario_names": [
         "定价与促销"
-      ]
+      ],
+      "reader": {
+        "title": "想提价，怎样边观察边保留退路？",
+        "when": "成本上涨或想改善利润，但担心提价后订单掉得太快。",
+        "prepare": [
+          "旧价、新价候选和到手价",
+          "完整费用",
+          "销量与购买表现",
+          "允许的损失和可恢复价格"
+        ],
+        "steps": [
+          "先明确为什么提价，以及每单实际能多留下多少。",
+          "记录页面价值表达和其他变化，安排一次可观察的调整。",
+          "到约定节点联看订单与利润，满足预设条件就停止或恢复。"
+        ],
+        "example": "提价后每单利润可能增加，但订单也可能减少，所以应比较总利润与成本；不能只因为单价更高就宣布提价成功。",
+        "result": "一份价格过渡计划：改多少、看什么、何时复查、什么情况下退回。",
+        "remember": "本文不给所有商品通用的提价幅度或固定等待天数。",
+        "id": "cap.apollo.qa227.price-transition-and-rollback",
+        "technical_title": "提价过渡与回退",
+        "source_path": "knowledge/apollo-wechat/qa227-mature-product-recovery/references/capabilities/price-transition-and-rollback.md",
+        "source_sha256": "249e53b5c2b2c045d4ae9e631e65a2ab6205d6a721f7c1c02102171dae8e6bd3",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“想提价，怎样边观察边保留退路？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份价格过渡计划：改多少、看什么、何时复查、什么情况下退回”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.qa227.mature-product-decline-triage",
@@ -1835,7 +2912,31 @@
       "scenario_names": [
         "增长、自然流量与生命周期",
         "库存、利润与经营计划"
-      ]
+      ],
+      "reader": {
+        "title": "老品一直掉单，别急着再建广告组",
+        "when": "老品流量、订单或排名持续下滑，新增组也没明显改善。",
+        "prepare": [
+          "前后曝光、点击和订单",
+          "可售与配送",
+          "价格、评价、页面和竞品事件",
+          "现有投放覆盖"
+        ],
+        "steps": [
+          "先查商品可买与数据，再定位掉在展示、点击还是购买。",
+          "把变化和经营事件对齐，查最有证据的原因。",
+          "修复已发现的问题，再决定是否需要补投放或调整结构。"
+        ],
+        "example": "如果展示差不多，点击后购买变少，应重点查价格、配送、页面和流量组成；只是新增组不一定能修复这些问题。",
+        "result": "一份老品下滑的原因证据表和优先修复清单。",
+        "remember": "“需求还在”也需要证据，不能直接说份额一定被竞品抢走。",
+        "id": "cap.apollo.qa227.mature-product-decline-triage",
+        "technical_title": "老品下滑的漏斗与经营事件诊断",
+        "source_path": "knowledge/apollo-wechat/qa227-mature-product-recovery/references/capabilities/mature-product-decline-triage.md",
+        "source_sha256": "7162179a7f929617fb50f8f92245f042b00b93f6290d81927893721e85de3a7e",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“老品一直掉单，别急着再建广告组”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份老品下滑的原因证据表和优先修复清单”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.qa227.ad-group-coverage-review",
@@ -1871,7 +2972,31 @@
       "scenario_names": [
         "增长、自然流量与生命周期",
         "ACoS、否词与迁移"
-      ]
+      ],
+      "reader": {
+        "title": "没单的广告组，该留还是停？",
+        "when": "广告组很多，有些长期没单，想精简但怕丢掉唯一覆盖。",
+        "prepare": [
+          "组内完整词和商品目标",
+          "其他组的实际覆盖与表现",
+          "当前设置",
+          "测试成本与样本"
+        ],
+        "steps": [
+          "逐个看组里到底投了什么，不只看组总计。",
+          "查同一需求是否在别处真实投放并获得订单，同时核商品和匹配方式。",
+          "结合相关性、花费上限与保留目的，给保留、继续测或暂停候选。"
+        ],
+        "example": "两个组都写同一个词，但投的是不同商品：这不算已经有完全相同的替代来源，不能仅按词名删重。",
+        "result": "一张广告覆盖与去留表。",
+        "remember": "唯一覆盖不等于可以无限花费；暂停也不等于删除历史记录。",
+        "id": "cap.apollo.qa227.ad-group-coverage-review",
+        "technical_title": "广告组覆盖与去留审查",
+        "source_path": "knowledge/apollo-wechat/qa227-mature-product-recovery/references/capabilities/ad-group-coverage-review.md",
+        "source_sha256": "7f68e28d72fc992c92339a7a0936c9feacfcfc89573825decd186c2bc46516b8",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“没单的广告组，该留还是停？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张广告覆盖与去留表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.historical-four-metric-comparison",
@@ -1907,7 +3032,30 @@
       "scenario_names": [
         "增长、自然流量与生命周期",
         "关键词与报表口径"
-      ]
+      ],
+      "reader": {
+        "title": "同一商品上架3个月和9个月，怎样公平比较？",
+        "when": "想判断商品经营变化，但拿当前数据或累计数据比历史阶段容易比错。",
+        "prepare": [
+          "真实上架日期",
+          "同一商品第3月和第9月的可比历史报表",
+          "曝光、点击、订单、花费、销售额"
+        ],
+        "steps": [
+          "按上架日期找到实际历史窗口，缺历史就先标缺失。",
+          "核商品、广告类型、天数和订单归因可比，再重算指标。",
+          "并列曝光、点击率、购买率和广告回报的前后变化。"
+        ],
+        "example": "一个窗口7天，另一个30天，不能直接用总曝光说后期流量更大；应先取得相同长度窗口或说明另做日均比较。",
+        "result": "一张历史前后对照表和可比性说明。",
+        "remember": "别的商品年龄组的中位数，不等于你这条商品长大后一定会怎样。",
+        "id": "cap.apollo.batch2.historical-four-metric-comparison",
+        "technical_title": "历史切片四指标比较",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/lifecycle-90-270-four-metrics/references/capabilities/historical-four-metric-comparison.md",
+        "source_sha256": "3185b38c69a278e0fc3072c746f9512a6173e7f4ee82057c212cb67cb89d7094",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“同一商品上架3个月和9个月，怎样公平比较？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张历史前后对照表和可比性说明”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.lifecycle-action-matrix",
@@ -1943,7 +3091,30 @@
       "scenario_names": [
         "增长、自然流量与生命周期",
         "库存、利润与经营计划"
-      ]
+      ],
+      "reader": {
+        "title": "历史指标有升有降，应该推、守还是先观察？",
+        "when": "已经做好可比历史数据，想把变化转成下一步经营方向。",
+        "prepare": [
+          "可比前后期的曝光、购买率和广告回报",
+          "点击率",
+          "库存、利润与测试限制"
+        ],
+        "steps": [
+          "先看三个主要指标各是升、降、相等还是缺数。",
+          "对照来源文章的几种代表情形，记录它提示的经营方向。",
+          "结合资金和证据拟下一步；不符合已列情形的，就单独判断。"
+        ],
+        "example": "曝光下降，但购买率和广告回报上升，可先检查是否保住了更有效的流量；不能只因曝光少就立即加预算。",
+        "result": "一个方向判断和需要补查的数据清单。",
+        "remember": "“推”是待核方向，不是一个能直接照填的加预算金额。",
+        "id": "cap.apollo.batch2.lifecycle-action-matrix",
+        "technical_title": "推守观察清的限定场景分流",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/lifecycle-90-270-four-metrics/references/capabilities/lifecycle-action-matrix.md",
+        "source_sha256": "94bf5e62ed93ea433d7103f349adc93bb819fb6ef1b6e2bb2930884258f6d222",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“历史指标有升有降，应该推、守还是先观察？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一个方向判断和需要补查的数据清单”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.negative-scope-and-new-product",
@@ -1979,7 +3150,30 @@
       "scenario_names": [
         "ACoS、否词与迁移",
         "新品与低曝光排障"
-      ]
+      ],
+      "reader": {
+        "title": "新品否词后量掉了，是不是误伤了？",
+        "when": "加了否定后曝光或点击下降，想知道该撤销什么。",
+        "prepare": [
+          "否定前后的具体配置与时间",
+          "完整搜索词表现",
+          "商品与页面、价格、配送变化"
+        ],
+        "steps": [
+          "先找到新增的否定和它实际会挡住的搜索词。",
+          "检查其中有没有有效订单或仍需保留的相关流量。",
+          "并列其他变化；确有误伤依据时再制定有旧值可查的修复方案。"
+        ],
+        "example": "把“red”作词组否定，可能挡住包含red的多个完整搜索。把精准否定换成词组否定，通常会挡得更宽，并不是释放流量。",
+        "result": "误伤核查表和具体修复候选。",
+        "remember": "新品评价少不代表所有低效词都该继续烧，也不代表全是页面的问题。",
+        "id": "cap.apollo.batch2.negative-scope-and-new-product",
+        "technical_title": "新品否词影响与拦截范围核查",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope/references/capabilities/negative-scope-and-new-product.md",
+        "source_sha256": "d5c17bdd66f1db445a41f94957de55b1a94f9fdf24be0b2857a4562de9c8164a",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“新品否词后量掉了，是不是误伤了？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“误伤核查表和具体修复候选”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.zero-order-evidence-and-stop",
@@ -2013,7 +3207,31 @@
       ],
       "scenario_names": [
         "ACoS、否词与迁移"
-      ]
+      ],
+      "reader": {
+        "title": "点击了却没单，到底继续测还是停？",
+        "when": "一条词暂时零单，担心停早了，也担心一直花钱。",
+        "prepare": [
+          "点击和花费",
+          "订单归因更新情况",
+          "产品相关性",
+          "事先约定的测试损失上限"
+        ],
+        "steps": [
+          "先查订单是否还可能延迟记入，再判断搜索词是否适合产品。",
+          "相关但数据少时保留不确定，不能直接判定永远不出单。",
+          "同时看已花的钱是否超过允许上限；到了上限可先停，不必等统计上完全证明无效。"
+        ],
+        "example": "假设每次点击独立且购买率固定10%，10次点击零单的概率约34.9%。这说明零单仍可能发生，不证明某个真实词的购买率就是10%。",
+        "result": "继续观察、补证据、因不相关处理或因费用停止的分流表。",
+        "remember": "没有统一的“20次点击没单就否词”规则。",
+        "id": "cap.apollo.batch2.zero-order-evidence-and-stop",
+        "technical_title": "零单样本、相关性与经济停止",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope/references/capabilities/zero-order-evidence-and-stop.md",
+        "source_sha256": "91e1f26b9bd20c28e34698e888b5b6475746df51b1c9e8ee6b55564e39097ac5",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“点击了却没单，到底继续测还是停？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“继续观察、补证据、因不相关处理或因费用停止的分流表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.account-share-vs-asin-performance",
@@ -2049,7 +3267,31 @@
       "scenario_names": [
         "关键词与报表口径",
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "账户份额，能代表某个商品的效果吗？",
+        "when": "想看单商品广告表现，却拿到了账户或活动层的份额数据。",
+        "prepare": [
+          "要回答的具体问题",
+          "报表字段及说明",
+          "商品和活动对应关系",
+          "费用、订单及日期"
+        ],
+        "steps": [
+          "先区分要看市场份额、账户内部贡献，还是一个商品的投放效果。",
+          "检查报表是否真的有需要的商品维度和分母。",
+          "有数据就按它能回答的范围分析；没有就列缺口，而不是靠重建活动创造答案。"
+        ],
+        "example": "把一个商品放进独立活动，可能便于管理，但不会凭空得到报告原本没有的“该商品市场搜索份额”。",
+        "result": "一张“问题—可用报表—能回答什么—缺什么”的对照表。",
+        "remember": "拆活动能改变管理结构，不能改变报表本身的统计定义。",
+        "id": "cap.apollo.batch2.account-share-vs-asin-performance",
+        "technical_title": "账户份额与ASIN表现的粒度审查",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa225-negative-and-report-scope/references/capabilities/account-share-vs-asin-performance.md",
+        "source_sha256": "32fb5592e4979c21e6b57b1306e1a768866508368c373cbf5b8591fb8e838b7f",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“账户份额，能代表某个商品的效果吗？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张“问题—可用报表—能回答什么—缺什么”的对照表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.targeting-vs-placement",
@@ -2083,7 +3325,31 @@
       ],
       "scenario_names": [
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "关了某类自动投放，为什么还在商品页展示？",
+        "when": "反复关自动定向或调位置，发现展示还是出现在不想要的位置。",
+        "prepare": [
+          "自动定向设置",
+          "广告位报表",
+          "基础出价与位置加价",
+          "各位置真实订单成本"
+        ],
+        "steps": [
+          "先把“投给什么对象”与“展示在哪”分开列。",
+          "用广告位报表确认展示分布，不根据开关名称推断。",
+          "再看商品页的真实订单成本和目标，决定是否值得限制或测试。"
+        ],
+        "example": "商品页位置加价改为0%，只是取消额外加价，基础出价仍可能参与该位置，所以仍可能有商品页展示。",
+        "result": "一份定向与位置的区别说明，以及有证据的排查项。",
+        "remember": "不要把活动级广告位平均效果，直接当成某个词在该位置的效果。",
+        "id": "cap.apollo.batch2.targeting-vs-placement",
+        "technical_title": "定向类型与展示位置的分离排障",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa223-placement-and-bid/references/capabilities/targeting-vs-placement.md",
+        "source_sha256": "b601338e6c583bf1d5478fbf46dd72b9fa4e471f1bd8ecc76c235025daf664ee",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“关了某类自动投放，为什么还在商品页展示？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份定向与位置的区别说明，以及有证据的排查项”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.adjusted-bid-and-placement-economics",
@@ -2117,7 +3383,30 @@
       ],
       "scenario_names": [
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "基础出价加位置溢价，怎么算、承受得起吗？",
+        "when": "准备填位置加价，担心百分比算错，或只因点击便宜就扩大投放。",
+        "prepare": [
+          "基础出价、位置加价和竞价策略",
+          "同位置的实际点击与订单成本",
+          "允许的每单广告成本"
+        ],
+        "steps": [
+          "先按已确认设置算调整后的竞价，其他动态调整另列。",
+          "分开记录设置竞价和实际扣费，不能互相代替。",
+          "比较该位置每单真实广告成本与能承受的上限，再考虑测试。"
+        ],
+        "example": "仅考虑基础出价和位置加价时，基础1美元、加价200%，是1×(1+200%)＝3美元。3美元不是保证会实际扣掉的点击费用。",
+        "result": "一张竞价计算与该位置成本承受力对照表。",
+        "remember": "点击便宜但很少成交，每单广告费仍可能更贵。",
+        "id": "cap.apollo.batch2.adjusted-bid-and-placement-economics",
+        "technical_title": "调整后竞价与广告位经济承受力",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa223-placement-and-bid/references/capabilities/adjusted-bid-and-placement-economics.md",
+        "source_sha256": "58bbd1cfdd577583459608bd03804c49f742838a11cfc877cfc3757214ec243b",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“基础出价加位置溢价，怎么算、承受得起吗？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张竞价计算与该位置成本承受力对照表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.limited-budget-sampling-and-schedule",
@@ -2151,7 +3440,31 @@
       ],
       "scenario_names": [
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "预算少，要铺全天还是只投某些时段？",
+        "when": "想延长曝光时间，或打算只投“订单最多的几小时”。",
+        "prepare": [
+          "可用总预算",
+          "有时间定义的点击与订单成本记录",
+          "时区和订单归因规则",
+          "实际要验证的目标"
+        ],
+        "steps": [
+          "先明确是需要有效订单、测试证据，还是曝光时长。",
+          "检查哪些时段真的有可比较的点击和成熟订单成本，区分点击时间与下单时间。",
+          "证据不足先收集；有依据再安排有限测试，并比较总结果。"
+        ],
+        "example": "订单晚上记入，不代表产生该订单的点击也发生在晚上；不能只凭下单时间把白天广告全部关掉。",
+        "result": "一份分时证据表和全天或集中投放的条件方案。",
+        "remember": "集中几个小时不保证更便宜，也不保证“算法学习更快”。",
+        "id": "cap.apollo.batch2.limited-budget-sampling-and-schedule",
+        "technical_title": "小预算样本与分时方案审查",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa222-limited-budget-and-pacing/references/capabilities/limited-budget-sampling-and-schedule.md",
+        "source_sha256": "54e0a087981c367f067412f9dea71ed547847ef62ff273f0ac48bdee75311695",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“预算少，要铺全天还是只投某些时段？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份分时证据表和全天或集中投放的条件方案”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.budget-exhaustion-and-review",
@@ -2185,7 +3498,31 @@
       ],
       "scenario_names": [
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "预算一早花完，要马上加钱吗？",
+        "when": "活动早早显示预算耗尽，或每天广告费占比波动很大。",
+        "prepare": [
+          "设置预算和实际花费",
+          "耗尽时间",
+          "成熟订单成本",
+          "库存、利润与累计测试限制"
+        ],
+        "steps": [
+          "先核预算受限是否真实发生，以及买到了什么流量和订单。",
+          "只有成本和经营条件允许，才把补预算列为候选。",
+          "同时看近期事件和已更新充分的结果，异常损失先处理，不机械等满一周。"
+        ],
+        "example": "上午花完预算，但购买来的订单成本已超出允许范围：延长曝光不是自动加预算的理由，要先检查这笔钱买得值不值。",
+        "result": "补预算、维持或先处理成本的选择依据和复查节奏。",
+        "remember": "另开低出价活动不保证获得更便宜的新增订单。",
+        "id": "cap.apollo.batch2.budget-exhaustion-and-review",
+        "technical_title": "预算耗尽与复盘节奏审查",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa222-limited-budget-and-pacing/references/capabilities/budget-exhaustion-and-review.md",
+        "source_sha256": "547893f24b9abfda68e654ea5d27da27fdffe824515a827679cd5fa2acf2af4d",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“预算一早花完，要马上加钱吗？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“补预算、维持或先处理成本的选择依据和复查节奏”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.acos-shock-decomposition",
@@ -2219,7 +3556,31 @@
       ],
       "scenario_names": [
         "ACoS、否词与迁移"
-      ]
+      ],
+      "reader": {
+        "title": "广告设置没动，成本占比为什么突然升高？",
+        "when": "广告费占销售额突然变高，但你最近没有主动改设置。",
+        "prepare": [
+          "异常开始日期",
+          "前后点击成本、购买率与每单销售额",
+          "出价策略和位置",
+          "价格、配送、竞品事件"
+        ],
+        "steps": [
+          "把最近异常的短时间单独标出来，别只看一个很长的平均窗口。",
+          "分解是点击更贵、购买更少，还是每单收入变化。",
+          "对照位置、流量组成和经营事件，列支持与反对证据，再选可检验的小动作。"
+        ],
+        "example": "基础出价没有变，实际点击费用仍可能变化；也可能是点击费用差不多，但同样点击少了订单。要用实际报表区分。",
+        "result": "一张成本变化分解表与原因核查队列。",
+        "remember": "没改配置不等于竞争、买家、流量或商品状态没变。",
+        "id": "cap.apollo.batch2.acos-shock-decomposition",
+        "technical_title": "ACoS突升的指标与事件分解",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa221-acos-shock-and-structure/references/capabilities/acos-shock-decomposition.md",
+        "source_sha256": "b86aa91ed7b9bee2aa77904ee2a2d69b0eb625462b4073ec1158b3d169c0d16c",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“广告设置没动，成本占比为什么突然升高？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张成本变化分解表与原因核查队列”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.lean-structure-evidence",
@@ -2255,7 +3616,31 @@
       "scenario_names": [
         "新品与低曝光排障",
         "ACoS、否词与迁移"
-      ]
+      ],
+      "reader": {
+        "title": "新品广告开得太散，应该精简哪些？",
+        "when": "活动类型和词很多，管理不过来，想把预算集中到有价值的地方。",
+        "prepare": [
+          "每个活动的目的、真实覆盖和花费",
+          "词级表现",
+          "总预算",
+          "原配置与目标承接记录"
+        ],
+        "steps": [
+          "先列每个活动为何存在：保护已有订单、探索还是补覆盖。",
+          "看真实支出和重复范围，不按活动数量或类型直接判断浪费。",
+          "需要迁移时先验证新投放接住流量，再逐步收缩有依据的冗余。"
+        ],
+        "example": "只有两个真实相关核心词，就先围绕已有需求安排测试；不必为了套模板补成十个，也不能因此认为其他长尾都没价值。",
+        "result": "一张活动角色、覆盖和去留矩阵。",
+        "remember": "高广告费占比不能因为叫“买数据”就获得无限亏损许可。",
+        "id": "cap.apollo.batch2.lean-structure-evidence",
+        "technical_title": "新品精简架构的证据与资源审查",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa221-acos-shock-and-structure/references/capabilities/lean-structure-evidence.md",
+        "source_sha256": "eec88b35301b251d9a57a869ec10a2bb1cc1d92121fe794fddadab0bf4e84810",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“新品广告开得太散，应该精简哪些？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张活动角色、覆盖和去留矩阵”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.new-product-budget-feasibility",
@@ -2291,7 +3676,31 @@
       "scenario_names": [
         "新品与低曝光排障",
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "新品预算这么少，能测出什么？",
+        "when": "预算有限，却计划测试很多词或要求很快出稳定订单。",
+        "prepare": [
+          "每天可用预算和累计损失限额",
+          "实际或明确假设的点击成本与购买率",
+          "真实相关词",
+          "可售和页面情况"
+        ],
+        "steps": [
+          "先估预算大致能买到多少点击，说明使用了哪些假设。",
+          "把少量相关对象分批测试，避免每个对象都只拿到零散点击。",
+          "对照实际结果与损失上限决定继续、补证据或停止。"
+        ],
+        "example": "假设一天20美元、每次点击1美元，约能买20次点击；再假设购买率10%，期望约2单。真实结果可能不同，也不保证当天花满。",
+        "result": "预算可支持的点击情景、分批测试队列和停止条件。",
+        "remember": "类目购买率不是新品已经达到的购买率；测试也要受成本约束。",
+        "id": "cap.apollo.batch2.new-product-budget-feasibility",
+        "technical_title": "新品预算容量与有限词池测试",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa220-new-product-budget/references/capabilities/new-product-budget-feasibility.md",
+        "source_sha256": "95580be36d3d4322b6cc020b0ec41c623379c531274d20f2b74c770b455d2c7a",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“新品预算这么少，能测出什么？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“预算可支持的点击情景、分批测试队列和停止条件”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.zero-order-acos-reconciliation",
@@ -2327,7 +3736,30 @@
       "scenario_names": [
         "关键词与报表口径",
         "ACoS、否词与迁移"
-      ]
+      ],
+      "reader": {
+        "title": "明明写着零单，为什么又有一个ACoS百分比？",
+        "when": "截图或报表同时出现“没有转化”和有限的广告费占比，数字看着矛盾。",
+        "prepare": [
+          "花费、广告销售额和订单原字段",
+          "同一对象与日期范围",
+          "报表类型和归因更新时间"
+        ],
+        "steps": [
+          "先查“零”到底指哪个字段、哪条词、哪段日期。",
+          "用同范围花费除以广告销售额，核比率是否算得通。",
+          "查日期、归因延迟和统计层级差异；仍解释不了就保留矛盾，先不下确定动作。"
+        ],
+        "example": "花费10美元、销售额确实为0，ACoS不能写成一个正常百分比；如果另处显示50%，应先查它是不是用了别的范围或销售额。",
+        "result": "一张字段、范围和计算的核对表，以及未解释的差异。",
+        "remember": "比率能反推销售金额的条件关系，不能反推出某个订单属于哪次点击。",
+        "id": "cap.apollo.batch2.zero-order-acos-reconciliation",
+        "technical_title": "零单与有限ACoS的口径一致性核查",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa220-new-product-budget/references/capabilities/zero-order-acos-reconciliation.md",
+        "source_sha256": "24baa9a97729a93ec1eaebf1b24214301ed36124576e4b7fa97a1611408c326d",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“明明写着零单，为什么又有一个ACoS百分比？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张字段、范围和计算的核对表，以及未解释的差异”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.core-to-longtail-economics",
@@ -2361,7 +3793,32 @@
       ],
       "scenario_names": [
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "大词打到什么程度，可以开始测长尾？",
+        "when": "核心词已有自然位置或订单，想把部分资金转去相关长尾。",
+        "prepare": [
+          "核心词成熟表现与成本",
+          "可获取的自然结果",
+          "完整费用与利润目标",
+          "真实长尾需求",
+          "探索资金"
+        ],
+        "steps": [
+          "先核核心的贡献和能承受的成本，不只看自然排名。",
+          "用产品事实与需求证据选长尾，给它们有限额度。",
+          "新方向取得可用结果后，再比较核心和总经营表现，决定如何调整。"
+        ],
+        "example": "核心词自然排到前列，但仍贡献重要广告订单：这不是“毕业后可以全撤”的充分依据，可以先保护核心、验证长尾。",
+        "result": "核心保护与长尾测试的分工表。",
+        "remember": "售价高不代表利润高，排名好也不保证撤广告没有损失。",
+        "id": "cap.apollo.batch2.core-to-longtail-economics",
+        "technical_title": "核心词转长尾的阶段与经济复核",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic/references/capabilities/core-to-longtail-economics.md",
+        "source_sha256": "24518e9dd5a51da29b368a943a255f2dcd8058b4f01f50b5d267d8592cc0de7e",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“大词打到什么程度，可以开始测长尾？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“核心保护与长尾测试的分工表”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.low-impression-multi-cause-triage",
@@ -2397,7 +3854,31 @@
       "scenario_names": [
         "新品与低曝光排障",
         "预算、竞价与广告位"
-      ]
+      ],
+      "reader": {
+        "title": "开了很多广告还是没曝光，按什么顺序查？",
+        "when": "自动、精准等都试过，曝光仍很少，想知道是否只能继续加出价。",
+        "prepare": [
+          "商品可售和广告资格",
+          "实际设置、预算、否定及时间",
+          "曝光点击订单",
+          "真实需求与产品事实"
+        ],
+        "steps": [
+          "先查商品是否可买、广告是否启用、日期是否看对、是否有明显否定冲突。",
+          "再核词的真实需求和产品是否适合，然后看预算、出价策略及竞争。",
+          "找到最有依据的一点做有限测试；恢复后先小范围重测仍适用的历史有效来源。"
+        ],
+        "example": "基础出价已到工具建议上限，仍不能排除投放资格、需求、匹配或竞价问题；建议价不是保证有曝光的准入线。",
+        "result": "一张按顺序排查的原因表和下一项具体检查。",
+        "remember": "不要用不断加活动、翻倍出价来掩盖还没查清的原因。",
+        "id": "cap.apollo.batch2.low-impression-multi-cause-triage",
+        "technical_title": "多架构低曝光的多因排障",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic/references/capabilities/low-impression-multi-cause-triage.md",
+        "source_sha256": "d99d27b56af9cf3abd7e4083fdd7b6ab457d259758d1734aa69064f9ee762bb0",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“开了很多广告还是没曝光，按什么顺序查？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一张按顺序排查的原因表和下一项具体检查”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "cap.apollo.batch2.market-ceiling-and-complementary-traffic",
@@ -2431,7 +3912,32 @@
       ],
       "scenario_names": [
         "增长、自然流量与生命周期"
-      ]
+      ],
+      "reader": {
+        "title": "核心词已经排名不错，还能从哪里增长？",
+        "when": "担心主词需求已吃满，不知道该继续投流还是先改页面。",
+        "prepare": [
+          "真实相关词与需求来源",
+          "现有覆盖",
+          "商品总表现",
+          "页面、价格、配送、评价与变体事实",
+          "测试上限"
+        ],
+        "steps": [
+          "先区分需求不够、广告没拿到量、页面少成交，还是新增效果看不清。",
+          "核对页面是否清楚表达真实差异，价格、配送和可售变体有没有问题。",
+          "再把有证据的长尾、场景或商品需求列为有限测试候选，和核心总结果一起复查。"
+        ],
+        "example": "主词月搜索量只是这条词的数据，不代表整个类目容量；自然首页和评价多，也不证明所有潜在买家都已经买到。",
+        "result": "一份增长方向表：需求、覆盖、页面各有哪些证据和下一步。",
+        "remember": "新入口有单不一定是净新增；比较购买率提升时还要分清百分比与百分点。",
+        "id": "cap.apollo.batch2.market-ceiling-and-complementary-traffic",
+        "technical_title": "市场上限与广告互补流量审查",
+        "source_path": "knowledge/apollo-wechat/batches/20261124-batch2/qa226-core-to-longtail-and-low-traffic/references/capabilities/market-ceiling-and-complementary-traffic.md",
+        "source_sha256": "438c2d83fc3e7712b5c392d00cf917a5df68ccf4e676fc77a4bba580a4a48aba",
+        "editorial_note": "根据已整理来源改写的白话导读；示例为虚构教学情景，不是用户业务结果，也不是原作者的逐字表述。",
+        "prompt": "请用“核心词已经排名不错，还能从哪里增长？”这张方法卡帮我分析。先列我缺少的必要资料，再按卡片步骤检查，给我“一份增长方向表：需求、覆盖、页面各有哪些证据和下一步”。缺数据请标未知。先给分析与建议，不直接修改广告。"
+      }
     },
     {
       "id": "skill:doubao-product-selection",
@@ -2595,8 +4101,8 @@
       "kind": "amazon-skill",
       "source": "Amazon Skill库",
       "path": "skills/amazon-ecommerce/voc-product-strategist/SKILL.md",
-      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/voc-product-strategist/SKILL.md",
-      "content_sha256": "0eda05e7af1c32b817503a66161c87d00e7f879c2e4453e30a4381ada0d53b36",
+      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/49e8cb7e90798a474ac627107e8c8a8474699bc6/skills/amazon-ecommerce/voc-product-strategist/SKILL.md",
+      "content_sha256": "c2076b9105952358fef6a1672b5984c204feb3f581f8023b3b7e63a2727aec31",
       "source_blob_sha": "63d3db868c413818b733e1c8562493639e56ca75",
       "summary": "从真实用户任务与失败机制推导定位、SKU、组件和组套候选，并设计验证门。",
       "content": "---\nname: voc-product-strategist\ndescription: >\n  Analyze Amazon or ecommerce reviews to extract evidence-backed user tasks, failure modes,\n  product-positioning opportunities, SKU definitions, component needs, bundle architectures,\n  and prototype validation plans. Trigger when the user asks to use reviews for 新品开发、产品定位、\n  重新定位、重新组套、套装设计、规格配比、SKU规划、产品定义、用户任务分析，或想判断评论能否支持\n  某个产品/组套机会. Do not use as the primary skill for Listing copy, image, or A+ optimization.\n---\n\n# VOC Product Strategist\n\n## 目标\n\n把评论转化为产品决策证据，回答“应该为谁、在什么任务中、提供什么产品与组套”。不要生成当前 Listing 文案。\n\n## 工作流\n\n1. 确认评论库范围：全集、随机样本、星级分层样本或定向样本。\n2. 优先接收 review-analyzer-v3 的 development 交接，按 finding_id 追溯任务失败、支持原文、反例及待验证点。已有历史飞书发现、Excel 和行为证据表也可直接映射。此处处理定位、SKU、组件数量和原型决策；只有新增证据才需要补做评论分析。\n\n   本技能是产品决策方法，**不内置自动评论分析引擎**，无需运行脚本即可开展分析。旧版 `main.py` 预处理器属于外部项目；仅在该项目已安装且确需预处理时使用：\n\n   ```bash\n   python scripts/run_project.py --check\n   python scripts/run_project.py --project-root /absolute/path/to/project -- data/reviews.xlsx --product-name \"品类名称\"\n   ```\n\n   也可显式设置 `VOC_PRODUCT_STRATEGIST_PROJECT`。没有外部项目时复用已有VOC产物，不另建评论分析器，不假称预处理成功。\n\n3. 阅读已有证据台账（或映射为 `review_evidence_ledger.json`），再回到评论原文补全本次决策所需的：人物、时刻、环境、约束、行为、任务、结果和根因。规则标签不是最终结论。\n4. 区分本品与竞品；同一父体评论按 `review_id + 正文` 去重。正文未说明变体时，不要强归因到某个子体。\n5. 聚合任务失败机制，区分：产品缺陷、兼容边界、规格选择、组件缺失、数量失衡、工具依赖、包装工作流和信息不足。\n6. 生成定位候选，再生成组套候选。没有稳定任务链证据时，不要为了差异化强行组套。\n7. 为每个候选输出验证门。样品和任务测试通过前，保持 `concept_only`，不要生成可发布新品 Listing。\n\n## 输出合同\n\n至少交付：\n\n- `review_evidence_ledger.json`：逐评论原文锚点和行为证据链\n- `failure_mode_matrix.json`：失败模式、独立评论数、ASIN覆盖和证据边界\n- `positioning_options.json`：目标用户/任务、未满足需求、产品回应和排除边界\n- `bundle_architecture.json`：组套类型、组件候选、数量状态和证明需求\n- `prototype_validation_plan.json`：问题、任务链、组件、数量和产品定义五道验证门\n\n详细字段见 `references/evidence_contract.md`。定位与组套判断规则见 `references/positioning_bundle_rules.md`。\n\n## 证据边界\n\n- 评论样本频次不能称为市场发生率、故障率或真实需求量。\n- 一条评论最多归入一个主任务；次要问题可保留，但不得重复抬高主问题频次。\n- 评论能证明问题和任务存在，不必然证明最佳解决方案。\n- 共购只证明一起购买，不自动证明应该捆绑。\n- 搜索词只用于语义、场景和买家语言，不用出现次数证明优先级。\n- 精确组件数量和规格比例默认 `unproven`；必须由明确消耗证据、购物篮、样品测试或用户任务测试验证。\n- 无证据的用户、场景、根因、组件或功能必须标记 `[推断]` 或 `proof_needed`。\n\n## 决策门\n\n按顺序检查：\n\n1. `problem_exists`：原文能否证明问题真实存在？\n2. `task_chain`：候选方案能否完成目标用户的完整任务？\n3. `component_fit`：组件、工具和规格是否兼容？\n4. `quantity_ratio`：实际消耗是否支持数量与比例？\n5. `product_definition`：目标用户、场景、BOM和排除边界是否获批？\n\n任一道未通过，都不得把候选写成已确定产品方案。\n\n## 下游交接\n\n需要经济测算时交给 `amazon-product-economics`；需要供应商规格、报价和样品验收时交给 `amazon-product-sample-validation`。两者也直接接收其他VOC技能的有效产物，不要求先经本技能。按 [项目交接规范](references/project-handoff.md) 保留来源、版本、样本分母和待验证状态。\n",
@@ -2623,7 +4129,8 @@
         "选品与产品开发",
         "评论与买家洞察"
       ],
-      "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过"
+      "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过",
+      "source_commit": "49e8cb7e90798a474ac627107e8c8a8474699bc6"
     },
     {
       "id": "skill:review-analyzer-v3",
@@ -2631,7 +4138,7 @@
       "kind": "amazon-skill",
       "source": "Amazon Skill库",
       "path": "skills/amazon-ecommerce/review-analyzer-v3/SKILL.md",
-      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md",
+      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/49e8cb7e90798a474ac627107e8c8a8474699bc6/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md",
       "content_sha256": "40bc338902369d18c0a0035d90a3eeebb6233f52b4cf9869f65afd932cfbbb8a",
       "source_blob_sha": "404e2832b1620f3febcd0184457e15e7257a2de3",
       "summary": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论库核账、买前疑虑和使用失败诊断。按需复用同一批原文证据与发现，交给 listing优化 项目或拓品，也可生成 HTML、图片及 A+ 方案。",
@@ -2663,7 +4170,8 @@
         "Listing、文案与A+",
         "图片与站外传播"
       ],
-      "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过"
+      "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过",
+      "source_commit": "49e8cb7e90798a474ac627107e8c8a8474699bc6"
     },
     {
       "id": "skill:keyword-asset-library",
@@ -3653,8 +5161,8 @@
       "kind": "amazon-skill",
       "source": "Amazon Skill库",
       "path": "skills/amazon-ecommerce/amazon-product-sample-validation/SKILL.md",
-      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/amazon-product-sample-validation/SKILL.md",
-      "content_sha256": "1e880990d7d96f90badd29a0dbd9510b77f4de75c5c0414a0b628fcb727d7c3b",
+      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/49e8cb7e90798a474ac627107e8c8a8474699bc6/skills/amazon-ecommerce/amazon-product-sample-validation/SKILL.md",
+      "content_sha256": "10cc8c970784eb1e3765cc6fa5079acd880dded842c00ca9c0d109172340e65a",
       "source_blob_sha": "207d8517e0b32df0ba7d56e178c07d75f1bf2b59",
       "summary": "接收任一现有VOC的有效产品定义，形成规格、同口径询价、样品测试和小批量评审。",
       "content": "---\nname: amazon-product-sample-validation\ndescription: 把已确认的产品需求或VOC产品定义转成可询价规格、供应商报价对比、样品对照测试与小批量验收。适用于新品打样、改款、组套兼容性与供应商选择；不负责重新采集和分析评论。\n---\n\n# 产品规格、供应商打样与验收\n\n接收现有VOC证据和产品定义，回答“工厂做什么、如何比较报价、什么样品算通过、何时值得小批量验证”。不用新建评论分析流程。\n\n## 输入与分工\n\n- 用户只有原始评论：根据来源和目标复用 `review-analyzer-v3` 的飞书、逐条 Excel 或语义复核模式；需要进一步决定定位、SKU或组套时可选 `voc-product-strategist`；已有有效产品定义时直接使用，不设必经步骤。\n- 已有定位、任务链和候选SKU：直接读取产物与原文锚点，只补影响规格和测试的证据缺口。\n- 成本和广告承受力使用 `amazon-product-economics`；专利初筛/准入复用现有市场调研与合规技能，不以样品通过代替合规结论。\n\n## 执行\n\n1. 固定产品版本、目标用户、任务、适配范围和不支持边界。把“耐用、好用、不打滑”等词转成可测指标，保留需求来源ID。区分必需项与探索项，不把评论频次直接变成数量配比或性能门槛。\n2. 按 [规格与测试合同](references/validation-contract.md) 编制规格、BOM、包装尺寸重量及验收方法。门槛由用户要求、明确标准、任务负载或竞品基准推导，附批准记录；不能由模型任意编一个合格值。\n3. 询价使用同一规格版本、数量、包装和交付条款。拆开采购价、运费、税、模具、样品、测试、MOQ、账期、交期；不同Incoterm或币种没有完成换算前不排名。记录排除项和报价有效期。\n4. 对竞品与样品执行同任务对照测试，记录独立样品ID、批次、版本、条件、原始结果和失败。工具、配件、数量比的任务链兼容性必须实际验证；不能仅凭工厂声称通过。\n5. 使用离线核对脚本：\n\n   ```bash\n   python scripts/assess.py --input assets/validation.example.json --out-dir output\n   ```\n\n   脚本核对规格/记录完整性与数值验收，不进行实验、不认证供应商；非数值项目和法规结论需人工有据复核。\n6. 样品达到要求后提出小批量试产方案：批量、检验项、抽样依据、允许缺陷、追踪周期和停止条件。检验水准/AQL按品类风险、合同和适用标准确定，不默认一个通用值。涉及安全的关键缺陷不能被平均分抵消。\n\n## 交付\n\n交付可询价规格与BOM、同口径报价表、测试协议/结果、失败整改记录及小批量验收清单。脚本输出 `sample_assessment.json`、`requirement_results.csv`；没有实测记录时保持待验证，不把计划写成验收结果。\n\n`pilot_candidate` 仅表示有条件进入小批量评审。量产还需实际试产/检验、变更复测和负责人签字。脚本不自动下单、联系供应商或批准量产。跨技能字段按 [项目交接规范](references/project-handoff.md) 保留。\n",
@@ -3681,7 +5189,8 @@
         "选品与产品开发",
         "评论与买家洞察"
       ],
-      "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过"
+      "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过",
+      "source_commit": "49e8cb7e90798a474ac627107e8c8a8474699bc6"
     },
     {
       "id": "skill:lingxing-search-term-roots",
@@ -8014,5 +9523,12 @@
         "工作流程与知识管理"
       ]
     }
-  ]
+  ],
+  "reader_guide": {
+    "version": 1,
+    "path": "plain-language.json",
+    "covered_methods": 64,
+    "updated": "2026-11-24",
+    "examples": "fictional teaching examples"
+  }
 }

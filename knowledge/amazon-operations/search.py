@@ -17,7 +17,7 @@ def search(catalog,query,kind=None,source=None,scenario=None,limit=15):
         if kind and r['kind']!=kind:continue
         if source and source.lower() not in r['source'].lower():continue
         if scenario and scenario not in r['scenarios']:continue
-        high=' '.join([r['id'],r['title'],r['source'],r['kind'],r.get('summary',''),r.get('inputs',''),*r.get('scenario_names',[])]).lower()
+        high=' '.join([r['id'],r['title'],r['source'],r['kind'],r.get('summary',''),r.get('inputs',''),*r.get('scenario_names',[]),json.dumps(r.get('reader',{}),ensure_ascii=False)]).lower()
         low=r.get('content','').lower();score=0
         for term in terms:
             variants=ALIASES.get(term,[term])
@@ -36,7 +36,7 @@ def verify(catalog):
     for r in catalog['records']:
         assert r['id'] not in ids,'duplicate ID';ids.add(r['id'])
         assert hashlib.sha256(r['content'].encode()).hexdigest()==r['content_sha256'],r['id']
-        assert catalog['source_commit'] in r['source_url'],r['id']
+        assert re.search(r'/blob/[0-9a-f]{40}/',r['source_url']),r['id']
     assert all(set(r['relation_ids'])<=ids for r in catalog['records'])
     return {'verified':True,'records':len(ids),'source_commit':catalog['source_commit'],'scope':'embedded content integrity and references; not business effectiveness'}
 

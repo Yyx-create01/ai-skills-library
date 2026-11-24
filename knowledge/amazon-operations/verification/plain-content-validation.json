@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "plain_guides": 64,
+  "glossary_terms": 31,
+  "source_core_content_unchanged": true,
+  "reader_fields_and_source_bindings_verified": true,
+  "examples_fictional_and_key_arithmetic_checked": true,
+  "public_reader_excludes_private_cases": true,
+  "catalog_integrity_verified": true,
+  "base_commit": "49e8cb7e90798a474ac627107e8c8a8474699bc6",
+  "business_effectiveness_newly_verified": false
+}
