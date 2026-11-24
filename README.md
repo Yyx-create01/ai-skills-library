@@ -7,6 +7,7 @@
 ## 从这里开始
 
 - [阿波罗22项Skill：功能、文章与实现差异](skills/amazon-ecommerce/APOLLO-GUIDE.md) · [导入校验](reports/apollo-import-20261124.md)
+- [Reddit→A+上下篇整合：问题、视觉、模块与验收](skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/references/article-notes.md)
 - [作者原版Skill：8项安装、功能与验证情况](reports/zach-original-skills-20261113.md)
 - [公众号知识库：11项方法参考](knowledge/README.md)
 - [Hanna课程知识精华](knowledge/hanna/README.md) · [GBrain知识检索与核验记录](knowledge/gbrain/README.md)

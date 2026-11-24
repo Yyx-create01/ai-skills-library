@@ -37,7 +37,7 @@
 | [apollo-skill-listing-jev-audit-v1](<skills/amazon-ecommerce/apollo-skill-listing-jev-audit-v1/SKILL.md>) | 首选 | Listing规则与JEV语义审核。输入：手工Listing JSON或可访问公开ASIN；在线语义层需JEV；输出：12项规则读数、语义置信度、修改优先级与审核JSON。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-listing-title](<skills/amazon-ecommerce/apollo-skill-listing-title/SKILL.md>) | 首选 | 规则生成标题候选与词位分配。输入：真实产品属性JSON、核心词、场景与有依据的卖点；输出：3个标题方向、字符/禁词检查、Highlights与词位分配。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-pd-review](<skills/amazon-ecommerce/apollo-skill-pd-review/SKILL.md>) | 首选 | Prime Day前后复盘参考与Notebook。输入：大促日期、前14天/促中同口径搜索词与活动数据；输出：人工复盘方案；Notebook仅日聚合CTR/CPC/CVR/ACoS片段。本项保留部分Notebook与人工方法，不是完整自动分析管线。 |
-| [apollo-skill-reddit-aplus-v1](<skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/SKILL.md>) | 首选 | Reddit证据转A+图片方案。输入：已采集帖子/评论JSON、产品事实、反证、品牌brief；输出：问题面、卖点证据、设计令牌、模块分工、出图提示词和质检清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
+| [apollo-skill-reddit-aplus-v1](<skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/SKILL.md>) | 首选 | 结合阿波罗上下篇，将已有Reddit讨论与产品事实转成问题面、卖点人群、视觉令牌、A+模块方案、出图提示词及验收清单。适用于从消费者证据规划A+或检查图片任务重复；成品图生成与文字合成需另接工具，包内不含绘图引擎。 |
 | [apollo-skill-reddit-demand](<skills/amazon-ecommerce/apollo-skill-reddit-demand/SKILL.md>) | 首选 | Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-related-traffic](<skills/amazon-ecommerce/apollo-skill-related-traffic/SKILL.md>) | 首选 | Listing关联推荐位与内容缺口。输入：产品JSON、人工观测的7类推荐位、广告与品牌设置；输出：推荐位状态、三层配置检查、场景人群语义线索和建议。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |
 | [apollo-skill-sqp-analysis](<skills/amazon-ecommerce/apollo-skill-sqp-analysis/SKILL.md>) | 首选 | SQP核心词、份额与周漏斗。输入：已整理week/search_query及大盘/品牌各漏斗计数的CSV；输出：核心/机会/失守/进出列清单、Top5和漏斗Markdown。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。 |

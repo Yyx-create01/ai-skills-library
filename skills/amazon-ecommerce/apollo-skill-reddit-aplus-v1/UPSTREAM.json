@@ -1,18 +1,20 @@
 {
   "id": "apollo-skill-reddit-aplus-v1",
-  "name_zh": "Reddit证据转A+图片方案",
+  "name_zh": "Reddit调研到A+图片方案与验收",
   "category": "creative",
   "inputs": "已采集帖子/评论JSON、产品事实、反证、品牌brief",
-  "outputs": "问题面、卖点证据、设计令牌、模块分工、出图提示词和质检清单",
+  "outputs": "问题面与卖点证据、设计令牌、模块任务表、出图提示词、成品验收清单；已有图片可选基础验色",
   "command": "python run_all.py --demo",
   "dependencies": "离线标准库；验色Pillow；JEV可选",
   "article_url": "https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ",
   "article_title": "[附送Skills] 81万字Reddit调研，如何一步步变成亚马逊A+图片？（上）",
   "article_status": "read",
   "notes": [
-    "五步脚本输出方案与提示词，不含绘图引擎，不自动生成或上传A+成品图。上篇文章主讲前3步，后2步以包内实现为准。",
-    "去重文档数不是人数或需求规模；12—16条交叉讨论不足证明蓝海，原文回查与反证不能省。",
-    "产品事实决定可说内容；猫粮例的无鸡、单蛋白、78%和健康表达不能移植到真实产品。默认词表/模块需按品类和实际A+规格改。"
+    "上下篇对应同一套五步Skill。两个ZIP的SHA256及29个文件完全一致，不是上下两套工具或新版；只保留一个入口。",
+    "文章完整流程包含竞品A+研究、AI生成底图、正式文案合成及最终验收；当前脚本输出方案/提示词/清单及可选验色，不含竞品A+自动采集、绘图、叠字或版面越界自动检测。",
+    "默认脚本的5个图片位置混合主图、副图与A+，并非下篇的5张A+成品复现；用户只做A+时先按当前后台可用模块重排，主图与A+规则分别核对。",
+    "问题面统计是去重文档数，不是人数或市场规模；讨论频次只帮助发现问题，卖点优先级还要结合产品定位、反证、实际能力与亚马逊需求证据。",
+    "猫粮演示的无鸡、单蛋白、78%及健康表述不能照搬；A+尺寸按当前账号/站点/模块核实。竞品只研究内容任务，不复制品牌资产，也不把未披露特征认作不存在。"
   ],
   "archive": "Reddit调研变A+图片_apollo-skill-reddit-aplus.zip",
   "archive_sha256": "2a90a25ef537f50b9dee518a746bedc7a68ee335bdc8a23778de97a4415e3ea4",
@@ -37,7 +39,8 @@
   "maintenance_changes": [
     "Rewrote SKILL routing and interpretation boundaries; retained upstream instructions separately",
     "Moved unsupported frontmatter fields into metadata; normalized directory to declared name",
-    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data"
+    "Retained licenses and self-use notices; excluded historical outputs and unnecessary source data",
+    "Integrated both article parts into the existing skill; differentiated manual image-production methods from packaged scripts, no executable changes"
   ],
   "upstream_file_hashes": [
     {
@@ -185,5 +188,40 @@
       "bytes": 15965,
       "sha256": "738a7c6aee159c2b4d1122a3811664c112c25866a065f3f61e1f7ffdec50b3b1"
     }
-  ]
+  ],
+  "articles": [
+    {
+      "part": "上",
+      "title": "[附送Skills] 81万字Reddit调研，如何一步步变成亚马逊A+图片？（上）",
+      "url": "https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ",
+      "status": "read",
+      "steps": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "part": "下",
+      "title": "[附送Skills] 从Reddit调研到5张A+成品，AI出图为什么全部返工？（下）",
+      "url": "https://mp.weixin.qq.com/s/NEVwgac8TFBrgsgDK4QqDQ",
+      "status": "read",
+      "steps": [
+        4,
+        5
+      ]
+    }
+  ],
+  "duplicate_archive_verification": {
+    "archives": [
+      "Reddit调研变A+图片_apollo-skill-reddit-aplus.zip",
+      "Reddit调研变A+图片_apollo-skill-reddit-aplus1.zip"
+    ],
+    "sha256": "2a90a25ef537f50b9dee518a746bedc7a68ee335bdc8a23778de97a4415e3ea4",
+    "file_count_each": 29,
+    "uncompressed_bytes_each": 209679,
+    "identical_archive_bytes": true,
+    "identical_member_bytes": true,
+    "verified": "2026-11-24"
+  }
 }

@@ -12637,7 +12637,7 @@
     },
     {
       "name": "apollo-skill-reddit-aplus-v1",
-      "description": "Reddit证据转A+图片方案。输入：已采集帖子/评论JSON、产品事实、反证、品牌brief；输出：问题面、卖点证据、设计令牌、模块分工、出图提示词和质检清单。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
+      "description": "结合阿波罗上下篇，将已有Reddit讨论与产品事实转成问题面、卖点人群、视觉令牌、A+模块方案、出图提示词及验收清单。适用于从消费者证据规划A+或检查图片任务重复；成品图生成与文字合成需另接工具，包内不含绘图引擎。",
       "category": "amazon-ecommerce",
       "path": "skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1",
       "original_archive_path": "apollo-skill-reddit-aplus-v1",
@@ -12654,7 +12654,35 @@
         "report": "reports/apollo-import-20261124.md",
         "scope": "离线作者自检/合成样例试跑；未做真实业务验收"
       },
-      "installed_in_codex": false
+      "installed_in_codex": false,
+      "article_sources": [
+        {
+          "part": "上",
+          "title": "[附送Skills] 81万字Reddit调研，如何一步步变成亚马逊A+图片？（上）",
+          "url": "https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ",
+          "status": "read",
+          "steps": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "part": "下",
+          "title": "[附送Skills] 从Reddit调研到5张A+成品，AI出图为什么全部返工？（下）",
+          "url": "https://mp.weixin.qq.com/s/NEVwgac8TFBrgsgDK4QqDQ",
+          "status": "read",
+          "steps": [
+            4,
+            5
+          ]
+        }
+      ],
+      "documentation_update": {
+        "date": "2026-11-24",
+        "scope": "integrated upper/lower articles and script boundaries; executables unchanged",
+        "report": "reports/apollo-aplus-articles-20261124.md"
+      }
     },
     {
       "name": "apollo-skill-reddit-demand",

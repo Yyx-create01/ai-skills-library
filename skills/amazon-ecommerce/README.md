@@ -4,7 +4,7 @@
 
 [逐项功能卡](USE-CASES.md) · [阿波罗22项与文章对照](APOLLO-GUIDE.md) · [机器目录](catalog.zh-CN.json) · [导入与验证报告](../../reports/apollo-import-20261124.md)
 
-本次收录22项阿波罗维护版；19项有可读介绍文章（SQP另有1篇补充简文），1项文章已删除，2项以包内说明为准。缺少本地包“ABA抢排名判断”，未补下载。新收录不等于全局安装或真实业务验收。
+本次收录22项阿波罗维护版；19项有可读介绍文章（含Reddit上下篇，SQP另有1篇补充简文），1项文章已删除，2项以包内说明为准。缺少本地包“ABA抢排名判断”，未补下载。新收录不等于全局安装或真实业务验收。
 
 | 分类 | 数量 | 用途 |
 |---|---:|---|
@@ -232,7 +232,7 @@
 
 | 中文用途 / Skill | 需要什么 | 交付什么 |
 |---|---|---|
-| [Reddit证据转A+图片方案](USE-CASES.md#apollo-skill-reddit-aplus-v1) · [apollo-skill-reddit-aplus-v1](apollo-skill-reddit-aplus-v1/SKILL.md) | 已采集帖子/评论JSON、产品事实、反证、品牌brief | 问题面、卖点证据、设计令牌、模块分工、出图提示词和质检清单 |
+| [Reddit调研到A+图片方案与验收](USE-CASES.md#apollo-skill-reddit-aplus-v1) · [apollo-skill-reddit-aplus-v1](apollo-skill-reddit-aplus-v1/SKILL.md) | 已采集帖子/评论JSON、产品事实、反证、品牌brief | 问题面与卖点证据、设计令牌、模块任务表、出图提示词、成品验收清单；已有图片可选基础验色；[上下篇整合](apollo-skill-reddit-aplus-v1/references/article-notes.md) |
 
 <a id="planning"></a>
 

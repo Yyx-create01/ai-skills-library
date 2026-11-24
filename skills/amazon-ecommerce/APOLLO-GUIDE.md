@@ -2,7 +2,7 @@
 
 逐一阅读用户桌面ZIP中的SKILL/README、关键计算实现与对应文章，按本库日常任务组织为维护版。保留原作者入口存档、ZIP SHA256和许可声明。公众号只保留链接及原创核对笔记，未全文搬运。
 
-共有22个本地包；20项有文章链接，其中19项正文可读、曝光份额1项已删除；SQP包另附第二篇可读简文，因此合计21个链接、20篇可读正文。活动数量和意图拆分以README为准。合集的ABA抢排名判断没有本地ZIP，未下载或收录。
+共有22个本地包；20项有文章链接，其中19项正文可读、曝光份额1项已删除；SQP包另附第二篇可读简文，Reddit→A+补齐下篇，因此合计22个链接、21篇可读正文。活动数量和意图拆分以README为准。合集的ABA抢排名判断没有本地ZIP，未下载或收录。
 
 [分类导航](README.md) · [逐项功能与调用](USE-CASES.md) · [验证报告](../../reports/apollo-import-20261124.md)
 
@@ -16,7 +16,7 @@
 | Listing规则与JEV语义审核 | [apollo-skill-listing-jev-audit-v1](apollo-skill-listing-jev-audit-v1/SKILL.md) · [核对笔记](apollo-skill-listing-jev-audit-v1/references/article-notes.md) | [[Codex + JEV] 基于亚马逊官方研究，搭建Listing自动审核Skills](https://mp.weixin.qq.com/s/X-uJm9l02c6gjF-oMfMMzQ) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | Listing关联推荐位与内容缺口 | [apollo-skill-related-traffic](apollo-skill-related-traffic/SKILL.md) · [核对笔记](apollo-skill-related-traffic/references/article-notes.md) | [亚马逊AI推荐流量占比突破30%：关联流量布局正在重塑关键词权重（附AI优化Skills）](https://mp.weixin.qq.com/s/v6tO2FHUFP-dtCEH0o17Hw) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | 规则生成标题候选与词位分配 | [apollo-skill-listing-title](apollo-skill-listing-title/SKILL.md) · [核对笔记](apollo-skill-listing-title/references/article-notes.md) | [[送Skills]75字符标题新规后，AI一键生成Listing优化](https://mp.weixin.qq.com/s/hS6vIKHrBIsn1UgRdnCzMQ) | 离线作者自检/合成样例试跑；未做真实业务验收 |
-| Reddit证据转A+图片方案 | [apollo-skill-reddit-aplus-v1](apollo-skill-reddit-aplus-v1/SKILL.md) · [核对笔记](apollo-skill-reddit-aplus-v1/references/article-notes.md) | [[附送Skills] 81万字Reddit调研，如何一步步变成亚马逊A+图片？（上）](https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ) | 离线作者自检/合成样例试跑；未做真实业务验收 |
+| Reddit调研到A+图片方案与验收 | [apollo-skill-reddit-aplus-v1](apollo-skill-reddit-aplus-v1/SKILL.md) · [核对笔记](apollo-skill-reddit-aplus-v1/references/article-notes.md) | [上篇：步骤1—3](https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ) → [下篇：步骤4—5](https://mp.weixin.qq.com/s/NEVwgac8TFBrgsgDK4QqDQ) · [整合说明](apollo-skill-reddit-aplus-v1/references/article-notes.md) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | Reddit品类讨论采集与统计 | [apollo-skill-reddit-demand](apollo-skill-reddit-demand/SKILL.md) · [核对笔记](apollo-skill-reddit-demand/references/article-notes.md) | [[附送Skills]亚马逊没告诉你的用户需求，Reddit里全有](https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | SQP核心词、份额与周漏斗 | [apollo-skill-sqp-analysis](apollo-skill-sqp-analysis/SKILL.md) · [核对笔记](apollo-skill-sqp-analysis/references/article-notes.md) | [[附送小龙虾Skills]万字解读SQP品牌搜索和自然流量分析](https://mp.weixin.qq.com/s/-fQBGRZIcDBylblp7UJxhg) | 离线作者自检/合成样例试跑；未做真实业务验收 |
 | 搜索词与活动报表快速复盘 | [apollo-skill-adreview-auto](apollo-skill-adreview-auto/SKILL.md) · [核对笔记](apollo-skill-adreview-auto/references/article-notes.md) | [亚马逊广告复盘Skills，报表自动生成分析](https://mp.weixin.qq.com/s/vvfK3ANdktq_nZApdwJx2w) | 离线作者自检/合成样例试跑；未做真实业务验收 |

@@ -125,7 +125,7 @@
   },
   {
     "id": "apollo-skill-reddit-aplus-v1",
-    "name_zh": "Reddit证据转A+图片方案",
+    "name_zh": "Reddit调研到A+图片方案与验收",
     "archive": "Reddit调研变A+图片_apollo-skill-reddit-aplus.zip",
     "archive_sha256": "2a90a25ef537f50b9dee518a746bedc7a68ee335bdc8a23778de97a4415e3ea4",
     "upstream_directory": "apollo-skill-reddit-aplus-v1",
@@ -144,7 +144,42 @@
       "demo/output/05_image_prompts.md",
       "demo/output/05_qa_checklist.md",
       "demo/output/design_tokens.json"
-    ]
+    ],
+    "articles": [
+      {
+        "part": "上",
+        "title": "[附送Skills] 81万字Reddit调研，如何一步步变成亚马逊A+图片？（上）",
+        "url": "https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ",
+        "status": "read",
+        "steps": [
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "part": "下",
+        "title": "[附送Skills] 从Reddit调研到5张A+成品，AI出图为什么全部返工？（下）",
+        "url": "https://mp.weixin.qq.com/s/NEVwgac8TFBrgsgDK4QqDQ",
+        "status": "read",
+        "steps": [
+          4,
+          5
+        ]
+      }
+    ],
+    "duplicate_archive_verification": {
+      "archives": [
+        "Reddit调研变A+图片_apollo-skill-reddit-aplus.zip",
+        "Reddit调研变A+图片_apollo-skill-reddit-aplus1.zip"
+      ],
+      "sha256": "2a90a25ef537f50b9dee518a746bedc7a68ee335bdc8a23778de97a4415e3ea4",
+      "file_count_each": 29,
+      "uncompressed_bytes_each": 209679,
+      "identical_archive_bytes": true,
+      "identical_member_bytes": true,
+      "verified": "2026-11-24"
+    }
   },
   {
     "id": "apollo-skill-reddit-demand",

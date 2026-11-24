@@ -2,6 +2,8 @@
 
 # Reddit 调研 → A+ 图片（五步）
 
+本库已整合 [上篇：问题、卖点与视觉](https://mp.weixin.qq.com/s/Tf7oPTg3De8ACaE8Ez93cQ) 和 [下篇：模块、出图与验收](https://mp.weixin.qq.com/s/NEVwgac8TFBrgsgDK4QqDQ)，完整分工及代码边界见 [整合笔记](references/article-notes.md)。两个同名ZIP内容相同，只保留这一项。
+
 把一个品类的 Reddit 讨论，走成一套**可以直接进亚马逊详情页的图片方案**：
 问题面 → 卖点与人群 → 视觉系统（设计令牌）→ 五张图的任务分工 → 出图提示词与逐张质检。
 

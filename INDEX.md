@@ -24,7 +24,7 @@
 | [apollo-skill-listing-jev-audit-v1](skills/amazon-ecommerce/apollo-skill-listing-jev-audit-v1/SKILL.md) | amazon-ecommerce | Listing规则与JEV语义审核：12项规则读数、语义置信度、修改优先级与审核JSON。 |
 | [apollo-skill-related-traffic](skills/amazon-ecommerce/apollo-skill-related-traffic/SKILL.md) | amazon-ecommerce | Listing关联推荐位与内容缺口：推荐位状态、三层配置检查、场景人群语义线索和建议。 |
 | [apollo-skill-listing-title](skills/amazon-ecommerce/apollo-skill-listing-title/SKILL.md) | amazon-ecommerce | 规则生成标题候选与词位分配：3个标题方向、字符/禁词检查、Highlights与词位分配。 |
-| [apollo-skill-reddit-aplus-v1](skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/SKILL.md) | amazon-ecommerce | Reddit证据转A+图片方案：问题面、卖点证据、设计令牌、模块分工、出图提示词和质检清单。 |
+| [apollo-skill-reddit-aplus-v1](skills/amazon-ecommerce/apollo-skill-reddit-aplus-v1/SKILL.md) | amazon-ecommerce | 结合阿波罗上下篇，将已有Reddit讨论与产品事实转成问题面、卖点人群、视觉令牌、A+模块方案、出图提示词及验收清单。适用于从消费者证据规划A+或检查图片任务重复；成品图生成与文字合成需另接工具，包内不含绘图引擎。 |
 | [apollo-skill-reddit-demand](skills/amazon-ecommerce/apollo-skill-reddit-demand/SKILL.md) | amazon-ecommerce | Reddit品类讨论采集与统计：社区/评论长尾/词频统计、5张图和数据报告。 |
 | [apollo-skill-sqp-analysis](skills/amazon-ecommerce/apollo-skill-sqp-analysis/SKILL.md) | amazon-ecommerce | SQP核心词、份额与周漏斗：核心/机会/失守/进出列清单、Top5和漏斗Markdown。 |
 | [apollo-skill-adreview-auto](skills/amazon-ecommerce/apollo-skill-adreview-auto/SKILL.md) | amazon-ecommerce | 搜索词与活动报表快速复盘：战况、词机会、活动/匹配/时段和预算候选Markdown。 |

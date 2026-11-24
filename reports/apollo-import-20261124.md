@@ -6,7 +6,7 @@
 
 - 已逐项阅读22包的SKILL/README，并核对关键计算、输入输出、依赖和脚本调用。
 - 20项在合集有文章URL：19项正文已读，曝光份额文章已被发布者删除，未获取正文；2项只有包内介绍。
-- SQP PACK.json另列一篇8月2日补充简文，已读。因此共21个链接、20篇可读正文。
+- SQP PACK.json另列一篇8月2日补充简文，已读；后续补齐Reddit→A+下篇，当前共22个链接、21篇可读正文。[上下篇整合记录](apollo-aplus-articles-20261124.md)。
 - ABA抢排名判断/apollo-skill-organic-rank-v1缺少本地ZIP，未导入。
 - 原ZIP哈希、包目录/调用名映射和排除文件见[来源索引](apollo-source-index-20261124.json)。每项文章理解笔记见[逐项导航](../skills/amazon-ecommerce/APOLLO-GUIDE.md)。
 
