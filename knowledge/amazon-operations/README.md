@@ -12,6 +12,8 @@
 
 用户明确停用的四组旧书籍方法（共53个）已从统一检索和日常调用中移除。[名称与用途清单](../../reports/book-method-retirement-20261124.md)仅用于查看删除范围，不重新纳入知识。
 
+日常 VOC 默认使用亚马逊商品评论；YouTube、Reddit、贴吧等站外材料使用独立的[站外 VOC 入口](../../skills/amazon-ecommerce/offsite-voc-research/SKILL.md)。
+
 ## 持续同步
 
 - [持续同步规则](SYNC-POLICY.md)：后续相关知识默认更新本地入口、GBrain与用户GitHub，无需逐次确认。

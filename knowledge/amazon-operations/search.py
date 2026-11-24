@@ -19,6 +19,10 @@ def search(catalog,query,kind=None,source=None,scenario=None,limit=15):
         if scenario and scenario not in r['scenarios']:continue
         high=' '.join([r['id'],r['title'],r['source'],r['kind'],r.get('summary',''),r.get('inputs',''),*r.get('scenario_names',[]),json.dumps(r.get('reader',{}),ensure_ascii=False)]).lower()
         low=r.get('content','').lower();score=0
+        normalized=''.join(query.lower().split())
+        if normalized and any(normalized==''.join(alias.lower().split()) for alias in r.get('query_names', [])):
+            hits.append((200, r))
+            continue
         for term in terms:
             variants=ALIASES.get(term,[term])
             matches=[(30 if v in r['title'].lower() else 12 if v in high else 2 if v in low else 0) for v in variants]

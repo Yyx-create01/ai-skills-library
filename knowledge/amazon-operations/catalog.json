@@ -36,7 +36,12 @@
         "jtbd",
         "reddit",
         "痛点",
-        "需求"
+        "需求",
+        "站内评论",
+        "站外",
+        "YouTube",
+        "贴吧",
+        "视频评论"
       ]
     },
     {
@@ -4101,8 +4106,8 @@
       "kind": "amazon-skill",
       "source": "Amazon Skill库",
       "path": "skills/amazon-ecommerce/voc-product-strategist/SKILL.md",
-      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/49e8cb7e90798a474ac627107e8c8a8474699bc6/skills/amazon-ecommerce/voc-product-strategist/SKILL.md",
-      "content_sha256": "9550a6ea50335b1726f6773c6b4229664d3df2c5e7ab29045a813c8547c7671b",
+      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/76c9aebe7f5da00d7571e04fda197be1b1c19d98/skills/amazon-ecommerce/voc-product-strategist/SKILL.md",
+      "content_sha256": "fceb8c0894b17563ec7d1d07b682963569dcbccce083d534e6a859dd6b60fb02",
       "source_blob_sha": "5f7e68fd51d8a705493337d0dde06ac0f7229f2f",
       "summary": "用已有 VOC 发现或产品证据评估拓品、SKU 定义、规格配比、组件与组套机会，形成产品方案及验证计划。",
       "content": "---\nname: voc-product-strategist\ndescription: 用已有 VOC 发现或产品证据评估拓品、SKU 定义、规格配比、组件与组套机会，形成产品方案及验证计划。\n---\n\n# VOC Product Strategist\n\n## 目标\n\n把评论转化为产品决策证据，回答“应该为谁、在什么任务中、提供什么产品与组套”。不要生成当前 Listing 文案。\n\n## 工作流\n\n1. 确认评论库范围：全集、随机样本、星级分层样本或定向样本。\n2. 优先接收 review-analyzer-v3 的中性发现表与评论证据，按 finding_id 追溯任务失败、支持原文、反例及待验证点。已有历史飞书发现、Excel 和行为证据表也可直接映射。此处处理定位、SKU、组件数量和原型决策；优先按编号回查原文及反证。已有 development-handoff.json 可作为历史假设引用。\n\n   如已有结构化产品计划，可用本包 scripts/product_plan/generator.py 的 命令（python scripts/product_plan/generator.py plan.json 输出目录） 检查并保存概念、SKU 与验证计划。只需评估产品方向时直接给出候选、证据强弱和下一步验证。\n\n3. 阅读已有证据台账（或映射为 `review_evidence_ledger.json`），再回到评论原文补全本次决策所需的：人物、时刻、环境、约束、行为、任务、结果和根因。规则标签不是最终结论。\n4. 区分本品与竞品；同一父体评论按 `review_id + 正文` 去重。正文未说明变体时，不要强归因到某个子体。\n5. 聚合任务失败机制，区分：产品缺陷、兼容边界、规格选择、组件缺失、数量失衡、工具依赖、包装工作流和信息不足。\n6. 生成定位候选，再生成组套候选。没有稳定任务链证据时，不要为了差异化强行组套。\n7. 为每个候选输出验证门。样品和任务测试通过前，保持 `concept_only`，不要生成可发布新品 Listing。\n\n## 输出合同\n\n至少交付：\n\n- `review_evidence_ledger.json`：逐评论原文锚点和行为证据链\n- `failure_mode_matrix.json`：失败模式、独立评论数、ASIN覆盖和证据边界\n- `positioning_options.json`：目标用户/任务、未满足需求、产品回应和排除边界\n- `bundle_architecture.json`：组套类型、组件候选、数量状态和证明需求\n- `prototype_validation_plan.json`：问题、任务链、组件、数量和产品定义五道验证门\n\n详细字段见 `references/evidence_contract.md`。定位与组套判断规则见 `references/positioning_bundle_rules.md`。\n\n## 证据边界\n\n- 评论样本频次不能称为市场发生率、故障率或真实需求量。\n- 一条评论最多归入一个主任务；次要问题可保留，但不得重复抬高主问题频次。\n- 评论能证明问题和任务存在，不必然证明最佳解决方案。\n- 共购只证明一起购买，不自动证明应该捆绑。\n- 搜索词只用于语义、场景和买家语言，不用出现次数证明优先级。\n- 精确组件数量和规格比例默认 `unproven`；必须由明确消耗证据、购物篮、样品测试或用户任务测试验证。\n- 无证据的用户、场景、根因、组件或功能必须标记 `[推断]` 或 `proof_needed`。\n\n## 决策门\n\n按顺序检查：\n\n1. `problem_exists`：原文能否证明问题真实存在？\n2. `task_chain`：候选方案能否完成目标用户的完整任务？\n3. `component_fit`：组件、工具和规格是否兼容？\n4. `quantity_ratio`：实际消耗是否支持数量与比例？\n5. `product_definition`：目标用户、场景、BOM和排除边界是否获批？\n\n任一道未通过，都不得把候选写成已确定产品方案。\n\n## 下游交接\n\n需要经济测算时交给 `amazon-product-economics`；需要供应商规格、报价和样品验收时交给 `amazon-product-sample-validation`。两者也直接接收其他VOC技能的有效产物，不要求先经本技能。按 [项目交接规范](references/project-handoff.md) 保留来源、版本、样本分母和待验证状态。\n",
@@ -4130,19 +4135,19 @@
         "评论与买家洞察"
       ],
       "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过",
-      "source_commit": null
+      "source_commit": "76c9aebe7f5da00d7571e04fda197be1b1c19d98"
     },
     {
       "id": "skill:review-analyzer-v3",
-      "title": "评论分析与 VOC 证据",
+      "title": "亚马逊站内评论与 VOC",
       "kind": "amazon-skill",
       "source": "Amazon Skill库",
       "path": "skills/amazon-ecommerce/review-analyzer-v3/SKILL.md",
-      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/49e8cb7e90798a474ac627107e8c8a8474699bc6/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md",
-      "content_sha256": "c8cd1c5c964426b1f84d6cedbb43494f453a5b9a031ec7ef0681d268a7081c0d",
-      "source_blob_sha": "000c3577ad1cbc5f6d93e9bddca56f5e2289a24c",
-      "summary": "分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。",
-      "content": "---\nname: review-analyzer-v3\ndescription: 分析亚马逊评论与买家声音，支持逐条 Excel、飞书评论核账、买前疑虑、任务失败、分母与反证分析。交付带原文锚点的评论证据和发现。\n---\n\n# 评论分析与 VOC 证据\n\n从买家的任务出发，记录人物与场景、约束、实际行为、预期与结果、失败原因及已有反证。保留买家用语和原话。输出以用户要的深度为准，可以只给逐条表，也可以给诊断报告。\n\n## 工作入口\n\n- 先找同产品、同样本版本的证据和发现。已有两份台账时运行 python -X utf8 scripts/voc_handoff.py \"<产品证据目录>\"，可用 --finding 只读一个发现。旧台账中的用途字段自动略过。\n- 新评论用 python main.py reviews.xlsx --our-asins ASIN --output-dir \"<新案例目录>\" 做打标与场景统计。已有打标 CSV 可用 python main.py --skip-tagging --tagged-csv tagged.csv --output-dir \"<新案例目录>\"。脚本以原文可逐字核对的行为引语生成初始观察。逐条核实、合并同机制证据并补充反例后再形成分析结论，按用户需要交付 Excel、Markdown 或 HTML。\n- 给飞书、逐条 Excel 或需要判断买前疑虑时，按[取数、语义和证据约定](references/reuse/README.md)选方法。比较本品与竞品时分别核对分母，保留父体共享映射。\n\n## 深度分析\n\n按样本范围逐条读原文，将场景、JTBD、约束、行为、结果和失败原因分开。低星找失败及后果，中星找“差一点满意”的条件，高星用来核对实际收益和买家用语。每项主题附支持与反对的原文 ID。对缺乏直接依据的原因标为推断。\n\n先在本品范围核对卖家主张与买家实际感知，区分产品缺陷、选型不符、使用障碍和信息缺口；再对照竞品的同类任务。分别保留频次、影响严重度、近期信号与分母。对买前疑虑、用户画像、具体场景、任务链以及购买动机，只展开样本足以支持的部分。逐条锚点未支持的市场需求、用户比例或因果效果保留为未知。\n\n## 补充证据层\n\n用户提供购物篮、人口统计、搜索查询绩效或搜索目录绩效文件时，将它们作为与 VOC 隔离的补充证据，不计入评论频次：\n\n- `[购物篮行为]`：提取实际共购关系，用于验证任务链和组套候选；共购不等于应当捆绑。\n- `[品牌人口统计]`：只作为品牌级背景，禁止给某个 ASIN 或评论强行分配年龄、性别、收入、教育画像。\n- `[搜索词语义]`：提取原始查询文本，补充用户用语、场景和任务；不得用搜索量或排序证明需求优先级。\n- `[目录表现]`：提取 ASIN、标题、分类和结果背景；不能解释点击、购买或放弃的根因。\n- `[跨数据源验证]`：只有当评论/Q&A 的任务证据与购物篮或查询意图一致时使用。\n\n购物篮章节必须区分“目标父体直接共购”与“同系列/相关ASIN共购”，排除明显噪声，并以最终总结结束：实际证明了什么任务链、对组套路线有什么影响、哪些实体组套/组件数量/规格比例仍未被证明。不能只罗列共购商品。\n\n品牌视图搜索查询不是目标ASIN专属搜索词。先读取全部去重原始词，再按产品形态筛成“直接相关核心词”和“相邻连接器/替代方案词”；通用压线钳、环形、叉形、对接、热缩、旗形、T-Tap等词不得混入盒装尼龙铲型核心买家语言，除非原词同时明确包含目标产品形态。报告必须披露总词数、直接相关词数和相邻词数。\n\n默认 `semantic_only`，不把 CTR、CVR、销量、销售额等绩效字段放入分析提示词。仅当用户明确选择 `contextual_validation` 时保留在独立 `contextual_metrics` 中，仍禁止单指标归因、排序或预测。\n\n\n## 报告质量标准\n\n以下技法来自铲型报告的最佳实践，每个新品类报告都应遵循：\n\n2. **五层卖点验证** — 核心发现 → 数据支撑 → 期望落差 → 典型原话 → 用户如何描述好处\n3. **完整痛点链路** — 任务→失败→后果 + 分歧边界判断 + 支持证据、反例和待验证解释\n4. **Mermaid 四象限痛点图** — 将差评分为 critical_mass / silent_killer / market_signal / noise\n6. **本品/竞品严格分层** — 〇~十二章只谈本品，第十三章集中做竞品。不混在一起对比\n6.5. **父体评论去重与子体证据边界** — 用户提供多个 `--our-asins` 时，先按 `review_id + 评论正文` 对父体评论去重；同一 review_id 同时映射到多个子体时只计一次父体频次，并披露共享映射。分别列出每个子体的原始行数、独立 review_id 数和 0 评论子体；正文未明确变体时禁止把父体评论强归因到某个子体。\n7. **review_id 锚定** — 所有原话引用标注 ASIN+星级+review_id，所有统计标注 [评论库样本内全量]/[Deep Mode]/信度等级\n8. **数据来源区分** — 区分 [评论库样本内全量打标]（可能是分层样本）vs [Deep Mode逐条]（样本内深读）vs [飞书数据]（真实评分/评论数、Listing/A+/Q&A）\n8.1. **抽样设计声明** — 先确认评论库是产品评论全集、随机样本、按星级分层样本还是其他定向抓取。按星级分层时，样本星级构成、样本均分、低星占比、问题占比、ASIN lift均不能解释为产品真实分布、差评率、故障率或市场发生率；只用于发现行为机制、根因链和待验证方向。产品真实评分与评论数使用飞书Listing记录，并标注快照时间。\n9. **行为优先，追问为什么** — 不把“喜欢/不喜欢”当需求。每个关键发现尽量还原为“人物-时刻-环境-约束 → 行为 → 任务进展 → 结果 → 根因 → 产品回应 → 页面场景价值”；没有评论证据的部分标为 `[推断]`。\n9.5. **确定性场景账本** — 每条评论最多归入一个主场景，披露场景识别覆盖率，同时输出“占全部评论比例”和“占已识别场景比例”。每个场景内部交叉统计任务未完成、功能、材质、做工、耐用、易用、兼容性等痛点；场景内痛点以该场景评论数为分母，因多标签可合计超过 100%，必须附 review_id、原话及行为证据链。\n\n\n交付时写明问题、支持原文、反例、分母、适用范围和不确定性。标题修改由「listing优化」项目调用 amazon-listing-title；需要决定 SKU 或组套时交给 voc-product-strategist。两者均可从同一发现编号开始。\n",
+      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/76c9aebe7f5da00d7571e04fda197be1b1c19d98/skills/amazon-ecommerce/review-analyzer-v3/SKILL.md",
+      "content_sha256": "d3116a86c13cc69ccb80fde9e183ee9aaf24c469d0fc221cad151922fb53cfe8",
+      "source_blob_sha": "0f5a6dbc7141d3acfcb007857da414522392fc7e",
+      "summary": "仅分析亚马逊商品详情页的买家评论。用户只说“做 VOC”或“分析评论”时默认使用；支持 Excel、飞书或既有台账中的亚马逊评论，输出有原文锚点的任务、痛点、反例和样本分母。",
+      "content": "---\nname: review-analyzer-v3\ndescription: 仅分析亚马逊商品详情页的买家评论。用户只说“做 VOC”或“分析评论”时默认使用；支持 Excel、飞书或既有台账中的亚马逊评论，输出有原文锚点的任务、痛点、反例和样本分母。\n---\n\n# 亚马逊站内评论分析与 VOC 证据\n\n从买家的任务出发，记录人物与场景、约束、实际行为、预期与结果、失败原因及已有反证。保留买家用语和原话。输出以用户要的深度为准，可以只给逐条表，也可以给诊断报告。\n\n评论来源按首次发表的位置判断。飞书和 Excel 是存放格式。YouTube 视频或评论、Reddit、贴吧讨论由 offsite-voc-research 承接。混合表先按来源拆开。需要对照时引用两边证据编号，亚马逊样本单独计数。\n\n## 工作入口\n\n- 先找同产品、同样本版本的证据和发现。已有两份台账时运行 python -X utf8 scripts/voc_handoff.py \"<产品证据目录>\"，可用 --finding 只读一个发现。旧台账中的用途字段自动略过。\n- 新评论用 python main.py reviews.xlsx --our-asins ASIN --output-dir \"<新案例目录>\" 做打标与场景统计。已有打标 CSV 可用 python main.py --skip-tagging --tagged-csv tagged.csv --output-dir \"<新案例目录>\"。脚本以原文可逐字核对的行为引语生成初始观察。逐条核实、合并同机制证据并补充反例后再形成分析结论，按用户需要交付 Excel、Markdown 或 HTML。\n- 给飞书、逐条 Excel 或需要判断买前疑虑时，按[取数、语义和证据约定](references/reuse/README.md)选方法。比较本品与竞品时分别核对分母，保留父体共享映射。\n\n## 深度分析\n\n按样本范围逐条读原文，将场景、JTBD、约束、行为、结果和失败原因分开。低星找失败及后果，中星找“差一点满意”的条件，高星用来核对实际收益和买家用语。每项主题附支持与反对的原文 ID。对缺乏直接依据的原因标为推断。\n\n先在本品范围核对卖家主张与买家实际感知，区分产品缺陷、选型不符、使用障碍和信息缺口；再对照竞品的同类任务。分别保留频次、影响严重度、近期信号与分母。对买前疑虑、用户画像、具体场景、任务链以及购买动机，只展开样本足以支持的部分。逐条锚点未支持的市场需求、用户比例或因果效果保留为未知。\n\n## 补充证据层\n\n用户提供购物篮、人口统计、搜索查询绩效或搜索目录绩效文件时，将它们作为与 VOC 隔离的补充证据，不计入评论频次：\n\n- `[购物篮行为]`：提取实际共购关系，用于验证任务链和组套候选；共购不等于应当捆绑。\n- `[品牌人口统计]`：只作为品牌级背景，禁止给某个 ASIN 或评论强行分配年龄、性别、收入、教育画像。\n- `[搜索词语义]`：提取原始查询文本，补充用户用语、场景和任务；不得用搜索量或排序证明需求优先级。\n- `[目录表现]`：提取 ASIN、标题、分类和结果背景；不能解释点击、购买或放弃的根因。\n- `[跨数据源验证]`：只有当评论/Q&A 的任务证据与购物篮或查询意图一致时使用。\n\n购物篮章节必须区分“目标父体直接共购”与“同系列/相关ASIN共购”，排除明显噪声，并以最终总结结束：实际证明了什么任务链、对组套路线有什么影响、哪些实体组套/组件数量/规格比例仍未被证明。不能只罗列共购商品。\n\n品牌视图搜索查询不是目标ASIN专属搜索词。先读取全部去重原始词，再按产品形态筛成“直接相关核心词”和“相邻连接器/替代方案词”；通用压线钳、环形、叉形、对接、热缩、旗形、T-Tap等词不得混入盒装尼龙铲型核心买家语言，除非原词同时明确包含目标产品形态。报告必须披露总词数、直接相关词数和相邻词数。\n\n默认 `semantic_only`，不把 CTR、CVR、销量、销售额等绩效字段放入分析提示词。仅当用户明确选择 `contextual_validation` 时保留在独立 `contextual_metrics` 中，仍禁止单指标归因、排序或预测。\n\n\n## 报告质量标准\n\n以下技法来自铲型报告的最佳实践，每个新品类报告都应遵循：\n\n2. **五层卖点验证** — 核心发现 → 数据支撑 → 期望落差 → 典型原话 → 用户如何描述好处\n3. **完整痛点链路** — 任务→失败→后果 + 分歧边界判断 + 支持证据、反例和待验证解释\n4. **Mermaid 四象限痛点图** — 将差评分为 critical_mass / silent_killer / market_signal / noise\n6. **本品/竞品严格分层** — 〇~十二章只谈本品，第十三章集中做竞品。不混在一起对比\n6.5. **父体评论去重与子体证据边界** — 用户提供多个 `--our-asins` 时，先按 `review_id + 评论正文` 对父体评论去重；同一 review_id 同时映射到多个子体时只计一次父体频次，并披露共享映射。分别列出每个子体的原始行数、独立 review_id 数和 0 评论子体；正文未明确变体时禁止把父体评论强归因到某个子体。\n7. **review_id 锚定** — 所有原话引用标注 ASIN+星级+review_id，所有统计标注 [评论库样本内全量]/[Deep Mode]/信度等级\n8. **数据来源区分** — 区分 [评论库样本内全量打标]（可能是分层样本）vs [Deep Mode逐条]（样本内深读）vs [飞书数据]（真实评分/评论数、Listing/A+/Q&A）\n8.1. **抽样设计声明** — 先确认评论库是产品评论全集、随机样本、按星级分层样本还是其他定向抓取。按星级分层时，样本星级构成、样本均分、低星占比、问题占比、ASIN lift均不能解释为产品真实分布、差评率、故障率或市场发生率；只用于发现行为机制、根因链和待验证方向。产品真实评分与评论数使用飞书Listing记录，并标注快照时间。\n9. **行为优先，追问为什么** — 不把“喜欢/不喜欢”当需求。每个关键发现尽量还原为“人物-时刻-环境-约束 → 行为 → 任务进展 → 结果 → 根因 → 产品回应 → 页面场景价值”；没有评论证据的部分标为 `[推断]`。\n9.5. **确定性场景账本** — 每条评论最多归入一个主场景，披露场景识别覆盖率，同时输出“占全部评论比例”和“占已识别场景比例”。每个场景内部交叉统计任务未完成、功能、材质、做工、耐用、易用、兼容性等痛点；场景内痛点以该场景评论数为分母，因多标签可合计超过 100%，必须附 review_id、原话及行为证据链。\n\n\n交付时写明问题、支持原文、反例、分母、适用范围和不确定性。标题修改由「listing优化」项目调用 amazon-listing-title；需要决定 SKU 或组套时交给 voc-product-strategist。两者均可从同一发现编号开始。\n",
       "validation": "合成输入、数据边界、契约、阻断校验、模板；模型与在线采集未验证",
       "runtime_verified": false,
       "business_verified": false,
@@ -4150,7 +4155,7 @@
       "installed_status": "未在两个全局Skill目录发现",
       "relation_ids": [],
       "source_entity": null,
-      "inputs": "评论库与目标产品范围；完整方案还需竞品Listing、图片、A+、问答等资料及相应接口。",
+      "inputs": "亚马逊商品评论原文、飞书表、Excel 或已核对的站内台账。",
       "outputs": "按资料与任务生成VOC交互HTML、证据台账、动作建议、图片/A+策略及Listing方案；不强制固定章节数。",
       "boundary": "可复用代码、规则与模板已恢复并完成离线合成测试。仍需本次资料和模型环境；在线采集、飞书及完整业务产出未验证。历史字符政策需按站点类目核实。",
       "use_when": "需要把评论洞察进一步落成Listing、图片和A+方案。",
@@ -4171,7 +4176,18 @@
         "图片与站外传播"
       ],
       "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过",
-      "source_commit": null
+      "source_commit": "76c9aebe7f5da00d7571e04fda197be1b1c19d98",
+      "query_names": [
+        "VOC",
+        "做 VOC",
+        "分析评论",
+        "评论分析",
+        "做评论分析",
+        "亚马逊评论",
+        "亚马逊评论分析",
+        "站内 VOC",
+        "站内评论"
+      ]
     },
     {
       "id": "skill:keyword-asset-library",
@@ -5595,24 +5611,24 @@
       "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过"
     },
     {
-      "id": "skill:apollo-skill-reddit-demand",
-      "title": "Reddit品类讨论采集与统计",
+      "id": "skill:offsite-voc-research",
+      "title": "站外 VOC：视频、帖子与评论",
       "kind": "amazon-skill",
-      "source": "Apollo维护版Skill",
-      "path": "skills/amazon-ecommerce/apollo-skill-reddit-demand/SKILL.md",
-      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/apollo-skill-reddit-demand/SKILL.md",
-      "content_sha256": "e8635e1856d04dfcbaa318423094a88f3e15ff74bc908be304cd6bc19d4fe231",
-      "source_blob_sha": "2bac672ed4e77b9e26d8fe7adf5ae8053e034786",
-      "summary": "Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。",
-      "content": "---\nname: apollo-skill-reddit-demand\ndescription: Reddit品类讨论采集与统计。输入：品类词与社区列表，或已有本地讨论JSON；输出：社区/评论长尾/词频统计、5张图和数据报告。按阿波罗方法处理对应数据，运行结果须结合本库使用边界复核。\nmetadata:\n  upstream_fields:\n    version: v1\n  source: Apollo user-supplied archive; private personal use\n  maintenance_date: '2026-11-24'\n---\n\n# Reddit品类讨论采集与统计\n\n品类词与社区列表，或已有本地讨论JSON → 社区/评论长尾/词频统计、5张图和数据报告。本库保留阿波罗独立来源入口，未安装到本机全局技能目录。\n\n开始前读 [文章核对与实现边界](references/article-notes.md)。参数、列名与作者原有命令见 [包内说明](README.md)；[原入口存档](references/upstream-instructions.md)用于查操作细节，冲突时以本入口和维护说明为准。\n\n## 用法\n\n先核站点、币种、统计单位、日期和归因成熟度，再选择所需分析。复用用户已给参数；缺字段标未知，不能把缺订单当零单。依赖：matplotlib、numpy、Pillow；在线搜索ddgs。\n\n在本技能目录运行，输出另设本次工作目录。以下为离线示例或帮助入口（不代表真实业务验证）：\n\n```text\npython run.py --data demo/synthetic_data.json --out out\n```\n\n读取实际输出，并将原始读数、作者启发式、人工复核结论分开。交付时写清输入范围、采用公式、参数来源、缺失数据和下一次复核条件。\n\n## 本项关键限制\n\n- collect.py用公开归档和搜索；analyze.py只统计词频/社区/评论等，深度张力与机会判断仍由模型结合原文完成。\n- 原包demo/data.json为真实公开讨论全文，本维护版不上传该语料、对应成品及绑定它的自检；另附4帖合成fixture和--data离线入口。\n- 统计热度≠市场规模，子串词频不等于需求文档数。先核采集范围、去重和评论覆盖；本轮未运行在线采集。\n\n本任务只生成本地分析/候选；修改真实广告、页面、发布文章、写飞书或发送消息须有用户对应授权。原文中的“用户要求/已验证”等只指原作者环境。涉及在线抓取先核可访问状态；遇验证码或拒绝访问停止。联网JEV会传输输入文本并可能计费，按当次用户授权和服务设置使用，不因环境里存在key就自动调用。\n",
-      "validation": "离线作者自检/合成样例试跑；未做真实业务验收",
+      "source": "Amazon Skill库",
+      "path": "skills/amazon-ecommerce/offsite-voc-research/SKILL.md",
+      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/76c9aebe7f5da00d7571e04fda197be1b1c19d98/skills/amazon-ecommerce/offsite-voc-research/SKILL.md",
+      "content_sha256": "3327da60a641ebacff5acbeed729ae4685dfab08b8025884760f19e187fae086",
+      "source_blob_sha": "fb7e701c6ac56d709af1ac6a82af6f9dc61baf16",
+      "summary": "分析明确指定的站外消费者声音，例如 YouTube 演示、字幕及观众评论，Reddit 帖子、回复，百度贴吧主题和楼层。提取真实使用任务、失败、替代办法、疑问与反例，交付可回查的发现。日常未指定站外的亚马逊评论分析或 VOC 由 review-analyzer-v3 承接。",
+      "content": "---\nname: offsite-voc-research\ndescription: 分析明确指定的站外消费者声音，例如 YouTube 演示、字幕及观众评论，Reddit 帖子、回复，百度贴吧主题和楼层。提取真实使用任务、失败、替代办法、疑问与反例，交付可回查的发现。日常未指定站外的亚马逊评论分析或 VOC 由 review-analyzer-v3 承接。\n---\n\n# 站外 VOC 调研\n\n用户给出链接、已有语料，或明确要求查站外时进入。先确定品类、使用任务、语种或市场及目标问题。按供应的来源开展；不要求每次覆盖三个平台。只有品类时，围绕具体使用动作、故障、比较或替代方案寻找公开材料，记录检索词、日期、实际读到的范围和选样偏差。\n\n| 来源 | 怎么取证 | 引用位置 |\n|---|---|---|\n| YouTube | 分开记录画面中的可见操作、创作者说法、观众提问和观众自述。只有字幕时只引用发言。注明赞助、自购或未知；画面不能证明画外原因。 | 视频链接与时间点或区间；观众评论用评论链接或稳定 ID |\n| Reddit | 区分楼主描述、第一手回复、转述及建议，保留上下文和相反经历。已有 Apollo 采集结果可作线索，回到可定位的帖子和回复核对。 | subreddit、帖 ID 与原帖链接；回复的 permalink 或评论 ID |\n| 百度贴吧 | 区分楼主、楼层回复和楼中楼，核对引用、反串及转载。记录问题、试过的办法和结果。 | 贴吧名、主题链接及楼层；楼中楼补充回复位置或 ID |\n\n优先使用用户给的导出、视频片段或可读取的公开页面。YouTube、Reddit 可按当前可用的只读工具获取；单做 Reddit 词频盘点时可直接运行[原阿波罗 Reddit 工具](references/reddit/usage.md)。贴吧可用公开帖或用户导出。只有标题、搜索摘要、字幕轨道列表或评论数量时，在覆盖记录中标“未读到正文/字幕/评论”。没有内容的渠道留空。视频的视觉观察只在实际看过画面时登记。\n\n**从材料到发现。** 记录“谁在什么场景、想完成什么任务、遇到什么、怎么处理、结果如何”。自述、演示、提问、转述和商业主张分开编码。买前提问只支持“有人有这个疑问”。角色、身份和购买状态未知时保留未知。区分本品、竞品、同品类和产品不明。只有能确认具体型号的证据才归到该型号。引用短原句，翻译另列；画面描述写“观察”并附时间戳。\n\n**可复用交付。** 按[证据与发现格式](references/evidence.md)保存站外证据明细和发现。每个发现列支持证据、相反或限定条件、涉及几个独立帖子/视频、适用范围、待核实问题。点击、点赞、楼层和评论均不代表独立买家。多条回复可以解释机制；同一原帖、搬运或同源视频只算一个独立讨论。小样本或单一赞助来源明确标注。\n\n用户明确要站内外对照时，分别列亚马逊 review ID 和站外证据 ID，再按同一任务对照“相互支持、相互矛盾、只在一边观察到”。分母始终分列。只有要求后续改标题或拓品时，分别将已核对发现交给 amazon-listing-title 或 voc-product-strategist。\n",
+      "validation": "站外证据合成样例校验；联网渠道按任务核查。",
       "runtime_verified": false,
       "business_verified": false,
       "installable": true,
-      "installed_status": "未在两个全局Skill目录发现",
+      "installed_status": "本机已安装",
       "relation_ids": [],
       "source_entity": null,
-      "inputs": "品类词与社区列表，或已有本地讨论JSON",
+      "inputs": "品类与调研问题，或 YouTube、Reddit、贴吧链接、字幕、帖子及评论导出。",
       "outputs": "社区/评论长尾/词频统计、5张图和数据报告",
       "boundary": "collect.py用公开归档和搜索；analyze.py只统计词频/社区/评论等，深度张力与机会判断仍由模型结合原文完成。；原包demo/data.json为真实公开讨论全文，本维护版不上传该语料、对应成品及绑定它的自检；另附4帖合成fixture和--data离线入口。；统计热度≠市场规模，子串词频不等于需求文档数。先核采集范围、去重和评论覆盖；本轮未运行在线采集。",
       "use_when": "品类词与社区列表，或已有本地讨论JSON",
@@ -5628,7 +5644,25 @@
         "评论与买家洞察",
         "增长、自然流量与生命周期"
       ],
-      "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过"
+      "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过",
+      "source_commit": "76c9aebe7f5da00d7571e04fda197be1b1c19d98",
+      "query_names": [
+        "站外 VOC",
+        "站外评论",
+        "站外评论分析",
+        "站外视频",
+        "YouTube",
+        "YouTube 评论",
+        "YouTube 视频",
+        "YouTube字幕",
+        "Reddit",
+        "Reddit 帖子",
+        "贴吧",
+        "贴吧帖子",
+        "百度贴吧",
+        "贴吧信息",
+        "视频评论"
+      ]
     },
     {
       "id": "skill:apollo-skill-sqp-analysis",
@@ -9289,23 +9323,23 @@
       ]
     },
     {
-      "id": "notes:skills/amazon-ecommerce/apollo-skill-reddit-demand/references/article-notes.md",
+      "id": "notes:skills/amazon-ecommerce/offsite-voc-research/references/reddit/references/article-notes.md",
       "title": "Reddit品类讨论采集与统计：文章与实现核对",
       "kind": "article-implementation-notes",
       "source": "文章与实现核对",
-      "path": "skills/amazon-ecommerce/apollo-skill-reddit-demand/references/article-notes.md",
-      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/36c179565fd23484f1324e9552e2f7edcbe28e6a/skills/amazon-ecommerce/apollo-skill-reddit-demand/references/article-notes.md",
-      "content_sha256": "458690f76624a4122010c7d325a65fc697159234e1dca6a1422f26bd95a20343",
-      "source_blob_sha": "cc488e93eccbe9499d4e94555b88d71f39bc86ea",
+      "path": "skills/amazon-ecommerce/offsite-voc-research/references/reddit/references/article-notes.md",
+      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/76c9aebe7f5da00d7571e04fda197be1b1c19d98/skills/amazon-ecommerce/offsite-voc-research/references/reddit/references/article-notes.md",
+      "content_sha256": "792a9390c2cd2efe15e3aed17e3cb3c828ba8200c838e7d71dd80a6481eb56ee",
+      "source_blob_sha": "26c39532a42b4f9914acdceff77a92d4963c6658",
       "summary": "Reddit品类讨论采集与统计：文章与实现核对\n核对日期：2026-11-24。来源目录：[Apollo Skill汇总合集](https://p83daeng8g.feishu.cn/wiki/YfXywU4wcibBHTk0DkQcGfUhntb)。\n介绍来源：[[附送Skills]亚马逊没告诉你的用户需求，Reddit里全有](https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w)。阅读状态：已读对应文章正文。\n原包目录：`apollo-skill-reddit-demand-v1`；原调用名：`apollo-skill-reddit-demand`；本库调用名：`apollo-skill-reddit-demand`。\n输入：品类词与社区列表，或已有本地讨论JSON。\n输出：社区/评论长尾/词频统计、5张图和数据报告。\ncollect.py用公开归档和搜索；analyze.py只统计词频/社区/评论等，深度张力与机会判断仍由模型结合原文完成。\n原包demo/data.json为真实公开讨论全文，本维护版不上传该语料、对应成品及绑定它的自检；另附4帖合成fixture和--data离线入口。\n统计热度≠市场规模，子串词频不等于需求文档数。先核采集范围、去重和评论覆盖；本轮未运行在线采集。\n维护与资源\n本版重写发现描述和调用边界，原入口另存 references/upstream-instructions.md；额外frontmatter移入metadata，原license/许可声明保留。未逐字转存公众号全文。删除历史运行成品、缓存及非必要原始语料，代码、规则、模板与合成输入按需保留。具体排除列表和ZIP哈希见 UPSTREAM.json；源ZIP留在用户桌面。\n静态通过、离线试跑和实际业务验证分别记录于仓库 reports/apollo-import-20261124.md；本轮没有运行真实广告修改、JEV服务或在线采",
-      "content": "# Reddit品类讨论采集与统计：文章与实现核对\n\n核对日期：2026-11-24。来源目录：[Apollo Skill汇总合集](https://p83daeng8g.feishu.cn/wiki/YfXywU4wcibBHTk0DkQcGfUhntb)。\n\n介绍来源：[[附送Skills]亚马逊没告诉你的用户需求，Reddit里全有](https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w)。阅读状态：已读对应文章正文。\n\n原包目录：`apollo-skill-reddit-demand-v1`；原调用名：`apollo-skill-reddit-demand`；本库调用名：`apollo-skill-reddit-demand`。\n\n输入：品类词与社区列表，或已有本地讨论JSON。\n\n输出：社区/评论长尾/词频统计、5张图和数据报告。\n\n- collect.py用公开归档和搜索；analyze.py只统计词频/社区/评论等，深度张力与机会判断仍由模型结合原文完成。\n- 原包demo/data.json为真实公开讨论全文，本维护版不上传该语料、对应成品及绑定它的自检；另附4帖合成fixture和--data离线入口。\n- 统计热度≠市场规模，子串词频不等于需求文档数。先核采集范围、去重和评论覆盖；本轮未运行在线采集。\n\n## 维护与资源\n\n本版重写发现描述和调用边界，原入口另存 references/upstream-instructions.md；额外frontmatter移入metadata，原license/许可声明保留。未逐字转存公众号全文。删除历史运行成品、缓存及非必要原始语料，代码、规则、模板与合成输入按需保留。具体排除列表和ZIP哈希见 UPSTREAM.json；源ZIP留在用户桌面。\n\n静态通过、离线试跑和实际业务验证分别记录于仓库 reports/apollo-import-20261124.md；本轮没有运行真实广告修改、JEV服务或在线采集。\n\n维护改动：run.py新增--data读取已有本地JSON；demo切换到合成小样本，未改变统计公式。\n",
+      "content": "# Reddit品类讨论采集与统计：文章与实现核对\n\n核对日期：2026-11-24。来源目录：[Apollo Skill汇总合集](https://p83daeng8g.feishu.cn/wiki/YfXywU4wcibBHTk0DkQcGfUhntb)。\n\n介绍来源：[[附送Skills]亚马逊没告诉你的用户需求，Reddit里全有](https://mp.weixin.qq.com/s/IFGOr4Fs_HPDdmsN2VuO7w)。阅读状态：已读对应文章正文。\n\n原包目录：`apollo-skill-reddit-demand-v1`；原调用名：`apollo-skill-reddit-demand`；当前主入口：[站外 VOC](../../../SKILL.md)。\n\n输入：品类词与社区列表，或已有本地讨论JSON。\n\n输出：社区/评论长尾/词频统计、5张图和数据报告。\n\n- collect.py用公开归档和搜索；analyze.py只统计词频/社区/评论等，深度张力与机会判断仍由模型结合原文完成。\n- 原包demo/data.json为真实公开讨论全文，本维护版不上传该语料、对应成品及绑定它的自检；另附4帖合成fixture和--data离线入口。\n- 统计热度≠市场规模，子串词频不等于需求文档数。先核采集范围、去重和评论覆盖；本轮未运行在线采集。\n\n## 维护与资源\n\n本版重写发现描述和调用边界，原入口另存 references/upstream-instructions.md；额外frontmatter移入metadata，原license/许可声明保留。未逐字转存公众号全文。删除历史运行成品、缓存及非必要原始语料，代码、规则、模板与合成输入按需保留。具体排除列表和ZIP哈希见 UPSTREAM.json；源ZIP留在用户桌面。\n\n静态通过、离线试跑和实际业务验证分别记录于仓库 reports/apollo-import-20261124.md；本轮没有运行真实广告修改、JEV服务或在线采集。\n\n维护改动：run.py新增--data读取已有本地JSON；demo切换到合成小样本，未改变统计公式。\n",
       "validation": "来源已整理；不等于经营效果验证",
       "runtime_verified": false,
       "business_verified": false,
       "installable": false,
       "installed_status": "不适用",
       "relation_ids": [
-        "skill:apollo-skill-reddit-demand"
+        "skill:offsite-voc-research"
       ],
       "source_entity": null,
       "scenarios": [
@@ -9319,7 +9353,8 @@
         "评论与买家洞察",
         "增长、自然流量与生命周期",
         "工作流程与知识管理"
-      ]
+      ],
+      "source_commit": "76c9aebe7f5da00d7571e04fda197be1b1c19d98"
     },
     {
       "id": "notes:skills/amazon-ecommerce/apollo-skill-related-traffic/references/article-notes.md",
@@ -9529,7 +9564,7 @@
       "kind": "amazon-skill",
       "source": "Amazon Skill库",
       "path": "skills/amazon-ecommerce/amazon-listing-title/SKILL.md",
-      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/main/skills/amazon-ecommerce/amazon-listing-title/SKILL.md",
+      "source_url": "https://github.com/Yyx-create01/ai-skills-library/blob/76c9aebe7f5da00d7571e04fda197be1b1c19d98/skills/amazon-ecommerce/amazon-listing-title/SKILL.md",
       "content_sha256": "ec18d59f1c243efcbf15244fe0584e41102c494136bdffed089981508a2f7788",
       "source_blob_sha": "0c022ac3fd18440dc49e817e201dd923045917be",
       "summary": "在「listing优化」项目为指定站点和现售子 SKU 修改或比较 Amazon 商品标题。根据商品事实、买家决策依据及适用类目要求交付标题；用户只改标题时使用。",
@@ -9556,7 +9591,7 @@
         "Listing、文案与A+"
       ],
       "version_note": "是否安装只核查入口文件；未声称依赖就绪或桌面自动发现通过",
-      "source_commit": null
+      "source_commit": "76c9aebe7f5da00d7571e04fda197be1b1c19d98"
     }
   ],
   "reader_guide": {
