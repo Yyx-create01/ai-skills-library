@@ -1,4 +1,4 @@
 interface:
-  display_name: "领星小步降价与复盘"
-  short_description: "结合预算受限与广告位表现制定SP降价方案，实时核对、回查和复盘"
-  default_prompt: "使用 $lingxing-bid-review 检查指定组合的SP投放，结合广告位提出小步降价方案，并按本次授权执行和复盘。"
+  display_name: "领星竞价调整与复盘"
+  short_description: "结合订单成本与流量漏斗复核SP降价、恢复和加价试验，实时核对并回查"
+  default_prompt: "使用 $lingxing-bid-review 检查指定SP投放的成本与流量，区分降价、恢复原价和加价试验，按本次授权执行并复盘。"

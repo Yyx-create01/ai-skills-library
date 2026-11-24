@@ -190,5 +190,151 @@ class BidReviewTests(unittest.TestCase):
         self.assertEqual(positions["product"]["level"], "campaign_only")
 
 
+class RecoveryBehaviorTests(unittest.TestCase):
+    def setUp(self):
+        self.f = fixture()
+        self.now = "2030-01-02T04:01:00Z"
+
+    def recovery(self, old="0.95", new="1.00", reference="1.00", action="restore"):
+        p = copy.deepcopy(self.f["plan"])
+        c = p["candidates"][0]
+        c.update(action=action, old_bid=old, new_bid=new, reference_bid=reference,
+                 prior_change_reason="合成：原成本超目标，曾小步下降",
+                 traffic_diagnosis="合成：核日均流量及位置，不能把零单当因果",
+                 cost_diagnosis="合成：保留历史成本与贡献的区别",
+                 observation_limits="合成：归因未成熟，按新干预起点观察")
+        s = snapshot(self.f["raw_before"])
+        s["entities"][0]["bid"] = old
+        return p, s
+
+    def test_restore_end_to_end_only_bid_and_correct_undo(self):
+        plan, before = self.recovery()
+        p = prepare(plan, before, self.now)
+        self.assertEqual(p["requests"][0]["api_params"]["targets"], [{"targetId": "900005", "bid": "1.00"}])
+        self.assertEqual(p["undo_requests_not_executed"][0]["api_params"]["targets"][0]["bid"], "0.95")
+        self.assertFalse(p["business_recommendation_validated"])
+        after = copy.deepcopy(before)
+        after["captured_at"] = "2030-01-02T04:02:00Z"
+        after["entities"][0]["bid"] = "1.00"
+        receipt = copy.deepcopy(self.f["receipt"])
+        receipt["data"]["data"][0]["bid"] = "1.00"
+        verified = verify(p, receipt, after)
+        self.assertEqual(verified["counts"], {"verified_changed": 1})
+        self.assertEqual(verified["results"][0]["action"], "restore")
+        self.assertFalse(verified["results"][0]["above_reference_bid"])
+
+    def test_restore_cannot_overshoot_or_start_above_reference(self):
+        for old, new, ref in [("0.95", "1.03", "1.00"), ("1.00", "1.05", "1.00")]:
+            p, s = self.recovery(old, new, ref)
+            with self.assertRaises(ValueError):
+                prepare(p, s, self.now)
+
+    def test_history_zero_order_selection_cannot_replace_raise_diagnosis(self):
+        p, s = self.recovery()
+        for field in ["reference_bid", "prior_change_reason", "traffic_diagnosis", "cost_diagnosis", "observation_limits"]:
+            c = copy.deepcopy(p)
+            c["candidates"][0].pop(field)
+            with self.assertRaises(ValueError):
+                prepare(c, s, self.now)
+
+    def test_explicit_user_step_can_exceed_original_without_silent_cap(self):
+        p, s = self.recovery("0.78", "0.83", "0.80", "increase_test")
+        c = p["candidates"][0]
+        c.update(decision_source="explicit_user_step", requested_step="0.05",
+                 user_instruction="合成：按现价统一加0.05，包含超出原价的试验",
+                 above_reference_reason="合成：用户明确指定现价加0.05，0.83比原价高0.03")
+        r = prepare(p, s, self.now)
+        self.assertEqual(r["requests"][0]["api_params"]["targets"][0], {"targetId": "900005", "bid": "0.83"})
+        self.assertTrue(r["decisions"][0]["above_reference_bid"])
+        self.assertFalse(r["business_recommendation_validated"])
+        self.assertEqual(r["undo_requests_not_executed"][0]["api_params"]["targets"][0]["bid"], "0.78")
+
+    def test_overshoot_requires_explanation_and_exact_step(self):
+        p, s = self.recovery("0.78", "0.83", "0.80", "increase_test")
+        with self.assertRaises(ValueError):
+            prepare(p, s, self.now)
+        c = p["candidates"][0]
+        c.update(above_reference_reason="合成：明确的额外加价试验",
+                 decision_source="explicit_user_step", requested_step="0.02",
+                 user_instruction="合成：按现价加0.02")
+        with self.assertRaises(ValueError):
+            prepare(p, s, self.now)
+
+    def test_changed_raise_snapshot_does_not_overwrite_new_bid(self):
+        p, s = self.recovery()
+        for current, status, reason in [("1.00", "already_at_target", None),
+                                        ("1.05", "skipped", "current_bid_above_target"),
+                                        ("0.90", "skipped", "current_bid_changed")]:
+            snap = copy.deepcopy(s)
+            snap["entities"][0]["bid"] = current
+            r = prepare(p, snap, self.now)
+            self.assertEqual(r["requests"], [])
+            self.assertEqual(r["decisions"][0]["status"], status)
+            if reason:
+                self.assertIn(reason, r["decisions"][0]["reasons"])
+
+    def test_known_reduction_log_does_not_freeze_declared_recovery(self):
+        p, s = self.recovery()
+        s["logs"] = [{"object_id": "900005", "recent_for_preflight": True,
+                      "operate_before": [{"code": "BID_AMOUNT", "value": "1.00"}],
+                      "operate_after": [{"code": "BID_AMOUNT", "value": "0.95"}]}]
+        self.assertEqual(prepare(p, s, self.now)["counts"], {"ready": 1})
+        p["candidates"][0]["hold_for_recent_update"] = True
+        self.assertEqual(prepare(p, s, self.now)["requests"], [])
+
+    def test_zero_orders_is_only_a_screen_even_with_prior_good_cost(self):
+        doc = copy.deepcopy(self.f["periods"])
+        doc["before"]["entities"][0].update(spends=10)
+        doc["after"]["entities"][0].update(clicks=0, spends=0, orders=0, sales=0)
+        r = review(doc)["entities"][0]
+        self.assertTrue(r["before_cost_status"]["within_both_goals"])
+        self.assertTrue(r["historical_order_zero_order_screen"])
+        self.assertFalse(r["automatic_recovery_justified"])
+        self.assertEqual(r["action"], "human_review_only")
+        self.assertIn("impressions_without_clicks; inspect_ctr_and_relevant_traffic", r["diagnostic_signals"])
+        doc["after"]["entities"] = []
+        self.assertFalse(review(doc)["entities"][0]["historical_order_zero_order_screen"])
+
+    def test_orders_present_is_not_cost_qualified(self):
+        r = review(self.f["periods"])["entities"][0]
+        self.assertTrue(r["before_cost_status"]["orders_present"])
+        self.assertFalse(r["before_cost_status"]["within_both_goals"])
+        self.assertEqual(r["before_cost_status"]["allowed_spend_both_goals"], 50)
+
+    def test_daily_rates_and_ctr_distinguish_click_loss_from_no_impressions(self):
+        doc = copy.deepcopy(self.f["periods"])
+        doc["before"]["days"] = 14
+        doc["after"]["days"] = 7
+        doc["after"]["entities"][0].update(impressions=500, clicks=20)
+        r = review(doc)["entities"][0]
+        self.assertAlmostEqual(r["relative_change"]["impressions_per_day"], 0)
+        self.assertNotIn("daily_impressions_lower", r["diagnostic_signals"])
+        self.assertIn("ctr_lower; bid_loss_not_established", r["diagnostic_signals"])
+
+    def test_cheaper_cpc_and_same_clicks_do_not_hide_cvr_and_cpa_damage(self):
+        doc = copy.deepcopy(self.f["periods"])
+        doc["after"]["entities"][0].update(clicks=100, spends=90, orders=10, sales=500)
+        r = review(doc)["entities"][0]
+        self.assertIn("traffic_preserved_conversion_lower; inspect_offer_and_traffic_quality", r["diagnostic_signals"])
+        self.assertIn("cheaper_clicks_higher_order_cost", r["diagnostic_signals"])
+
+    def test_daily_budget_fallback_requires_daily_budget_type(self):
+        raw = copy.deepcopy(self.f["raw_before"])
+        row = raw["groups"][1]["pages"][0]["response"]["data"]["data"][1]
+        row.update(daily_budget=None, budget_type="daily", budget="1.00")
+        self.assertEqual(snapshot(raw)["campaigns"][0]["daily_budget"], "1.00")
+        row["budget_type"] = "lifetime"
+        with self.assertRaises(ValueError):
+            snapshot(raw)
+
+    def test_equivalent_zero_positions_do_not_hide_real_config_changes(self):
+        s = snapshot(self.f["raw_before"])
+        s["campaigns"][0]["bidding"]["adjustments"].append({"predicate": "placementProductPage", "percentage": 0})
+        s["campaigns"][0]["bidding"]["shopperCohortBidding"] = []
+        self.assertEqual(prepare(self.f["plan"], s, self.now)["counts"], {"ready": 1})
+        s["campaigns"][0]["bidding"]["adjustments"][-1]["percentage"] = 20
+        self.assertEqual(prepare(self.f["plan"], s, self.now)["requests"], [])
+
+
 if __name__ == "__main__":
     unittest.main()

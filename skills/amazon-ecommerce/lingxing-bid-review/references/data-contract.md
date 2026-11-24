@@ -22,6 +22,8 @@
 
 关键词/投放从原报表读取profile_id、portfolio_id、campaign_id、ad_group_id、keyword_id/target_id、keyword_text/targeting_text、match_type/exp_type、bid、state、campaign_state、ad_group_state、is_apply_time、is_ad_group_apply_time、is_apply_rule和last_updated_date。活动读取身份、state、daily_budget、bidding、is_apply_time/is_apply_rule。当前规则字段缺失将阻止prepare对应对象，不默认“无规则”。
 
+活动`daily_budget=null`时，仅在`budget_type=daily`且`budget`有效时回补；不能把lifetime金额当每日预算。位置配置省略0%与显式0%等价，空`shopperCohortBidding=[]`与缺省等价；非空受众规则、非零加价和其他策略字段仍参与完整配置比较。
+
 日志组只有实际查询本次需关注的近期修改区间时，才设置`recent_for_preflight:true`；历史30天日志不能全标近期。日志原字段operate_before/operate_after中的BID_AMOUNT用于确认是否下调。缺日志不能声称“没有改价”；对已标hold的对象保留待核。非hold对象还要结合last_updated_date判断是否应补查日志，本脚本不会替代此业务判断。
 
 若通过其他只读列表构造标准化快照，需完成等价的分页和身份核验后才允许设置`pagination_verified:true`，不能手工勾true掩盖缺页。
@@ -49,7 +51,35 @@
 
 `kind=target`时text保留报表targeting_text，match_type采用exp_type（如asin）；不要把keywordId转成猜测的targetId，本接口统一targetId必须经实时Schema确认。
 
+### 恢复与加价计划
+
+`old_bid`始终是这一次写入前应匹配的现价；`reference_bid`是有证据的对应降价前原价。`action`省略时仍为`reduce`，兼容原有降价计划；提高出价必须显式声明：
+
+- `action=restore`：`old_bid < new_bid <= reference_bid`，不允许把超过原价叫恢复。
+- `action=increase_test`：`new_bid > old_bid`；给出`reference_bid`，超过它时还须写`above_reference_reason`，明确超出原价的意图。边界不代替实时用户授权。
+- 两种提高出价方式均须有非空`prior_change_reason`、`traffic_diagnosis`、`cost_diagnosis`、`observation_limits`，以及原来已有的`reason`和`placement_risk`。内容来自真实业务复核，可如实注明未知项；字段存在不证明判断正确。
+- `decision_source=explicit_user_step`时另有`user_instruction`与`requested_step`，脚本核实际差额恰好等于步长；否则默认`operator_recommendation`。只按用户筛选条件执行时要用前者，不能伪称脚本已经验证经济收益。
+
+例如把已核原价1.00、现价0.95部分恢复至0.98，可在原候选身份/配置字段上加入：
+
+```json
+{
+  "action":"restore",
+  "old_bid":"0.95","new_bid":"0.98","reference_bid":"1.00",
+  "prior_change_reason":"合成：原计划因总成本偏高收缩",
+  "traffic_diagnosis":"合成：日均有效点击减少，已核同星期几与活动位置",
+  "cost_diagnosis":"合成：核心来源有达标历史，当前窗口需回补归因",
+  "observation_limits":"合成：流量关联不证明因果，恢复后按新起点观察"
+}
+```
+
+原价0.80、现价0.78、目标0.83时，必须是`increase_test`；若为用户明确现价加0.05，还写`decision_source=explicit_user_step`、`requested_step=0.05`、具体`user_instruction`及`above_reference_reason`。脚本不会暗中把0.83封顶为0.80，也不会自动替用户选择这项加价。
+
 结果包含全部decisions及requests、restore_requests_not_executed。每项分类：ready、already_at_target、skipped；reasons包括身份不符/缺对象、未启用、配置变化、规则存在或未知、近期已降或更新待核、现价低于目标、期间改价。跳过不代表永久否定，只是本次不机械覆盖。
+
+提高出价时，现价已超过目标输出`current_bid_above_target`并跳过；不覆盖他人的新价格。`undo_requests_not_executed`是撤销到此次操作前实价的参数；旧名`restore_requests_not_executed`作为同值别名保留，不能将其解释为自动恢复到最初历史原价。`action`、`reference_bid`、`above_reference_bid`、`decision_source`会随方案保留；verify输出也标注操作类别和是否超过原价。
+
+`business_recommendation_validated=false`明确表示prepare只校验结构、语义及当前配置；不评判历史有单是否足以加价。近期降价日志会阻止不经复盘再次降价；已完成诊断且声明为restore/increase_test的计划不因它正是先前那次已知降价而自动冻结。`hold_for_recent_update=true`仍阻止未解决的时间线变化。
 
 prepare使用真实当前时间检查快照新鲜度，`--as-of`只用于可重复的离线回放，不能在真实执行时拿旧时间绕过预检。若没有ready项，requests为空，不发送空批次。请求中只含targetId和bid；恢复参数使用实际执行前bid，保存不等于授权恢复。
 
@@ -79,6 +109,10 @@ prepare使用真实当前时间检查快照新鲜度，`--as-of`只用于可重�
 - before/after.placements为活动级原始量列表，每行含campaign_id、placement及上述5个指标。不同站外/企业购位置保留原枚举，避免误并。必须同时保存完整位置范围，否则占比分母不可靠。
 
 脚本按原始量加总算CPC/CVR/CPA/ACoS，按自然日数标准化点击/订单；比率分母为0输出null。期间缺少某ID标missing，不当0。cohort仅对changed_entity_ids汇总并披露缺失ID；有缺失不能宣称完整效果。位置按活动汇总，clicks/spends/orders占比各用本活动同窗口全部位置的相应原始量作分母。
+
+另算`ctr`、`impressions_per_day`，逐项返回`before_cost_status`/`after_cost_status`（双线允许花费、超过允许花费金额、是否双线达标）以及`diagnostic_signals`。后者区分日均流量减少、CTR下降、有曝光无点击、点击保持但转化下降、CPC更便宜但CPA变差。
+
+`historical_order_zero_order_screen`只表示本次before历史窗口有点击/订单且after订单为0，不代表更长历史或账户全量；`automatic_recovery_justified`始终为false，`action`保持`human_review_only`。缺失期间不会命中该筛选。更长历史、未完整日、同星期几补充、后续干预及不同调整组应分别计算，不能把它们拼成一个混合价格窗口后宣布因果。
 
 输出是描述性观测；成本同时达标不等于统计证明成功。脚本不以固定点击/单数宣布样本充分、不进行因果识别、不自动推荐或执行下一降。用户报告结合真实上下文作保留/观察/恢复候选判断。
 

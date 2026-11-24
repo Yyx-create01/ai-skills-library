@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Offline Lingxing SP bid preparation, receipt verification and review. No network."""
+"""Offline Lingxing SP bid change preparation, verification and review. No network."""
 import argparse
 import copy
 import json
@@ -101,8 +101,11 @@ def normal_bidding(raw):
         seen.add(predicate)
         row = dict(item)
         row["percentage"] = float(number(row["percentage"], "placement percentage"))
-        normalized.append(row)
+        if row["percentage"] != 0:
+            normalized.append(row)
     result["adjustments"] = sorted(normalized, key=lambda x: x["predicate"])
+    if result.get("shopperCohortBidding") == []:
+        result.pop("shopperCohortBidding")
     return result
 
 
@@ -128,12 +131,15 @@ def entity(raw, kind):
 
 
 def campaign(raw):
+    daily = raw.get("daily_budget")
+    if daily is None and raw.get("budget_type") == "daily":
+        daily = raw.get("budget")
     return {
         "profile_id": source_id(raw["profile_id"]),
         "portfolio_id": source_id(raw["portfolio_id"]),
         "campaign_id": source_id(raw["campaign_id"]),
         "state": raw.get("state", "").lower(),
-        "daily_budget": str(number(raw.get("daily_budget"), "daily budget")),
+        "daily_budget": str(number(daily, "daily budget")),
         "bidding": normal_bidding(raw.get("bidding")),
         "is_apply_time": tri(raw.get("is_apply_time")),
         "is_apply_rule": tri(raw.get("is_apply_rule")),
@@ -244,6 +250,42 @@ def config_same(left, right):
             normal_bidding(left["bidding"]) == normal_bidding(right["bidding"]))
 
 
+def change_intent(candidate):
+    """Validate a declared decision; these fields never confer live authorization."""
+    old, new = bid(candidate["old_bid"]), bid(candidate["new_bid"])
+    action = candidate.get("action", "reduce")
+    if action not in ("reduce", "restore", "increase_test"):
+        fail("action must be reduce, restore, or increase_test")
+    if action == "reduce":
+        if new >= old:
+            fail("reduce requires new_bid below old_bid")
+    else:
+        if new <= old:
+            fail("restore/increase_test requires new_bid above current old_bid")
+        reference = bid(candidate.get("reference_bid"))
+        # A past order and a recent zero-order count cannot substitute for diagnosis.
+        for key in ("prior_change_reason", "traffic_diagnosis", "cost_diagnosis", "observation_limits"):
+            ident(candidate.get(key), key)
+        if action == "restore" and (old >= reference or new > reference):
+            fail("restore must start below and end at or below reference_bid; use increase_test for an overshoot")
+        if action == "increase_test" and new > reference:
+            ident(candidate.get("above_reference_reason"), "above_reference_reason")
+    source = candidate.get("decision_source", "operator_recommendation")
+    if source not in ("operator_recommendation", "explicit_user_step"):
+        fail("unknown decision_source")
+    if source == "explicit_user_step":
+        ident(candidate.get("user_instruction"), "user_instruction")
+        step = bid(candidate.get("requested_step"))
+        if abs(new - old) != step:
+            fail("requested_step differs from the actual bid change")
+    reference = bid(candidate["reference_bid"]) if candidate.get("reference_bid") is not None else None
+    return {"action": action, "decision_source": source,
+            "reference_bid": str(reference) if reference is not None else None,
+            "above_reference_bid": reference is not None and new > reference,
+            "relative_change": float((new - old) / old),
+            "business_recommendation_validated": False}
+
+
 def prepare(plan, current, as_of=None):
     scope = scope_of(plan)
     if scope != scope_of(current) or current.get("pagination_verified") is not True:
@@ -264,11 +306,11 @@ def prepare(plan, current, as_of=None):
         if c.get("kind") not in ("keyword", "target"):
             fail("kind must be keyword or target")
         old, new = bid(c["old_bid"]), bid(c["new_bid"])
-        if new >= old:
-            fail("this skill only prepares reductions")
+        intent = change_intent(c)
         baseline = c["baseline_campaign"]
         normal_bidding(baseline["bidding"])
-        c.update(old_bid=str(old), new_bid=str(new), relative_reduction=float((old - new) / old))
+        c.update(intent, old_bid=str(old), new_bid=str(new),
+                 relative_reduction=float((old - new) / old) if intent["action"] == "reduce" else None)
         e = entities.get(c["entity_id"])
         campaign_row = campaigns.get(c["campaign_id"])
         reasons = []
@@ -288,7 +330,7 @@ def prepare(plan, current, as_of=None):
             if any(flag is not False for flag in flags):
                 reasons.append("automation_present_or_unknown")
         recent = recent_reductions(current, c["entity_id"])
-        if c.get("hold_for_recent_update") is True or recent:
+        if c.get("hold_for_recent_update") is True or (recent and c["action"] == "reduce"):
             reasons.append("recent_reduction_confirmed" if recent else "recent_update_unresolved")
         current_bid = bid(e["bid"]) if e and e.get("bid") is not None else None
         if current_bid is None:
@@ -297,9 +339,12 @@ def prepare(plan, current, as_of=None):
             status = "skipped"
         elif current_bid == new:
             status = "already_at_target"
-        elif current_bid < new:
+        elif c["action"] == "reduce" and current_bid < new:
             status = "skipped"
             reasons.append("current_bid_below_target")
+        elif c["action"] != "reduce" and current_bid > new:
+            status = "skipped"
+            reasons.append("current_bid_above_target")
         elif current_bid != old:
             status = "skipped"
             reasons.append("current_bid_changed")
@@ -326,7 +371,9 @@ def prepare(plan, current, as_of=None):
             "requires_current_user_authorization": True, "decisions": decisions,
             "counts": dict(Counter(x["status"] for x in decisions)),
             "requests": [packet(rows, "new_bid") for rows in slices],
-            "restore_requests_not_executed": [packet(rows, "current_bid") for rows in slices]}
+            "restore_requests_not_executed": [packet(rows, "current_bid") for rows in slices],
+            "undo_requests_not_executed": [packet(rows, "current_bid") for rows in slices],
+            "business_recommendation_validated": False}
 
 
 def receipt_rows(raw):
@@ -380,6 +427,8 @@ def verify(prepared, receipt_document, after):
         else:
             result = "verified_unchanged_" + d["status"] if read_ok else "skipped_object_changed_or_unavailable"
         results.append({"entity_id": d["entity_id"], "text": d["text"], "decision": d["status"],
+                        "action": d.get("action", "reduce"), "reference_bid": d.get("reference_bid"),
+                        "above_reference_bid": d.get("above_reference_bid", False),
                         "skip_reasons": d["reasons"], "before_bid": d.get("current_bid"),
                         "target_bid": d["new_bid"], "after_bid": e.get("bid") if e else None,
                         "identity_verified": identity_ok, "bid_verified": bid_ok,
@@ -402,14 +451,51 @@ def totals(rows):
 def metrics(row, days):
     values = {k: float(number(row[k], k)) for k in FIELDS}
     ratio = lambda a, b: values[a] / values[b] if values[b] else None
-    return {**values, "cpc": ratio("spends", "clicks"), "cvr": ratio("orders", "clicks"),
+    return {**values, "ctr": ratio("clicks", "impressions"),
+            "cpc": ratio("spends", "clicks"), "cvr": ratio("orders", "clicks"),
             "cpa": ratio("spends", "orders"), "acos": ratio("spends", "sales"),
+            "impressions_per_day": values["impressions"] / days,
             "clicks_per_day": values["clicks"] / days, "orders_per_day": values["orders"] / days}
 
 
 def comparison(before, after):
     return {k: (after[k] / before[k] - 1 if before.get(k) not in (None, 0) and after.get(k) is not None else None)
-            for k in ("clicks_per_day", "orders_per_day", "cpc", "cvr", "cpa", "acos")}
+            for k in ("impressions_per_day", "clicks_per_day", "orders_per_day", "ctr", "cpc", "cvr", "cpa", "acos")}
+
+
+def cost_status(row, target_acos, target_cpa):
+    if row is None:
+        return None
+    allowed = min(number(row["sales"]) * target_acos, number(row["orders"]) * target_cpa)
+    return {"allowed_spend_both_goals": float(allowed),
+            "spend_above_allowed": float(max(Decimal(0), number(row["spends"]) - allowed)),
+            "within_both_goals": row["orders"] > 0 and number(row["spends"]) <= allowed,
+            "orders_present": row["orders"] > 0,
+            "zero_order_cost_is_observation_only": row["orders"] == 0}
+
+
+def diagnostic_signals(before, after):
+    """Descriptive funnel flags, deliberately not an automatic bid recommender."""
+    if before is None or after is None:
+        return ["missing_period_data"]
+    signals = []
+    if before["orders"] > 0 and after["orders"] == 0:
+        signals.append("historical_orders_current_zero_screen_only")
+    if after["impressions"] > 0 and after["clicks"] == 0:
+        signals.append("impressions_without_clicks; inspect_ctr_and_relevant_traffic")
+    if after["impressions_per_day"] < before["impressions_per_day"]:
+        signals.append("daily_impressions_lower")
+    if after["clicks_per_day"] < before["clicks_per_day"]:
+        signals.append("daily_clicks_lower; inspect_auctions_positions_and_interventions")
+    if before["ctr"] is not None and after["ctr"] is not None and after["ctr"] < before["ctr"]:
+        signals.append("ctr_lower; bid_loss_not_established")
+    if (before["cvr"] is not None and after["cvr"] is not None and
+            after["clicks_per_day"] >= before["clicks_per_day"] and after["cvr"] < before["cvr"]):
+        signals.append("traffic_preserved_conversion_lower; inspect_offer_and_traffic_quality")
+    if (all(x[k] is not None for x in (before, after) for k in ("cpc", "cpa")) and
+            after["cpc"] < before["cpc"] and after["cpa"] > before["cpa"]):
+        signals.append("cheaper_clicks_higher_order_cost")
+    return signals
 
 
 def review(document):
@@ -455,7 +541,9 @@ def review(document):
             notes.append("attribution_not_confirmed_mature")
         if not comparable or not cutover_excluded:
             notes.append("comparability_or_cutover_unconfirmed")
-        allowed = float(min(number(a["sales"]) * target_acos, number(a["orders"]) * target_cpa)) if a else None
+        before_cost = cost_status(b, target_acos, target_cpa)
+        after_cost = cost_status(a, target_acos, target_cpa)
+        allowed = after_cost["allowed_spend_both_goals"] if after_cost else None
         delta = comparison(b, a) if b and a else None
         if a and not a["orders"]:
             notes.append("zero_orders_not_proof_of_invalid_demand")
@@ -464,6 +552,10 @@ def review(document):
         if delta and delta["orders_per_day"] is not None and delta["orders_per_day"] < 0:
             notes.append("daily_orders_declined; inspect_position_and_interventions")
         items.append({"entity_id": eid, "before": b, "after": a, "relative_change": delta,
+                      "before_cost_status": before_cost, "after_cost_status": after_cost,
+                      "diagnostic_signals": diagnostic_signals(b, a),
+                      "historical_order_zero_order_screen": bool(b and a and b["clicks"] > 0 and b["orders"] > 0 and a["orders"] == 0),
+                      "automatic_recovery_justified": False,
                       "after_allowed_spend_both_goals": allowed,
                       "after_within_both_goals": bool(a and a["orders"] > 0 and number(a["spends"]) <= number(allowed)),
                       "observations": notes, "sample_sufficiency": "not_inferred_from_fixed_click_or_order_threshold",
@@ -486,6 +578,7 @@ def review(document):
         cohort[name] = metrics(totals(list(grouped[name].values())), days[name])
         cohort[name]["missing_entity_ids"] = [eid for eid in selected if eid not in grouped[name]]
     return {"scope": scope, "cohort": cohort, "cohort_relative_change": comparison(cohort["before"], cohort["after"]),
+            "cohort_diagnostic_signals": diagnostic_signals(cohort["before"], cohort["after"]),
             "entities": items, "placements": position_results, "attribution_confirmed_mature": mature,
             "comparable_confirmed": comparable and cutover_excluded, "causal_claim_supported": False,
             "automatic_bid_changes": False}
