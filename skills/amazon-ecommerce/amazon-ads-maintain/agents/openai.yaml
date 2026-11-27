@@ -1,0 +1,4 @@
+interface:
+  display_name: "老品广告"
+  short_description: "稳定经营、扩量降本、份额防守与广告异常排查"
+  default_prompt: "用 $amazon-ads-maintain 分析这款商品的广告，并给我下一步动作。"
