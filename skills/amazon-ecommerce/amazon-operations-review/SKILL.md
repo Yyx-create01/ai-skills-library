@@ -1,11 +1,13 @@
 ---
 name: amazon-operations-review
-description: 组织亚马逊周度或月度经营与广告复盘。用户要求做整盘复盘、先验收上次动作、解释父子 ASIN 的销量利润变动或跟踪调整结果时使用。以已有 Excel 周/月透视表和领星 MCP 为数据入口，维护本地经营档案与动作台账，按需调用专项 Skill 并交付固定复盘报告。
+description: 组织亚马逊周度或月度经营与广告复盘，验收上次动作、解释父子 ASIN 销量利润变化。也可单独对接商机探测器、SQP、热门搜索词和领星，按同词确定核心词、广告位测试、页面诊断及主推子体候选。维护经营档案、动作台账与复查口径。
 ---
 
 # 亚马逊经营与广告复盘
 
 ## 开始前
+
+周复盘在每条产品线上核对可用的细分市场词池与本周 SQP，按[搜索词、商品与广告的联合决策](references/search-market-decisions.md)汇总重点词；部分来源缺失也保留已可验证的结论。月复盘按同一范围验收。若只要求同词诊断、页面测试、子体选择或广告位测试，直接走该专项，无须展开整盘六步。
 
 识别店铺、站点、父 ASIN、子 ASIN、币种、本期和对照期。优先沿用用户已有透视表、业绩计划和台账。先读取本地《经营档案》和《动作台账》，记录文件路径与取数时间。缺目标时仍可描述变化，目标完成度写“未设定”。未知店铺或父体时，先核对映射，暂停跨账户合并。
 
@@ -57,7 +59,7 @@ description: 组织亚马逊周度或月度经营与广告复盘。用户要求�
 | 大盘广告概况或账户结构 | apollo-skill-adreview-auto、amazon-ad-account-structure |
 | 广告成本上升或无单花费 | hanna-acos-diagnosis。逐词止损、否词范围再用 zach-search-term-report-analyzer |
 | 可售、断货、促销或转化突变 | amazon-listing-monitor、hanna-scenario-triage |
-| 需求、搜索份额或核心词丢位 | sqp-brand-analysis、zach-search-term-analyzer。必要时接西柚或卖家精灵 |
+| 需求、搜索份额或核心词丢位 | 本包联合决策流程连接商机探测器、sqp-brand-analysis、apollo-skill-sqp-analysis、zach-search-term-analyzer 和领星；自然位问题另接排名证据 |
 | 候选词需要核覆盖、补投或转精准 | lingxing-search-term-roots → lingxing-keyword-coverage。成熟赢家用 hanna-res-per-migration。新建测试用 lingxing-sp-test-launch |
 | 已有 SP 竞价复查或调整 | lingxing-bid-review，复用计划、回执、配置回查及前后对照 |
 | 页面承接或买家疑虑 | amazon-ai-listing-auditor、review-analyzer-v3 |
