@@ -1,0 +1,4 @@
+interface:
+  display_name: "SQP 联合分析"
+  short_description: "按同词联看市场、品牌、竞品和领星数据，确定核心词与主推子体"
+  default_prompt: "用 $amazon-sqp 分析我提供的报表，告诉我哪些词值得守、哪里值得测试。"
