@@ -1,4 +1,4 @@
 interface:
   display_name: "亚马逊拓品调研"
-  short_description: "结合市场销量、买家需求和自家老品实绩，确定规格、包装与开发顺序"
-  default_prompt: "用 $amazon-product-line-research 调研这个品类，结合市场销量、买家需求和能取得的自家数据，说明先做哪些款、买家为什么买。"
+  short_description: "结合市场转化、关键词与买家需求，确定品类布局或单品开发方案"
+  default_prompt: "用 $amazon-product-line-research 调研这个品类或单品，结合市场依据、细分转化、关键词和买家需求，给出开发方向。"
