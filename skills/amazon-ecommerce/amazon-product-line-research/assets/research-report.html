@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>产品调研报告</title>
+<style id="research-layout">
+*{box-sizing:border-box}body{margin:0;background:#f5f7f4;color:#18303b;font:16px/1.65 "Microsoft YaHei",Arial,sans-serif}
+body.research-report{--toc-width:220px;padding-left:var(--toc-width)}
+.report-sidebar{position:fixed;inset:0 auto 0 0;width:var(--toc-width);background:#16343d;color:#fff;padding:30px 16px;overflow-y:auto;z-index:2}
+.report-sidebar strong{display:block;margin:0 10px 18px;font-size:19px}
+.report-sidebar nav{display:grid;gap:4px;margin:0}
+.report-sidebar a{display:block;padding:8px 10px;color:#d3e4e5;text-decoration:none;border-left:3px solid transparent;font-size:14px}
+.report-sidebar a:hover,.report-sidebar a:focus-visible,.report-sidebar a[aria-current="location"]{color:white;background:#294c54;border-color:#8bcec1}
+.research-report main{min-width:0;max-width:1160px;padding:28px clamp(14px,2.4vw,38px);margin:0 auto}
+main>section{background:white;border:1px solid #dbe4e1;border-radius:12px;margin:18px 0;padding:clamp(16px,2vw,26px);scroll-margin-top:12px}
+h2{margin-top:0}.scroll{overflow-x:auto}img{max-width:100%}table{border-collapse:collapse;width:100%}th,td{padding:8px;border-bottom:1px solid #dbe4e1}summary{cursor:pointer}
+.market-metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.market-metrics>div{background:#eff5f2;padding:14px;border-radius:8px}
+@media(max-width:900px){body.research-report{padding-left:0}.report-sidebar{position:static;width:auto;padding:12px 16px}.report-sidebar strong{margin:0 0 4px;font-size:15px}.report-sidebar nav{display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto}.report-sidebar nav a{white-space:nowrap}.market-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.market-metrics{grid-template-columns:1fr}}
+@media print{body.research-report{padding:0}.report-sidebar{display:none}.research-report main{max-width:none;padding:0}}
+</style></head>
+<body class="research-report"><aside class="report-sidebar"><strong>报告目录</strong><nav aria-label="报告目录">
+<a href="#decision">立项判断</a><a href="#product">产品与使用场景</a><a href="#keywords">市场与搜索需求</a><a href="#market">直接竞品与替代方案</a><a href="#voc">买家任务与使用反馈</a><a href="#options">规格、包装与品线取舍</a><a href="#sku">首发 SKU 与验证计划</a><a href="#audit">数据口径与证据明细</a>
+</nav></aside><main><header><h1>产品调研报告</h1></header>
+<section id="decision"><h2>立项判断</h2><table><thead><tr><th>决策问题</th><th>当前判断</th><th>主要依据</th><th>什么会改变判断</th></tr></thead><tbody></tbody></table></section>
+<section id="product"><h2>产品与使用场景</h2></section>
+<section id="keywords"><h2>市场与搜索需求</h2><div class="market-metrics"><div><strong>购买量</strong></div><div><strong>细分市场转化率</strong></div><div><strong>搜索转化率</strong></div><div><strong>退货率</strong></div></div><details><summary>补充搜索词及用途</summary></details></section>
+<section id="market"><h2>直接竞品与替代方案</h2><h3>同结构直接竞品</h3><h3>同用途替代方案</h3></section>
+<section id="voc"><h2>买家任务与使用反馈</h2><h3>场景与核心任务</h3><h3>购买理由</h3><h3>实际收益</h3><h3>使用结果</h3><h3>产品痛点</h3><h3>规格与包装选择</h3><h3>站外对照</h3><h3>差异化候选</h3></section>
+<section id="options"><h2>规格、包装与品线取舍</h2><table><thead><tr><th>候选方向</th><th>规格与每包件数</th><th>市场销量与覆盖</th><th>买家依据</th><th>开发优先级</th></tr></thead><tbody></tbody></table></section>
+<section id="sku"><h2>首发 SKU 与验证计划</h2><table><thead><tr><th>优先级</th><th>候选 SKU</th><th>目标买家与任务</th><th>销售包装</th><th>对标 ASIN</th><th>验证与推进条件</th></tr></thead><tbody></tbody></table></section>
+<section id="audit"><h2>数据口径与证据明细</h2></section><footer></footer></main>
+<script id="research-navigation">
+(() => {
+ const links = [...document.querySelectorAll('.report-sidebar nav a')];
+ const sections = links.map(link => document.getElementById(link.hash.slice(1)));
+ if (!sections.length || sections.some(section => !section)) return;
+ let pending = false;
+ function highlight() {
+   pending = false;
+   let active = 0;
+   sections.forEach((section,index) => { if (section.getBoundingClientRect().top <= 32) active = index; });
+   if (window.scrollY > 0 && window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2) active = sections.length - 1;
+   links.forEach((link,index) => { if (index === active) link.setAttribute('aria-current','location'); else link.removeAttribute('aria-current'); });
+ }
+ function requestHighlight() { if (!pending) { pending = true; requestAnimationFrame(highlight); } }
+ window.addEventListener('scroll',requestHighlight,{passive:true});
+ window.addEventListener('resize',requestHighlight);
+ window.addEventListener('load',requestHighlight);
+ highlight();
+})();
+</script></body></html>
