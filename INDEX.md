@@ -12,6 +12,8 @@
 
 | 名称 | 分类 | 说明 |
 |---|---|---|
+| [create-statusline](skills/development-automation/create-statusline/SKILL.md) | development-automation | 为 Codex CLI 创建自定义终端底部状态栏，包含 Python 示例与协议参考；仅显式调用。 |
+| [match-settings-to-the-task](skills/development-automation/match-settings-to-the-task/SKILL.md) | development-automation | 根据任务需要调整可用的 Codex 设置，在深度、速度、成本和并行工作之间取舍；仅显式调用。 |
 | [lingxing-search-term-roots](skills/amazon-ecommerce/lingxing-search-term-roots/SKILL.md) | amazon-ecommerce | 领星搜索词与双三词根挖掘：清洗后的完整词、双/三词根统计和证据词池。 |
 | [lingxing-keyword-coverage](skills/amazon-ecommerce/lingxing-keyword-coverage/SKILL.md) | amazon-ecommerce | 领星关键词覆盖查漏：逐词已覆盖/漏投/表现复核与补投队列。 |
 | [lingxing-sp-test-launch](skills/amazon-ecommerce/lingxing-sp-test-launch/SKILL.md) | amazon-ecommerce | 领星SP测试分组创建与回查：批次参数、逐项回执、成功ID及配置回查。 |
