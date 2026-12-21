@@ -1,4 +1,0 @@
-interface:
-  display_name: "领星竞价调整与复盘"
-  short_description: "结合订单成本与流量漏斗复核SP降价、恢复和加价试验，实时核对并回查"
-  default_prompt: "使用 $lingxing-bid-review 检查指定SP投放的成本与流量，区分降价、恢复原价和加价试验，按本次授权执行并复盘。"

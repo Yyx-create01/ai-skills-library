@@ -12,7 +12,7 @@ description: 仅分析亚马逊商品详情页的买家评论。用户只说“�
 ## 工作入口
 
 - 先找同产品、同样本版本的证据和发现。已有两份台账时运行 python -X utf8 scripts/voc_handoff.py "<产品证据目录>"，可用 --finding 只读一个发现。旧台账中的用途字段自动略过。
-- 新评论用 python main.py reviews.xlsx --our-asins ASIN --output-dir "<新案例目录>" 做打标与场景统计。已有打标 CSV 可用 python main.py --skip-tagging --tagged-csv tagged.csv --output-dir "<新案例目录>"。脚本以原文可逐字核对的行为引语生成初始观察。逐条核实、合并同机制证据并补充反例后再形成分析结论，按用户需要交付 Excel、Markdown 或 HTML。
+- 新评论用当前会话模型逐条完成语义打标与场景统计。已有打标 CSV 可用 python main.py --skip-tagging --tagged-csv tagged.csv --output-dir "<新案例目录>" 复用。CLI 引擎（Claude/OpenCode）仅是可选的批处理后端，不是翻译或报告生成的前置依赖。用户已提供英文原文和中文翻译时直接复用，不重新翻译。脚本或关键词只能用于预筛和质检，不能替代当前模型对高信号评论的语义复核。逐条核实、合并同机制证据并补充反例后再形成分析结论，按用户需要交付 Excel、Markdown 或 HTML。
 - 给飞书、逐条 Excel 或需要判断买前疑虑时，按[取数、语义和证据约定](references/reuse/README.md)选方法。比较本品与竞品时分别核对分母，保留父体共享映射。
 
 ## 中文翻译
@@ -59,3 +59,4 @@ description: 仅分析亚马逊商品详情页的买家评论。用户只说“�
 
 
 交付时写明问题、支持原文、反例、分母、适用范围和不确定性。标题修改由「listing优化」项目调用 amazon-listing-title；需要决定 SKU 或组套时交给 voc-product-strategist。两者均可从同一发现编号开始。
+
