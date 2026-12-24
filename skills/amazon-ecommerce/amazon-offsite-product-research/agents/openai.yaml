@@ -1,0 +1,4 @@
+interface:
+  display_name: "站外拓品研究"
+  short_description: "串联站外机会发现、站内市场验证和候选产品场景深挖，形成可回查的产品判断"
+  default_prompt: "使用 $amazon-offsite-product-research，围绕我提供的关键词开展站外机会发现，并按证据衔接市场验证、候选深挖和产品验证计划。"
