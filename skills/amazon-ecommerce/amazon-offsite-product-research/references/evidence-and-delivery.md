@@ -33,6 +33,8 @@
 - `published_at`、`retrieved_at`、`language`、`market_evidence`：可得的日期、语言及地区依据；未知留空。
 - `commercial_context`：赞助、联盟、品牌、自购声明或未知；保留判断依据。
 - `read_status`：实际读到的正文、字幕、评论、视频画面或仅搜索摘要；多层内容可分别标记。
+- `content_boundary`：截断位置、实际章节、可见/未展开回复、是否索引转写、未看的图像或视频，以及已排除的推荐区。摘录笔记明确标为选择性笔记，不能称全量导出。
+- 需要时补 `actor_link` 与 `method_dependency`：跨帖同账号/同事件的关系，以及不同经历是否引用共同教程。页面数量、来源组数量与独立用户数量分开。
 
 `evidence` 每条包含：
 
